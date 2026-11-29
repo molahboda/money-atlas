@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-11-29T17:00:11+00:00",
-  "quotesAt": "2026-11-29T17:00:11+00:00",
-  "newsAt": "2026-11-29T17:00:11+00:00",
+  "fetchedAt": "2026-11-29T17:15:06+00:00",
+  "quotesAt": "2026-11-29T17:15:06+00:00",
+  "newsAt": "2026-11-29T17:15:06+00:00",
   "quotes": {
     "kospi": 4915.68,
     "spx": 7297.49,
@@ -25,64 +25,64 @@ window.LIVE_DATA = {
   },
   "news": [
     {
-      "t": "보수 대연합부터 코스피 반토막까지, 이준석의 해법은…24일 라이브 출연 [불편한 여의도]",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FREhRQ3VSTVJVMjI3clBQak9qRmFXY01mdHdjWnFzNU5IdTBpT1ZRQUdvemd1WE9SdktuMndxUWRMbEl3ckxLcjNmcXpZOTZKLVVtNWFn?oc=5",
-      "s": "중앙일보",
-      "d": "2026-11-23T09:25:46+00:00"
+      "t": "충남 온양에 ‘최첨단 HBM 거점’ 확대… 2028년 가동 목표",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb19aX2tWVmo5TXJ4Wms0UzFUUS1ZQjlXYmRSTW15T2djMTQzVE5lYTlON1NJemhnem5oZ2dDYkNhZ0lBbDI3ckRJREF0alpPc3pNMHBBaW9kQjdTNzFLSWRYM2FKYXFpazRjQkRfa3ItcFpNNWRGVzZQN0RsSkpsWE1Zd3ZDU2RGbmNWN0xn?oc=5",
+      "s": "조선일보",
+      "d": "2026-11-29T15:45:11+00:00"
     },
     {
-      "t": "[더나은미래 경제브리핑] 코스피 4700선 간신히 지켜, 5개월 만에 ‘반토막’...금융위, 증시 폭락에 상장사 자사주 일일 매수한도 3개월간 완화",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84Q2plRTJjNGlKNXlIcDJza0RsQ2tYT1l0VG9BTG9KNjdUbEx1bDdKQmNqSnR6UXJfWFEzWlNwenkwUWpxVjhvb05lNFAtYlZRenc?oc=5",
-      "s": "더나은미래",
-      "d": "2026-11-23T09:23:00+00:00"
+      "t": "\"트럼프 관세 못 참겠다\" 공화 의원들 공개 반기",
+      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxONm1FeW5Ga3FnLXMzeWV5ek1rTWlza3h3UHUxY0lhUUlOdTBfTTZmeGlvSGE3cXdLOFo0aXZiUmJEc2I0eURjWlQ3ZXpDNmxNY09ERDhEbkctdkV5ZlF6c0UxRjBrVUpSdk5hTlpuWkQyaEkyUTNReUpkSzAwWDJMQzNHU0NGbWhGMFI0WVhxU0tkcmlqOGRzZHNqc1ZYUQ?oc=5",
+      "s": "조선일보",
+      "d": "2026-11-29T15:40:00+00:00"
     },
     {
-      "t": "코스피 급락에 증안펀드 꺼냈지만…규모·시점 불확실해 실효성 의문",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BT1ItcFhiYnI5WDBUUkRmUTVuYnZheEFsSXZUWkRkSXJ2bWVOTHNZSlVDZGJZUVNOWlo2WXZNcHl4bE1VeTNpOHVvc19adVI5dWFqT1dLNGpfNmhI?oc=5",
+      "t": "\"바닥 맞히려 말고 긴 호흡 투자를… 로봇·바이오 주목\"",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1JlV0RsVzUwRElQQU9LYkk1V2QzeWtVcGxvSzh6dEhQZGFrdFE5VzA5bUROSW8tWHZJTXl2TlhDNmJXSk5tX3U4UUJOMmJPaDFkYU9lXzNIYUdHY05mdW44V3gtanVsX3BDOVVWb2MyaUQxSGtySUllSG5ZVHh5NmZLdnJCTVpGVmQ0WEVB?oc=5",
+      "s": "조선일보",
+      "d": "2026-11-29T15:37:00+00:00"
+    },
+    {
+      "t": "이란전 9개월째, 리알·달러 환율 300만 돌파…\"美제재·외화 차단 영향\"",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UVjZtTnc0SHlaQllyMXJiaWYzNkpwSGxSWXFDc0VaaFh5MWw0SkUzX29mSDNYMS1kQUJTOWZ3bFNRUm12RkdCZ3F5bTZfd3ZFcWdlU01pOFV6WVFaemsyRNIBeEFVX3lxTE9ObDRWQmZLb0VIT0ZCVzZsRHhqa3d3a0pSb1BIVDVxbnhhczUtTFRLdTZnMlFCS1JqQm94OHkzSGVRYVBHT2RMT212RWN5ejlwSnY2ZzlXMjgtNncwVllJZVd5ekNmdzlaZ2hveFhRNk9YTmhnX0RhSg?oc=5",
+      "s": "뉴시스",
+      "d": "2026-11-29T15:36:15+00:00"
+    },
+    {
+      "t": "‘반도체 초과이익’ 576조원 어디로?… 올해 소비로 갈 몫은 1%뿐",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTXQ1Z0hlTGdNRlNvLWFHaFItb2dLaWxFTU43MDFLTkFxTjZBV3ZjQTZPamZ5TWxNWG5oS1NUT2tDVEJwaFBrbmVCVXh3bnNVMnE4d2pIR190QlVpWlo5bUxETXYzT1ppVUtOUjFaT0tCcERSd2ZpemlLcExvcnl1Tkw1OHJpaGVRV1YxMnJB?oc=5",
+      "s": "조선일보",
+      "d": "2026-11-29T15:31:00+00:00"
+    },
+    {
+      "t": "고금리 한파에… 당국, ‘10년 고정금리 주담대’ 출시 속도",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hNHBMeTl1dk5Sc0FUS2JiaFZLaTRSaFB6bE9mcldrbkN0Uy02T1Zpd3dQdVV2SEotNDRLUWNRT2V6MURtSHVTbTlZRzZzYjBfcXd5VEVnVWtETm1TX0k3eHRCQlU2UdIBZkFVX3lxTE9hNHBMeTl1dk5Sc0FUS2JiaFZLaTRSaFB6bE9mcldrbkN0Uy02T1Zpd3dQdVV2SEotNDRLUWNRT2V6MURtSHVTbTlZRzZzYjBfcXd5VEVnVWtETm1TX0k3eHRCQlU2UQ?oc=5",
+      "s": "동아일보",
+      "d": "2026-11-29T15:30:00+00:00"
+    },
+    {
+      "t": "[중국 특징주] 中 반도체 패키징 기판 업체 '알토세미', IPO 추진…BYD·오포 투자",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZSzlXUklJSEtYRkpxdFpCaVhwSU5pUHFiNGpDZTNpRG4zczRMNlRsanRhbFFUTWtRaDNBWDNsbW1MQTI4X1JkdXlYekY1Z0NDQWI2elZXaDBpbWlr?oc=5",
       "s": "뉴스핌",
-      "d": "2026-11-23T09:18:00+00:00"
+      "d": "2026-11-29T15:16:00+00:00"
     },
     {
-      "t": "[중국증시-마감] 정책 호재에 상승",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LUVhEZjJwRk1Db3p4NTBneWhRV2ZqWWR0UWhqMmtSWFdRYzZNeGlxSTdyWVdLZ0NwbWxFUmoxMTdiSjkxNG53Vm5XSFV3OWpFSk1fMzR4SUFJTFk3RndqaVBycUVhdVJCV2U2Mlh2YkM?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-11-23T09:14:39+00:00"
+      "t": "대출금리 다시 '5% 시대'",
+      "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fNW5yV0dIX3pkY2JrOWhkNWpKTkdoQ3h4cjBDaHNNV2luTFBNSzRHcGY2bGRYVlZpZzZTVnl2ZTVnWC1ENWppZUhSWjFzdV9rdUktd1Ffcw?oc=5",
+      "s": "technovalue.com",
+      "d": "2026-11-29T15:10:09+00:00"
     },
     {
-      "t": "[외환-마감] 코스피 급락에 외인 롱베팅까지…1,340원 중후반대로",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuR1RDSkVmRFBPZnNsUjlqV3VPOG9CdFZ3dHJvWkZGMjMxNXZ4VzVwR1VsQVg5MWE3b1hfWmNubUV5cFkwTW5GRS1mUzM1YkhpMWVObXItUnZTbEg4VkxkWUFIZmoyelhDMzE2eVE3ODc?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-11-23T09:13:29+00:00"
+      "t": "마이크론 급락에도 월가 큰손들 매수 확대…테퍼·소로스 반도체 투자 강화",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03Y29WR2ZhemxuOWFvNFluVFpqTE5aQURhV0FiU1V5d1I1QVY0dUowZ19IV3RjZ0p5TFk5T01fZUQ0OFNfTzNrRXpXMkJWcXdlMUFCM2FLYWlVNmdabmVmRlVfR1IxUQ?oc=5",
+      "s": "제민일보",
+      "d": "2026-11-29T15:02:14+00:00"
     },
     {
-      "t": "‘AI 거품론’ 확산에 미국·국내 증시 급락 ‘도미노’",
-      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GdW9qNFViZDV1cTM0aWc5VHF5SmtBcV9PLXlpcE1MbHBMRHM5OVRFUkdVX2ZVSEVLXy1lZHFfYzJLa2EwTjEyNy1BcjZLU1BVLUh2TUN2UzhMTlBhN1N0MzRfZEptVXdzS1RjMjRjeWt0VlRaRnFF?oc=5",
-      "s": "부산일보",
-      "d": "2026-11-23T09:13:00+00:00"
-    },
-    {
-      "t": "코스피 4,700선 턱걸이⋯5개월 만에 반토막",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BMzNQSnVSalByN29ISU03NWxDZXhWY01FSHI4X3Zvd3gzbWtLQTljWHdzZWxhZFNZZ2ZpZTVpaGwtVDdSRnltNDIteXg0VzlYazB6OFRJcUZjTHc?oc=5",
-      "s": "강원일보",
-      "d": "2026-11-23T09:05:03+00:00"
-    },
-    {
-      "t": "반도체 고점론 공방 확산…삼전닉스 \"빅테크 장기계약 변동없다\"",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NNXU5djE0Z0VTd0d5ZzZ2ekVkdjN4NzJwZjUwY3R1X2YzN1RoN0ljeVJlTGlmaF9uMm8yZ2Ryd25ZUjB3TGo1dnI1TDBCMGVuYU9rSVJlWEluQQ?oc=5",
-      "s": "한국경제",
-      "d": "2026-11-23T09:04:21+00:00"
-    },
-    {
-      "t": "코스피, AI 우려에 장중 한때 4,600선 붕괴",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IS3pFRHFmMmh0dnJwa2RIVHl5VUk0bElDY3k5cEx1Tk9kV3FhckJLXzc1eFBPT1UzblN5dnU1ZWE3bzhMX2NBdDk5ODdkT2c5UzZOSklpbDZyaGE2dkE?oc=5",
-      "s": "YTN",
-      "d": "2026-11-23T09:04:00+00:00"
-    },
-    {
-      "t": "가산금리 낮추랬더니 우대금리 축소…은행권 ‘눈속임’ 도마 위",
-      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFdFFRYXg2VmtkLTNEVnM5MVhsZWR5ZHBfb0xURXhIZUxUdjFGY2tsQnFyLUdOS1czRTk4Q056a1A5ZF9DbXEyRWdYS1dmcUc0TVZ4Z0czZEk4WDlLdzI0Z1pkbVdYMV8zSTd6NXVB?oc=5",
-      "s": "아시아투데이",
-      "d": "2026-11-23T09:02:04+00:00"
+      "t": "주담대 금리 갑자기 2%P 오른다…5년전 혼합형 대출자 괴롭다",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95ZWZ3TnA0VlN3OXhNM3labmRoNEdBOFBSZVJTRGREM3NIeHVCTXhqbUp0bXMwUWdmbWQ0WEJMR2FHTzBoUG0zS1hvZUpCWHBWRHVJMENB?oc=5",
+      "s": "중앙일보",
+      "d": "2026-11-29T15:02:00+00:00"
     }
   ],
   "asof": {},
