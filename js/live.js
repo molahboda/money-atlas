@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-11-29T17:15:06+00:00",
-  "quotesAt": "2026-11-29T17:15:06+00:00",
-  "newsAt": "2026-11-29T17:15:06+00:00",
+  "fetchedAt": "2026-11-29T17:30:06+00:00",
+  "quotesAt": "2026-11-29T17:30:06+00:00",
+  "newsAt": "2026-11-29T17:30:06+00:00",
   "quotes": {
     "kospi": 4915.68,
     "spx": 7297.49,
@@ -61,6 +61,12 @@ window.LIVE_DATA = {
       "d": "2026-11-29T15:30:00+00:00"
     },
     {
+      "t": "반도체 호황이 만든 초과 부가가치 576조… 가계 몫은 7% 그쳐",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2QUtWT1ZqczZHMlNDd29mT2RkcTZqVm9DQU85MlFlS0xVRnZkWksycjlJNTdLcUdkWXNXaHJlSFp3NmxVaVJlc2xLaTF0NTc1RUhpTXVBUVJub1pPVmVfbjUzNjhLZ9IBZkFVX3lxTFA2QUtWT1ZqczZHMlNDd29mT2RkcTZqVm9DQU85MlFlS0xVRnZkWksycjlJNTdLcUdkWXNXaHJlSFp3NmxVaVJlc2xLaTF0NTc1RUhpTXVBUVJub1pPVmVfbjUzNjhLZw?oc=5",
+      "s": "동아일보",
+      "d": "2026-11-29T15:30:00+00:00"
+    },
+    {
       "t": "[중국 특징주] 中 반도체 패키징 기판 업체 '알토세미', IPO 추진…BYD·오포 투자",
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZSzlXUklJSEtYRkpxdFpCaVhwSU5pUHFiNGpDZTNpRG4zczRMNlRsanRhbFFUTWtRaDNBWDNsbW1MQTI4X1JkdXlYekY1Z0NDQWI2elZXaDBpbWlr?oc=5",
       "s": "뉴스핌",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03Y29WR2ZhemxuOWFvNFluVFpqTE5aQURhV0FiU1V5d1I1QVY0dUowZ19IV3RjZ0p5TFk5T01fZUQ0OFNfTzNrRXpXMkJWcXdlMUFCM2FLYWlVNmdabmVmRlVfR1IxUQ?oc=5",
       "s": "제민일보",
       "d": "2026-11-29T15:02:14+00:00"
-    },
-    {
-      "t": "주담대 금리 갑자기 2%P 오른다…5년전 혼합형 대출자 괴롭다",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95ZWZ3TnA0VlN3OXhNM3labmRoNEdBOFBSZVJTRGREM3NIeHVCTXhqbUp0bXMwUWdmbWQ0WEJMR2FHTzBoUG0zS1hvZUpCWHBWRHVJMENB?oc=5",
-      "s": "중앙일보",
-      "d": "2026-11-29T15:02:00+00:00"
     }
   ],
   "asof": {},
