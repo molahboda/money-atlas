@@ -1,16 +1,16 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-02T23:30:31+00:00",
-  "quotesAt": "2026-12-02T23:30:31+00:00",
-  "newsAt": "2026-12-02T23:30:31+00:00",
+  "fetchedAt": "2026-12-02T23:45:31+00:00",
+  "quotesAt": "2026-12-02T23:45:31+00:00",
+  "newsAt": "2026-12-02T23:45:31+00:00",
   "quotes": {
     "kospi": 5348.86,
     "spx": 7401.26,
     "nikkei": 60632.73,
     "vix": 18.38,
-    "krw": 1325.73,
-    "gold": 3681.1,
-    "wti": 87.36,
+    "krw": 1325.72,
+    "gold": 3674.7,
+    "wti": 87.39,
     "dxy": 104.84
   },
   "daily": {
@@ -19,70 +19,70 @@ window.LIVE_DATA = {
     "nikkei": 0.46,
     "krw": 0.13,
     "dxy": 0.12,
-    "gold": 1.47,
-    "wti": 1.1,
+    "gold": 1.3,
+    "wti": 1.13,
     "vix": -4.57
   },
   "news": [
     {
-      "t": "5거래일 연속 코스피 담은 외국인…OOO株로 돌아왔다 [분석+]",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEQVU2bFdWX2RtYmFpeDIxaUo0MERKQ042S1RRa2dhOHRLbnZwU2ItMXBpUUxVbGFJNVFZdGlwdnp1Z1VoTVRCV3Y5VURrOHZDTUZlaU1FV2Rndw?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-02T23:24:13+00:00"
+      "t": "[1203개장체크] 美 증시, 젠슨 황 CEO 중국 우회 유입 인정…엔비디아•AI 반도체주 약세 By 인포스탁데일리",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50U0p6bnpJWmNrZzViUVBJR0FKV1h6Y3NORno4MnFWN2NLOTlFSkpjbk54UDRwZ19ta1padkNKQVc2cU5RTm5JSlBzVTF0MjlzVnNqS0Z3djIzNERIekpOSHlmNzl0NE9xdnhJMlJYdUg?oc=5",
+      "s": "Investing.com 한국어",
+      "d": "2026-12-02T23:40:00+00:00"
     },
     {
-      "t": "신한證 \"코스피 14% 반등했지만…6,000선 넘어야 추세 전환 신호\"",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rcTVLT1l6SW91Sy1NdTI3UlRUT2JHVEJMMF9vQmhUV2ZxZFpXX1FUT1ZCdDhlaTVtN1VxQXpYX0d1Z2c3TjlpcERwM2JIS2tmNzZ0YmNaZHg3VmxBRHdVRVBKMmI0LWJkSzB2VjZuc24?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-02T23:19:13+00:00"
+      "t": "\"테슬라, 인텔 파운드리서 반도체 위탁생산 논의\"",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kOE91U3pDbW9Hc1lXR2JJV3NrLU5OZ3lIcl9JZUJpQUpJZHVTYlNEcVhxUVZQRzBHU0tuSGtZTXVNT1A5aDF3MTloaHJzaDF2eXFLcmdR?oc=5",
+      "s": "지디넷코리아",
+      "d": "2026-12-02T23:39:12+00:00"
     },
     {
-      "t": "[AI MY 증시전망] AI 반도체주 주춤한 뉴욕증시…국내 증시 상승 탄력 시험대",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wZVpjcndLcmFXVVZNaXE4WFNpTUxpekJ2eVpsSnVhX0tKSFE0Rk1ad1hCWUE1bnh4ZThYQzA5N3h3cWFTWDZPTElMS3hPM0ZjM2JWeXl2WXVfQWpZ?oc=5",
+      "t": "[중국 특징주] 원걸반도체 \"AI 데이터센터發 레이저 칩 호황, 2년 더 간다\"",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OeWszUl9lUGJIVlNVOThDcURDbTc5QkRfdWgtdHRrQzRMMVJ1VVZDN21jUE90MGJfMlVhRkFFM2tKR0NjcnFyYWJzMVpIMU9Bb0tCT0NGRHZva3lz?oc=5",
       "s": "뉴스핌",
-      "d": "2026-12-02T23:19:00+00:00"
+      "d": "2026-12-02T23:36:00+00:00"
     },
     {
-      "t": "원·달러 환율, 1326.3원…달러, 美 연준 긴축 경계감 속 강세",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5raFdLQUNobEhoLTA5YUpvZllLbXV0U0JmQmZ5QlNwaVVNTkdkYUlSU2wycm5kUU40M0tzNFc4bXNSVHpsd2dkVG5nSDVrSXdkRkFsWDRGUGxjUHhHRmlSNk0yNENCSW0tT2JwQWlmcw?oc=5",
-      "s": "조세일보",
-      "d": "2026-12-02T23:17:04+00:00"
-    },
-    {
-      "t": "[인터뷰] 곽노선 차기 경제학회장 \"반도체 호황, 잠재성장률과 구분해야\"",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFAweUVjanlXc01hQlhBam1Jd2NTNGFUZFAtRVNxdUlOUHZHS1N5T1Z6d0htWjFxNFhreTNPajFoekluVERFM2EtSDRrVXRienY2a25xdEdyUTFsM3J3X0NZMTBnWnF4UFN5Wjc5aklBa0RjUQ?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-02T23:16:44+00:00"
-    },
-    {
-      "t": "곽동신 한미반도체 회장, 100억원 규모 자사주 추가 매입",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MOFBiS2h0NWo1M1hqM1dxTC1uZ3laV1o3UTJwalU1NzFubzgtWEhBb0F2emI0MFpISjNJWFBoRkRlaXlYdTE3S3pKQndqZjdlMGR6RTdTZElsM3pvX0QtRVpKdVM?oc=5",
-      "s": "서울경제TV",
-      "d": "2026-12-02T23:16:04+00:00"
-    },
-    {
-      "t": "코스피 5일 랠리, 美 반도체주 급락에 숨 고르나",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wSVVwaWlSaVdHS3V6TWZGMUtNaWJndVRiNEV5V01hU3J2SHhHa0dHZ05LVU1RSlZ0SlB5WFFzdkl4eEwwMFQyZ1JGTmRIeEJtNENySkM1MmVHdw?oc=5",
-      "s": "경북매일",
-      "d": "2026-12-02T23:15:00+00:00"
-    },
-    {
-      "t": "[오늘의 글로벌마켓] 뉴욕증시, AI 약세 속 혼조 양상 마감",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CR0tnS1gtbE9ja0NFUFU3ei1lV1NybHdUVV9FSkxjMHpBaGdIMHFPRzdTVkpoaHA0X0FkVjdoSHVCZjhyZG41Vlp4amt6UEFWa2JWamphTUp1S2M5M3dCNTRNR3d0SUlVelRORU9fS1U?oc=5",
+      "t": "[증시 포인트] 숨고르기 장세 전망...업종별 차별화 뚜렷할 듯",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kSmo0cDc4N2tQR2tKTDN1SFJzWnBpSmNZRUZydnV6RkFPa2ZDUk5CMjFYR0FYRF9PMGZ6NWRmVkZuWklvbHJjbmNDaS1fcTlBTmVITVRSZGpfN3lNVGZyMVVFWjlVUE1tYnFCcGxFLWZQQQ?oc=5",
       "s": "오피니언뉴스",
-      "d": "2026-12-02T23:14:07+00:00"
+      "d": "2026-12-02T23:35:09+00:00"
     },
     {
-      "t": "11월 소비자물가 2.7% 상승… 체감물가는 '여전'",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hMk53RVlsdlBmbmRWcEFkb0hYczllVzlpQUZYbkZGLWRkWms5cFNHZFNfanVLNWlYbzNWS1YzM0ZCMVJrS0VHRm9JM1VBZDI5aEYyVnQwNGJza2c1eUVCbldkSUNIbkdL?oc=5",
-      "s": "오늘의한국",
-      "d": "2026-12-02T23:12:56+00:00"
-    },
-    {
-      "t": "엔화 161엔대로 추락...日, 올해 세 번째 환율 개입 나서나",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yNnBjNldvVk5rY29pVHhYanc4SW9zREMxZ2MtdlZYQnZoUGdNY05JM18zUUNwSkczc09PXzFQV3pEMVlDWkI4UUpub3BEUTk5N0JibzI1QnBTX292?oc=5",
+      "t": "[모닝 리포트] \"디아이, 해외 반도체 검사장비 수요 확대\"",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MTGY0bC0zWmZYbE45VGt0MTlNbW1NX1RwNWllZ0pQUTVCWDFMcDBxUXhqQ3BQSlhwR19aQjdNS19TeEk1MlBsenhTYzZ6eXBuZFl6YVpFRnVyNjV3?oc=5",
       "s": "뉴스핌",
-      "d": "2026-12-02T23:10:00+00:00"
+      "d": "2026-12-02T23:35:00+00:00"
+    },
+    {
+      "t": "신한증권 \"코스피 반등 지속 또는 끝날지는 6,000선 회복 여부에 달려\"",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nc1F0Q2JYTXJWN3l2d3Z5VlBIbVJ3cFY3YmMxWFJzZUg5WC1HVjZHalR2X2lNY2FnbHVHNmstajVWWGN1Sk00QUVydmlWaUU2ZjNUQnJRNE9EbXPSAWBBVV95cUxOdHcxRk1KRUloVGlPQWRJcVNJOWFlMy1BNHBsb3dLU0VKUlVqV1ExaGs2SEtPMThsdzk4SlJmWnVCMnFNVEJCY1FEcW1PNkFrb21nRzQwRDA4Z0J0VjFQZnU?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-02T23:34:30+00:00"
+    },
+    {
+      "t": "\"현대백화점, 목표가 12만…증시급락에 자산효과↓\"-키움",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JQXVTT1dYa1J0ekpFelFac2lPZmowYko5eko0SHJGWnhWR3BkdWV4RFNDb2RPSXpwc2FVZDlrSk1xUjZ6YnNuOGQwdnZtekZWbUxUUjRVWHY3Skt5WjhTamozUnlBclZO0gFuQVVfeXFMTVRqNnppaExkeUZfVVJPc2hfbWR4UWR4eTVsTWN5RjVCYUUwNjQtald5b3I0ZFZhYXpoMlRndkZ3QVduYzAwRTBFR193S3dzbGVTQTZua3ZFbkV1VTNKVDZwWFdPTW05bUdJQnFQVXc?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-02T23:34:10+00:00"
+    },
+    {
+      "t": "[AI MY 뉴스] 3일 중국증시 'AI 반도체주 상승 모멘텀 이어질까…정책 지원 기대도'",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DUG9zUjNnZUlpbWR3U2cxQlpxMjFRN0sxdzJuR3hBZ1NFLTNsSHVrZTRKTjJmU2dwN0VoZTJnYWdOQjJ0dW9ILUNNVE92X0ZXakJEdnBIdGRJWW55?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-02T23:30:00+00:00"
+    },
+    {
+      "t": "[증시전망대] 코스피 5거래일 연속 상승…美 기술주 흔들림에 반도체 경계",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fTFRSN3ZVYlQxaVRLX0plNC1mcG5DOTVzY2Y4Z1A2enJLMEFocVRSVUJ0TzV0Nm5GNURsVXhuaEw1emlTenRLal9GV0xObUNKODRROW9WQnVlTGN2a2xRZW5ITmdvdDlPdFhn0gFvQVVfeXFMUGJVWkdIYzBQZkdLaGlrOHJleXBveGZxS0twdDRhU1loT1lORkVaSlhic2V1cGlNUzVHMEpZV2tSbl9YUGRoR3g3X29Ka2RuSE9TOHlxMDlubnhXYUFxallRVnpJamxPVFdXRWtlR2FN?oc=5",
+      "s": "뉴스로드",
+      "d": "2026-12-02T23:30:00+00:00"
+    },
+    {
+      "t": "美 경제학자 93명 “12월 금리 인상”…내년 추가 긴축론 확산",
+      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmdGa2pvX2V1MnExLVlsX3NUQ1lTb2xXY1JvSl80RTFFMkN1cnY4bWxDeEI0RG1qTUVrWmJScExvUUllTWctbVp5TWdwMlF0Rjk2aU1raUhUM0Y1dEJJcHFteXR0eWdXaE1SSVJQa2NudUtUdHBqWGFRUnBwcVVfMWR4M1pwOG4w?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-02T23:27:29+00:00"
     }
   ],
   "asof": {},
