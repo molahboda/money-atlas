@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-02T22:15:32+00:00",
-  "quotesAt": "2026-12-02T22:15:32+00:00",
-  "newsAt": "2026-12-02T22:15:32+00:00",
+  "fetchedAt": "2026-12-02T22:30:32+00:00",
+  "quotesAt": "2026-12-02T22:30:32+00:00",
+  "newsAt": "2026-12-02T22:30:32+00:00",
   "quotes": {
     "kospi": 5348.86,
     "spx": 7401.26,
@@ -11,19 +11,43 @@ window.LIVE_DATA = {
     "krw": 1326.26,
     "gold": 3686.1,
     "wti": 87.44,
-    "dxy": 104.85
+    "dxy": 104.83
   },
   "daily": {
     "spx": 0.77,
     "kospi": 2.45,
     "nikkei": 0.46,
     "krw": 0.17,
-    "dxy": 0.12,
+    "dxy": 0.1,
     "gold": 1.61,
     "wti": 1.19,
     "vix": -4.57
   },
   "news": [
+    {
+      "t": "[채권/외환] 미 국채 수익률 상승·달러 5거래일째 강세…유가 상승에 연준 긴축 전망 강화",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yV3h3Q0I4Tk9nVjVkVXFWWTRZcDZ2WUJSRnhscWFCMnhWXzlzUlJjRG15bU9uN1h3WHVvRFBxYXBPZjRYUFljMkZCZVdzbXpaakU4WVg0Q1N3eGth?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-02T22:24:00+00:00"
+    },
+    {
+      "t": "[뉴욕채권] 美 민간고용 둔화에도 증시 반등·수급 경계에 약세",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByV0MwVE1TMlRXS2ZCRGRGeEVpY0JjR28zeFl5dGUwd2lCdEYyYTVIbWsxa1luNFVQWVcwSFBiWnR5WWJ0UV9FTExRd0ZfUG9rRXJVTUV1eDBGeldZNGpSdW1qUW51TXFvYmluSXR6T3k?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-02T22:22:40+00:00"
+    },
+    {
+      "t": "뉴욕증시, 엔비디아 3% 하락에 기술주 약세… 다우는 7일째 상승",
+      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU29XQWhFTjNCSW5BZFgzS1NKYXBCd2c5NjNUc1ctSG54ZG1TazhlbE00MlRIdGhXblBDZmZMU0NDbndsQklmX3ByT0tVZHR2Y2xOMC1VQVBfX0U2SUExSFUzSFF3OXdnenB0cHVzLWcyNUpkRDI3UFhTd1d6a3VON29fLXBvWFdBYnRuYUJCZ0FrNnJQOGhIYnNWZ1N5d9IBsgFBVV95cUxQbno1QklPRnRkc3VLNzVtX2RKemhocjVtT1Z2RUNoZy1NYlBjTFNzYmRXeV9sZUxIeTRJbUIzUlJHNDdWY01MYkdNWWdNZERnVlBuU05NLVU5cGFLbTE2S2hRQjdmT2UxTlA1X1RJdFgySXlpSjNNdk5wb2JCMmRsSlQ0M0ZLT0RPS2xDdFVmV1BzZ2otWEtaUjVKck0xX1FDczQ4Z2RHQVdLekJLZ3Zsb0dn?oc=5",
+      "s": "Chosunbiz",
+      "d": "2026-12-02T22:16:00+00:00"
+    },
+    {
+      "t": "자영업자 대출 68% 변동금리…이자 부담 확대",
+      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wM3BPTjd1X29kMDI1UHFYT2p4a3ZJNG16MXBKOUUtWFBkN0lGNmhVUnZRSVA4eC1NN3ViOWltYk82UHZZVVpNY1FZbTI3S3lQWU9rNTJScXBvRVgxX0ItUC1LRUM5SC0xcUlMU2RzbFR4UGfSAXdBVV95cUxNWmRBanNUcERjc1dCX1JUVFdHTUVsYWxaWENsZTZUeTdOZnMwN1djbENzWGZJa0dMME5mWGtHcXRWWHRGdE9YTm1HWkl0bEVzVTdMNkhwWlp1ZC1kOXhXQzlqd3RRWEpNNnRaaU44RkxWYTB5dy03Zw?oc=5",
+      "s": "스트레이트뉴스",
+      "d": "2026-12-02T22:11:02+00:00"
+    },
     {
       "t": "[뉴욕유가] 중동 전운 고조에 변동성↑…美 전략비축유 사상 최저",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BbEZsUzZqS1RCak9BVTBOWEdmaEdRVlBpVnZyaTRFd1dSME9MT3ZaNkhGSXVtV0ZtMlE5cDVOWjYwREc5VVVKbmtmbTJ6UTg1VzhZUGptc2hmTFJzYnBOT2xSRm0wRjUwbWxZNmhaS00?oc=5",
@@ -43,6 +67,12 @@ window.LIVE_DATA = {
       "d": "2026-12-02T21:59:03+00:00"
     },
     {
+      "t": "[오늘 증시 전망] 코스피 연속 상승…미국 반도체주 약세에 3일 증시 변동성 주목",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94NFluRVVteGFVOW5lQzljTEdBeDZ6eWoyVmtxQ3pzZDlaWll6TUN2TXpSS09OQnZISUFRcVVlTEpHRDhUNktVWHJ0RHRlelkxRFI3TDFEOWpSOTJIaVI2VjBYVTBLVDJEaVBZLTN3?oc=5",
+      "s": "업코리아",
+      "d": "2026-12-02T21:59:01+00:00"
+    },
+    {
       "t": "[뉴욕증시]반도체 약세에 혼조 마감…다우 7거래일 연속 ↑",
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CdTJTV1J2b2JTRzFyaTV3SkszTTYtemRRWVlJdnl2WHRVNkVldFJsQzlfZUtEWlctOW5HY0E2dTJCWU5vNTAxbHlkbFgxaDZrNXhnRl91VXBRc2pIbWRGUw?oc=5",
       "s": "아시아경제",
@@ -53,36 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10SkdJTGFCdnd2T2pWV000MjNVRWpfczBidlJmNk10Q2stN0hlNDRxckFUdTFXWjRuUDRRMldjcVV0VVo5NzE0Q2tqdFhmdzF3WFdSUHlURmhBZw?oc=5",
       "s": "경북매일",
       "d": "2026-12-02T21:55:00+00:00"
-    },
-    {
-      "t": "뉴욕증시, AI주 반등 멈추며 혼조…반도체 2.59%↓·다우 7일째 상승",
-      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tRmZaMXFwX3oybmx0X3ZBZjZRTjdtWUJwYWhHRWRXb3A2dzhySDlZa01ZYXZfV0NKMkFVMTlyTnVpMVVYTGRPOFFDVHNCNlUw?oc=5",
-      "s": "블루밍비트",
-      "d": "2026-12-02T21:54:45+00:00"
-    },
-    {
-      "t": "[글로벌증시] 뉴욕증시 혼조…엔비디아 부진에 나스닥 0.45%↓",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQVnhlMl9tZlI2algyUGpleTE0RG1oMWM4Sm04YlNxbHdxYnduMHZMNWZhSnRsZnp4WExGOVktczJLYm15Tlg3djQ0aGU1LXlsQ2VWSUtScUNjdTdVdHNtZFhxbmhCblU?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-02T21:50:00+00:00"
-    },
-    {
-      "t": "[뉴욕마켓워치] 美日, 다시 환시 공조 나서나…주식 혼조·달러↑채권↓",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZZ2tZM1dLdDlTaU1ZQUNTVExvMWw3alFZUENqeXB4LTV4UHZzQUxvbENDS0hKNTA5N0dVeVlPMVlGZDNjRVAxREpZSGF0c3h1cGhIbjhnRzNsN1VMZTd5dUhvM3FTcXpxcExIQVk2ckpCQQ?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-02T21:49:32+00:00"
-    },
-    {
-      "t": "비트코인 증시 상관 30~40%…금보다 위험자산에 가까워",
-      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQTlNR3NuZ0Z4b1ktRnk0YmhkVmJoZmx5V1hyZGtPUWR0elhEdlZ2WkswdEZoVzhKUE9vYWdCbl9vSGlFX1F0RGd5MS1WOFhkVTJ0T3JOWHRXSXhDTHJ0OWZ1ZW4zMmdnU0IzUFpub1N2NHNDWFVORTNoNjJBU0lvNFMtNzJMSzl5?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-02T21:49:29+00:00"
-    },
-    {
-      "t": "[속보] AI 관련주 약세 보이며 뉴욕증시 3대 지수 혼조세 마감",
-      "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wV0xIY0dlVXhYTzAweUUzMU5sMWNUVlJGNGVOY2tOczhIMFIwNDlUMlFTdmNEUE5GUVAxWDJJdVYyQUNqN3lzTXVlaE4?oc=5",
-      "s": "대구MBC",
-      "d": "2026-12-02T21:41:44+00:00"
     }
   ],
   "asof": {},
