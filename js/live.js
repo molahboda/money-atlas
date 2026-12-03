@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-03T09:45:38+00:00",
-  "quotesAt": "2026-12-03T09:45:38+00:00",
-  "newsAt": "2026-12-03T09:45:38+00:00",
+  "fetchedAt": "2026-12-03T10:00:32+00:00",
+  "quotesAt": "2026-12-03T10:00:32+00:00",
+  "newsAt": "2026-12-03T10:00:32+00:00",
   "quotes": {
     "kospi": 5518.27,
     "spx": 7401.26,
     "nikkei": 61609.9,
-    "vix": 19.17,
-    "krw": 1321.38,
-    "gold": 3691.9,
-    "wti": 86.14,
-    "dxy": 105.01
+    "vix": 19.36,
+    "krw": 1320.68,
+    "gold": 3705,
+    "wti": 86.08,
+    "dxy": 104.96
   },
   "daily": {
     "spx": 0.77,
     "kospi": 4.42,
     "nikkei": 1.61,
-    "krw": -0.46,
-    "dxy": 0.16,
-    "gold": 0.34,
-    "wti": -0.98,
-    "vix": 4.3
+    "krw": -0.51,
+    "dxy": 0.12,
+    "gold": 0.69,
+    "wti": -1.05,
+    "vix": 5.33
   },
   "news": [
     {
-      "t": "베트남, 은행권 달러 환율 ‘사상 최고치’ 경신…비엣틴은행 매도가 2만6,555동 전일比 165동↑",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yQkNZY09LMUpZdW9GUlhyaVBneFpSVlk3cG9RUWpTb3RQMUQ5NWRSUUtFb05vdXlxa0lSeHlTTTQwU3ExUDFKT1FjLVptcGNWclFWWjdKNW1MMjRqcG1uY0J1V0wycnNOUjRiag?oc=5",
-      "s": "인사이드비나",
-      "d": "2026-12-03T05:24:20+00:00"
+      "t": "[기고] 미래성장동력 K반도체, 방류수는 안전한가?",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0a1NLN2NIODlZY3puRkJvNXluaE82bWZoYVF5eEg3N014SmVDT2JlRlU1Z3ZYQ2RQQ2dveUJYdlVIek1IdmR4aXlvWEJFb1Z6a19xWndNZGhEQ1E5cEp0UHI3bDQ0LW5nREpxX3NB?oc=5",
+      "s": "중부일보",
+      "d": "2026-12-03T09:51:00+00:00"
     },
     {
-      "t": "中 메모리 반도체 창신, AI 칩 설계 진출, 美 규제에 국산화 가속",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tLTZvQlhNZUhLN3NsQU8wNzBsa2pTOUlwTlVSSTU4N0Uxb2RVb05neDdoSEtlLV9waXZqT2RHWkZnSjY3R2ppUVlkUWJSdG10bkJFdU1RUno5WVFV?oc=5",
-      "s": "뉴스핌",
-      "d": "2026-12-03T05:17:00+00:00"
+      "t": "‘한미 관계 현안 NSC’ 개최, 관세·반도체·대미 투자·쿠팡 문제 논의한 듯",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGhsd2pzN2RiZjhsYVBzaTJNTElPTFFQaGszQW1pRGxaNHQtcjIwdHRLckdReW1jWl9uSTVLVm5HeGNyS0JnNWR3NTlpWUpYSWg3aWkxaW1oTE1iTWlSTWZIckoteEJNN1hiUDhxT3NyQWg0T0RjN2lQOFlVaHNKazZnQWtWTVBpRU1jZFhR?oc=5",
+      "s": "국제신문",
+      "d": "2026-12-03T09:50:00+00:00"
     },
     {
-      "t": "[오후시황] 기관·외인 쌍끌이…코스피 5500까지 급등",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FMFNJNGlnb0tsOW9XNWM1R3g1TUdtZUNGcVlMQ1Y5dWU0SUtvUVBQOC1MSlFiRXFUSzBmV2s3dWhoTWVOeWE5NEVqV0RlR25tX2F3RTlhVHpRUQ?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-03T05:15:19+00:00"
+      "t": "수산물 가격지표 개발…물가정책 반영",
+      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUU5hdGJuUjBjNWk4cF95cUNpTEsxMUQ0Q1ZUWnNYbjl6bFB3OVZaTExRcmY4dXA1ejJkaFNGbVdZRTFKSGVvakxIcGpBU1h2YjhmbUtERjA1ZldaRFJoQWtyNTRvZEhhb0dsSTBiNXI5QXlDeEhJbHZNb21zUDV3Qmlwcmk3NjNCbTlnOWZteU9xS2M?oc=5",
+      "s": "국제신문",
+      "d": "2026-12-03T09:46:00+00:00"
     },
     {
-      "t": "JP모간운용 \"韓 반도체 초고수익 정상화…달러-원, 장기적으로 1,000원\"",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6SnFCVExaN0hNanY2M1g4czVmc1ZYNS1kMGpZbFRQRkM1QXBZVFZsQ1FCNTl5NzdVVEtrVEZEOXpuQXNzMms4NVlZQmZTWVp6d3hTSHhmRjFjT0dTQmtxNzg4cjlMNUVYUURTVmN2M2Y?oc=5",
+      "t": "'원화 초강세'…달러 대비 26개월만에 최고, 원·엔 환율 19년만에 최저",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCblNDRTY3MG1CRlhSWG5adlJET1NDbDRweVpwbkRtNDlRLXJtZU1CZGtmM2pfTlhabVMxNFZOVXpqSHpxTTQyVl9zLWFtVXJ4Tk9PRmxxbkdmYWhtdkFDNU9iVjdaVlNHVzhoVg?oc=5",
+      "s": "재외동포신문",
+      "d": "2026-12-03T09:44:41+00:00"
+    },
+    {
+      "t": "IRS 금리 전 구간 상승…1년 이하 구간서 오퍼 우위",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05TzNoalZibWpVLTRLbXBCWGJKZUFYY3otRkFER0x0eGc3MEE3NjdSUjRFTzc5d29EUGptempmZi1qWl9KTHlvT2VSVHEyVnZuRTUwMnFwcks1OEc2ZlFBcDQ3ZkpuZzNJaDYxd3dNX0jSAXRBVV95cUxQN1BoR0g4NEd4TTVLdXRkalVCUGJOZ1FSNHFfa21HS0FBYkFYZkRZSTVUVGZTRUxNaVMwT0hSUi1RTEhDNGktQXdrWHNHUVNRMTg3ZHZMYldXa0Y2VXRQMW5uSnR4Wklod0xXVkZZOXBxRGwxbg?oc=5",
       "s": "연합인포맥스",
-      "d": "2026-12-03T05:13:58+00:00"
+      "d": "2026-12-03T09:44:13+00:00"
     },
     {
-      "t": "[기획]반도체부터 전력기기까지 'AI 올인'…거품 꺼지면 어쩌나",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jOU14ZTMxOFRsU3JNOVQ3QlpkVXd2Z1FXMzZXUVYyWHRCUHRLMmhiNGV4N0Z0T244QUV1U1FDU01odFZxU05WT0wwTC1HRE55RnNQbXdfa2dULXlFTWZXRUcwTGo?oc=5",
-      "s": "매일일보",
-      "d": "2026-12-03T05:09:41+00:00"
+      "t": "베어마켓 랠리 통과…6000선 회복이 ‘키’",
+      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVFU3T2VJcHJQTGVhUjlyX1ZSVk9GYzBGOEw0cnJNSkRVMXFDbHQyQVp1V2xNR2dqVENMbHBrdGVNeWJLQTVtYWpsUnJfckZNOWwxTGpibXBrSjFrZDZVSUdRV2hEczJMTGI1QnpoTGFUZDBYVE1LMUthVUtDSzlLTXBKdUw3ZkdRM21UVHRyaEZuU2c?oc=5",
+      "s": "국제신문",
+      "d": "2026-12-03T09:42:00+00:00"
     },
     {
-      "t": "젠슨 황, 美상원 청문회 앞두고 中 반도체 밀수 의혹 재차 부인",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xTElBTXZtS04ycEtNcnhaUkh5VmQtWkhCV0ZJTFpTejI0R1QxaWlBNnJ2cGQyVkRPWHBtTGJ0eURBcWZBN0Zod081YmpjMlV6R291NEwzZTZOUDN6ZDlpRDltc0ROaFpZMHExeWlEVm_SAXRBVV95cUxPX0VZUERTU0FWQ2dwNzZPRTllOWxuVE5kclBYYzczY3RObkNMSGIxUmVwSjhmTzdZdndWU0MtS250RVllWmdSelRvQlZKb3pPQUhYaXRqX3pycm5kVDNXOXFpd1BDdzVNVzFhenA1bzM1dW5NSw?oc=5",
+      "t": "[주식] 코스피·코스닥 지수 강세 속 메타바이오메드 '上'",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm1ha1FoMlZxcDVXblNISzRvUVJVZ3BzT3lsZkNENmhSLTFfaVRBUlVyOWYtNnVUZGYxZVBIZ0tQYWVzQ25FeDhtd3V2UG1DWU16Q3BHZVV1RnVwTV93ZVRDUWctR2o1TW1z?oc=5",
+      "s": "히트뉴스",
+      "d": "2026-12-03T09:34:58+00:00"
+    },
+    {
+      "t": "[현장] 반도체 실적 좋아도 안심 못한다…韓증시, 미국 AI 투자에 ‘출렁’",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kamluNHRQaHhsQ2JRcExCWnBfTjd0djFXV0lremR3ejczLXB3M2w1cnBKQUtnREhvU3ppaTcxckdQUTRRc1lwU00wZFQ4NXdXUnJoa0Y1ampOZ2lmdXlfN0tuNlBNUm1VLTJVUQ?oc=5",
+      "s": "뉴시안",
+      "d": "2026-12-03T09:20:53+00:00"
+    },
+    {
+      "t": "FX스와프, 혼조세…1년물은 국고채 금리 따라 상승",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vclZRcWJKaXhUUUZuUVRzdW5BU1JTcXFoMENHQ3FCMDMxck5ELVZaWW03Rm1UT1J0VnpfUW9WUkpxSDRtWkhrX1lTcE0tVzMwNmxuU3EyNktCTU9YQml4Wm13VXZuTDJOS0xMeVhqQ1_SAXRBVV95cUxPSElOUTVhbTJQOU10aGZjRlg2X1dxa21CMC1LYVJfUDlXejRIMVBnNXNkckhvY0g3RUY3WVI3Z2w4aXFqV1NkVURMX2lNVzhvSFg3bmFRS1VmSkZ1TlpHUFFFRDhLdHVIbTZlVldLb1lmTkxlVg?oc=5",
       "s": "연합인포맥스",
-      "d": "2026-12-03T05:01:05+00:00"
+      "d": "2026-12-03T09:19:21+00:00"
     },
     {
-      "t": "국금센터 \"내년 장기금리·달러↓…세계경제 3%대 중반 성장\"",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JZTc1UlVTMWp4ZUlZN3gzYl94VVgzRlQwVDlOeW5zVzlMeV9QS0ppc0pVN2kwYUd2QzFRTnRDUEFhTUpGV3NtX2xqX1dmNlF1dnhWUXVNZzNjdlM0aWRTTC1pWHlVYkZzWU1qSjFsMVg?oc=5",
+      "t": "[중국증시-마감] 경기 둔화 우려에 약보합…정책 기대감 약화",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55T0pQQlJ0TGh6Tko5c2dMcEpfSTBld0x2Z1NJckZQNUN2bGhNU21QWnNSRnZzZkp0dnJfQS10VllqRDlTOUhPVi1EMlRTWFJ0ZlhVX2liczFUR1dtcGRlTjBKZTRJNzh0Mkg3bFNqQ18?oc=5",
       "s": "연합인포맥스",
-      "d": "2026-12-03T05:00:17+00:00"
-    },
-    {
-      "t": "SK그룹, 임원 112명 신규 선임…반도체·AI·에너지 중심 성장체제 강화",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wRUwxRk9Jc0NWR2o3ZHNQTWZMaE05T0NDT3N4aUVXQ0xOZUxwTXF5UVh2RUdEWUpCTUJ1U2V2Nzc2Sm0zU3BhdVFBZTQzVTc4V2p3TVBwLTFjVkt0aTZKLVE0MkQ?oc=5",
-      "s": "매일일보",
-      "d": "2026-12-03T04:56:29+00:00"
-    },
-    {
-      "t": "외국인·기관 쌍끌이 매수에 코스피 5500선 탈환",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JZndMYVFJZFNzUllqTmtEV05LUGlyLThlUk1ZQjJ2dTdjNzd2VWFheXFKZEZYQTVrRUxzZk1sQ2xHamZZRUZ0clFUOGN2TU8xeDFHUTBYTUhQU0hB?oc=5",
-      "s": "뉴스핌",
-      "d": "2026-12-03T04:55:00+00:00"
-    },
-    {
-      "t": "자본시장 대전환위 출범…주주 중심 경영·증시 체질 개선",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WZkppQXA5eU9LektBMnhIWFM2UmhRakczQndtVnlpdFc2SkdhaGVkdld3MWtsclVuQnpJaUExYUFEOHpTdUJkQjRqaVhPV2pHVFE?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-03T04:52:32+00:00"
+      "d": "2026-12-03T09:15:08+00:00"
     }
   ],
   "asof": {},
