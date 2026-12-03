@@ -1,29 +1,41 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-03T10:30:32+00:00",
-  "quotesAt": "2026-12-03T10:30:32+00:00",
-  "newsAt": "2026-12-03T10:30:32+00:00",
+  "fetchedAt": "2026-12-03T10:45:32+00:00",
+  "quotesAt": "2026-12-03T10:45:32+00:00",
+  "newsAt": "2026-12-03T10:45:32+00:00",
   "quotes": {
     "kospi": 5518.27,
     "spx": 7401.26,
     "nikkei": 61609.9,
-    "vix": 20.12,
-    "krw": 1321.02,
-    "gold": 3749.7,
-    "wti": 85.85,
-    "dxy": 104.89
+    "vix": 19.89,
+    "krw": 1320.65,
+    "gold": 3747.2,
+    "wti": 85.52,
+    "dxy": 104.88
   },
   "daily": {
     "spx": 0.77,
     "kospi": 4.42,
     "nikkei": 1.61,
-    "krw": -0.49,
-    "dxy": 0.04,
-    "gold": 1.91,
-    "wti": -1.31,
-    "vix": 9.47
+    "krw": -0.51,
+    "dxy": 0.03,
+    "gold": 1.84,
+    "wti": -1.69,
+    "vix": 8.22
   },
   "news": [
+    {
+      "t": "지방·반도체에 쏠린 예산…좁아진 인천 몫",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yaTlkbG9nOU5yblNRSmhyUjZTRms0MWlZbkRfOG4tWnRRSW4xNXdVSWJaUEJKel9ic0pGY3lOUUJpMjk5U0VmVjlsRERXaFBRdUtzRF9JM1Y4dkxJZk9YYVdMVG1VUEVoV0E?oc=5",
+      "s": "인천일보",
+      "d": "2026-12-03T10:33:00+00:00"
+    },
+    {
+      "t": "젠슨 황 \"AI 반도체 수출통제 준수 강화하겠다\"",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nbEVDM0xRMlJ4X09hQkNHYUhGdVdxR2JzejUzNlB0VnVid2ZJeG42dDdzNVU5R0prbUktNHlwNEVkSC1aM2p0dWNfUWtLQkxsTEZ4YWtn?oc=5",
+      "s": "지디넷코리아",
+      "d": "2026-12-03T10:31:08+00:00"
+    },
     {
       "t": "[亞증시-종합] AI주 투심 개선 속 혼조…日·臺↑中·홍콩↓",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yVjRCX2Y2c25LR1VNWUhkVjk1c2hHc0g1NjdLNnJZWTBCM3BRLU5CLUtBVTl4aVloSC1MQl85Znl1U095N29kSTNpSmY4VlpYYjc1clpLd25aZUpNWE5oMm1USk95N2dCbFY5MDRudzA?oc=5",
@@ -61,12 +73,6 @@ window.LIVE_DATA = {
       "d": "2026-12-03T09:34:58+00:00"
     },
     {
-      "t": "[현장] 반도체 실적 좋아도 안심 못한다…韓증시, 미국 AI 투자에 ‘출렁’",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kamluNHRQaHhsQ2JRcExCWnBfTjd0djFXV0lremR3ejczLXB3M2w1cnBKQUtnREhvU3ppaTcxckdQUTRRc1lwU00wZFQ4NXdXUnJoa0Y1ampOZ2lmdXlfN0tuNlBNUm1VLTJVUQ?oc=5",
-      "s": "뉴시안",
-      "d": "2026-12-03T09:20:53+00:00"
-    },
-    {
       "t": "FX스와프, 혼조세…1년물은 국고채 금리 따라 상승",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vclZRcWJKaXhUUUZuUVRzdW5BU1JTcXFoMENHQ3FCMDMxck5ELVZaWW03Rm1UT1J0VnpfUW9WUkpxSDRtWkhrX1lTcE0tVzMwNmxuU3EyNktCTU9YQml4Wm13VXZuTDJOS0xMeVhqQ1_SAXRBVV95cUxPSElOUTVhbTJQOU10aGZjRlg2X1dxa21CMC1LYVJfUDlXejRIMVBnNXNkckhvY0g3RUY3WVI3Z2w4aXFqV1NkVURMX2lNVzhvSFg3bmFRS1VmSkZ1TlpHUFFFRDhLdHVIbTZlVldLb1lmTkxlVg?oc=5",
       "s": "연합인포맥스",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzZE1IMXlIZ3dXUTBmMjVSRkd1R01rS2lZel9obHhIaDdRWlBQRzVxamlfYjNGRDVUNEhFU2lWaXZMRmtTcDhaLUc3XzFnSXZZQi03UHdNLUZrZnVOd3EzLXZnbDlLTjJPWjNIc1lUX08?oc=5",
       "s": "인천일보",
       "d": "2026-12-03T09:17:00+00:00"
-    },
-    {
-      "t": "[중국증시-마감] 경기 둔화 우려에 약보합…정책 기대감 약화",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55T0pQQlJ0TGh6Tko5c2dMcEpfSTBld0x2Z1NJckZQNUN2bGhNU21QWnNSRnZzZkp0dnJfQS10VllqRDlTOUhPVi1EMlRTWFJ0ZlhVX2liczFUR1dtcGRlTjBKZTRJNzh0Mkg3bFNqQ18?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-03T09:15:08+00:00"
     }
   ],
   "asof": {},
