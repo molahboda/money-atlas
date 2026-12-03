@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-03T21:45:41+00:00",
-  "quotesAt": "2026-12-03T21:45:41+00:00",
-  "newsAt": "2026-12-03T14:30:42+00:00",
+  "fetchedAt": "2026-12-03T22:00:32+00:00",
+  "quotesAt": "2026-12-03T22:00:32+00:00",
+  "newsAt": "2026-12-03T22:00:32+00:00",
   "quotes": {
     "kospi": 5518.27,
     "spx": 7405.98,
     "nikkei": 61609.9,
     "vix": 18.46,
-    "krw": 1318.04,
-    "gold": 3762,
-    "wti": 84.33,
-    "dxy": 105.04
+    "krw": 1317.6,
+    "gold": 3756.9,
+    "wti": 84.32,
+    "dxy": 105.05
   },
   "daily": {
     "spx": 0.02,
     "kospi": 4.42,
     "nikkei": 1.61,
-    "krw": -0.71,
-    "dxy": 0.19,
-    "gold": 2.24,
-    "wti": -3.06,
+    "krw": -0.74,
+    "dxy": 0.2,
+    "gold": 2.1,
+    "wti": -3.07,
     "vix": 0.44
   },
   "news": [
     {
-      "t": "서남권 반도체 산업용수 공급 '반발'",
-      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xOVNYTG5CaFBvRjJXUE9zejlRY3NybllxZWVUMi01UUtlenJuSUdadlZOUEFuUG5Eang5M1pHXzdJekZyQjhlc2dqbFFRNWFtc0NZTw?oc=5",
-      "s": "부산경남대표방송 KNN 뉴스",
-      "d": "2026-12-03T11:40:00+00:00"
+      "t": "[뉴욕마켓워치] 비트코인 폭락 속 반도체株 질주…주식·채권 혼조·달러↑",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lY3J2RkZyWlhzTUo5MDI5QVd5QjRXdTJVRHF3YjVkS3poNS1ubERWeHV3VU13dEdWY01Ra2tCa0YtTGdmY054NzkyZG9ZRHh1QlN6S1RybEdxbTVmUV9XeHNfaEhqTFl3UTVkaW5VMUdyQQ?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-03T21:47:18+00:00"
     },
     {
-      "t": "동일토건, '용인반도체클러스터 동일하이빌 파크밸리 2단지' 12월 4일 견본주택 오픈… 총 1,250세대 대단지 브랜드타운 완성",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NMUVIb1U3SWdOOWRDX0gzQjRhRTFIRm5LNWgzS2swWmNjaWFRcE5qMWpGTlVXQjlfbnRnYkZaR2FrQ3k2WGlxRTVURGpaTDNDYWxzQmR2T25qdU8x?oc=5",
-      "s": "누리일보",
-      "d": "2026-12-03T11:36:58+00:00"
+      "t": "[글로벌증시] 뉴욕증시 혼조…’암호 보안’ 우려에 비트코인 급락",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2ektFM3g5Rmh4cjM1bzk4ZkhPUDk2a2NDdDQ3MHRKcXVXcHdzSnNSZXcwQXlLREx4aXBJcktLWjZJVjViZ1VxcnlQOWJJN2xQRHpwLWpZUXJTRjlFbkFKSDNwTzFkVFk?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-03T21:46:00+00:00"
     },
     {
-      "t": "기준금리 인상에 주담대 5% 목전…은행 4분기 NIM 는다",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XUnFXekpsZjRDSDVEVlAwTmExbFJXdDlPbk5XYU9ZMlg0U3dsU0ZKeThQMWppeFV3VkpYdDh0cWo0bS1QOGd3ZlZXN2tRTVpKRzFKV3VYdkxtRXJPaU9VQ29TM1NkQWZ4dmc?oc=5",
-      "s": "비즈월드",
-      "d": "2026-12-03T11:35:00+00:00"
+      "t": "[뉴욕증시] AI 보안 쇼크·엔비디아 약세에도 나스닥 84P 상승",
+      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTF9xX255NnpKbmFwSmV0eHhzUUdqcVhIeUZQMWR2ZGJFNFBCNG9qcUNrOXhIenNYNkEwaHRzT0w0WlJjaXBMTGRNWFpYdzB5NFp6QzFYdlhkZDR1V29vS3hzeDF4VDdLX1RocXh2aTlkT1dZc2FUQllCY3dpMEx1TTVYUE9LMlBl?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-03T21:45:32+00:00"
     },
     {
-      "t": "코스피, 6거래일 연속 상승...한 달 만에 5천5백 탈환",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Tb3JxTGtHbTN3SU5SOTZMcEF2UkItclE5ZmNuNXozVHdsNUd5dVVPblRfRk9oeUZXbkFYb2REQVVCVk5icXgtUjBEWTZZdjYzWmxRbXVvaEZxMHZydFE?oc=5",
+      "t": "3시간 청문회에도 엔비디아 반도체 우회수출 의혹 여전",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12ZkZzUFNiR0pKcXNaYnFFV1ZDaEFRV3RRYWZpZGVuWUlxYkhrTjh0cnhBSHRnNVZnWU96bXhFUFM3NFpSTFNTaTNDVjhkSW9jdmtGdjJn?oc=5",
+      "s": "지디넷코리아",
+      "d": "2026-12-03T21:43:55+00:00"
+    },
+    {
+      "t": "트럼프, FOMC 앞두고 워시와 통화…\"금리 내려야\"",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oaWR6UDlSeTVhWW9HS2dlT013NTFSZV9ZclRKbS01WlFzVkpBc2ctQzl5cExHM1R1NXoxekxkTWFqSUFQM01VVzd6R0REQnIxUDBBeXhnQlVCZw?oc=5",
+      "s": "파이낸셜뉴스",
+      "d": "2026-12-03T21:42:34+00:00"
+    },
+    {
+      "t": "트럼프 “워시 연준 의장, 금리 결정 앞두고 내게 전화”",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MZTBEeUplZFpQd2UxbmxTSzIyazNfR2lHNHVaVWdUMXZ2WHF5WnA1THVVZ0ZnaGtsOXFnVUpMTF9neDVDLXBrTXl5bzhlb2FkSXdBMjZtb1RBNkZrakZ2RGFSTmxxWnlrOGc?oc=5",
+      "s": "Investing.com 한국어",
+      "d": "2026-12-03T21:42:00+00:00"
+    },
+    {
+      "t": "젠슨 황 청문회에 뉴욕 증시 혼조 마감...엔비디아 주가 -0.76% 하락",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2aWVxaW5NNkpldGhxdlBYRHoyYWxJMnNLd1g4ME5oa1lGczZrajNLY0RYNGdIRHlrM1F5TEwxQl85aFN6SVNpQUUxUnF5YmRFdFVmSkt0al9fQTF4LWc?oc=5",
       "s": "YTN",
-      "d": "2026-12-03T11:17:00+00:00"
+      "d": "2026-12-03T21:39:00+00:00"
     },
     {
-      "t": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
-      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTTRqSUp2bUlwZGZOb3c3LXFnSFE4N1RCdnhNSGZmV2t2VEEzX2VoQ3BlQmcxeEc3bzc3WHpEQWJrNTB5eFJWV2xrendOdThIdEtiR0NaXzhiQkZ0RUJGNVFIdGlYRkctNjNVZkxYeUx3QWtabGJicUt2Rm4zVzRfMlo3TXhwTmw3bk1NY1hWUUxkdDlBRXdrRWpuT3lmeTBhQmtCS3NiV0k2V1920gFfQVVfeXFMTmRXQ2ptWGJvSHJmR0pIZTNUa2RzWFBPOVd4TWVkTGdPeVh0Y0F5QzJtQmV0RTF1amtuMXU0SW9OelhaZTdCNWRjZjRyOFJyUkVoSU55cXlDa0FnRUl5SHM?oc=5",
-      "s": "경향신문",
-      "d": "2026-12-03T11:15:00+00:00"
+      "t": "뉴욕증시, 젠슨 황 청문회 소화하며 혼조…나스닥 0.34%↑",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mbFd3MUMyZEpYZlVDNG5lWkhvTk1lSktyQWpObC1GWTdlZFUtUjRmUjZacFp1Sk9mMXQyMHpEd3kyRm02MUhCbmVQVXhkUm9jSmlUbjZBTk1hZUVM?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-03T21:35:00+00:00"
     },
     {
-      "t": "국산 AI 반도체, 국제표준 기반 검증부터 글로벌 진출까지…전남광주에 ‘AI 반도체 검증센터’ 개소",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYelp0MzlhTDc5SDVucXNZVVZacWhid29jYVZvd0d6VE1YUmZrV19OYTV1bXRxamdBUW0waEtBMXpNdFJJNEU4TlozeGZmcEVaQkw3MUQ4YzVVb3pKTFlmRVdBbGZKQlE?oc=5",
-      "s": "인공지능신문",
-      "d": "2026-12-03T11:14:54+00:00"
+      "t": "국제유가, 미국 원유생산량 증가 등 영향 3거래일만 하락",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wNGZaS2lVLW5SNkVsVFhXdkMxckN0YkprNTR6cWtjZEFsOGxITF9XQXZsWVEwcGloeVUtclZaZExtMWp3QzgxdVJWSzVPOUNnOGhXTEgwLU1hdmpRUUVV?oc=5",
+      "s": "포커스온경제",
+      "d": "2026-12-03T21:34:08+00:00"
     },
     {
-      "t": "“관세·반도체·쿠팡까지”… 경제부처 총출동한 ‘韓美 현안 NSC’ 개최",
-      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSXNGbzc3WGY0d25kZlFOeS1IWVE1Zktua0R5NmF0V0d3WEl1dS1hMHBaQWxhRWlGZUs1MUtGZmptbmtPMVRTOEZZQmtzczQtMzJCSDNGWExQaTNiZEt3T21KV0oxSDd2VkZFZExZXzR1elZRRUgyOEhQUmoyV29qaTBTZk9ueURyM3pmb3R4bjdMdG5wcXJmM9IBrAFBVV95cUxOQzhNV1RmNU9HX2JFTkFLQ21tcV9hTGM2TDZ5dHZWNnJ1cGZlcjd3VWd1R2FFT0VpaHZyaGY2OThCX0lNMTVoYkNQbUVwemZabFZ1YnlfamQ5dUt5bFU4SDkxdV9vcFlGVXhSTndyMl9GTGhKWkdZSmp2bmxCX2hKZlQtc2ZBRGQyc29oVFV5aVJacFlPd09kMS15OEpRU0huQjN5aENKY0tMWDZQ?oc=5",
-      "s": "Chosunbiz",
-      "d": "2026-12-03T11:13:00+00:00"
-    },
-    {
-      "t": "6일 연속 뛴 코스피…\"바닥 지났다\" vs \"6천피 넘어야\" [분석+]",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qWktqVTUtMnZDQUlCLVRWTXQyRmlINUVRYm9qNDhobVo5LWVpUjI5UnlSM1dBVVhpZDR0MnZlYUQ1V2tHZFRmQkZjWXdqdGRHZEJDUnJjTjFPdw?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-03T11:00:01+00:00"
-    },
-    {
-      "t": "NSC에 공정위·주미대사관 참석…쿠팡·관세 등 한·미 현안 논의",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNVFockNlQTdPNWhqUkVQejEycFpHOUNQX1lLX21yU1hobjlTTGRxQW9ZakdWTzBrSHpGOGktR2N1dXI0UWw5emlEVHJnSHhGZ3FveU1TSFV1Z9IBX0FVX3lxTE9PQUkyS1FJTE9lY2tkWmJ5ODlKRFZsUkpXTkpWMG42MUZkOXpMTEpkQXJHQllCbXNnRXY2MS1HTXUyMFMxTGdDTzFmOUpGVnd6c0E0SXFjX3huU0k3ME53?oc=5",
-      "s": "경향신문",
-      "d": "2026-12-03T10:59:00+00:00"
-    },
-    {
-      "t": "연준 금리 결정 앞두고…달러 헤지 비용. 8개월 만에 최고치｜Global Money Club",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hN19UVWxaeXplY01FRjV6YVVRMDhLVUxGb3F6Si13aXZTU0dxM043dFdEY2tiTWpmNWk3MGJzNXFUeWwyVlMxM3U4UXc0SEZEdllra0RBTS1SUXM?oc=5",
-      "s": "중앙일보",
-      "d": "2026-12-03T10:56:28+00:00"
+      "t": "뉴욕증시, AI발 보안 위협 우려에 혼조세…다우 8거래일만에 하락",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qU2dOSl9NUnRMWmxPc29rLTJScEpwZHRvWkxuU3VvbTU5NjNMbEdHQVFMTlUtM283a1lBRXJBbXNieUJ5eWRuV0FIUEplTjBmLXFMN25MVUpuZ3dHLUZzbHJ2TWYwZw?oc=5",
+      "s": "KBS 뉴스",
+      "d": "2026-12-03T21:33:00+00:00"
     }
   ],
   "asof": {},
