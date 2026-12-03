@@ -1,29 +1,47 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-03T11:30:32+00:00",
-  "quotesAt": "2026-12-03T11:30:32+00:00",
-  "newsAt": "2026-12-03T11:30:32+00:00",
+  "fetchedAt": "2026-12-03T11:45:32+00:00",
+  "quotesAt": "2026-12-03T11:45:32+00:00",
+  "newsAt": "2026-12-03T11:45:32+00:00",
   "quotes": {
     "kospi": 5518.27,
     "spx": 7401.26,
     "nikkei": 61609.9,
-    "vix": 20.4,
-    "krw": 1321.75,
-    "gold": 3770.5,
-    "wti": 85.7,
+    "vix": 20.38,
+    "krw": 1322.09,
+    "gold": 3755.3,
+    "wti": 85.35,
     "dxy": 104.87
   },
   "daily": {
     "spx": 0.77,
     "kospi": 4.42,
     "nikkei": 1.61,
-    "krw": -0.43,
+    "krw": -0.41,
     "dxy": 0.02,
-    "gold": 2.47,
-    "wti": -1.48,
-    "vix": 10.99
+    "gold": 2.06,
+    "wti": -1.89,
+    "vix": 10.88
   },
   "news": [
+    {
+      "t": "동일토건, '용인반도체클러스터 동일하이빌 파크밸리 2단지' 12월 4일 견본주택 오픈… 총 1,250세대 대단지 브랜드타운 완성",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NMUVIb1U3SWdOOWRDX0gzQjRhRTFIRm5LNWgzS2swWmNjaWFRcE5qMWpGTlVXQjlfbnRnYkZaR2FrQ3k2WGlxRTVURGpaTDNDYWxzQmR2T25qdU8x?oc=5",
+      "s": "누리일보",
+      "d": "2026-12-03T11:36:58+00:00"
+    },
+    {
+      "t": "기준금리 인상에 주담대 5% 목전…은행 4분기 NIM 는다",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XUnFXekpsZjRDSDVEVlAwTmExbFJXdDlPbk5XYU9ZMlg0U3dsU0ZKeThQMWppeFV3VkpYdDh0cWo0bS1QOGd3ZlZXN2tRTVpKRzFKV3VYdkxtRXJPaU9VQ29TM1NkQWZ4dmc?oc=5",
+      "s": "비즈월드",
+      "d": "2026-12-03T11:35:00+00:00"
+    },
+    {
+      "t": "코스피, 6거래일 연속 상승...한 달 만에 5천5백 탈환",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Tb3JxTGtHbTN3SU5SOTZMcEF2UkItclE5ZmNuNXozVHdsNUd5dVVPblRfRk9oeUZXbkFYb2REQVVCVk5icXgtUjBEWTZZdjYzWmxRbXVvaEZxMHZydFE?oc=5",
+      "s": "YTN",
+      "d": "2026-12-03T11:17:00+00:00"
+    },
     {
       "t": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
       "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTTRqSUp2bUlwZGZOb3c3LXFnSFE4N1RCdnhNSGZmV2t2VEEzX2VoQ3BlQmcxeEc3bzc3WHpEQWJrNTB5eFJWV2xrendOdThIdEtiR0NaXzhiQkZ0RUJGNVFIdGlYRkctNjNVZkxYeUx3QWtabGJicUt2Rm4zVzRfMlo3TXhwTmw3bk1NY1hWUUxkdDlBRXdrRWpuT3lmeTBhQmtCS3NiV0k2V1920gFfQVVfeXFMTmRXQ2ptWGJvSHJmR0pIZTNUa2RzWFBPOVd4TWVkTGdPeVh0Y0F5QzJtQmV0RTF1amtuMXU0SW9OelhaZTdCNWRjZjRyOFJyUkVoSU55cXlDa0FnRUl5SHM?oc=5",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UZUxHcmlJQjR0ZkhGWkdTdVEwdXF2WHVRdmJJX1VCY3RFYVZzWlJHUXpJbGZJU3BTaDZvWDZfQUxHeVBLSDhuaEdOZE0tTUVuMFpFRmRFUWZNRGg1?oc=5",
       "s": "뉴스핌",
       "d": "2026-12-03T10:47:00+00:00"
-    },
-    {
-      "t": "이언주, 용인 반도체·로봇 실증에 국비 1천630억원 확보",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TOHFRZTlaQjM3UTNUQ29CSDVBZDJnZkVXNExHZ294bktJMm9fLWxsNGpONTZwQmpvQTFMOUlRTGhaV1d4cmozREMwX3k2ZFkzVmpKZFBhN1dMMEU?oc=5",
-      "s": "경기일보",
-      "d": "2026-12-03T10:45:02+00:00"
-    },
-    {
-      "t": "[IB토마토](경제톺아보기)코스피 반토막…공매도 막으면 주가 오를까",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PYklGMzhEUkNCU3lGY0RyRE9XS1RQaVNwWW84bFJuQjNNN1hsU0NGLVhOWEtScm9vNWZtNFFrZGhqc1diV3JTM2VzODRXMXR6Si14U2ZZRlBhaTVaV0hPdQ?oc=5",
-      "s": "뉴스토마토",
-      "d": "2026-12-03T10:35:00+00:00"
-    },
-    {
-      "t": "지방·반도체에 쏠린 예산…좁아진 인천 몫",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yaTlkbG9nOU5yblNRSmhyUjZTRms0MWlZbkRfOG4tWnRRSW4xNXdVSWJaUEJKel9ic0pGY3lOUUJpMjk5U0VmVjlsRERXaFBRdUtzRF9JM1Y4dkxJZk9YYVdMVG1VUEVoV0E?oc=5",
-      "s": "인천일보",
-      "d": "2026-12-03T10:33:00+00:00"
     }
   ],
   "asof": {},
