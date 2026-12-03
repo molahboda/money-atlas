@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-03T11:45:32+00:00",
-  "quotesAt": "2026-12-03T11:45:32+00:00",
-  "newsAt": "2026-12-03T11:45:32+00:00",
+  "fetchedAt": "2026-12-03T12:00:32+00:00",
+  "quotesAt": "2026-12-03T12:00:32+00:00",
+  "newsAt": "2026-12-03T12:00:32+00:00",
   "quotes": {
     "kospi": 5518.27,
     "spx": 7401.26,
     "nikkei": 61609.9,
-    "vix": 20.38,
-    "krw": 1322.09,
-    "gold": 3755.3,
-    "wti": 85.35,
-    "dxy": 104.87
+    "vix": 20.7,
+    "krw": 1322.26,
+    "gold": 3765.8,
+    "wti": 85.33,
+    "dxy": 104.88
   },
   "daily": {
     "spx": 0.77,
     "kospi": 4.42,
     "nikkei": 1.61,
-    "krw": -0.41,
-    "dxy": 0.02,
-    "gold": 2.06,
-    "wti": -1.89,
-    "vix": 10.88
+    "krw": -0.39,
+    "dxy": 0.04,
+    "gold": 2.35,
+    "wti": -1.91,
+    "vix": 12.62
   },
   "news": [
+    {
+      "t": "서남권 반도체 산업용수 공급 '반발'",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xOVNYTG5CaFBvRjJXUE9zejlRY3NybllxZWVUMi01UUtlenJuSUdadlZOUEFuUG5Eang5M1pHXzdJekZyQjhlc2dqbFFRNWFtc0NZTw?oc=5",
+      "s": "부산경남대표방송 KNN 뉴스",
+      "d": "2026-12-03T11:40:00+00:00"
+    },
     {
       "t": "동일토건, '용인반도체클러스터 동일하이빌 파크밸리 2단지' 12월 4일 견본주택 오픈… 총 1,250세대 대단지 브랜드타운 완성",
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NMUVIb1U3SWdOOWRDX0gzQjRhRTFIRm5LNWgzS2swWmNjaWFRcE5qMWpGTlVXQjlfbnRnYkZaR2FrQ3k2WGlxRTVURGpaTDNDYWxzQmR2T25qdU8x?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hN19UVWxaeXplY01FRjV6YVVRMDhLVUxGb3F6Si13aXZTU0dxM043dFdEY2tiTWpmNWk3MGJzNXFUeWwyVlMxM3U4UXc0SEZEdllra0RBTS1SUXM?oc=5",
       "s": "중앙일보",
       "d": "2026-12-03T10:56:28+00:00"
-    },
-    {
-      "t": "[인도증시] RBI 금리 발표 앞두고 관망세, 소폭 하락...금리 변동 민감 업종 ↓",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UZUxHcmlJQjR0ZkhGWkdTdVEwdXF2WHVRdmJJX1VCY3RFYVZzWlJHUXpJbGZJU3BTaDZvWDZfQUxHeVBLSDhuaEdOZE0tTUVuMFpFRmRFUWZNRGg1?oc=5",
-      "s": "뉴스핌",
-      "d": "2026-12-03T10:47:00+00:00"
     }
   ],
   "asof": {},
