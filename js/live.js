@@ -1,29 +1,41 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-03T11:00:32+00:00",
-  "quotesAt": "2026-12-03T11:00:32+00:00",
-  "newsAt": "2026-12-03T11:00:32+00:00",
+  "fetchedAt": "2026-12-03T11:15:32+00:00",
+  "quotesAt": "2026-12-03T11:15:32+00:00",
+  "newsAt": "2026-12-03T11:15:32+00:00",
   "quotes": {
     "kospi": 5518.27,
     "spx": 7401.26,
     "nikkei": 61609.9,
-    "vix": 20.17,
-    "krw": 1320.45,
-    "gold": 3755.4,
-    "wti": 85.59,
-    "dxy": 104.93
+    "vix": 20.37,
+    "krw": 1321.48,
+    "gold": 3757,
+    "wti": 85.7,
+    "dxy": 104.87
   },
   "daily": {
     "spx": 0.77,
     "kospi": 4.42,
     "nikkei": 1.61,
-    "krw": -0.53,
-    "dxy": 0.08,
-    "gold": 2.06,
-    "wti": -1.61,
-    "vix": 9.74
+    "krw": -0.45,
+    "dxy": 0.03,
+    "gold": 2.11,
+    "wti": -1.48,
+    "vix": 10.83
   },
   "news": [
+    {
+      "t": "6일 연속 뛴 코스피…\"바닥 지났다\" vs \"6천피 넘어야\" [분석+]",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qWktqVTUtMnZDQUlCLVRWTXQyRmlINUVRYm9qNDhobVo5LWVpUjI5UnlSM1dBVVhpZDR0MnZlYUQ1V2tHZFRmQkZjWXdqdGRHZEJDUnJjTjFPdw?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-03T11:00:01+00:00"
+    },
+    {
+      "t": "NSC에 공정위·주미대사관 참석…쿠팡·관세 등 한·미 현안 논의",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNVFockNlQTdPNWhqUkVQejEycFpHOUNQX1lLX21yU1hobjlTTGRxQW9ZakdWTzBrSHpGOGktR2N1dXI0UWw5emlEVHJnSHhGZ3FveU1TSFV1Z9IBX0FVX3lxTE9PQUkyS1FJTE9lY2tkWmJ5ODlKRFZsUkpXTkpWMG42MUZkOXpMTEpkQXJHQllCbXNnRXY2MS1HTXUyMFMxTGdDTzFmOUpGVnd6c0E0SXFjX3huU0k3ME53?oc=5",
+      "s": "경향신문",
+      "d": "2026-12-03T10:59:00+00:00"
+    },
     {
       "t": "[인도증시] RBI 금리 발표 앞두고 관망세, 소폭 하락...금리 변동 민감 업종 ↓",
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UZUxHcmlJQjR0ZkhGWkdTdVEwdXF2WHVRdmJJX1VCY3RFYVZzWlJHUXpJbGZJU3BTaDZvWDZfQUxHeVBLSDhuaEdOZE0tTUVuMFpFRmRFUWZNRGg1?oc=5",
@@ -55,34 +67,22 @@ window.LIVE_DATA = {
       "d": "2026-12-03T10:31:08+00:00"
     },
     {
-      "t": "한국형 연구로 수출 10년, 요르단에 전력반도체 생산기술 공급",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tZnlPQk5ieEpUMlE5ZVExdi1sWHZSZFVpUDE5czBiRVduT2hvVjA0RTB5cjU5aWJvdTlmVGU4RjQzTXVhU2RERmJEVGh5Q2xIeDZDWlFCVkhvRDNNSFZkY0lHWF9LSHhsM2R1Z1ZFa0RtZw?oc=5",
-      "s": "에너지신문",
-      "d": "2026-12-03T09:57:33+00:00"
+      "t": "[포토] ‘엔화 환율은?’",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOQlJwUl9oT21ld0RfT0xVNUIyd2tiUV9HS3BWbVhsUkJ6NnR4MVgwaGlqQWdrUVdRbk1GY3lBWGI2Y3llRjZQc3ZMeUptT1JMdy1rUW51RnhDOVUxenBGeTZEWVB1MkxENmc?oc=5",
+      "s": "천지일보",
+      "d": "2026-12-03T10:21:13+00:00"
     },
     {
-      "t": "코스피 5,518.27 마감…6거래일 연속 상승",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SZk1fcFdFcUxyRzVCTU03TTYtV2tISzlYRDZZTXpXSFowQW9pZmJYNmltZV9ZYzNyaDRxdTdvclBqNmRsaXJfekNYc1ZDU2FucWx1UDh2aGhpbDdZQmVJNGY3S3c3QU0?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-03T09:51:00+00:00"
+      "t": "[테크 차이나] 中 메모리 반도체 역습…2027년 글로벌 공급 판도 흔든다",
+      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtZ1Jla21uem85VjRPSjdiQjBQLXZqcmtIZElmU0djVXd2bUM1dElMZWZzZUg3UVI5ZWRfOHc1SzVuNmRnMjBOa2RPeGExdw?oc=5",
+      "s": "전자신문",
+      "d": "2026-12-03T10:14:13+00:00"
     },
     {
-      "t": "‘한미 관계 현안 NSC’ 개최, 관세·반도체·대미 투자·쿠팡 문제 논의한 듯",
-      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGhsd2pzN2RiZjhsYVBzaTJNTElPTFFQaGszQW1pRGxaNHQtcjIwdHRLckdReW1jWl9uSTVLVm5HeGNyS0JnNWR3NTlpWUpYSWg3aWkxaW1oTE1iTWlSTWZIckoteEJNN1hiUDhxT3NyQWg0T0RjN2lQOFlVaHNKazZnQWtWTVBpRU1jZFhR?oc=5",
-      "s": "국제신문",
-      "d": "2026-12-03T09:50:00+00:00"
-    },
-    {
-      "t": "수산물 가격지표 개발…물가정책 반영",
-      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUU5hdGJuUjBjNWk4cF95cUNpTEsxMUQ0Q1ZUWnNYbjl6bFB3OVZaTExRcmY4dXA1ejJkaFNGbVdZRTFKSGVvakxIcGpBU1h2YjhmbUtERjA1ZldaRFJoQWtyNTRvZEhhb0dsSTBiNXI5QXlDeEhJbHZNb21zUDV3Qmlwcmk3NjNCbTlnOWZteU9xS2M?oc=5",
-      "s": "국제신문",
-      "d": "2026-12-03T09:46:00+00:00"
-    },
-    {
-      "t": "‘원화 초강세’…달러 대비 26개월만에 최고, 원·엔 환율 19년만에 최저",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCblNDRTY3MG1CRlhSWG5adlJET1NDbDRweVpwbkRtNDlRLXJtZU1CZGtmM2pfTlhabVMxNFZOVXpqSHpxTTQyVl9zLWFtVXJ4Tk9PRmxxbkdmYWhtdkFDNU9iVjdaVlNHVzhoVg?oc=5",
+      "t": "반도체 호황에 재정·산업정책 총동원…한국경제, AI중심 성장세 이어간다",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85cUFtRWczRmhTV2t3dDM1NmlKcDNoYVVfVzVVM1ROZjEyb0p2bEwzdDlnRkJqVUstZWN2bGV4TUk3T3ByZ2JMNXh5MlYxbWdzVVRyM2pHUmtJdFRzMTVFYUlPSnN2YlVFcUcwcQ?oc=5",
       "s": "재외동포신문",
-      "d": "2026-12-03T09:44:41+00:00"
+      "d": "2026-12-03T10:03:45+00:00"
     }
   ],
   "asof": {},
