@@ -1,29 +1,47 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-03T10:45:32+00:00",
-  "quotesAt": "2026-12-03T10:45:32+00:00",
-  "newsAt": "2026-12-03T10:45:32+00:00",
+  "fetchedAt": "2026-12-03T11:00:32+00:00",
+  "quotesAt": "2026-12-03T11:00:32+00:00",
+  "newsAt": "2026-12-03T11:00:32+00:00",
   "quotes": {
     "kospi": 5518.27,
     "spx": 7401.26,
     "nikkei": 61609.9,
-    "vix": 19.89,
-    "krw": 1320.65,
-    "gold": 3747.2,
-    "wti": 85.52,
-    "dxy": 104.88
+    "vix": 20.17,
+    "krw": 1320.45,
+    "gold": 3755.4,
+    "wti": 85.59,
+    "dxy": 104.93
   },
   "daily": {
     "spx": 0.77,
     "kospi": 4.42,
     "nikkei": 1.61,
-    "krw": -0.51,
-    "dxy": 0.03,
-    "gold": 1.84,
-    "wti": -1.69,
-    "vix": 8.22
+    "krw": -0.53,
+    "dxy": 0.08,
+    "gold": 2.06,
+    "wti": -1.61,
+    "vix": 9.74
   },
   "news": [
+    {
+      "t": "[인도증시] RBI 금리 발표 앞두고 관망세, 소폭 하락...금리 변동 민감 업종 ↓",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UZUxHcmlJQjR0ZkhGWkdTdVEwdXF2WHVRdmJJX1VCY3RFYVZzWlJHUXpJbGZJU3BTaDZvWDZfQUxHeVBLSDhuaEdOZE0tTUVuMFpFRmRFUWZNRGg1?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-03T10:47:00+00:00"
+    },
+    {
+      "t": "이언주, 용인 반도체·로봇 실증에 국비 1천630억원 확보",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TOHFRZTlaQjM3UTNUQ29CSDVBZDJnZkVXNExHZ294bktJMm9fLWxsNGpONTZwQmpvQTFMOUlRTGhaV1d4cmozREMwX3k2ZFkzVmpKZFBhN1dMMEU?oc=5",
+      "s": "경기일보",
+      "d": "2026-12-03T10:45:02+00:00"
+    },
+    {
+      "t": "[IB토마토](경제톺아보기)코스피 반토막…공매도 막으면 주가 오를까",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PYklGMzhEUkNCU3lGY0RyRE9XS1RQaVNwWW84bFJuQjNNN1hsU0NGLVhOWEtScm9vNWZtNFFrZGhqc1diV3JTM2VzODRXMXR6Si14U2ZZRlBhaTVaV0hPdQ?oc=5",
+      "s": "뉴스토마토",
+      "d": "2026-12-03T10:35:00+00:00"
+    },
     {
       "t": "지방·반도체에 쏠린 예산…좁아진 인천 몫",
       "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yaTlkbG9nOU5yblNRSmhyUjZTRms0MWlZbkRfOG4tWnRRSW4xNXdVSWJaUEJKel9ic0pGY3lOUUJpMjk5U0VmVjlsRERXaFBRdUtzRF9JM1Y4dkxJZk9YYVdMVG1VUEVoV0E?oc=5",
@@ -37,16 +55,22 @@ window.LIVE_DATA = {
       "d": "2026-12-03T10:31:08+00:00"
     },
     {
-      "t": "[亞증시-종합] AI주 투심 개선 속 혼조…日·臺↑中·홍콩↓",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yVjRCX2Y2c25LR1VNWUhkVjk1c2hHc0g1NjdLNnJZWTBCM3BRLU5CLUtBVTl4aVloSC1MQl85Znl1U095N29kSTNpSmY4VlpYYjc1clpLd25aZUpNWE5oMm1USk95N2dCbFY5MDRudzA?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-03T10:11:51+00:00"
+      "t": "한국형 연구로 수출 10년, 요르단에 전력반도체 생산기술 공급",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tZnlPQk5ieEpUMlE5ZVExdi1sWHZSZFVpUDE5czBiRVduT2hvVjA0RTB5cjU5aWJvdTlmVGU4RjQzTXVhU2RERmJEVGh5Q2xIeDZDWlFCVkhvRDNNSFZkY0lHWF9LSHhsM2R1Z1ZFa0RtZw?oc=5",
+      "s": "에너지신문",
+      "d": "2026-12-03T09:57:33+00:00"
     },
     {
       "t": "코스피 5,518.27 마감…6거래일 연속 상승",
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SZk1fcFdFcUxyRzVCTU03TTYtV2tISzlYRDZZTXpXSFowQW9pZmJYNmltZV9ZYzNyaDRxdTdvclBqNmRsaXJfekNYc1ZDU2FucWx1UDh2aGhpbDdZQmVJNGY3S3c3QU0?oc=5",
       "s": "연합뉴스TV",
       "d": "2026-12-03T09:51:00+00:00"
+    },
+    {
+      "t": "‘한미 관계 현안 NSC’ 개최, 관세·반도체·대미 투자·쿠팡 문제 논의한 듯",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGhsd2pzN2RiZjhsYVBzaTJNTElPTFFQaGszQW1pRGxaNHQtcjIwdHRLckdReW1jWl9uSTVLVm5HeGNyS0JnNWR3NTlpWUpYSWg3aWkxaW1oTE1iTWlSTWZIckoteEJNN1hiUDhxT3NyQWg0T0RjN2lQOFlVaHNKazZnQWtWTVBpRU1jZFhR?oc=5",
+      "s": "국제신문",
+      "d": "2026-12-03T09:50:00+00:00"
     },
     {
       "t": "수산물 가격지표 개발…물가정책 반영",
@@ -59,30 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCblNDRTY3MG1CRlhSWG5adlJET1NDbDRweVpwbkRtNDlRLXJtZU1CZGtmM2pfTlhabVMxNFZOVXpqSHpxTTQyVl9zLWFtVXJ4Tk9PRmxxbkdmYWhtdkFDNU9iVjdaVlNHVzhoVg?oc=5",
       "s": "재외동포신문",
       "d": "2026-12-03T09:44:41+00:00"
-    },
-    {
-      "t": "IRS 금리 전 구간 상승…1년 이하 구간서 오퍼 우위",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05TzNoalZibWpVLTRLbXBCWGJKZUFYY3otRkFER0x0eGc3MEE3NjdSUjRFTzc5d29EUGptempmZi1qWl9KTHlvT2VSVHEyVnZuRTUwMnFwcks1OEc2ZlFBcDQ3ZkpuZzNJaDYxd3dNX0jSAXRBVV95cUxQN1BoR0g4NEd4TTVLdXRkalVCUGJOZ1FSNHFfa21HS0FBYkFYZkRZSTVUVGZTRUxNaVMwT0hSUi1RTEhDNGktQXdrWHNHUVNRMTg3ZHZMYldXa0Y2VXRQMW5uSnR4Wklod0xXVkZZOXBxRGwxbg?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-03T09:44:13+00:00"
-    },
-    {
-      "t": "[주식] 코스피·코스닥 지수 강세 속 메타바이오메드 '上'",
-      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm1ha1FoMlZxcDVXblNISzRvUVJVZ3BzT3lsZkNENmhSLTFfaVRBUlVyOWYtNnVUZGYxZVBIZ0tQYWVzQ25FeDhtd3V2UG1DWU16Q3BHZVV1RnVwTV93ZVRDUWctR2o1TW1z?oc=5",
-      "s": "히트뉴스",
-      "d": "2026-12-03T09:34:58+00:00"
-    },
-    {
-      "t": "FX스와프, 혼조세…1년물은 국고채 금리 따라 상승",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vclZRcWJKaXhUUUZuUVRzdW5BU1JTcXFoMENHQ3FCMDMxck5ELVZaWW03Rm1UT1J0VnpfUW9WUkpxSDRtWkhrX1lTcE0tVzMwNmxuU3EyNktCTU9YQml4Wm13VXZuTDJOS0xMeVhqQ1_SAXRBVV95cUxPSElOUTVhbTJQOU10aGZjRlg2X1dxa21CMC1LYVJfUDlXejRIMVBnNXNkckhvY0g3RUY3WVI3Z2w4aXFqV1NkVURMX2lNVzhvSFg3bmFRS1VmSkZ1TlpHUFFFRDhLdHVIbTZlVldLb1lmTkxlVg?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-03T09:19:21+00:00"
-    },
-    {
-      "t": "경기도, 제3판교에 시스템반도체 구축…2031년 준공 목표",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzZE1IMXlIZ3dXUTBmMjVSRkd1R01rS2lZel9obHhIaDdRWlBQRzVxamlfYjNGRDVUNEhFU2lWaXZMRmtTcDhaLUc3XzFnSXZZQi03UHdNLUZrZnVOd3EzLXZnbDlLTjJPWjNIc1lUX08?oc=5",
-      "s": "인천일보",
-      "d": "2026-12-03T09:17:00+00:00"
     }
   ],
   "asof": {},
