@@ -1,16 +1,16 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-04T22:00:32+00:00",
-  "quotesAt": "2026-12-04T22:00:32+00:00",
-  "newsAt": "2026-12-04T22:00:32+00:00",
+  "fetchedAt": "2026-12-04T22:15:32+00:00",
+  "quotesAt": "2026-12-04T22:15:32+00:00",
+  "newsAt": "2026-12-04T22:15:32+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
     "nikkei": 59944.73,
     "vix": 21.67,
     "krw": 1318.08,
-    "gold": 3817.7,
-    "wti": 83.05,
+    "gold": 3820.1,
+    "wti": 83.07,
     "dxy": 104.95
   },
   "daily": {
@@ -19,15 +19,51 @@ window.LIVE_DATA = {
     "nikkei": -2.7,
     "krw": -0.57,
     "dxy": -0.09,
-    "gold": 1.24,
-    "wti": -1.55,
+    "gold": 1.3,
+    "wti": -1.53,
     "vix": 17.39
   },
   "news": [
     {
+      "t": "美 관세·최저수입가 부담에도…中 견제 효과 주목하는 韓 태양광",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wc240b1FxYm5RZEpXYU5DZWRIMGpzdGxfWV9TT21rUTZsSWoxS1Y5SkFQZVBVdjJpdXBsdEViUlNHSEpkSUZhU3laR2xKVUZYTmd0VllNNjRCNGNsREE?oc=5",
+      "s": "기후에너지데이터뱅크",
+      "d": "2026-12-04T22:10:02+00:00"
+    },
+    {
+      "t": "[뉴욕유가] 고용 부진+파키스탄 중재 압박에 장중 WTI 81달러대 터치",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nRjM3dXVsLWtuaWVvY2E3R1BUTUFIRnNnelJuS1ltdHZObmpLVUIyME1nNmtmNGdYbmVNZ3VvX3piUDJfbHhWNmtkMmVPR0N3SFF3RHo0bVZNWm84dDU1c0lpY1U2ZmYyNnAyZTFsc0Q?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-04T22:06:37+00:00"
+    },
+    {
+      "t": "대전 반도체거점연구소 청신호?…'3대 메가' 연관성 강조 통했다",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kQlJ0cnhIYnkwU05iMVczTXJwZGdtaW9nbC1JMzNBMk16TS1zTUNHRzNNMkxTSzhGYXZpZWZSaXVDeGxBcmtIZFQ0QnhBdUFJODViUkVhUUZYenfSAWBBVV95cUxPa2xZdDdrTkdDTWRURGNleEVRbXVpNTBzWEdVMDVERTNrNThlRXZQbHZYV3J0SVAxT0hxU1ZBRmZGclFkbzh4cFlNRVdsbUFIclZualBOSERkT3EwOHhLcFo?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-04T22:00:09+00:00"
+    },
+    {
+      "t": "반도체가 벌어온 달러에 원화값 1320원대로…내년 1200원대 전망도",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJTHJPTnI3RHFldmdZOHRUbkV2eXVJUmp2Y2ZWdG9GZ1JYZnN4NE1kMExYamRBd2s4RjZXYjN0WGNrTExEcVNyVVQteXd1WVc4dTEwTWpTU1lxa0gzSFRIRNIBeEFVX3lxTFBhTzVTN3lyenBMaGlENjM2UExrbGFYQlBSd2RkVExzYllBOWEwRnFWN3dMTkZGdXhCcXh6X3FWS0FPdzhWUDYwbXp3OG1iN1hTcXh3azhBdHljR0daLTExaGpxcXhuRnJWb092dzlsWkxfYi00T1gzeA?oc=5",
+      "s": "뉴시스",
+      "d": "2026-12-04T22:00:00+00:00"
+    },
+    {
+      "t": "트럼프, TSMC 美공장 기공식서 \"반도체 지배해야 미래 지배\"",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lVWpUZHZ1ZTlRbU1PMk1RekNsT0NfOTdwWHdWeTdILTVKYmt5dkdMMU9rVlU4Yjh0ZkdGb2JKYmRlMmVkeTk2c2hwY0xyckYzMVRTbFd1OHU0RlHSAWBBVV95cUxOeEhTbjdBWWl1UkxOSDJPVEg3MS1xbzgtUUVxLXN1cHY4cWo2dWdUUFpTcUlPN2VqODQtandoSjBZQV9iUXFSczNJTHVOcDBVX1ZOYk4xVzF5ZTZmTnJvLW8?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-04T21:59:43+00:00"
+    },
+    {
       "t": "뉴욕증시, 엔비디아발 충격에 반도체주 '와르르'⋯공포지수 18% 급등",
       "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xVTFicHFHSk01aVhSUUk0MUtlaS1zUVBvSE5lRnJ6WHBDSFRwS2FMMmxWM2JIcWY5U2E3Wng1cl96V19jamRDdlJBbzRvYXllbHBwSkJWUWloa21NaUE?oc=5",
       "s": "뉴스투데이",
+      "d": "2026-12-04T21:57:00+00:00"
+    },
+    {
+      "t": "뉴욕증시, 엔비디아·AI 악재에 일제히 하락… 나스닥 2.4%↓",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVDM4ODdVdEJKWUNKVG1jaHNqQUZGbE9Uc3pVMDB3QWpDTTlaTTJoVExXZ0I1ZWFURi1oVlNqVzRrblpsdFZmdktJNkdRazl6eEFSNktvTmxTeGx6M1VqdURzOWtOUGJYRnpYM05GSFJVUnJfRGFMZkJqMGFqUGJXQ9IBlAFBVV95cUxPWWZoM09IRGtScVlrUER5QmFlOGpaYlhjdjdua3ItekVreWxmNnk4MG9ndi1RZHFzOUw4RW53YlRMTXBfV3htTmc3N1J0MFJoQUM1bzdFeHlQZFJMTjZWZFA2Y0dwTHBTNGF6R3hrdXQ0QVVwaFZqdV9aWTdUa2lINGNjN0xDbUpvU2Q0c1pkR0MwSTVu?oc=5",
+      "s": "Chosunbiz",
       "d": "2026-12-04T21:57:00+00:00"
     },
     {
@@ -47,42 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vUXdkRjVYdFktMVYxQUNua2NHNkQzYmVELWZZSzRCM0E1ZEYtUFl6Z296YmhEN1Y1aWVUbXNjYlNtakNZNTUzMGVaMXlqWDBPMzV4Z3lHc2VjNk9hRmpjYTJmYU5lQ3M?oc=5",
       "s": "제민일보",
       "d": "2026-12-04T21:49:15+00:00"
-    },
-    {
-      "t": "美 관세·최저수입가 부담에도…中 견제 효과 주목하는 韓 태양광",
-      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWUVZKX1hIQjI2OWJMbEU0SEl2QkVkaVNrdjJnYkZfMnMyeTlUSlJaOEYydlRmRHdFTFR2R2xVbjBlT2ZCTWplRzhKdnRGWDJUZ1pxWnZwcEk5dXpiRTdCcFd5WQ?oc=5",
-      "s": "에너지경제신문",
-      "d": "2026-12-04T21:46:44+00:00"
-    },
-    {
-      "t": "비트코인, 금리 압박 완화에도 4만8000달러 일시 반납…양자 공포에 투매",
-      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RSkVOQUlNcVJnWnhNMTI4X1NMUW9JU2lxTlZzZ0dFamNqNTZrQWFOSWVnbDJDMkJLOGhuU0hRSEJVeWJ3ZVpHQmNQYWZKVl9B?oc=5",
-      "s": "블루밍비트",
-      "d": "2026-12-04T21:44:33+00:00"
-    },
-    {
-      "t": "[N2 포커스] 외국인, 반도체로 돌아왔다⋯기관은 IT부품, 개미는 소외株로",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lUWs3QmZXMHNLOHhzTzlyZ1YwdzRENmdsUWtuMVZvQnNIRWl2TlIxdGcwSG9IRWVRRGM0dUQ4b3FXVXp6MHByRWpyZWdqV21ycWtvdDdXMWdHSGFQTXc?oc=5",
-      "s": "뉴스투데이",
-      "d": "2026-12-04T21:44:00+00:00"
-    },
-    {
-      "t": "뉴욕증시, 엔비디아 급락·오픈AI 악재에 하락…나스닥 2.37%↓",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04MFRZU1BXOU9KRGR2bV9NZmhsYUNva0plYVUzamY4WFZuQ2hoVHd5elpUV1JEb0twbXVLa1ktR0EwVnlvM1ZfQjRRQlFSR3pUUlQ2X0FJMTVnRGlIcEdtVHlTWFVlT1VWb0txbw?oc=5",
-      "s": "뉴시안",
-      "d": "2026-12-04T21:43:45+00:00"
-    },
-    {
-      "t": "[뉴욕증시] 엔비디아 7.8% 폭락에 반도체 '패닉'…나스닥 2.4% '뚝'",
-      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdF85U085bVBJOUNVRHBPS2J6U3hCNERpU2I5OXhPOG1iLVFIUWVydzhfazRMVll1Smg4UmFYdzhRVnpEUTEyTTRlX0p2a0x1SllKU0hLSDlUUVFFWU5QRmpOQjVDSUpYS21MMjJfb3R5bW5Ed3NBOEdCMUI2QXoyV3hnYTM?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-04T21:33:44+00:00"
-    },
-    {
-      "t": "뉴욕증시, AI 불안감에 일제히 하락…나스닥 2.37%↓",
-      "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLUjg0ZHQ5VFVqdllRNW5xYnhsM09lalh4cjZfS1NJYy00OFBMWmxyZHFra0ttVVh2Y0llTkNfcTlOZ0pCc29QRFpvSnZDLUxIUWZTbTVFYjk?oc=5",
-      "s": "뉴스1",
-      "d": "2026-12-04T21:26:01+00:00"
     }
   ],
   "asof": {},
