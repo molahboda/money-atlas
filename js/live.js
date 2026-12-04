@@ -1,29 +1,41 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-04T12:45:33+00:00",
-  "quotesAt": "2026-12-04T12:45:33+00:00",
-  "newsAt": "2026-12-04T12:45:33+00:00",
+  "fetchedAt": "2026-12-04T13:00:32+00:00",
+  "quotesAt": "2026-12-04T13:00:32+00:00",
+  "newsAt": "2026-12-04T13:00:32+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7405.98,
     "nikkei": 59944.73,
-    "vix": 20.07,
-    "krw": 1320.24,
-    "gold": 3673.2,
-    "wti": 82.23,
-    "dxy": 105.19
+    "vix": 19.91,
+    "krw": 1319.26,
+    "gold": 3673.7,
+    "wti": 82.28,
+    "dxy": 105.2
   },
   "daily": {
     "spx": 0.02,
     "kospi": -2.01,
     "nikkei": -2.7,
-    "krw": -0.4,
-    "dxy": 0.14,
-    "gold": -2.59,
-    "wti": -2.52,
-    "vix": 8.72
+    "krw": -0.48,
+    "dxy": 0.15,
+    "gold": -2.58,
+    "wti": -2.47,
+    "vix": 7.85
   },
   "news": [
+    {
+      "t": "ECB 정책위원 \"추가 금리 인상 가능성…연속 인상 예단 말아야\"",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GUHJQTVktenRGTDdyVjdwOV91eE5YUXljNkRnb2pBUUNDRW5OLVV2dkVGS051Z0lRbDJqTTZPLXM0Mk1mcy1WeVl0d2NEVG81U0NBSjVFVFFmY0tzczU2VUhlWmtzNlJ5NW9BYjBvQkkyQQ?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-04T12:39:53+00:00"
+    },
+    {
+      "t": "[르포] 숙련공 부족? 용인 반도체 건설현장 가보니 ‘아, 이래서…’",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05ZFljc085OWZXejVJR3ZQR1htWXhSZFJSSEFtS2doYVBDM3o0amdDbW8wMHB4MVJhSEs5ZjlucFJjbVBxSzZRMF9GTVA1SEdJU1JxOQ?oc=5",
+      "s": "JTBC",
+      "d": "2026-12-04T12:39:00+00:00"
+    },
     {
       "t": "상승세였는데…오픈AI 쇼크에 코스피 5% 급락",
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90X1QyelFuRzhhZUVlWGRXNEpaMmU4dC1ZaURrRW9aZEZFRkJTWlpXenk5Um9uRVd2LV94VWZSaDdDcGJQbUdCSENvdVA1R2xKY2hUR0NlNG15U1lSbU13ZFRhUTRaVkE?oc=5",
@@ -49,12 +61,6 @@ window.LIVE_DATA = {
       "d": "2026-12-04T11:38:58+00:00"
     },
     {
-      "t": "또다시 고개 든 'AI 수익성 논란'‥코스피, 7거래일 만에 급락",
-      "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByUFB6Z1dhT1NQSjdfcEVzVDJMTHRjVjBIdGR6UExpMVhfN2V3UGNTbmdidDliX1pyYVE3MHV2SnF3b2NFMUx1cTRpUnBFXy1XZlFjTy0xY1pVS242UlJJUm5lMGY3Z1RtUVNUZDB1SmZ0b1VEZ1RmY9IBeEFVX3lxTFByUFB6Z1dhT1NQSjdfcEVzVDJMTHRjVjBIdGR6UExpMVhfN2V3UGNTbmdidDliX1pyYVE3MHV2SnF3b2NFMUx1cTRpUnBFXy1XZlFjTy0xY1pVS242UlJJUm5lMGY3Z1RtUVNUZDB1SmZ0b1VEZ1RmYw?oc=5",
-      "s": "MBC 뉴스",
-      "d": "2026-12-04T11:16:41+00:00"
-    },
-    {
       "t": "\"중국이 제일 무서워요\"…잘나가던 K반도체에 켜진 경고등 [분석+]",
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Lbm1paFptWWU3R3BIbDZyQmN3bHBWTkhJbGNOM21JdVRJVENzaEJhZkJUWFZGampZbklPdGgwdG90RC0teGJBV1ZiWTR3VmtLam4yUWxDTFlmQQ?oc=5",
       "s": "한국경제",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XVmVQMU9JOU1zN0ZKdmxYMXI3WXV3ejFkX0lRY093RzJyYUNyZ0VEeDJKUG9Yb2kwTmlaUGhncjl5cHFaTTJFdElibmlZaXRHdk4tM0RHdEl6SzNQ?oc=5",
       "s": "뉴스핌",
       "d": "2026-12-04T10:45:00+00:00"
-    },
-    {
-      "t": "\"호남 반도체 클러스터, 정부 선투자로 기반 다져야\"",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xZWVRVG56aUhINzlYWDZJV1I4LVNqWThXYTZOVlJJSEt4OTBlWWpUSE44OF81OUlBck9MWnpXR0xIbW9HUXNTUFdVamRXVGk2SDdaWE1wNFVQTmfSAWBBVV95cUxNRWJ3RFFlMUZHZ2FnamNadXpTSnVKZ1FiSnIxUkFCeElqbFc2anFZelVXdmlxdEhRbmNOQTRwM2dab2RCT1lrZzViOUVSWFZnX0N4UkRBdDNGaDNsNmlCRWI?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-04T10:43:20+00:00"
     }
   ],
   "asof": {},
