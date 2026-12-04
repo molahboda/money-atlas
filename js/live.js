@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-04T23:15:32+00:00",
-  "quotesAt": "2026-12-04T23:15:32+00:00",
-  "newsAt": "2026-12-04T23:15:32+00:00",
+  "fetchedAt": "2026-12-04T23:30:32+00:00",
+  "quotesAt": "2026-12-04T23:30:32+00:00",
+  "newsAt": "2026-12-04T23:30:32+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -25,6 +25,12 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "OECD, 세계 경제성장률 올해 3.2％→내년 3.3％ 회복 전망",
+      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82LU5FX1NEdnNiMHgzU0w1TnVXR3c1VUw0LXpjSG9NQWZvczgwVTMzWUVNS09uSnVSV3ZhZFluU0tsa1NVREtISUswYng1LVM0Y1NhcXUyTnRXTFJWeXdCMWluZw?oc=5",
+      "s": "조세금융신문",
+      "d": "2026-12-04T23:13:45+00:00"
+    },
+    {
       "t": "증시 회복 지원 ‘증안펀드’ 시동…실효성은?",
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11Z2wxaWU1WGkzc2E0NEh5UUxiWF9qbHAteHAyaGNGRFlON1FXeXl5VTNnQkhkZk15eHlwdlBRcmhYLXRtaVFCX2JlSXYyUy1yWHVfZ2FNMExEUQ?oc=5",
       "s": "농민신문",
@@ -35,6 +41,12 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EUkc4YjlFbTlXZUVmUnpCZmZfd3E0VnpCT0M3THJwLTJsTHYxYmkxSHVoVXNJQzVManNORHNSZlZNS3lzVmNrUDR0NF9oOTd3R0trMmNlVzdqUkx6elhHMlN1Mm1VdDR5Slk3TnFRcTE?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-04T23:05:04+00:00"
+    },
+    {
+      "t": "AI·반도체 붐에 부산 특성화고 입학 경쟁률 '쑥쑥'",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Db1dOMFkzdi1FaU5vNGhjTVFDMll5UTZzdmJwa3hPNktrQ2VpQmlrLU9BYUNRRjdIZWRGWGlOem5qLUpnUm5QdGxCcnBUbjI2Q3p0c3Vkb2FrUHfSAWBBVV95cUxONEF4UkRCTzRkeWp2aGFTbzIzVmFQbnZoamtCU2hFX0hWLUhqQjZaUEx5YlNvLVppVzlwNWRyX09fU19Dc0l5UG95eGZJSm9GTFVfVzJpRUN3RGJIbFVwaXE?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-04T23:05:01+00:00"
     },
     {
       "t": "트럼프, 연준 금리결정 앞두고 인하 압박…\"사고방식 잘못돼“",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xX3lIUGZMUzhUYWlzcGZmbW95bWtHRlJtdkFLN0Nlb29OcVYwaGEzVEJETVJyeThFeTRldHZNR25TazVZQXZhamhQS2ZJX045REltcFJUOE40NWfSAWBBVV95cUxQeE5uN1h4ZnlyaUFwRF84cFM0bUctMVNndWh6b054djlTZVRtTjRWOFBkcTJSa0pfUjFjQW5zQ3d5bVd5UmJtUVliR0lLdFlPdjVrSDFhSVBXSVRvVkhyYWg?oc=5",
       "s": "연합뉴스",
       "d": "2026-12-04T22:57:12+00:00"
-    },
-    {
-      "t": "\"네고에 맞서는 외국인 주식 매도…연말 달러-원 하단은 1,300원\"",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KcEZ0UlZlUlJ1Q184UE9ZVENjV3Z4SFViSHpnemxxWFFILVRuUVUtc2RMNlNNeXFIa1BFbG5oS1VOZmpVSjA0cXhOLVR3SVRqeWVNZ2Z3dkQ3TEl2amw1SGh4RkdnZVZpbkdmVVZKdTcxQQ?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-04T22:55:00+00:00"
-    },
-    {
-      "t": "전주 신도심 아파트 대출금리 상승에 원리금 상환 부담 확대",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44SEdLTGZhTUVwQ1JQWVF2M3ZvcDlCaldNcS14TE4tTzEtc3pvc2VnTjQ3alY0eXNkR3JEVVE5dWM4ekRSbFFaVnFCUjFRaldaYUs5TVFkMTRVWF9sbnNLX2sxZ09Rc2hqc0E?oc=5",
-      "s": "전북제일신문",
-      "d": "2026-12-04T22:48:40+00:00"
     }
   ],
   "asof": {},
