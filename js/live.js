@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-04T12:15:39+00:00",
-  "quotesAt": "2026-12-04T12:15:39+00:00",
-  "newsAt": "2026-12-04T12:15:39+00:00",
+  "fetchedAt": "2026-12-04T12:30:33+00:00",
+  "quotesAt": "2026-12-04T12:30:33+00:00",
+  "newsAt": "2026-12-04T12:30:33+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7405.98,
     "nikkei": 59944.73,
-    "vix": 20.11,
-    "krw": 1320.29,
-    "gold": 3680.4,
-    "wti": 82.23,
-    "dxy": 105.19
+    "vix": 20.05,
+    "krw": 1319.96,
+    "gold": 3673.4,
+    "wti": 82.16,
+    "dxy": 105.21
   },
   "daily": {
     "spx": 0.02,
     "kospi": -2.01,
     "nikkei": -2.7,
-    "krw": -0.4,
-    "dxy": 0.14,
-    "gold": -2.4,
-    "wti": -2.52,
-    "vix": 8.94
+    "krw": -0.42,
+    "dxy": 0.16,
+    "gold": -2.59,
+    "wti": -2.61,
+    "vix": 8.61
   },
   "news": [
     {
-      "t": "[뉴욕마켓워치] 비트코인 폭락 속 반도체株 질주…주식·채권 혼조·달러↑",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lY3J2RkZyWlhzTUo5MDI5QVd5QjRXdTJVRHF3YjVkS3poNS1ubERWeHV3VU13dEdWY01Ra2tCa0YtTGdmY054NzkyZG9ZRHh1QlN6S1RybEdxbTVmUV9XeHNfaEhqTFl3UTVkaW5VMUdyQQ?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-03T21:47:18+00:00"
+      "t": "호남권 반도체 산단 조성 사업 추진 상황 첫 보고회 개최",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4VkZDMTRMUG9wWkdVRzljc182NzNDaHo4MFpYZnVxQ0Vsdmx5VXhnaTNsODBxbG1XZDZRU08zZXNScWt0S0JWcVlrUUlKTld4eTR2SG5ZdjhyN08zUDYxM2Z3OEVNRFk?oc=5",
+      "s": "KBC광주방송",
+      "d": "2026-12-04T12:28:59+00:00"
     },
     {
-      "t": "[글로벌증시] 뉴욕증시 혼조…’암호 보안’ 우려에 비트코인 급락",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2ektFM3g5Rmh4cjM1bzk4ZkhPUDk2a2NDdDQ3MHRKcXVXcHdzSnNSZXcwQXlLREx4aXBJcktLWjZJVjViZ1VxcnlQOWJJN2xQRHpwLWpZUXJTRjlFbkFKSDNwTzFkVFk?oc=5",
+      "t": "상승세였는데…오픈AI 쇼크에 코스피 5% 급락",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90X1QyelFuRzhhZUVlWGRXNEpaMmU4dC1ZaURrRW9aZEZFRkJTWlpXenk5Um9uRVd2LV94VWZSaDdDcGJQbUdCSENvdVA1R2xKY2hUR0NlNG15U1lSbU13ZFRhUTRaVkE?oc=5",
       "s": "연합뉴스TV",
-      "d": "2026-12-03T21:46:00+00:00"
+      "d": "2026-12-04T11:55:00+00:00"
     },
     {
-      "t": "[뉴욕증시] AI 보안 쇼크·엔비디아 약세에도 나스닥 84P 상승",
-      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTF9xX255NnpKbmFwSmV0eHhzUUdqcVhIeUZQMWR2ZGJFNFBCNG9qcUNrOXhIenNYNkEwaHRzT0w0WlJjaXBMTGRNWFpYdzB5NFp6QzFYdlhkZDR1V29vS3hzeDF4VDdLX1RocXh2aTlkT1dZc2FUQllCY3dpMEx1TTVYUE9LMlBl?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-03T21:45:32+00:00"
-    },
-    {
-      "t": "3시간 청문회에도 엔비디아 반도체 우회수출 의혹 여전",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12ZkZzUFNiR0pKcXNaYnFFV1ZDaEFRV3RRYWZpZGVuWUlxYkhrTjh0cnhBSHRnNVZnWU96bXhFUFM3NFpSTFNTaTNDVjhkSW9jdmtGdjJn?oc=5",
-      "s": "지디넷코리아",
-      "d": "2026-12-03T21:43:55+00:00"
-    },
-    {
-      "t": "트럼프, FOMC 앞두고 워시와 통화…\"금리 내려야\"",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oaWR6UDlSeTVhWW9HS2dlT013NTFSZV9ZclRKbS01WlFzVkpBc2ctQzl5cExHM1R1NXoxekxkTWFqSUFQM01VVzd6R0REQnIxUDBBeXhnQlVCZw?oc=5",
-      "s": "파이낸셜뉴스",
-      "d": "2026-12-03T21:42:34+00:00"
-    },
-    {
-      "t": "트럼프 “워시 연준 의장, 금리 결정 앞두고 내게 전화”",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MZTBEeUplZFpQd2UxbmxTSzIyazNfR2lHNHVaVWdUMXZ2WHF5WnA1THVVZ0ZnaGtsOXFnVUpMTF9neDVDLXBrTXl5bzhlb2FkSXdBMjZtb1RBNkZrakZ2RGFSTmxxWnlrOGc?oc=5",
-      "s": "Investing.com 한국어",
-      "d": "2026-12-03T21:42:00+00:00"
-    },
-    {
-      "t": "젠슨 황 청문회에 뉴욕 증시 혼조 마감...엔비디아 주가 -0.76% 하락",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2aWVxaW5NNkpldGhxdlBYRHoyYWxJMnNLd1g4ME5oa1lGczZrajNLY0RYNGdIRHlrM1F5TEwxQl85aFN6SVNpQUUxUnF5YmRFdFVmSkt0al9fQTF4LWc?oc=5",
-      "s": "YTN",
-      "d": "2026-12-03T21:39:00+00:00"
-    },
-    {
-      "t": "뉴욕증시, 젠슨 황 청문회 소화하며 혼조…나스닥 0.34%↑",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mbFd3MUMyZEpYZlVDNG5lWkhvTk1lSktyQWpObC1GWTdlZFUtUjRmUjZacFp1Sk9mMXQyMHpEd3kyRm02MUhCbmVQVXhkUm9jSmlUbjZBTk1hZUVM?oc=5",
+      "t": "뉴욕증시 프리뷰, 오픈AI 매출 정체에 나스닥 선물 2%가까이 급락…美 고용지표 촉각",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZNTF2REcyOThxNFd1aTRCQTRFWF9oUVhqVVlsVDduUDlyWlc1R2NzU1hEQXhGblpPYXBCSk11bUpKMHJSbXR1Y2xNekJSSUR1S2JLMDg1dnNMU1df?oc=5",
       "s": "뉴스핌",
-      "d": "2026-12-03T21:35:00+00:00"
+      "d": "2026-12-04T11:54:00+00:00"
     },
     {
-      "t": "국제유가, 미국 원유생산량 증가 등 영향 3거래일만 하락",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wNGZaS2lVLW5SNkVsVFhXdkMxckN0YkprNTR6cWtjZEFsOGxITF9XQXZsWVEwcGloeVUtclZaZExtMWp3QzgxdVJWSzVPOUNnOGhXTEgwLU1hdmpRUUVV?oc=5",
-      "s": "포커스온경제",
-      "d": "2026-12-03T21:34:08+00:00"
+      "t": "코스피 5% 급락…오픈AI 성장 둔화에 반도체주 직격탄",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tQmNOeXBoNk1pS1lCSkhlcms1cHk1VHFQcGRTcWsxdGtHbDVvU2pUR29FSUdIcE9IaWlkMi05M0ZKWEJIdmFCVEJ5Unl0MGpuRkVHb3l2Q2xMSW9xdWxfa1VqWndscGhxaWJBZdIBcEFVX3lxTFA1dHZVTTczaGJ1RUJrUi1VcHdkSGtCcS04ZkRRY3RhSHliUGhWaUM3MnJOUGU5TmRKb21Xa0VhbFdkZkFwVW1ybmgydWd2eVdncVZXUzI1d0NPMmI5X3Y0X09IMVhsNXdYQWVfeVBXSmM?oc=5",
+      "s": "미디어스",
+      "d": "2026-12-04T11:41:05+00:00"
     },
     {
-      "t": "뉴욕증시, AI발 보안 위협 우려에 혼조세…다우 8거래일만에 하락",
-      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qU2dOSl9NUnRMWmxPc29rLTJScEpwZHRvWkxuU3VvbTU5NjNMbEdHQVFMTlUtM283a1lBRXJBbXNieUJ5eWRuV0FIUEplTjBmLXFMN25MVUpuZ3dHLUZzbHJ2TWYwZw?oc=5",
-      "s": "KBS 뉴스",
-      "d": "2026-12-03T21:33:00+00:00"
+      "t": "21만전자·140만닉스 환호도 '잠깐'…5% 급락 코스피, 또 내리막 타나",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MMVB3WWRBQW9iQmd4S1h0YnF2eGc0SDA2YkRqYUlJMGdxbVJEdFppQkQ0dGdHV0JVUTBJeTVZb0Judm5qWTVxYnM1NEVVWG0wRjNLMHctcU9qQkJVTjluaV9oN1BkTFAz0gFuQVVfeXFMTlRSeDl5TEdUZjFsRWtPQXRWWmN6OVdPUmltQ2tBR0h2YnpCdWpYaGZwOEtyNXYtOE11U0I5bzNLcF9GeWQxZ1FWbW1pem5SdnV1SUZuMkpvR0hISDhaQXlpMnR5dGw0RDJGVmpDc2c?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-04T11:38:58+00:00"
+    },
+    {
+      "t": "\"중국이 제일 무서워요\"…반도체 강국 한국의 '치명적 약점' [분석+]",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Lbm1paFptWWU3R3BIbDZyQmN3bHBWTkhJbGNOM21JdVRJVENzaEJhZkJUWFZGampZbklPdGgwdG90RC0teGJBV1ZiWTR3VmtLam4yUWxDTFlmQQ?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-04T11:00:03+00:00"
+    },
+    {
+      "t": "반도체 '소부장' 노동자들의 그늘…넷 중 한 명은 \"거의 매일\" 초과근무",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmdHlNdlc1OGVOeXI5UmNBQ0xDRU4zUGg1RTdpWUZkTmZWWGJLMFVLRjlZTTRvT0VCTW0wdVkxMldoWkJqeU42dHRORkxUcU1QOFpqc0FENkhOSjFhVVZrOHFENVFQWHQ5TnA4?oc=5",
+      "s": "프레시안",
+      "d": "2026-12-04T10:57:21+00:00"
+    },
+    {
+      "t": "[인도증시] RBI 경제 전망 낙관에 상승...은행업 ↑·자동차 ↓",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XVmVQMU9JOU1zN0ZKdmxYMXI3WXV3ejFkX0lRY093RzJyYUNyZ0VEeDJKUG9Yb2kwTmlaUGhncjl5cHFaTTJFdElibmlZaXRHdk4tM0RHdEl6SzNQ?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-04T10:45:00+00:00"
+    },
+    {
+      "t": "\"호남 반도체 클러스터, 정부 선투자로 기반 다져야\"",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xZWVRVG56aUhINzlYWDZJV1I4LVNqWThXYTZOVlJJSEt4OTBlWWpUSE44OF81OUlBck9MWnpXR0xIbW9HUXNTUFdVamRXVGk2SDdaWE1wNFVQTmfSAWBBVV95cUxNRWJ3RFFlMUZHZ2FnamNadXpTSnVKZ1FiSnIxUkFCeElqbFc2anFZelVXdmlxdEhRbmNOQTRwM2dab2RCT1lrZzViOUVSWFZnX0N4UkRBdDNGaDNsNmlCRWI?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-04T10:43:20+00:00"
+    },
+    {
+      "t": "코스피 5% 급락 마감…삼성전자 6%↓ 하이닉스 6.2%↓",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41MkFDYmFBaHF4TUdycnFSWHQ0ZEpEam0wVk9sNEFCYkJZd0lZRVR3N1ItSUFPSWZLaEdpTnhvclhhZTE2Rk5qQnVYSkxDSG50UVE3STJHYjZBb1ZWS3I2c2R6eUtDd1k?oc=5",
+      "s": "한겨레",
+      "d": "2026-12-04T10:34:00+00:00"
     }
   ],
   "asof": {},
