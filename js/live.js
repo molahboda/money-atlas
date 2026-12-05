@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-05T02:45:33+00:00",
-  "quotesAt": "2026-12-05T02:45:33+00:00",
-  "newsAt": "2026-12-05T02:45:33+00:00",
+  "fetchedAt": "2026-12-05T03:00:32+00:00",
+  "quotesAt": "2026-12-05T03:00:32+00:00",
+  "newsAt": "2026-12-05T03:00:32+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -11,19 +11,31 @@ window.LIVE_DATA = {
     "krw": 1318.08,
     "gold": 3820.1,
     "wti": 83.07,
-    "dxy": 104.95
+    "dxy": 104.9
   },
   "daily": {
     "spx": -1.41,
     "kospi": -2.01,
     "nikkei": -2.7,
     "krw": -0.57,
-    "dxy": -0.09,
+    "dxy": -0.14,
     "gold": 1.3,
     "wti": -1.53,
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "트럼프 “TSMC, 텍사스에도 공장 지을 것”…美 반도체 생산 확대 가능성",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yTG9vbElkYTN2RFFVVzlYU3JkY094MHVQZ0xhdU9pck55NVZ1eGtsVTFPemxVMFdPcHJWVnB0bTJ1ZGxXTlByMkJvOU9UaDRySE82aUxSTlhlbkY2UlUzNXJQY3E?oc=5",
+      "s": "서울경제TV",
+      "d": "2026-12-05T02:57:33+00:00"
+    },
+    {
+      "t": "트럼프, TSMC 美공장 기공식서 \"반도체 지배해야 미래 지배\"",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pUDh4MXJfWThacDZmLUlwWlZIVEFMcExJLWRYYXJMaVhmSEFwRnBwN3RPU2FJQVhwUjV6bXFyNVA4bm92empLa1ROeDFsS0dtNVVYWWZ3VXhWRlJNT3RLZTZGeHBQMUE?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-05T02:45:00+00:00"
+    },
     {
       "t": "FOMC·AI 실적·동시만기 겹친 10일…증시 반등 시험대",
       "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fX2lDR3M0WUVBSjBNMlNFMlBoVEFPZUZoTGpVU3FSZ1o4OGJjeXh5bnlzQ1hsU0tOVEgyUHZKUzB3Tm5xQllfdG0waTJHUXFN?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UaGNVWXRvTDlLRTk2Tmk4dFkxSDd4TE5SaXRvZUZRZkpPeDA2NU5vRHBYQ0FtNmFXODI4d3hoeThJWTR6TnN6ZWptQXRadk1xdXdMZm51WmFDcmJWeXc?oc=5",
       "s": "뉴스투데이",
       "d": "2026-12-05T02:00:00+00:00"
-    },
-    {
-      "t": "[해외시황] 뉴욕증시, AI 성장·수익성 우려에 '하락'…나스닥 2.37%↓",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5weDZWZEwzZEQzN2hOWWh3dnpQZWd5QUxkWGRNTy1BRWZJWmV6cWdSNjJRS1FEY0hQeXg3OF9JYUI3dnljV0FIUXI5clFuNm83Nk10WlhLUmZMcGdfYVZrLQ?oc=5",
-      "s": "프라임경제",
-      "d": "2026-12-05T01:54:32+00:00"
-    },
-    {
-      "t": "안성시, 용인 반도체클러스터 방류수 우회 방안 등 주민설명회",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fYWZ2VW5xVUY3RlpPcnFweHA0MEZhX1BjTzNCVDEzWjN5OVh1bUhOelNlUGh4dlgtQVozN1hZX1BSYm5QdHNUTG1Ra3FEaUthZzVjRnZ0Z2hkU3RzUkZXQW96U3A?oc=5",
-      "s": "매일일보",
-      "d": "2026-12-05T01:53:34+00:00"
     }
   ],
   "asof": {},
