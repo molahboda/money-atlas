@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-05T01:30:32+00:00",
-  "quotesAt": "2026-12-05T01:30:32+00:00",
-  "newsAt": "2026-12-05T01:30:32+00:00",
+  "fetchedAt": "2026-12-05T01:45:32+00:00",
+  "quotesAt": "2026-12-05T01:45:32+00:00",
+  "newsAt": "2026-12-05T01:45:32+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -24,6 +24,24 @@ window.LIVE_DATA = {
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "트럼프, TSMC 미 공장 기공식서 \"반도체 지배해야 미래 지배\"",
+      "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13OWhRSTN4QW9TRTdPeW83NnM2VXpnbnI5dExiMnQ5b0k3RlJsYkpZaVFZRnAtbW5vNDN1TFN5cU02VWlqbDhiVTVneEI1VXJFUTJqam5hRzdmdFUzV18xU2tVVlRmSlB2aVA2a2w2cHBUOU5sNDhaZQ?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-05T01:30:50+00:00"
+    },
+    {
+      "t": "\"주담대 금리 7% 넘을 수도\"…내년 서울 집값 하락하나",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96UWlPcHEtaUhvX3FsalBsMHR1X05GZmlvbFVvRHZVQk1mTGJtSXNwemZkcUsydnFvMUV4ZTQ3SVJCZHNKYUlLMlhjMTllM2dYcUhuM09fQmt3LUJIcXg5WdIBeEFVX3lxTE9HQTVUVjRkRGFoYzNPNG14S01GVEZTVFJ6TWpTR3ZUS1dNemwzREJMVjBzQXBDY0lZYV8tamxzMktuOWQ0YTdYa3ZoTWhhVF95LUhrOGV5UXN4X3BnamREWnkweEpOS3l2MXNGcXVMY2EwbV9XYm42Ng?oc=5",
+      "s": "뉴시스",
+      "d": "2026-12-05T01:30:00+00:00"
+    },
+    {
+      "t": "원·달러 환율, 장중 1314원대까지 하락… 2년2개월 만에 최저",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hdnpDSUtpc3VJUW4zd0ZObzBld2swUGRubjdxWmdHZ2hkN1llT2xuNlI1NXJKenFHR2wyWFJpaXViVDdRWWpjU1lqMlU3R2xKai1KWEN0R0xXc3BVdUJGWlotQ1FDbEJ2djljXzNJRdIBc0FVX3lxTFBHWU81N3RndE5EVWF0ZEZFcTk5VnQwWWVHdDRWZFdZbE5TOTU1UWJLYlpwc3l4SlVPTDZlbHdYOWx6bDF3X29uZmNsNnBwSjRfOU9WMjRLYXFLZUtFSXc1S0tpbzBvNnQxZUpSYWxNbmhFT0k?oc=5",
+      "s": "여성신문",
+      "d": "2026-12-05T01:24:47+00:00"
+    },
     {
       "t": "[분석] 美 고용 쇼크 속 ’금리 인상’ 전망…K-반도체, 긴축 경로 촉각 By FinancialPost",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZUdpaWNUaDYzREVyOHhPUDNhOTJlSTlZOHV5aDFLMkl1M2RMejZraUdOU3VSc0JJTmI4RUNIMWFWeFFEQlNfOGxkYnM4MXZtT18zdFk0YzN3TDZWTzNpMG5wQ1pzakszVlVOaElFc2k?oc=5",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXVGbzRzSGRWdDlTb1BhUmVJWHFTeEVLTm9vckJfZDNzMU9SMlpNZTlLeHRfck5mWWxYLXdHazdVdVN6U25ESUpvMU02UEE3bnVlNnc1YUM0bVJGdG5QWnVNVjBvY25WZEJIcVBnR3hTUXBYZ3Q2RlRab2R6THlqU3VUblBua2d3MTFZSVFn?oc=5",
       "s": "조선일보",
       "d": "2026-12-05T00:43:00+00:00"
-    },
-    {
-      "t": "AI 악재에 뉴욕증시 일제히 하락…나스닥 2.37% 급락",
-      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UMzk5RzZmcGowT01sdkQyNkNHZzM5NUJGYm9aMW81ZUV0Snl1cjRCQm53MDJROVlGWi0xa2taSUdxaTRZc0hkVTBBZnpFNDltR2xUWWlqVmg3VkVqbklJTVFaLUdfcHRmX2ZZ?oc=5",
-      "s": "BBS 불교방송",
-      "d": "2026-12-05T00:42:53+00:00"
-    },
-    {
-      "t": "트럼프 \"젠슨황 물러나면 반도체도 없어\"",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iNWd2X3l6b3RWS1ZuUzQ0bHNjbDBOTzhzYjhYckpoOTQyT0tJNjZoLXhpWmtpOExGdnlJLWtNbmhHbG1KMk9JMUtzb3lITUItWjlYdE5aVjdma3pwV1VmLTczdmJqcEU?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-05T00:42:00+00:00"
-    },
-    {
-      "t": "트럼프, 연준 금리 인하 재차 압박…“성장률 20% 달할 것”",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40Y2Qzb0RxSWYxc01DN2dsVTU3NkRVZzhGOFVhWDdzc241QnROV0o0YzNtdVBHSENIQmNnNkxtVkF5TURUOE90MS14bXRpSzBhNFE2WV9sd05QQ3hXZHM0bVREOXQ?oc=5",
-      "s": "서울경제TV",
-      "d": "2026-12-05T00:40:15+00:00"
     }
   ],
   "asof": {},
