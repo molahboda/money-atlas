@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-05T07:45:52+00:00",
-  "quotesAt": "2026-12-05T07:45:52+00:00",
-  "newsAt": "2026-12-05T07:45:52+00:00",
+  "fetchedAt": "2026-12-05T08:00:52+00:00",
+  "quotesAt": "2026-12-05T08:00:52+00:00",
+  "newsAt": "2026-12-05T08:00:52+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "2% 넘는 물가에 日 BOJ 12월 금리 인상 확실시",
+      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03ZkZUSXJCOER5UmkxdXg2WTJ5WHVhVGFKbXVRS0c3NElPcVVucXlNRDlSLXNkRFJwaGlOblNDNVZ1OXYzUjlyUl9kdDBQYlAyblZnakI3eUVHczhOU25iUFhDNmYzdkhRZV9pX3ZiUDZmYTd4UGQw?oc=5",
+      "s": "www.thecommoditiesnews.com",
+      "d": "2026-12-05T07:49:01+00:00"
+    },
+    {
+      "t": "트럼프 \"한국도 관세로 미국 괴롭혀…미국에 공장 안 지으면 최대 300% 관세\"",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sM3lMSUM0LTBMaTR1MnUzNTk2STloS0NoZ290aEVUSUk3bENiWDJ4eGcwZkkxUHprUFVETTVncG5qZnJGYzF5SC1KNTR4ODFfZzBabQ?oc=5",
+      "s": "JTBC",
+      "d": "2026-12-05T07:47:00+00:00"
+    },
     {
       "t": "\"주담대 금리 7% 넘을 수도\"…서울 집값 하락세 이어지나",
       "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlWkstX3k1Y0w1OXBJNWhpbzQ4ZXpoVTk2Qy1vQ3NfTHVQS241V1NTNnhXa3FYY1ROcnVBd2hQU241c1lrQzJRaFM1TlQ2U192b2EyMy1CWE9PejFOQWhJbzM1T3NZTFVlb1lJ?oc=5",
@@ -55,6 +67,12 @@ window.LIVE_DATA = {
       "d": "2026-12-05T06:55:28+00:00"
     },
     {
+      "t": "트럼프 \"미국에 공장 안 지으면 300% 관세\"",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yeW9ZdEh2ZWRGWEZBSUJxYVRVZXVCSS02b1d4MXkwdnIzUVYwbzVTWHI0ejJRLUloak1ValRFTU10c2VWZzAxWGRKal8xS1Z1STBkWmF0UGJPa1pBSGlmaVl3YUEwdjV5U0dHLVZn?oc=5",
+      "s": "OBS경인TV",
+      "d": "2026-12-05T06:47:03+00:00"
+    },
+    {
       "t": "트럼프, 韓 등 거론하며 또 관세 압박 … \"美에 공장 안 지으면 최대 300%\"",
       "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xQkpaOUFfNXBqV0xEV3dZYVB0VEtJZXhwWEllSlNqR29sTkZzY2VQVV9rWDAxUFl5cU1nRnpiTWlmMmtoQUhtLVZjRmgyTEtUdVdlLUs0WWdsVU9xTnJYZ0d5ZVNGQThqRWI5ckJFREEtdzNnYlU2QUNfc9IBgAFBVV95cUxON2pDSmxSMEh0by1JcGdPYTJYMmRLQmtzMFRmZFdrdzJGUnJ2R21kNFQzS2RDeVQ4dXc2QVNqTGNNX3FBWmFoX0EyT2haRTZxbkFRenpIMkgwUHVsWFI5TWZQcE1BSkRnb29lUTZuMGlsTDBybWJfQ0ZJcTFpYWNTVQ?oc=5",
       "s": "뉴데일리",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Gem5yVUVHaHNDX05KTDZfYVI2YU9hQnNrTDZ5dmpEbnFUa0g0bGhoeUU5cUQ4Zm04SFJOVFlyUkFfMTlWeGwwLXd1M3d1SWIzNjVVOFk0QWJFdUFQYUVORWZ1Y2NtUzA?oc=5",
       "s": "연합뉴스TV",
       "d": "2026-12-05T06:33:00+00:00"
-    },
-    {
-      "t": "트럼프 또 한국 콕 집었다…“美에 공장 안 지으면 관세 300%”",
-      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03cUs0cGp2V0l0M2ZmUUpUNk9rdGdkaC1aMlJDTWxvcVhpLVVmTHI2Y2ZQdVFZYW5EbXRLdFhNanF3RWxtOHdtbDllNEpNN01wNTdBbkd1TU92TEJLc21zUkhWMnpSX2VxRWhv?oc=5",
-      "s": "주간조선",
-      "d": "2026-12-05T06:27:49+00:00"
-    },
-    {
-      "t": "트럼프, 韓·中·日 거론하며 \"美 공장 안 지으면 300% 관세\"",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkbHFFQlBoLWVSTEVJWk1aZmUtSDlXeGNmbjdhdlJYbl9sT1U3a3dtbmt4endNUzF2RTZveTBLdXAyQm5Ca2J2OHFwbzFRWEhUakhfcWFrOXQyOU9zUWZoaFhPS2pueUVQNXF0bjlCZk11Zw?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-05T06:24:27+00:00"
-    },
-    {
-      "t": "트럼프, 한중일 거론하며 “美에 공장 안 지으면 300% 관세” 엄포",
-      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JMGFOczdKU0JVZm41ZS1qQ1k4QjhlODg1UTNfaEU2TlNxMEd5TnhHRURMNXlUY08wR1l4NXllNjlHWHZzT3FHcmcwSFhhZURN?oc=5",
-      "s": "문화일보",
-      "d": "2026-12-05T06:20:50+00:00"
     }
   ],
   "asof": {},
