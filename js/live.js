@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-05T07:15:52+00:00",
-  "quotesAt": "2026-12-05T07:15:52+00:00",
-  "newsAt": "2026-12-05T07:15:52+00:00",
+  "fetchedAt": "2026-12-05T07:30:52+00:00",
+  "quotesAt": "2026-12-05T07:30:52+00:00",
+  "newsAt": "2026-12-05T07:30:52+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -25,6 +25,18 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "\"주담대 금리 7% 넘을 수도\"…서울 집값 하락세 이어지나",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlWkstX3k1Y0w1OXBJNWhpbzQ4ZXpoVTk2Qy1vQ3NfTHVQS241V1NTNnhXa3FYY1ROcnVBd2hQU241c1lrQzJRaFM1TlQ2U192b2EyMy1CWE9PejFOQWhJbzM1T3NZTFVlb1lJ?oc=5",
+      "s": "한스경제",
+      "d": "2026-12-05T07:23:49+00:00"
+    },
+    {
+      "t": "“미국에 공장 지어라” 트럼프, 300% 관세 또 경고…한국 콕 짚기도",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MQm1tbktJVDZLVnIwOW5QcGhOWEljX3FqRWxfWjJ1X3h6Y3h0bC0yb0EzcnV6aHlsTi0zUnlQTjh2QTJOS3M4eGZiVGhoU3JjS2c1ZWNWNndFcTJaS0dXRkRnWVRCRFRYSDJLbnFFOA?oc=5",
+      "s": "한겨레",
+      "d": "2026-12-05T06:58:00+00:00"
+    },
+    {
       "t": "트럼프 “美 공장 안 지으면 최대 300% 관세”…한국 車 산업도 거론",
       "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fMTNmSTFsYWF3aTdoVWI4NkNRYnVKbHJkX2tTaldPM0Jwa1E0Zmx4dHB2WVM5SGczcnhaR0kycTIwdzRTTnZqVEw2SUdsQk9HeGlNWl91d3NmZjhxSUVFcjFR?oc=5",
       "s": "디지털데일리",
@@ -41,6 +53,12 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03cUs0cGp2V0l0M2ZmUUpUNk9rdGdkaC1aMlJDTWxvcVhpLVVmTHI2Y2ZQdVFZYW5EbXRLdFhNanF3RWxtOHdtbDllNEpNN01wNTdBbkd1TU92TEJLc21zUkhWMnpSX2VxRWhv?oc=5",
       "s": "주간조선",
       "d": "2026-12-05T06:27:49+00:00"
+    },
+    {
+      "t": "트럼프 \"각국 관세에 美 피해…美에 공장 안지으면 300% 관세\"",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPNG55NExSVFZPUFdMeUZxXzFFMkVoOGpXMkhlUVQ1SmJGVUtmOGJycnRNZ3JiV0dPTnA4RlJHa3ZMZEtTZXllMlFUalo5dVljV0FfWmhkWFpqclFGTmZ3U2xRQTc3V0tk?oc=5",
+      "s": "www.ebn.co.kr",
+      "d": "2026-12-05T06:24:39+00:00"
     },
     {
       "t": "트럼프, 韓·中·日 거론하며 \"美 공장 안 지으면 300% 관세\"",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NYnZBYmEwMXcwYmY3SHB4QzFmc21URmZEeGJieVlYSFVIcDE2dlRfZENSTXpRbEQtQXdMNmRwcU9TVzd0bzNTRlZGVzNSVnU0?oc=5",
       "s": "블루밍비트",
       "d": "2026-12-05T06:19:57+00:00"
-    },
-    {
-      "t": "“특허정보로 유럽 기술경쟁력 높인다”... EPO·EU 집행위, AI·반도체·양자기술 혁신 협력 확대",
-      "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sd1lpV2tPUDhqSWxVN0tqV29Xb09qb2ZUQldiNkdHX2tISDVGMWZ5NVZvc2pXM2VKSWJ0MnVaczhlbXRWNEV5RQ?oc=5",
-      "s": "특허뉴스",
-      "d": "2026-12-05T06:19:00+00:00"
-    },
-    {
-      "t": "트럼프, 한국·중국·일본에 초고율 관세 압박…미국 공장 없으면 최대 300% 경고",
-      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZZmlrWnJhSDRPMEs4MXJzSGRCNC16YmpkSDZoQ0d6QktQOVpMeFM3a2ZLLVBmVXFGZ1dRNnpNd2FQclJVdlMtNFllWnlDekhEN3lHN0xrUTVWOUlRbjZjUXFhSW4zZw?oc=5",
-      "s": "제민일보",
-      "d": "2026-12-05T06:13:03+00:00"
-    },
-    {
-      "t": "트럼프, 최대 300% 관세 경고… 외국 기업에 美 생산 압박",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8weU0yaVZaUG0tcnNXcmwzZE9Id1ZmSDhBNFdoMVBaRVIydnNPaG52d08zTFc3VVpuQXVJY1VtZUF2Q2E0OEltdEQ0eUljeklNbVNFUVhVMXp1ck9QT19IWG9NR280NTJXaVdBVXhQbHTSAXRBVV95cUxQbFVMX3hZZDFtT2dRZWNGUzFveGpoT05DUjFPSVhLcVhqTTFUWEpRSXVfY0FRc1FmSlZ4QTRaQ2NqeVBrMmEweEhobjZSN1psZW4zeEZfV0xQamV4VmVDYUYwSi15X3pZZTVWVUYwNnd3cHd1YQ?oc=5",
-      "s": "IT조선",
-      "d": "2026-12-05T06:10:17+00:00"
     }
   ],
   "asof": {},
