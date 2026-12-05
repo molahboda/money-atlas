@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-05T07:00:52+00:00",
-  "quotesAt": "2026-12-05T07:00:52+00:00",
-  "newsAt": "2026-12-05T07:00:52+00:00",
+  "fetchedAt": "2026-12-05T07:15:52+00:00",
+  "quotesAt": "2026-12-05T07:15:52+00:00",
+  "newsAt": "2026-12-05T07:15:52+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -73,16 +73,16 @@ window.LIVE_DATA = {
       "d": "2026-12-05T06:19:00+00:00"
     },
     {
+      "t": "트럼프, 한국·중국·일본에 초고율 관세 압박…미국 공장 없으면 최대 300% 경고",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZZmlrWnJhSDRPMEs4MXJzSGRCNC16YmpkSDZoQ0d6QktQOVpMeFM3a2ZLLVBmVXFGZ1dRNnpNd2FQclJVdlMtNFllWnlDekhEN3lHN0xrUTVWOUlRbjZjUXFhSW4zZw?oc=5",
+      "s": "제민일보",
+      "d": "2026-12-05T06:13:03+00:00"
+    },
+    {
       "t": "트럼프, 최대 300% 관세 경고… 외국 기업에 美 생산 압박",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8weU0yaVZaUG0tcnNXcmwzZE9Id1ZmSDhBNFdoMVBaRVIydnNPaG52d08zTFc3VVpuQXVJY1VtZUF2Q2E0OEltdEQ0eUljeklNbVNFUVhVMXp1ck9QT19IWG9NR280NTJXaVdBVXhQbHTSAXRBVV95cUxQbFVMX3hZZDFtT2dRZWNGUzFveGpoT05DUjFPSVhLcVhqTTFUWEpRSXVfY0FRc1FmSlZ4QTRaQ2NqeVBrMmEweEhobjZSN1psZW4zeEZfV0xQamV4VmVDYUYwSi15X3pZZTVWVUYwNnd3cHd1YQ?oc=5",
       "s": "IT조선",
       "d": "2026-12-05T06:10:17+00:00"
-    },
-    {
-      "t": "SK하이닉스 美투자 뒷걸음…반도체 공급망 딜레마",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wdE1GRE9jWFdYUjU4T3l6VXlOa3M2NlFvaVU1T1NhcG5VNWNQQ0tjbThEcHk1T1drdk9jcGFiVVdmYTlnY1F2RmJ1SllLY3VaeVpWaUxPdGtYaUxULWRXYw?oc=5",
-      "s": "시사1",
-      "d": "2026-12-05T06:02:08+00:00"
     }
   ],
   "asof": {},
