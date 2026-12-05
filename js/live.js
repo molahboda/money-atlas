@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-05T02:15:32+00:00",
-  "quotesAt": "2026-12-05T02:15:32+00:00",
-  "newsAt": "2026-12-05T02:15:32+00:00",
+  "fetchedAt": "2026-12-05T02:30:32+00:00",
+  "quotesAt": "2026-12-05T02:30:32+00:00",
+  "newsAt": "2026-12-05T02:30:32+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -25,6 +25,12 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "美 증시, 하루 23시간 거래 시대 열린다…나스닥 등 5개 거래소 참여",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RNWstQWRXdVlwWVdYY0QtYUhuX0wtOHhGalhjZjNBS0lJY1pCeXZOSGdKcXl2S3lJc29XTlNBcFNPT2NnUmJZeThBV2tNdGZoWVJwaGM1bzdGd25RTWVTOThXS0w?oc=5",
+      "s": "서울경제TV",
+      "d": "2026-12-05T02:22:58+00:00"
+    },
+    {
       "t": "[그래픽] 미국 뉴욕증시 주요 반도체주 하락률",
       "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qTFp6cktobXpuSnBOc1YzYms3Zk8xaUxMeWFyam84SExPOGljRjB0R19qN1hKOHBjQnp6NFk4TkpScVdvVHRObmFpeFdIdlhYTHRqWnFqNjhMaklPRF9naExwWktzZXlheGwzb3ZNdndvd3R2?oc=5",
       "s": "연합뉴스 한민족센터",
@@ -43,22 +49,16 @@ window.LIVE_DATA = {
       "d": "2026-12-05T02:00:00+00:00"
     },
     {
-      "t": "[K-게임, 반도체 잇는 ‘수출 엔진’ ④] 4분기 반격, 2027년 승부…K게임이 ‘반도체 다음’ 되려면",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UaGNVWXRvTDlLRTk2Tmk4dFkxSDd4TE5SaXRvZUZRZkpPeDA2NU5vRHBYQ0FtNmFXODI4d3hoeThJWTR6TnN6ZWptQXRadk1xdXdMZm51WmFDcmJWeXc?oc=5",
-      "s": "뉴스투데이",
-      "d": "2026-12-05T02:00:00+00:00"
-    },
-    {
       "t": "[주간증시] 6일간의 랠리 끝낸 코스피…FOMC 앞두고 다시 시험대",
       "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnaklsenMxVjk4NmtsVTdURk9MU2N0Sk1GM3hhY3B0OGczRUpxejJ0elYyb1VLMk5UUWp2bW1wSW5jeG9YbUdiaG5HdVJOTkVRZnQwYVFiQ1BfQjhoOS14eVRBYjQtWXJrS0l0ZWVuYXFDVTQ?oc=5",
       "s": "오늘경제",
       "d": "2026-12-05T02:00:00+00:00"
     },
     {
-      "t": "뉴욕증시, AI 악재에 일제히 하락...나스닥 2.37% 급락",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YMkVjT2NGOVJ3OHNkY0hqVGpXU0wtd2VGRTNfSzRlaVFYNGNPT29fdlo2QzI2S2hSdER1UFB5Yk1xa2p6SHI4S0VZWTVETm1va3ZDdVBySnE1UG9ZYURfYUtSUmpaeW8?oc=5",
-      "s": "M이코노미뉴스",
-      "d": "2026-12-05T01:56:50+00:00"
+      "t": "[K-게임, 반도체 잇는 ‘수출 엔진’ ④] 4분기 반격, 2027년 승부…K게임이 ‘반도체 다음’ 되려면",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UaGNVWXRvTDlLRTk2Tmk4dFkxSDd4TE5SaXRvZUZRZkpPeDA2NU5vRHBYQ0FtNmFXODI4d3hoeThJWTR6TnN6ZWptQXRadk1xdXdMZm51WmFDcmJWeXc?oc=5",
+      "s": "뉴스투데이",
+      "d": "2026-12-05T02:00:00+00:00"
     },
     {
       "t": "[해외시황] 뉴욕증시, AI 성장·수익성 우려에 '하락'…나스닥 2.37%↓",
@@ -79,10 +79,10 @@ window.LIVE_DATA = {
       "d": "2026-12-05T01:50:00+00:00"
     },
     {
-      "t": "증시 반등에 투자자예탁금 90조원 회복…증가세 지속은 불투명",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRV0hsRl96TnJZRDF0cVN0Tk13STBKWm84MUtYSWt1bUtlaDUyY1g5d2wxRjVUZzBPR0I5U29EMjZmZVlrWXVSMlczSmRBR1RMeXFVSHZReVhSSnhCVDFLbHRBQk9KRXFVcno5RHc3RjPSAXRBVV95cUxNRVBENUlPM1YwTWVMaDR0WXREUHpGeXFadGFpeTZkRUpQX0xkOTNpV29JUjBXNWhRMGxlZjJxZFRodldEcUZGTUNocUtOYzNKMUtIU0d4ZlRleXU5aG1veHpkSkRaOTI5Uk9xTUhuZnZEZnFiTQ?oc=5",
-      "s": "산경투데이",
-      "d": "2026-12-05T01:42:50+00:00"
+      "t": "코스닥 이어 코스피도 '매도 사이드카'…5300 반납",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvaUFNaGp3T1BoN1ZReFpEQUp2RVE0a2lVX1dXMUdpU04wLTFqZ0xoQXc5ZTAyVk14OGktcExUa1Q0dy0tTjMtMlB2LXNpUkpYaVFPb0FkM2ZzalRSaVJWVmRJOUo5R2Rj0gFuQVVfeXFMTkNUZkFVU0Y1b2YyYVZUUUFoMmo0T0dUTmxabGs5c0NqclRYV2xtcUgtR1JZQ0RHc2RRQkZ1STRtT3hVdEJFbGdXMlFlQlJOQ0hIS3lDSWRoSll0MlREbWFKWE1RSVdSRnM1ODl0c0E?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-05T01:49:22+00:00"
     }
   ],
   "asof": {},
