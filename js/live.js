@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-05T00:45:32+00:00",
-  "quotesAt": "2026-12-05T00:45:32+00:00",
-  "newsAt": "2026-12-05T00:45:32+00:00",
+  "fetchedAt": "2026-12-05T01:00:32+00:00",
+  "quotesAt": "2026-12-05T01:00:32+00:00",
+  "newsAt": "2026-12-05T01:00:32+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -24,6 +24,24 @@ window.LIVE_DATA = {
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "엔비디아·오픈AI 겹악재에 뉴욕증시 급락…나스닥 2.4%↓",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXVGbzRzSGRWdDlTb1BhUmVJWHFTeEVLTm9vckJfZDNzMU9SMlpNZTlLeHRfck5mWWxYLXdHazdVdVN6U25ESUpvMU02UEE3bnVlNnc1YUM0bVJGdG5QWnVNVjBvY25WZEJIcVBnR3hTUXBYZ3Q2RlRab2R6THlqU3VUblBua2d3MTFZSVFn?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-05T00:43:00+00:00"
+    },
+    {
+      "t": "AI 악재에 뉴욕증시 일제히 하락…나스닥 2.37% 급락",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UMzk5RzZmcGowT01sdkQyNkNHZzM5NUJGYm9aMW81ZUV0Snl1cjRCQm53MDJROVlGWi0xa2taSUdxaTRZc0hkVTBBZnpFNDltR2xUWWlqVmg3VkVqbklJTVFaLUdfcHRmX2ZZ?oc=5",
+      "s": "BBS 불교방송",
+      "d": "2026-12-05T00:42:53+00:00"
+    },
+    {
+      "t": "트럼프 \"젠슨황 물러나면 반도체도 없어\"",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iNWd2X3l6b3RWS1ZuUzQ0bHNjbDBOTzhzYjhYckpoOTQyT0tJNjZoLXhpWmtpOExGdnlJLWtNbmhHbG1KMk9JMUtzb3lITUItWjlYdE5aVjdma3pwV1VmLTczdmJqcEU?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-05T00:42:00+00:00"
+    },
     {
       "t": "트럼프, 연준 금리 인하 재차 압박…“성장률 20% 달할 것”",
       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40Y2Qzb0RxSWYxc01DN2dsVTU3NkRVZzhGOFVhWDdzc241QnROV0o0YzNtdVBHSENIQmNnNkxtVkF5TURUOE90MS14bXRpSzBhNFE2WV9sd05QQ3hXZHM0bVREOXQ?oc=5",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmN3htMGc5MGhQdGt6N2tDNlBFc3ZpbjF3WlFVS1NtQXJwby1oUmR1bkRUQ2FmS3V0S0xZRFQ0bjNnSkFpbXV4aUtSdlgxMTduV1B6N0hiUFYxSEI2a2twX2VrZmE0UkM0LVh1eWZfdDbSAXRBVV95cUxNVzFnZGdhU3o1dmhLT0w0dktodWJ3bVN1cDFORUpjR1hfY0xmeW4xR3VwdDNVY0lyQVA5TVhZNEUybnd0akpUclM0ZUZlYnlheDF5MUEzNkMzdjlobnE3N0RWT2pLcWJ1S0k0RWg2OTg0RlBjcg?oc=5",
       "s": "산경투데이",
       "d": "2026-12-05T00:08:13+00:00"
-    },
-    {
-      "t": "21만전자·140만닉스 환호도 '잠깐'…5% 급락 코스피, 또 내리막 타나",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MMVB3WWRBQW9iQmd4S1h0YnF2eGc0SDA2YkRqYUlJMGdxbVJEdFppQkQ0dGdHV0JVUTBJeTVZb0Judm5qWTVxYnM1NEVVWG0wRjNLMHctcU9qQkJVTjluaV9oN1BkTFAz0gFuQVVfeXFMTlRSeDl5TEdUZjFsRWtPQXRWWmN6OVdPUmltQ2tBR0h2YnpCdWpYaGZwOEtyNXYtOE11U0I5bzNLcF9GeWQxZ1FWbW1pem5SdnV1SUZuMkpvR0hISDhaQXlpMnR5dGw0RDJGVmpDc2c?oc=5",
-      "s": "머니투데이",
-      "d": "2026-12-05T00:04:33+00:00"
-    },
-    {
-      "t": "트럼프 \"반도체 기술 지배하는 자가 미래를 지배\"",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vQ1g5cGZyWkM5T1VESy0zOTIzTnp2WkloLU1DVzRMX3B2cXlIRnBkYzA3V2R5Zi03YTZkU0FQZWRSaE10cXhETnVYQnExaVRpSXdsYlNWeXhNSTJIdmx5eEVJd3NwS0RB0gFuQVVfeXFMT1RPUFJmS1Fjb3AtUU5uMW8zZGpQZ1RGQUFhVV9EeDRaMnBYZ0wxcDdZSkN4QTkwZkJCSk1TX280eGQwcnhFRVgwek1VQWIwVzlWa2dzazYwQ1dQOVdzQ1htMndwWXFXMWo2MEUyeFE?oc=5",
-      "s": "머니투데이",
-      "d": "2026-12-05T00:00:19+00:00"
-    },
-    {
-      "t": "트럼프 \"연준, 금리 내려야…경제성장률 20%도 가능\"",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15dDk5eVBDMFlTcVBCdWVCRjNvaEVYZkM2NGlMR2djYmtWR1J6ZC1xM0NJUUQ3WnJVbGZDUkRqOEFMNkJkbXVhaEFnbmxWOWV0U2ZwTVRkWUxXWVlGbmh0VnpPYU1NUTg?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-04T23:59:00+00:00"
     }
   ],
   "asof": {},
