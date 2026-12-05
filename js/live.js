@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-04T23:45:32+00:00",
-  "quotesAt": "2026-12-04T23:45:32+00:00",
-  "newsAt": "2026-12-04T23:45:32+00:00",
+  "fetchedAt": "2026-12-05T00:00:32+00:00",
+  "quotesAt": "2026-12-05T00:00:32+00:00",
+  "newsAt": "2026-12-05T00:00:32+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -24,6 +24,42 @@ window.LIVE_DATA = {
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "8년만에 뒤집히는 물가 지표…그땐 ‘인하기’ 지금은 ‘인상기’, 왜 다를까? [Deep Spot]",
+      "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rQWczczBDNy1VVm1GUU44MWl6cS1XTlVTT2VOQ3lOZ0JwOVl4NXM2OXBuR0JoMC00cTRNTVNiX0NwMzh5UHpobWdGUElXSXpEQ3Q3bmdOOA?oc=5",
+      "s": "헤럴드경제",
+      "d": "2026-12-04T23:50:00+00:00"
+    },
+    {
+      "t": "美 증시, 오픈AI 매출 부진·엔비디아 공시 지연에 급락 … 나스닥 2.4% 하락",
+      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXTzZQRGF5ZmxlZFU5M1o5TjJPbE80b2VETWxfTlVyWTYyaXRXU3REQVhxanNSenUyZGpKUjlabkZ5SFkzSGZFeHNNVVNKMk5pS00ya1dEczhBN0RxY2p5c0hRZTJKQUwtclN1cXZINDBPWmZ5QzdrRUtRONIBgAFBVV95cUxOSzBXSk53WjE3V25TekhrZlVINFBGLUxTdUdaOUpnV09MU2R2Z0dMRzBNX3NPdWZJZm9saUpsUTVsT09VMkpZZGFPM05WSEsxSlUtTDJTY3ZPYnBkYUtoZEwzVzN6QzVzX1BFUVVtZ1FyQllTSFk0enp5dFhlYnlXTA?oc=5",
+      "s": "뉴데일리 경제",
+      "d": "2026-12-04T23:42:00+00:00"
+    },
+    {
+      "t": "트럼프 “반도체 기술이 미래 지배”…미국 중심 생산체제 강조",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6YmV5ZUR5Y19ZWWp1Zm5oUGxqUXRnQ3RSYmxZNldUMUk3dzRnUE5qUks2QzBBVlkwb3laTkktam1mZjByUWY4ZFR1Z1Fiam5qTC1oRjdYUEJGY1ZKS3BnUjJQUnAxS1NNZ2RoV1dZdHo?oc=5",
+      "s": "신아일보",
+      "d": "2026-12-04T23:41:44+00:00"
+    },
+    {
+      "t": "[분석]미국 원유생산·재고 증가, 국제유가에 하락압력",
+      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9udXBJamdua3FndjZYbTdZby1WSndESkNJaVlVQzFFNF9jRHo4Y0w4ZnJseUpKUHJLMXp4dlNuengxbHVwdU9QZkZGN2FZZ1NmaUZUN1BMdVZJa0NGUUJKZFh6cVJFdHRpd0VQV09ER3RaVDlCR1dj?oc=5",
+      "s": "www.thecommoditiesnews.com",
+      "d": "2026-12-04T23:41:40+00:00"
+    },
+    {
+      "t": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMWV5Z0RfOURJWjJDalBBNTVTNmF1QXdqU1Zna3RzV3pyTmtxLThNeWFkNzdNWmxNS1dtSDBvZ0JNN1I5N2wzczNFVnRJWEdfMjBxdFp3NndFOXlJbENISw?oc=5",
+      "s": "https://www.theconnectmoney.com/",
+      "d": "2026-12-04T23:38:00+00:00"
+    },
+    {
+      "t": "오픈AI 성장 둔화 우려에 AI 인프라주 급락… 반도체도 휘청",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zN3N2OHdUc2JaS1hrTXNjU1lqTzhKbDZJWkIzZ3RmRlM3QW5wWnBtT3lYeTlzRElFMDJzbVNtYTNTbVNYaXFGekllUzhSRVpQbFBoUy10RGlSUWJRMkQwVThycDhCUUxrQlE?oc=5",
+      "s": "천지일보",
+      "d": "2026-12-04T23:37:00+00:00"
+    },
     {
       "t": "TSMC, 美 반도체 생산에 1000억달러 추가 투입…총투자 3650억달러",
       "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00TTZsalVpVmhkYlQyc0xXWW9sNERONGxtemZnSnhyQ1BiV1Rsa3pXWmd3SGNqa0tkZWU0NE9rNlZleE8tNzV1SjhaX3JWdDZi?oc=5",
@@ -47,42 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11Z2wxaWU1WGkzc2E0NEh5UUxiWF9qbHAteHAyaGNGRFlON1FXeXl5VTNnQkhkZk15eHlwdlBRcmhYLXRtaVFCX2JlSXYyUy1yWHVfZ2FNMExEUQ?oc=5",
       "s": "농민신문",
       "d": "2026-12-04T23:10:03+00:00"
-    },
-    {
-      "t": "'KRX 반도체' 거래증거금률 2.8%p 인상…전 기초자산 중 최대폭 상향",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EUkc4YjlFbTlXZUVmUnpCZmZfd3E0VnpCT0M3THJwLTJsTHYxYmkxSHVoVXNJQzVManNORHNSZlZNS3lzVmNrUDR0NF9oOTd3R0trMmNlVzdqUkx6elhHMlN1Mm1VdDR5Slk3TnFRcTE?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-04T23:05:04+00:00"
-    },
-    {
-      "t": "AI·반도체 붐에 부산 특성화고 입학 경쟁률 '쑥쑥'",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95dzVkVmpTNGYwNzFScnZHREpyZGhDTGZndkhaZFVqZC1kdFBMYUtqZVdsQXNZX0JPRV9BbUV2ZGVieDQyMGR0YTJ3N2ctQnh1a1E?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-04T23:05:01+00:00"
-    },
-    {
-      "t": "트럼프, 연준 금리결정 앞두고 인하 압박…\"사고방식 잘못돼“",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1icl9JUUZmXzc1NWVMdWpSTHhxMU9sR01RZnk0NUtZMlhaRlAzUXpBVWZNMDk0aFIxVU8tZW1mb09xQXFtOXpvZ2dKLTIzajNJT0JiR190QnJ1cEdoc0J0R214d0htM01OZGc?oc=5",
-      "s": "월요신문",
-      "d": "2026-12-04T23:03:12+00:00"
-    },
-    {
-      "t": "급락한 코스피에 산타 올까…26번 중 14번만 웃었다",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QeHJrNTg2T3U5N1NBdzRzQXNwRXEzWDJsUWdqaENmZFNwZHVjY1JwUTRJNEdZTnVKNlAtYTA5VTlQRWpXendUVTBpM1I3UnVDLUdFSEEwWUpKUQ?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-04T23:01:41+00:00"
-    },
-    {
-      "t": "트럼프, TSMC 반도체 착공식 참석…기대했던 젠슨황과 회동은 없을 듯",
-      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ydWhhMUk0cmVnUmpmbVJjT2dJLWl2OFZxdi1XR21YdFlaZFZoMUQzQVpVQ25qOUFRNzRmS3FSWTJvSUpBQm80WFBSdW5vLXY1OHNBa2FLQ29wNzBzWmNxMTAxNTFOMWYydjB3UVREVFBXcFE?oc=5",
-      "s": "마켓인",
-      "d": "2026-12-04T23:01:23+00:00"
-    },
-    {
-      "t": "[머니플로우] 최근 증시반등에 예탁금 90조원 회복…추가 증가는 미지수",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtVC1sZi1JOXphNTFYWEdjcnFUNmpKQUxSNElPb0sySmxfZjhwbHlNaEtFX3V6cVNCSDVIZ2k5UXd2ZzlmbVoyWWllZ0hhQjcwWmc?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-04T23:00:03+00:00"
     }
   ],
   "asof": {},
