@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-05T08:30:52+00:00",
-  "quotesAt": "2026-12-05T08:30:52+00:00",
-  "newsAt": "2026-12-05T08:30:52+00:00",
+  "fetchedAt": "2026-12-05T08:45:52+00:00",
+  "quotesAt": "2026-12-05T08:45:52+00:00",
+  "newsAt": "2026-12-05T08:45:52+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "충남대, 4년간 반도체 인재 양성…직무 연계 취업률 100%",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Qdk1INzc3QXNhOU1WbFJxMDZ5V3p6VURLTzRvSkFRS1dlR0NBOGF2TWxXb1hSWVY5Q3pmVXVjd09ybWVhNkk5T1ZyaFdCbWFKeG81Yw?oc=5",
+      "s": "타임뉴스",
+      "d": "2026-12-05T08:32:27+00:00"
+    },
+    {
+      "t": "트럼프, 韓·中·日 거론하며 \"美 공장 안 지으면 300% 관세\"",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rQlZIby1uNmNQWnEyZlpSUm9lb1kzWnFGVkxDSXE0MmZlMlcxUzBDRm5KQkc0dGlMRTZxWThNUnpjV2dYLVcxZng0RWFiTkVZWWRtdExPVnVMbG0zVDRUUktlYkYyUFZrQk5CRnR1WjQ?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-05T08:24:28+00:00"
+    },
     {
       "t": "Nvidia, 미국 수출 규정 준수 우려에 대만 반도체 출하 검토",
       "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80cDRwQk81dENtZ3pFNkhlZFkzZXNoNFJ2M1h0ZzhfRW1halJORzBSbkFiNnlVNWZmQTRocFR4SVRmRTRxOGhhbDE4Mk0yMmR5N3JQb2R0WE4yUEVZRFE1dTdLMUQ0eW1jOXc?oc=5",
@@ -61,28 +73,16 @@ window.LIVE_DATA = {
       "d": "2026-12-05T07:12:04+00:00"
     },
     {
+      "t": "서학개미, 오전 11시에도 거래 가능...美 증시 '야간거래' 시작",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FNDFWLUJVVE9vY0puc0l5N1hDaksyb3puZkFHRnZKUlo2U1dYd3dnQ2tHSklocnYwdTRIcEF4V2FMeFdtY0lOdll6aTBnM2dMcGFCZXFJcVo1UThEN1c5Qzd3?oc=5",
+      "s": "이코노미스트",
+      "d": "2026-12-05T07:01:00+00:00"
+    },
+    {
       "t": "“미국에 공장 지어라” 트럼프, 300% 관세 또 경고…한국 콕 짚기도",
       "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MQm1tbktJVDZLVnIwOW5QcGhOWEljX3FqRWxfWjJ1X3h6Y3h0bC0yb0EzcnV6aHlsTi0zUnlQTjh2QTJOS3M4eGZiVGhoU3JjS2c1ZWNWNndFcTJaS0dXRkRnWVRCRFRYSDJLbnFFOA?oc=5",
       "s": "한겨레",
       "d": "2026-12-05T06:58:00+00:00"
-    },
-    {
-      "t": "트럼프 “美 공장 안 지으면 최대 300% 관세”…한국 車 산업도 거론",
-      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fMTNmSTFsYWF3aTdoVWI4NkNRYnVKbHJkX2tTaldPM0Jwa1E0Zmx4dHB2WVM5SGczcnhaR0kycTIwdzRTTnZqVEw2SUdsQk9HeGlNWl91d3NmZjhxSUVFcjFR?oc=5",
-      "s": "디지털데일리",
-      "d": "2026-12-05T06:55:28+00:00"
-    },
-    {
-      "t": "트럼프 \"미국에 공장 안 지으면 300% 관세\"",
-      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yeW9ZdEh2ZWRGWEZBSUJxYVRVZXVCSS02b1d4MXkwdnIzUVYwbzVTWHI0ejJRLUloak1ValRFTU10c2VWZzAxWGRKal8xS1Z1STBkWmF0UGJPa1pBSGlmaVl3YUEwdjV5U0dHLVZn?oc=5",
-      "s": "OBS경인TV",
-      "d": "2026-12-05T06:47:03+00:00"
-    },
-    {
-      "t": "트럼프, 韓 등 거론하며 또 관세 압박 … \"美에 공장 안 지으면 최대 300%\"",
-      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xQkpaOUFfNXBqV0xEV3dZYVB0VEtJZXhwWEllSlNqR29sTkZzY2VQVV9rWDAxUFl5cU1nRnpiTWlmMmtoQUhtLVZjRmgyTEtUdVdlLUs0WWdsVU9xTnJYZ0d5ZVNGQThqRWI5ckJFREEtdzNnYlU2QUNfc9IBgAFBVV95cUxON2pDSmxSMEh0by1JcGdPYTJYMmRLQmtzMFRmZFdrdzJGUnJ2R21kNFQzS2RDeVQ4dXc2QVNqTGNNX3FBWmFoX0EyT2haRTZxbkFRenpIMkgwUHVsWFI5TWZQcE1BSkRnb29lUTZuMGlsTDBybWJfQ0ZJcTFpYWNTVQ?oc=5",
-      "s": "뉴데일리",
-      "d": "2026-12-05T06:44:00+00:00"
     }
   ],
   "asof": {},
