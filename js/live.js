@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-05T01:00:32+00:00",
-  "quotesAt": "2026-12-05T01:00:32+00:00",
-  "newsAt": "2026-12-05T01:00:32+00:00",
+  "fetchedAt": "2026-12-05T01:15:32+00:00",
+  "quotesAt": "2026-12-05T01:15:32+00:00",
+  "newsAt": "2026-12-05T01:15:32+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 ‘오픈AI 쇼크’ [주간 증시해설서]",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FRk9oWHhNbWg1UmN5WlBnUXUwMHhTaFFlaVFxY0JaQk9pcl93azZlN3ZpX3BpX0VKR2hQVHlJak16ejNwTlFqdVVodU9VTy1ta0hnYnVMazRVR0lIVVI5b0ZTczV6Q0xlVzQ0OVFB?oc=5",
+      "s": "더스쿠프",
+      "d": "2026-12-05T00:54:08+00:00"
+    },
+    {
+      "t": "널뛰는 코스피, 다음 주 美 FOMC에 쏠린 눈",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFWm52aU1oNWxVclJRTHhmdGRmUzR0NjB2R2ZBNHBjODF4T2F2V1l6OGdBS0VDTjZRQjBHYjcwZXF6ZHhJN2o3YU5KVU41amRzUzBKedIBWEFVX3lxTE1aZVZSdldqMTFZWmViLWhCX0tSMFNfRjVNc3NhdkpXeGxmUG5wTFdLUUQzZmJJNzd5ZXpFa1JUcVJSa1F2Z3lnWjdjMl94UnhuS2Z3THQ3WUU?oc=5",
+      "s": "미디어펜",
+      "d": "2026-12-05T00:48:05+00:00"
+    },
     {
       "t": "엔비디아·오픈AI 겹악재에 뉴욕증시 급락…나스닥 2.4%↓",
       "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXVGbzRzSGRWdDlTb1BhUmVJWHFTeEVLTm9vckJfZDNzMU9SMlpNZTlLeHRfck5mWWxYLXdHazdVdVN6U25ESUpvMU02UEE3bnVlNnc1YUM0bVJGdG5QWnVNVjBvY25WZEJIcVBnR3hTUXBYZ3Q2RlRab2R6THlqU3VUblBua2d3MTFZSVFn?oc=5",
@@ -55,34 +67,22 @@ window.LIVE_DATA = {
       "d": "2026-12-05T00:38:33+00:00"
     },
     {
-      "t": "TSMC, 美애리조나 반도체 공장에 1000억달러 추가 투자",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SWU9KWXItbDlQQVQzSFJCYnhvODAzUzlocVhEa0hWNjJOb0Ffd2dqSmZzVXFvaVY1Q2hCMU9QSElfcXYzNHF0Y0ZOUkN1Qk9wN0tyNTFvUW5TVXQ4TTViV2QwUDRuV29K0gFuQVVfeXFMUGhvSG16QW1lNXZXbTZsdmMwbEhma2NtOUV0dTl1aFFNSVhxczFra19SM1RtT3JNLVFKUHVOZDhCaW0yV0lXVzB3eUJBVlMwX0dIWHVxTS05MjAxQUw1eE92cXdCWlhpRUFsWUtUc2c?oc=5",
-      "s": "머니투데이",
-      "d": "2026-12-05T00:32:56+00:00"
+      "t": "국내증시 급락에 증권사 순익 급감… 내년 전망도 암울",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BTldjc2VGcFg3WjFwaTFxR2RrazRaWjFwaEIzVUMxMkEzSkd6NHFVSjAxZVowalRhNTJJanp3dFRsR2IyY3FYYmRQR01lWGc5X1ZZWXZQWTFxRlRJMDh4RXJR?oc=5",
+      "s": "매일신문",
+      "d": "2026-12-05T00:30:00+00:00"
+    },
+    {
+      "t": "전국 주유소 기름값 29주 연속 하락…국제유가 상승에 반등 우려",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfVEl6ZG1GUHBPTF9MYWhqdDU0RGdOa0VFbDR4TGhXeUlXSG9JdlhUbTFGU2YxV3hLUnVyQnROZkJYTVloNGNZempIYWhMalZWQmRPSER1SjQzajNEQzRjekVmSnBWTmp3TnU3SFNsY0bSAXRBVV95cUxOOURjSGIwYTdFTFN2TnBLZmFIMERUakFoUUNzdVFfWnNSVzBraWpUdTkzX2w3QnBISkdHMllqdm5WdDdXMjFvaklDTVFhODh5ejFmcXluSElfSjFlbW1VaDBSbmZVTVBXSFo1SkRXckxOUGYtOQ?oc=5",
+      "s": "산경투데이",
+      "d": "2026-12-05T00:18:24+00:00"
     },
     {
       "t": "트럼프 “젠슨황 물러나게 하면 반도체도 없어”",
       "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TRVZjby13c3V1MURQX1NEenl1aFc1TUNXWnZKSm9tR0d0MnVWcDEyYlloLTdxUk5BS1dOOXlmbFIxMGhZYzd6TGkxLWl3aWMz?oc=5",
       "s": "문화일보",
       "d": "2026-12-05T00:18:04+00:00"
-    },
-    {
-      "t": "[The Numbers] OECD, 한국 성장률 3.8%로 올려…'반도체 사이클'이 성장과 위험의 공통 축",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15TW1nVzluUU9jbGs4MHE0eHpHakFDd2VRQ1FnWmt0RzM0ZEF2d0cwRThXWjJrdXJvN1AyNDEySUtUMXZLTDE3RGxUd3FzUHFIeEtqYl9pV3lUVTFaOUV0VQ?oc=5",
-      "s": "뉴스스페이스",
-      "d": "2026-12-05T00:12:33+00:00"
-    },
-    {
-      "t": "오픈AI 매출 부진에 글로벌 AI주 급락…반도체·네오클라우드 직격탄",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GSWJ5akI5dGhtWmZZemlpNFc1T1BBME1kRmNDaXFCUWYzUUQwVUt5SEx2R05DT3R1R3VFbl9ubG13ajVUdF9BdWd4QVdFSU82UlNwbXhRaXpjb0p0c0lnZXRQMWN3S3dic2c?oc=5",
-      "s": "AI타임스",
-      "d": "2026-12-05T00:10:26+00:00"
-    },
-    {
-      "t": "뉴욕증시, AI 악재에 일제히 하락…나스닥 2.37% 급락",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmN3htMGc5MGhQdGt6N2tDNlBFc3ZpbjF3WlFVS1NtQXJwby1oUmR1bkRUQ2FmS3V0S0xZRFQ0bjNnSkFpbXV4aUtSdlgxMTduV1B6N0hiUFYxSEI2a2twX2VrZmE0UkM0LVh1eWZfdDbSAXRBVV95cUxNVzFnZGdhU3o1dmhLT0w0dktodWJ3bVN1cDFORUpjR1hfY0xmeW4xR3VwdDNVY0lyQVA5TVhZNEUybnd0akpUclM0ZUZlYnlheDF5MUEzNkMzdjlobnE3N0RWT2pLcWJ1S0k0RWg2OTg0RlBjcg?oc=5",
-      "s": "산경투데이",
-      "d": "2026-12-05T00:08:13+00:00"
     }
   ],
   "asof": {},
