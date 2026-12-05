@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-05T06:00:41+00:00",
-  "quotesAt": "2026-12-05T06:00:41+00:00",
-  "newsAt": "2026-12-05T06:00:41+00:00",
+  "fetchedAt": "2026-12-05T06:15:52+00:00",
+  "quotesAt": "2026-12-05T06:15:52+00:00",
+  "newsAt": "2026-12-05T06:15:52+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -25,64 +25,64 @@ window.LIVE_DATA = {
   },
   "news": [
     {
-      "t": "트럼프 “TSMC, 텍사스에도 공장 지을 것”…美 반도체 생산 확대 가능성",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yTG9vbElkYTN2RFFVVzlYU3JkY094MHVQZ0xhdU9pck55NVZ1eGtsVTFPemxVMFdPcHJWVnB0bTJ1ZGxXTlByMkJvOU9UaDRySE82aUxSTlhlbkY2UlUzNXJQY3E?oc=5",
-      "s": "서울경제TV",
-      "d": "2026-12-05T02:57:33+00:00"
+      "t": "SK하이닉스 美투자 뒷걸음…반도체 공급망 딜레마",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wdE1GRE9jWFdYUjU4T3l6VXlOa3M2NlFvaVU1T1NhcG5VNWNQQ0tjbThEcHk1T1drdk9jcGFiVVdmYTlnY1F2RmJ1SllLY3VaeVpWaUxPdGtYaUxULWRXYw?oc=5",
+      "s": "시사1",
+      "d": "2026-12-05T06:02:08+00:00"
     },
     {
-      "t": "트럼프, TSMC 美공장 기공식서 \"반도체 지배해야 미래 지배\"",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pUDh4MXJfWThacDZmLUlwWlZIVEFMcExJLWRYYXJMaVhmSEFwRnBwN3RPU2FJQVhwUjV6bXFyNVA4bm92empLa1ROeDFsS0dtNVVYWWZ3VXhWRlJNT3RLZTZGeHBQMUE?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-05T02:45:00+00:00"
+      "t": "경기도, 판교 세 번째 무대는 반도체…일자리 옆 기숙사 조성",
+      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xTjI3THpibEJPZXVBLUxoZ0t6UThVX2pJUHVZT0JITzQ2c1Y1a0RlSHJfbGpVb1ppbkNpc25yb0lIVzBhYkVyNFB4VjRjQQ?oc=5",
+      "s": "전자신문",
+      "d": "2026-12-05T05:59:13+00:00"
     },
     {
-      "t": "FOMC·AI 실적·동시만기 겹친 10일…증시 반등 시험대",
-      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fX2lDR3M0WUVBSjBNMlNFMlBoVEFPZUZoTGpVU3FSZ1o4OGJjeXh5bnlzQ1hsU0tOVEgyUHZKUzB3Tm5xQllfdG0waTJHUXFN?oc=5",
-      "s": "블루밍비트",
-      "d": "2026-12-05T02:39:03+00:00"
+      "t": "트럼프 또 ‘관세 300%’ 경고…韓 수출기업 비상",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VekZkRXdmb3RBUV94RWM0eWhjbDhtanhVWDlYRnd4UWVVWVEyczk2bzRxNEdvZ0RMV3F5ZjR1c2FBRkhETDJmSFNrOGl4aDU3c3Z2aHBacFJhcG1GSjJqcA?oc=5",
+      "s": "시사1",
+      "d": "2026-12-05T05:56:58+00:00"
     },
     {
-      "t": "美 증시, 6일부터 하루 23시간 야간 거래 도입… 서학개미 낮에도 거래",
-      "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUVuclA4SUwwa3dla3VHQ2x0NlllU0FxeFpUendXelZGb0s3eVlVWWJmQk5tVWNWSUhiYnlPMlJWdzZhZFcta1FaTTlOdGxGVXh2ZHNkc0JoVkpGeDF3R3JGTW9xcGsxZWRlZm9ZMlRCdWY4Z1VMSFk5d2Fob3BhMl9yM0lmUVXSAZsBQVVfeXFMTjRHME9QVHpWSTI1eVZPQS00eXdpM2plSXpJeUNzQm1kc2hNWEFxVHZtbUNBVjlHQWlZX0xvUElKM0J3MDBZSFpKa09IUzc0cHRXNElGUnRkcVNJcGhWdFEzWFF0WWFzdGVZVmNWa2F5S0VDeDA3Z3FoeW1kajVERFNqWEtrVDBTemZSREw3VkY2Qllia1ZjMkRuM0E?oc=5",
-      "s": "Chosunbiz",
-      "d": "2026-12-05T02:27:00+00:00"
+      "t": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-05T05:54:00+00:00"
     },
     {
-      "t": "美 증시, 하루 23시간 거래 시대 열린다…나스닥 등 5개 거래소 참여",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RNWstQWRXdVlwWVdYY0QtYUhuX0wtOHhGalhjZjNBS0lJY1pCeXZOSGdKcXl2S3lJc29XTlNBcFNPT2NnUmJZeThBV2tNdGZoWVJwaGM1bzdGd25RTWVTOThXS0w?oc=5",
-      "s": "서울경제TV",
-      "d": "2026-12-05T02:22:58+00:00"
+      "t": "트럼프 “미국에 공장 안 지으면 300% 관세…전 세계가 우릴 관세로 괴롭혀”",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MQm1tbktJVDZLVnIwOW5QcGhOWEljX3FqRWxfWjJ1X3h6Y3h0bC0yb0EzcnV6aHlsTi0zUnlQTjh2QTJOS3M4eGZiVGhoU3JjS2c1ZWNWNndFcTJaS0dXRkRnWVRCRFRYSDJLbnFFOA?oc=5",
+      "s": "한겨레",
+      "d": "2026-12-05T05:52:00+00:00"
     },
     {
-      "t": "[그래픽] 미국 뉴욕증시 주요 반도체주 하락률",
-      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qTFp6cktobXpuSnBOc1YzYms3Zk8xaUxMeWFyam84SExPOGljRjB0R19qN1hKOHBjQnp6NFk4TkpScVdvVHRObmFpeFdIdlhYTHRqWnFqNjhMaklPRF9naExwWktzZXlheGwzb3ZNdndvd3R2?oc=5",
-      "s": "연합뉴스 한민족센터",
-      "d": "2026-12-05T02:07:47+00:00"
+      "t": "트럼프, 한국에 또 관세 경고…\"美에 공장 지어라\"",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMOXo1emtFY29vZkdDYXpoVldwbWllVjhxOHl6VkZveFpDdlBZVTYxN2JNQV9QNFFrTXV5cEhRUWhoS2xzNkVhRloxd2xoVktMd09GR1dqQ2daQTR6eE1TbHp3?oc=5",
+      "s": "경기신문",
+      "d": "2026-12-05T05:27:28+00:00"
     },
     {
-      "t": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일[다음주 주요변수 미리보기]",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xeXY1aTAzSFFocEdJWV9qQ2xNZjg3SlFZSVlqZUt5SnVkX2Ewc2p5TFhFZkx3UmNGNVR6YmxQVTRlTHQyRmR2c2VVY3dRNWFfRnZaQi1jZEgxQQ?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-05T02:00:05+00:00"
+      "t": "트럼프 “美에 공장 안 지으면 최대 300% 관세”…한국 등 겨냥 압박",
+      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nWFhFb2tIbUFDdXBPVHZMZzlmUERsV29fTUl6S0Fkd0RyT0NCUUpVU2R1Q2p4dnF1YVQ1QnJGSWdmY3JVOFhBb3ZWOVZPMkJ6T2F0cTkyeWVRQkFTN1g2aDc0SdIBY0FVX3lxTE5nWFhFb2tIbUFDdXBPVHZMZzlmUERsV29fTUl6S0Fkd0RyT0NCUUpVU2R1Q2p4dnF1YVQ1QnJGSWdmY3JVOFhBb3ZWOVZPMkJ6T2F0cTkyeWVRQkFTN1g2aDc0SQ?oc=5",
+      "s": "채널A",
+      "d": "2026-12-05T05:20:00+00:00"
     },
     {
-      "t": "경상수지 흑자 신기록 이어질까… 美 연준 금리 인상도 주목",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KekdaZm54SG5PZy0yMDJkc2pGbmFqS0RVeXlrWmRkd0N1ZzBGRzdtU1NfUHVhSkdRWnZicFNtUGpyMjQ2THZ2bzd6cHUxX1RSb3JITWh0ZkQ0M3hvUlpTb2hHbmhxZExiV2c?oc=5",
-      "s": "천지일보",
-      "d": "2026-12-05T02:00:00+00:00"
+      "t": "트럼프 “미국에 공장 안 지으면, 300% 관세 내게할 것”",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95a2d3R0Ffckowazl0UEJRSVNDN1ZLZUxDdVJIajdNT1ZuT3FLdGVNeFd2TXJYN1YxWk9CdVlFWVhxX2JvblA3azIteGhWejlNQmxiam0tNmVfZFk?oc=5",
+      "s": "KBS 뉴스",
+      "d": "2026-12-05T05:16:00+00:00"
     },
     {
-      "t": "[주간증시] 6일간의 랠리 끝낸 코스피…FOMC 앞두고 다시 시험대",
-      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnaklsenMxVjk4NmtsVTdURk9MU2N0Sk1GM3hhY3B0OGczRUpxejJ0elYyb1VLMk5UUWp2bW1wSW5jeG9YbUdiaG5HdVJOTkVRZnQwYVFiQ1BfQjhoOS14eVRBYjQtWXJrS0l0ZWVuYXFDVTQ?oc=5",
-      "s": "오늘경제",
-      "d": "2026-12-05T02:00:00+00:00"
+      "t": "\"아침에 팔 걸\"…5600 뚫었던 코스피, 오픈AI·젠슨황 쇼크에 5% 급락",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YZlp4Y0JDQUluSkZPSUFyUmE4eW92TW9YaFE1Uk9pOGhqU2liaHBoQWNwTFdBeDZPMGJraW9TUExaTVBaNG1MTlE0TF9qVFpJdzVEMzFqMXdOQ2IxcmcxcnFmX1o3RXEt0gFuQVVfeXFMUHUzYlFlMEliN1Jxcnptc3diTFZkTUZDYlowN182V0VzUFBsRkZPSzNOMXMzOHJndmsxLTlJeWZWT19BbTg5cnNyTzZpZVlwMldHM1FlRU9MRDB0NTh2MTljS2ZCa2RaREtxMFRxbUE?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-05T05:07:16+00:00"
     },
     {
-      "t": "[K-게임, 반도체 잇는 ‘수출 엔진’ ④] 4분기 반격, 2027년 승부…K게임이 ‘반도체 다음’ 되려면",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UaGNVWXRvTDlLRTk2Tmk4dFkxSDd4TE5SaXRvZUZRZkpPeDA2NU5vRHBYQ0FtNmFXODI4d3hoeThJWTR6TnN6ZWptQXRadk1xdXdMZm51WmFDcmJWeXc?oc=5",
-      "s": "뉴스투데이",
-      "d": "2026-12-05T02:00:00+00:00"
+      "t": "트럼프, 또 \"미국에 공장 안 지으면 300% 관세\"",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkTXhjdjMxN0Jld1g1QVFXcmp6UGpWb3IxNWdxNFdWY3BRX2E1ZlJkQm9kem5FTDVsT1dFN3pWNUF0Zjk3eUZ0NzhwQ0FzSDJhMnUtZWozdGNmRGtHRXhsS1JYZEg4cEN0MHc?oc=5",
+      "s": "SBS 뉴스",
+      "d": "2026-12-05T05:07:05+00:00"
     }
   ],
   "asof": {},
