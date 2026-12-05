@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-05T19:00:52+00:00",
-  "quotesAt": "2026-12-05T19:00:52+00:00",
-  "newsAt": "2026-12-05T18:45:58+00:00",
+  "fetchedAt": "2026-12-05T19:15:50+00:00",
+  "quotesAt": "2026-12-05T19:15:50+00:00",
+  "newsAt": "2026-12-05T19:15:50+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -25,64 +25,64 @@ window.LIVE_DATA = {
   },
   "news": [
     {
-      "t": "충남대, 4년간 반도체 인재 양성…직무 연계 취업률 100%",
-      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Qdk1INzc3QXNhOU1WbFJxMDZ5V3p6VURLTzRvSkFRS1dlR0NBOGF2TWxXb1hSWVY5Q3pmVXVjd09ybWVhNkk5T1ZyaFdCbWFKeG81Yw?oc=5",
-      "s": "타임뉴스",
-      "d": "2026-12-05T08:32:27+00:00"
+      "t": "미 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kSlpuOFZULTNIejRyU0g3NjJxZEtiSmh5SGIwc2pWZjI5bVEwUGhVZXhWd3dDc09iMkxiNWZWVGxOUVZuRnJScF9PSHNZVUlmQU95WE1KVVZJNzRUNldwRXdHLXgyRlBPdFE?oc=5",
+      "s": "SBS 뉴스",
+      "d": "2026-12-05T18:27:13+00:00"
     },
     {
-      "t": "트럼프, 韓·中·日 거론하며 \"美 공장 안 지으면 300% 관세\"",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rQlZIby1uNmNQWnEyZlpSUm9lb1kzWnFGVkxDSXE0MmZlMlcxUzBDRm5KQkc0dGlMRTZxWThNUnpjV2dYLVcxZng0RWFiTkVZWWRtdExPVnVMbG0zVDRUUktlYkYyUFZrQk5CRnR1WjQ?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-05T08:24:28+00:00"
+      "t": "美 국채금리 동반 하락…10년물 한때 5.01%까지 밀려",
+      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY0xwVXdmNkpWYXF1ckhOOU9MSHZqWXdhdkJ5QU9aZlVaSVI5UzEtTEg2a1BXOG5NbmY1aHRDRm9QaTVORVI4SHRiZ3ZwallBelBsVDJHeW9kVjh2ZVYtQkFNSVYwdUxXOWtyZEtFd0dxMkJyLUNmVzRCYVQtS01jUktR?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-05T18:00:00+00:00"
     },
     {
-      "t": "Nvidia, 미국 수출 규정 준수 우려에 대만 반도체 출하 검토",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80cDRwQk81dENtZ3pFNkhlZFkzZXNoNFJ2M1h0ZzhfRW1halJORzBSbkFiNnlVNWZmQTRocFR4SVRmRTRxOGhhbDE4Mk0yMmR5N3JQb2R0WE4yUEVZRFE1dTdLMUQ0eW1jOXc?oc=5",
-      "s": "Investing.com 한국어",
-      "d": "2026-12-05T08:17:00+00:00"
+      "t": "국제유가, 美 고용 감소에 이틀째 하락…브렌트유 91달러대",
+      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdC1qbktyQkhFa09FOE1zU3RuZVlQX3JyQTIzZ19RUWhSSzBzMmdYNDVQTXJ5dUJlaFFuUlFBNkM4NkJjMmN4OF9vWWxNUGh5YVJSVl9YREJXVmFzQTU1UnRqVzlDeGJHVFJxelVncEpZS2FESDViQ3lYN2pHVk5aTzdJZmE?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-05T18:00:00+00:00"
     },
     {
-      "t": "2% 넘는 물가에 日 BOJ 12월 금리 인상 확실시",
-      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03ZkZUSXJCOER5UmkxdXg2WTJ5WHVhVGFKbXVRS0c3NElPcVVucXlNRDlSLXNkRFJwaGlOblNDNVZ1OXYzUjlyUl9kdDBQYlAyblZnakI3eUVHczhOU25iUFhDNmYzdkhRZV9pX3ZiUDZmYTd4UGQw?oc=5",
-      "s": "www.thecommoditiesnews.com",
-      "d": "2026-12-05T07:49:01+00:00"
+      "t": "내년 할당관세 운영 방식 달라진다…돼지고기는 정기 지원 대상서 제외",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16UmdWYlJ6VVZjV05WdHlnRkttLUNfRUhvcHhGaWMzRjRxdHVtU21iQUFPUEcyUUpmenZXcEhieVJiWFFVWVZta3Z4X1pRd3gxTUZYNFFYY0FBQ0V5R3lkaXktUWo?oc=5",
+      "s": "돼지와사람",
+      "d": "2026-12-05T17:23:51+00:00"
     },
     {
-      "t": "트럼프 \"한국도 관세로 미국 괴롭혀…미국에 공장 안 지으면 최대 300% 관세\"",
-      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sM3lMSUM0LTBMaTR1MnUzNTk2STloS0NoZ290aEVUSUk3bENiWDJ4eGcwZkkxUHprUFVETTVncG5qZnJGYzF5SC1KNTR4ODFfZzBabQ?oc=5",
-      "s": "JTBC",
-      "d": "2026-12-05T07:47:00+00:00"
+      "t": "오픈AI 충격에 5200선으로 밀린 코스피, 반등 이어갈지는 연준 금리 경로가 결정",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NX1EzX3liaFphaVdqU09qUlRmVTZrcWFxU28ySGMwbUFKREY0N0JRUk1WQ2p4ZHRYbDJZRGVWTlV1NnQ5MGhDazJmeXEwbG1pc3o1ckl1dEJtaUxqX1ZQMDRGcXRFb21TaWdGYVllSQ?oc=5",
+      "s": "마켓잉크",
+      "d": "2026-12-05T17:11:40+00:00"
     },
     {
-      "t": "\"주담대 금리 7% 넘을 수도\"…서울 집값 하락세 이어지나",
-      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlWkstX3k1Y0w1OXBJNWhpbzQ4ZXpoVTk2Qy1vQ3NfTHVQS241V1NTNnhXa3FYY1ROcnVBd2hQU241c1lrQzJRaFM1TlQ2U192b2EyMy1CWE9PejFOQWhJbzM1T3NZTFVlb1lJ?oc=5",
-      "s": "한스경제",
-      "d": "2026-12-05T07:23:49+00:00"
+      "t": "美 고용 쇼크에 내년 금리 인상 기대 축소…연준 12월 인상 전망은 유지",
+      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaWtCVHliZUlxV1VWUFI3M0N0VkZLSFFYRDMtRk5lZWVfYU9GMG82anVVaXdLRDJ4SHZ1Vmg2ZUs0czUwUUJUWGFLcHJ4MWtiV0Z4YlpVOGR2N0Y0WDl1aTltcU9hUTZFVjNjUnRiS3ltQnBkX0pCUWVfa0ZmMUlZbk1MTEY?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-05T17:00:00+00:00"
     },
     {
-      "t": "트럼프, 韓 등 거론하며 관세 압박…“美에 공장 안 지으면 최대 300%”",
-      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yajQ1X1RTUFlKVnIzNFQ3Vk8tbjYtLTJOMVFUNmJXb2xTanp5OEJocUM3VHY3ME9yeWUzQUNkd29hZ1R5WkhvTXh1YVpmblBiX3hPcTRfLTRJOVZQYWJ1eTQ2R0NmX3dLSUtyVUs5SUM3bDA?oc=5",
-      "s": "대한경제",
-      "d": "2026-12-05T07:15:30+00:00"
+      "t": "연준 금리 인상보다 소통 방식이 변수…월러 ‘0.5%포인트’ 요구 가능성",
+      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORHpZV0E4aS05SEE0VVFKMVloVy1FelJiclIwd0g0WTN0NkprVXJ6OVFGZWFjM0U1SkRQdkdTbC00THNqQXF5bEo3T2ZXamY4Yk5BZ2RLUUR3dk53Q1VCTkJ0Y3BBZzlKMjZST2NRRnlJaThEdllvYUw3VGQ4X2VGTmln?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-05T17:00:00+00:00"
     },
     {
-      "t": "[그래픽] SK하이닉스 미국 반도체 공장 건설 계획",
-      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKWktocFZsS0VuSzRCZ2V4QzhPbzF6dnZoYlVMR2NrUUFldHZ4R29zaEwtUDN4bFhIMXFiYjdNVWFQUjFhdzQ1WldRbFlNWHB5MnFLSWhLUlhNWDEwWnFEYjAtRFFyZ2NvS2IwWUVwVnk1RUc4?oc=5",
-      "s": "연합뉴스 한민족센터",
-      "d": "2026-12-05T07:12:04+00:00"
+      "t": "美 11월 소비자물가, 유가 하락에 둔화 전망…근원물가가 관건",
+      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQmxQSUdMUjBYMEs5UmV1Y1JsbkRiWEFldlRpR3pkUHFob1gtazg3dmhjNXdjVVE1MXkxNGt3NmZTZ185OTBGZUFoWFdvM1RPZGxSM0IzZTNWQ2NwLUdFTEM1SlAzRHM1RGlJNm5aZ1hiRFFDTEFwSVUwSm9WRXhTc2FncTRBYUNvZndublBuVDRHaEZYNVc4?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-05T17:00:00+00:00"
     },
     {
-      "t": "서학개미, 오전 11시에도 거래 가능...美 증시 '야간거래' 시작",
-      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FNDFWLUJVVE9vY0puc0l5N1hDaksyb3puZkFHRnZKUlo2U1dYd3dnQ2tHSklocnYwdTRIcEF4V2FMeFdtY0lOdll6aTBnM2dMcGFCZXFJcVo1UThEN1c5Qzd3?oc=5",
-      "s": "이코노미스트",
-      "d": "2026-12-05T07:01:00+00:00"
+      "t": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53ZUJxUHlCcExhazgtYUNFZDhWaUVvR3BmTlozWllYMldjdEtsSmY5MkFieEVzMGh0ZnB1WFM0TlUzT0h4d0l5T3Y0dWhEci16S3lPLXJMcVFiMm_SAWBBVV95cUxQRm9GTF9scjc0TGZNV3BFcElHSjRXbFQ4SGxRYTF0bXlrQzVYeTFCbXFEQnA3QmNucVRFLUZJN056Z1YtWnRqT1dIQVJTYWg2SWhYV2l6QXRMZS16Y2NMdWE?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-05T16:34:26+00:00"
     },
     {
-      "t": "“미국에 공장 지어라” 트럼프, 300% 관세 또 경고…한국 콕 짚기도",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MQm1tbktJVDZLVnIwOW5QcGhOWEljX3FqRWxfWjJ1X3h6Y3h0bC0yb0EzcnV6aHlsTi0zUnlQTjh2QTJOS3M4eGZiVGhoU3JjS2c1ZWNWNndFcTJaS0dXRkRnWVRCRFRYSDJLbnFFOA?oc=5",
-      "s": "한겨레",
-      "d": "2026-12-05T06:58:00+00:00"
+      "t": "\"반도체 지배하는 자가 미래 지배\"…트럼프, TSMC 공장 착공식서 자신감",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vQ1g5cGZyWkM5T1VESy0zOTIzTnp2WkloLU1DVzRMX3B2cXlIRnBkYzA3V2R5Zi03YTZkU0FQZWRSaE10cXhETnVYQnExaVRpSXdsYlNWeXhNSTJIdmx5eEVJd3NwS0RB0gFuQVVfeXFMT1RPUFJmS1Fjb3AtUU5uMW8zZGpQZ1RGQUFhVV9EeDRaMnBYZ0wxcDdZSkN4QTkwZkJCSk1TX280eGQwcnhFRVgwek1VQWIwVzlWa2dzazYwQ1dQOVdzQ1htMndwWXFXMWo2MEUyeFE?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-05T16:25:02+00:00"
     }
   ],
   "asof": {},
