@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-05T02:30:32+00:00",
-  "quotesAt": "2026-12-05T02:30:32+00:00",
-  "newsAt": "2026-12-05T02:30:32+00:00",
+  "fetchedAt": "2026-12-05T02:45:33+00:00",
+  "quotesAt": "2026-12-05T02:45:33+00:00",
+  "newsAt": "2026-12-05T02:45:33+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "FOMC·AI 실적·동시만기 겹친 10일…증시 반등 시험대",
+      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fX2lDR3M0WUVBSjBNMlNFMlBoVEFPZUZoTGpVU3FSZ1o4OGJjeXh5bnlzQ1hsU0tOVEgyUHZKUzB3Tm5xQllfdG0waTJHUXFN?oc=5",
+      "s": "블루밍비트",
+      "d": "2026-12-05T02:39:03+00:00"
+    },
+    {
+      "t": "美 증시, 6일부터 하루 23시간 야간 거래 도입… 서학개미 낮에도 거래",
+      "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUVuclA4SUwwa3dla3VHQ2x0NlllU0FxeFpUendXelZGb0s3eVlVWWJmQk5tVWNWSUhiYnlPMlJWdzZhZFcta1FaTTlOdGxGVXh2ZHNkc0JoVkpGeDF3R3JGTW9xcGsxZWRlZm9ZMlRCdWY4Z1VMSFk5d2Fob3BhMl9yM0lmUVXSAZsBQVVfeXFMTjRHME9QVHpWSTI1eVZPQS00eXdpM2plSXpJeUNzQm1kc2hNWEFxVHZtbUNBVjlHQWlZX0xvUElKM0J3MDBZSFpKa09IUzc0cHRXNElGUnRkcVNJcGhWdFEzWFF0WWFzdGVZVmNWa2F5S0VDeDA3Z3FoeW1kajVERFNqWEtrVDBTemZSREw3VkY2Qllia1ZjMkRuM0E?oc=5",
+      "s": "Chosunbiz",
+      "d": "2026-12-05T02:27:00+00:00"
+    },
     {
       "t": "美 증시, 하루 23시간 거래 시대 열린다…나스닥 등 5개 거래소 참여",
       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RNWstQWRXdVlwWVdYY0QtYUhuX0wtOHhGalhjZjNBS0lJY1pCeXZOSGdKcXl2S3lJc29XTlNBcFNPT2NnUmJZeThBV2tNdGZoWVJwaGM1bzdGd25RTWVTOThXS0w?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fYWZ2VW5xVUY3RlpPcnFweHA0MEZhX1BjTzNCVDEzWjN5OVh1bUhOelNlUGh4dlgtQVozN1hZX1BSYm5QdHNUTG1Ra3FEaUthZzVjRnZ0Z2hkU3RzUkZXQW96U3A?oc=5",
       "s": "매일일보",
       "d": "2026-12-05T01:53:34+00:00"
-    },
-    {
-      "t": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SjJUcnRFb0Z1RzAwQnJkbUF4bFZuZ0xEVVFmX2ZoVmcwLUdENXJRZ1hEdloyQWc5Q0lGdzFlS0M2aE9BTFctejlaSjZ2enZSSUdNOU54SkZYX1VDa3doOGtickVvbWM?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-05T01:50:00+00:00"
-    },
-    {
-      "t": "코스닥 이어 코스피도 '매도 사이드카'…5300 반납",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvaUFNaGp3T1BoN1ZReFpEQUp2RVE0a2lVX1dXMUdpU04wLTFqZ0xoQXc5ZTAyVk14OGktcExUa1Q0dy0tTjMtMlB2LXNpUkpYaVFPb0FkM2ZzalRSaVJWVmRJOUo5R2Rj0gFuQVVfeXFMTkNUZkFVU0Y1b2YyYVZUUUFoMmo0T0dUTmxabGs5c0NqclRYV2xtcUgtR1JZQ0RHc2RRQkZ1STRtT3hVdEJFbGdXMlFlQlJOQ0hIS3lDSWRoSll0MlREbWFKWE1RSVdSRnM1ODl0c0E?oc=5",
-      "s": "머니투데이",
-      "d": "2026-12-05T01:49:22+00:00"
     }
   ],
   "asof": {},
