@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-05T01:15:32+00:00",
-  "quotesAt": "2026-12-05T01:15:32+00:00",
-  "newsAt": "2026-12-05T01:15:32+00:00",
+  "fetchedAt": "2026-12-05T01:30:32+00:00",
+  "quotesAt": "2026-12-05T01:30:32+00:00",
+  "newsAt": "2026-12-05T01:30:32+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -25,16 +25,40 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "[분석] 美 고용 쇼크 속 ’금리 인상’ 전망…K-반도체, 긴축 경로 촉각 By FinancialPost",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZUdpaWNUaDYzREVyOHhPUDNhOTJlSTlZOHV5aDFLMkl1M2RMejZraUdOU3VSc0JJTmI4RUNIMWFWeFFEQlNfOGxkYnM4MXZtT18zdFk0YzN3TDZWTzNpMG5wQ1pzakszVlVOaElFc2k?oc=5",
+      "s": "Investing.com 한국어",
+      "d": "2026-12-05T01:19:00+00:00"
+    },
+    {
+      "t": "[주간경제전망] 경상수지 또 역대 최대 기록할까…美 금리 인상에도 촉각",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5adnJQSWRIc2tzOFdRM0Y4TUdiR0ZLbWZsYkdrSk0zamExR1FIeTFUMkhudWQyVzFHT1hlSmhDdDMxR0NjN0ZCbkZyODVoYy1QQ0ZMam9Pd1ZMWTdyZmc1Rk5tanZwQVRZb1JYSWxBUFPSAXRBVV95cUxOVTVIamxzeVJFMGhDT2g5ZG5vRmtXMGg0LTlheElNckg2a2prOWdHc0E2ZFdEN2g5VVU5U3FWN2RyTlllM1FoLWFjOEdabW5kRzFvNlMyRGJOQ05hOEMxTVg4UjJ4YzF2UlNxdm9uRnJlM1hjUg?oc=5",
+      "s": "산경투데이",
+      "d": "2026-12-05T01:15:54+00:00"
+    },
+    {
+      "t": "[뉴욕증시] 겹악재 '혼돈의 AI', '속슬' 20%↓···엔비디아 8%↓·앤트로픽 4%↑",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HRzRvMXVFYm81VWVZY3d4N1JQUzFxYkQxVGJqSjRKNTlfaE50ZlJ2aS1zTUVrbkxlR0dna29aUjZmNXhGSE5JLUJVaFdvakcxVmxub3ZtbENXWnh1aFZmTll4SXR5TW1BREE?oc=5",
+      "s": "서울파이낸스",
+      "d": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "t": "HBM·SSD 수출 11개월째 세 자릿수 성장…고성능 반도체 경쟁력 입증",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CRngzRmhuQlhlczhlUE1yR2JISTRaMlVPUVk0MVZhLU02dXRZYU0zdFZPTGxCYkVsajRiUmdDTnNlUU5zV2FjMzMxZmJkS1A1OVg0bmlWVEF3RzAteERTcGUzc0VNY2tGRTd6OHRfWjDSAXRBVV95cUxQLVcwdGQwTnprZE1pQ0RIS2tHbDkxQ0FlRHVnblJvX1RwakxUMmFXekhOYlZWaXFEVm5FQTdrYmZodEhJQjRQN19od2h3b2RSWFIzM1pLSUU1Z19DVC1CMlRscmJzVzIwOHlMOE9aOWRJams2VQ?oc=5",
+      "s": "산경투데이",
+      "d": "2026-12-05T01:10:38+00:00"
+    },
+    {
+      "t": "뉴욕증시, AI주 급락에 나스닥 2.4% 하락",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YTVFkNXpIRFVieHdzN1NtOHhHOEJoWk9iM25DYUdzQU92RTVOU3JDT1dlRmNqM1BKZm9DbW5rN3Q0SC1YV0QzWHRHWlNwS1JOSVVkU3RPXy00T3hmT0lSdlNmd0VfR01EVXUzOWdjRFg?oc=5",
+      "s": "코리아리포트",
+      "d": "2026-12-05T01:05:21+00:00"
+    },
+    {
       "t": "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 ‘오픈AI 쇼크’ [주간 증시해설서]",
       "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FRk9oWHhNbWg1UmN5WlBnUXUwMHhTaFFlaVFxY0JaQk9pcl93azZlN3ZpX3BpX0VKR2hQVHlJak16ejNwTlFqdVVodU9VTy1ta0hnYnVMazRVR0lIVVI5b0ZTczV6Q0xlVzQ0OVFB?oc=5",
       "s": "더스쿠프",
       "d": "2026-12-05T00:54:08+00:00"
-    },
-    {
-      "t": "널뛰는 코스피, 다음 주 美 FOMC에 쏠린 눈",
-      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFWm52aU1oNWxVclJRTHhmdGRmUzR0NjB2R2ZBNHBjODF4T2F2V1l6OGdBS0VDTjZRQjBHYjcwZXF6ZHhJN2o3YU5KVU41amRzUzBKedIBWEFVX3lxTE1aZVZSdldqMTFZWmViLWhCX0tSMFNfRjVNc3NhdkpXeGxmUG5wTFdLUUQzZmJJNzd5ZXpFa1JUcVJSa1F2Z3lnWjdjMl94UnhuS2Z3THQ3WUU?oc=5",
-      "s": "미디어펜",
-      "d": "2026-12-05T00:48:05+00:00"
     },
     {
       "t": "엔비디아·오픈AI 겹악재에 뉴욕증시 급락…나스닥 2.4%↓",
@@ -59,30 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40Y2Qzb0RxSWYxc01DN2dsVTU3NkRVZzhGOFVhWDdzc241QnROV0o0YzNtdVBHSENIQmNnNkxtVkF5TURUOE90MS14bXRpSzBhNFE2WV9sd05QQ3hXZHM0bVREOXQ?oc=5",
       "s": "서울경제TV",
       "d": "2026-12-05T00:40:15+00:00"
-    },
-    {
-      "t": "7거래일 오르던 코스피, 갑자기 5% 급락한 이유는?",
-      "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hQ0VxeDgtbGt4TXBTMll3OG5TNUZzcGdjQ0xWS25rM3paVERrdTBrdVpMMWN1YXltcnVBMGpxYXR3bHpVd0tNVDRmMTIzTDI1R29nLVFKM0w?oc=5",
-      "s": "네이버페이 머니스토리",
-      "d": "2026-12-05T00:38:33+00:00"
-    },
-    {
-      "t": "국내증시 급락에 증권사 순익 급감… 내년 전망도 암울",
-      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BTldjc2VGcFg3WjFwaTFxR2RrazRaWjFwaEIzVUMxMkEzSkd6NHFVSjAxZVowalRhNTJJanp3dFRsR2IyY3FYYmRQR01lWGc5X1ZZWXZQWTFxRlRJMDh4RXJR?oc=5",
-      "s": "매일신문",
-      "d": "2026-12-05T00:30:00+00:00"
-    },
-    {
-      "t": "전국 주유소 기름값 29주 연속 하락…국제유가 상승에 반등 우려",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfVEl6ZG1GUHBPTF9MYWhqdDU0RGdOa0VFbDR4TGhXeUlXSG9JdlhUbTFGU2YxV3hLUnVyQnROZkJYTVloNGNZempIYWhMalZWQmRPSER1SjQzajNEQzRjekVmSnBWTmp3TnU3SFNsY0bSAXRBVV95cUxOOURjSGIwYTdFTFN2TnBLZmFIMERUakFoUUNzdVFfWnNSVzBraWpUdTkzX2w3QnBISkdHMllqdm5WdDdXMjFvaklDTVFhODh5ejFmcXluSElfSjFlbW1VaDBSbmZVTVBXSFo1SkRXckxOUGYtOQ?oc=5",
-      "s": "산경투데이",
-      "d": "2026-12-05T00:18:24+00:00"
-    },
-    {
-      "t": "트럼프 “젠슨황 물러나게 하면 반도체도 없어”",
-      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TRVZjby13c3V1MURQX1NEenl1aFc1TUNXWnZKSm9tR0d0MnVWcDEyYlloLTdxUk5BS1dOOXlmbFIxMGhZYzd6TGkxLWl3aWMz?oc=5",
-      "s": "문화일보",
-      "d": "2026-12-05T00:18:04+00:00"
     }
   ],
   "asof": {},
