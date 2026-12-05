@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-05T00:00:32+00:00",
-  "quotesAt": "2026-12-05T00:00:32+00:00",
-  "newsAt": "2026-12-05T00:00:32+00:00",
+  "fetchedAt": "2026-12-05T00:15:32+00:00",
+  "quotesAt": "2026-12-05T00:15:32+00:00",
+  "newsAt": "2026-12-05T00:15:32+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -25,8 +25,26 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "21만전자·140만닉스 환호도 '잠깐'…5% 급락 코스피, 또 내리막 타나",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MMVB3WWRBQW9iQmd4S1h0YnF2eGc0SDA2YkRqYUlJMGdxbVJEdFppQkQ0dGdHV0JVUTBJeTVZb0Judm5qWTVxYnM1NEVVWG0wRjNLMHctcU9qQkJVTjluaV9oN1BkTFAz0gFuQVVfeXFMTlRSeDl5TEdUZjFsRWtPQXRWWmN6OVdPUmltQ2tBR0h2YnpCdWpYaGZwOEtyNXYtOE11U0I5bzNLcF9GeWQxZ1FWbW1pem5SdnV1SUZuMkpvR0hISDhaQXlpMnR5dGw0RDJGVmpDc2c?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-05T00:04:33+00:00"
+    },
+    {
+      "t": "트럼프 \"반도체 기술 지배하는 자가 미래를 지배\"",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vQ1g5cGZyWkM5T1VESy0zOTIzTnp2WkloLU1DVzRMX3B2cXlIRnBkYzA3V2R5Zi03YTZkU0FQZWRSaE10cXhETnVYQnExaVRpSXdsYlNWeXhNSTJIdmx5eEVJd3NwS0RB0gFuQVVfeXFMT1RPUFJmS1Fjb3AtUU5uMW8zZGpQZ1RGQUFhVV9EeDRaMnBYZ0wxcDdZSkN4QTkwZkJCSk1TX280eGQwcnhFRVgwek1VQWIwVzlWa2dzazYwQ1dQOVdzQ1htMndwWXFXMWo2MEUyeFE?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-05T00:00:19+00:00"
+    },
+    {
+      "t": "제474회 새얼아침대화, 'AI시대 한국 반도체산업의 기회와 위협' 진단",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80OXUySTJrQ1ZtNmx4UGZUMHowMDRuWEg2VllFOVdTZ2F3U2dOYndXcEtmejkzUU9JMmJJRnpxbmliVEhUWVhFSEJoSXdYSjlKcXdhbE9hZlZ2SGswZ01DcEtmaFgwZFFkTUxGaw?oc=5",
+      "s": "인천in 시민의 손으로 만드는 인터넷신문",
+      "d": "2026-12-05T00:00:02+00:00"
+    },
+    {
       "t": "8년만에 뒤집히는 물가 지표…그땐 ‘인하기’ 지금은 ‘인상기’, 왜 다를까? [Deep Spot]",
-      "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rQWczczBDNy1VVm1GUU44MWl6cS1XTlVTT2VOQ3lOZ0JwOVl4NXM2OXBuR0JoMC00cTRNTVNiX0NwMzh5UHpobWdGUElXSXpEQ3Q3bmdOOA?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNXzdpWU9CSTZxNzFhaW1lQk9ZMUJ4SlNxbmVXMkhVYXJsSlRBVXVvbWpkT3pKQWR3bW5PWEVCX1ItRGN3X1BqTTluVFhaV1AtSGVxXzNB?oc=5",
       "s": "헤럴드경제",
       "d": "2026-12-04T23:50:00+00:00"
     },
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00TTZsalVpVmhkYlQyc0xXWW9sNERONGxtemZnSnhyQ1BiV1Rsa3pXWmd3SGNqa0tkZWU0NE9rNlZleE8tNzV1SjhaX3JWdDZi?oc=5",
       "s": "블루밍비트",
       "d": "2026-12-04T23:31:23+00:00"
-    },
-    {
-      "t": "트럼프 \"반도체 지배해야 미래 지배\"...젠슨 황 초대받지 못해",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XUlFqbVhqMGxCR0k4VUVpX3NmSGk5cnBqS0FJWEc3RWJ0T0k1Q19Fd0t6MWJjc01kbUFRTEhCWklyUnozMGJVU01Od3lsaWNKX0JvNjAzQXlKcDlVQXc?oc=5",
-      "s": "YTN",
-      "d": "2026-12-04T23:19:00+00:00"
-    },
-    {
-      "t": "OECD, 세계 경제성장률 올해 3.2％→내년 3.3％ 회복 전망",
-      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82LU5FX1NEdnNiMHgzU0w1TnVXR3c1VUw0LXpjSG9NQWZvczgwVTMzWUVNS09uSnVSV3ZhZFluU0tsa1NVREtISUswYng1LVM0Y1NhcXUyTnRXTFJWeXdCMWluZw?oc=5",
-      "s": "조세금융신문",
-      "d": "2026-12-04T23:13:45+00:00"
-    },
-    {
-      "t": "증시 회복 지원 ‘증안펀드’ 시동…실효성은?",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11Z2wxaWU1WGkzc2E0NEh5UUxiWF9qbHAteHAyaGNGRFlON1FXeXl5VTNnQkhkZk15eHlwdlBRcmhYLXRtaVFCX2JlSXYyUy1yWHVfZ2FNMExEUQ?oc=5",
-      "s": "농민신문",
-      "d": "2026-12-04T23:10:03+00:00"
     }
   ],
   "asof": {},
