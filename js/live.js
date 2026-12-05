@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-05T08:15:52+00:00",
-  "quotesAt": "2026-12-05T08:15:52+00:00",
-  "newsAt": "2026-12-05T08:15:52+00:00",
+  "fetchedAt": "2026-12-05T08:30:52+00:00",
+  "quotesAt": "2026-12-05T08:30:52+00:00",
+  "newsAt": "2026-12-05T08:30:52+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -11,19 +11,25 @@ window.LIVE_DATA = {
     "krw": 1322.7,
     "gold": 3783.3,
     "wti": 83.15,
-    "dxy": 104.9
+    "dxy": 104.95
   },
   "daily": {
     "spx": -1.41,
     "kospi": -2.01,
     "nikkei": -2.7,
     "krw": -0.22,
-    "dxy": -0.13,
+    "dxy": -0.09,
     "gold": 0.33,
     "wti": -1.43,
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "Nvidia, 미국 수출 규정 준수 우려에 대만 반도체 출하 검토",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80cDRwQk81dENtZ3pFNkhlZFkzZXNoNFJ2M1h0ZzhfRW1halJORzBSbkFiNnlVNWZmQTRocFR4SVRmRTRxOGhhbDE4Mk0yMmR5N3JQb2R0WE4yUEVZRFE1dTdLMUQ0eW1jOXc?oc=5",
+      "s": "Investing.com 한국어",
+      "d": "2026-12-05T08:17:00+00:00"
+    },
     {
       "t": "2% 넘는 물가에 日 BOJ 12월 금리 인상 확실시",
       "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03ZkZUSXJCOER5UmkxdXg2WTJ5WHVhVGFKbXVRS0c3NElPcVVucXlNRDlSLXNkRFJwaGlOblNDNVZ1OXYzUjlyUl9kdDBQYlAyblZnakI3eUVHczhOU25iUFhDNmYzdkhRZV9pX3ZiUDZmYTd4UGQw?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xQkpaOUFfNXBqV0xEV3dZYVB0VEtJZXhwWEllSlNqR29sTkZzY2VQVV9rWDAxUFl5cU1nRnpiTWlmMmtoQUhtLVZjRmgyTEtUdVdlLUs0WWdsVU9xTnJYZ0d5ZVNGQThqRWI5ckJFREEtdzNnYlU2QUNfc9IBgAFBVV95cUxON2pDSmxSMEh0by1JcGdPYTJYMmRLQmtzMFRmZFdrdzJGUnJ2R21kNFQzS2RDeVQ4dXc2QVNqTGNNX3FBWmFoX0EyT2haRTZxbkFRenpIMkgwUHVsWFI5TWZQcE1BSkRnb29lUTZuMGlsTDBybWJfQ0ZJcTFpYWNTVQ?oc=5",
       "s": "뉴데일리",
       "d": "2026-12-05T06:44:00+00:00"
-    },
-    {
-      "t": "트럼프 \"韓 등이 우리 괴롭혀\"…300% 관세경고",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Gem5yVUVHaHNDX05KTDZfYVI2YU9hQnNrTDZ5dmpEbnFUa0g0bGhoeUU5cUQ4Zm04SFJOVFlyUkFfMTlWeGwwLXd1M3d1SWIzNjVVOFk0QWJFdUFQYUVORWZ1Y2NtUzA?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-05T06:33:00+00:00"
     }
   ],
   "asof": {},
