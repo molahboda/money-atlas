@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-06T10:15:51+00:00",
-  "quotesAt": "2026-12-06T10:15:51+00:00",
-  "newsAt": "2026-12-06T10:15:51+00:00",
+  "fetchedAt": "2026-12-06T10:30:51+00:00",
+  "quotesAt": "2026-12-06T10:30:51+00:00",
+  "newsAt": "2026-12-06T10:30:51+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "“일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달”",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WSnMzVkp3djQ5R25TejgtUGZjZ29YZ3pfRnJRcHU3eFNtMlFtYzNFZWkzaXZuR2FRSndDclNvTkxwZXlwZ1hqYjBiUzg1WWFTR1ZOOXpfajgyYUU?oc=5",
+      "s": "KBS 뉴스",
+      "d": "2026-12-06T10:18:00+00:00"
+    },
+    {
+      "t": "코스피 V자 반등? 하락 지속? 갑론을박",
+      "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3gzWEp4YUtIemN2SVpIemlOVUZEd09UNG9JSXJidjcxVUdDNWVwSmNqZ1g0VHFQajBoYjlZNmRpX1lKNk15LUR3TmZjTlhkM25rSTUxWmtZOTlQWGU4OElzOW9rNUJGYzJJMml0TEYyTlloSTJsS1FQZVhwdzVMRmw5WlpQc1JfOHJz?oc=5",
+      "s": "국제신문",
+      "d": "2026-12-06T10:16:00+00:00"
+    },
     {
       "t": "“장기 긴축, 침체 불러⋯ 한은 물가 목표 2.5%로 높여야”",
       "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CUDNxdjJOZldzZnZCdG0wNnVnV3BKeTZvLWI5dFhoNlZpU29PMUFkcGlPNW81VEJHb1VfLVZncjdrdFJqdGZVcUktcmlCMVhSSmtKa2Nlc3o?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00Zk1ZRDhPdVNMYUlrVGJfamtkaEJ6cEpsT1FDbWZ0aVpKZ2pxTUNfVjNaaHFvUVdlaW5KbXhPN2xYb2FUV2c5dDVFSEx5dw?oc=5",
       "s": "전자신문",
       "d": "2026-12-06T09:29:38+00:00"
-    },
-    {
-      "t": "경기 둔화 우려에도 물가 방점…美·日·英 연말 긴축 랠리",
-      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGRNWW1wY3NoUkRJdl9SdHFTd0RIZFROR2M5SEhyWFcwUGhYRG5LNFp5aTJJQUstSS1xQ3BoVlVFb2RqRjNhWGpITFB3NENsdF9wZ0lTNDdwc19CZnRSVi1DT0dJT2lncE82ZU96cHFUOE51eWtiUmlZSFQtTEVYdQ?oc=5",
-      "s": "이데일리",
-      "d": "2026-12-06T09:29:27+00:00"
-    },
-    {
-      "t": "[경기반도체 RE100의 길] 1. 외부의 전력 의존 한계…사회적 비용 분담 난제",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sampDaXphZWJjYnpGQWY5bmJYTVk4dFNtMWtjZ3RtU08tc3FSM3VycGRKYTBKN19wN01QbnNDTUNnaHREY25Bb1lZQTZKUzVWZWc5Z0t0dkVCdktPbEpGOG9xUFN1TXhNdkE?oc=5",
-      "s": "인천일보",
-      "d": "2026-12-06T09:29:00+00:00"
     }
   ],
   "asof": {},
