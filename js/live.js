@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-06T12:00:51+00:00",
-  "quotesAt": "2026-12-06T12:00:51+00:00",
-  "newsAt": "2026-12-06T12:00:51+00:00",
+  "fetchedAt": "2026-12-06T12:15:51+00:00",
+  "quotesAt": "2026-12-06T12:15:51+00:00",
+  "newsAt": "2026-12-06T12:15:51+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "[포토뉴스]선뜻 사기 겁나네…내구재 물가, 17년2개월 만에 최대폭 상승",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5valg2cXFMZnB4QllZelZkTEIyTDlIOXdoNWQ3S1RhMi0tWDNES011OWRQR3UxOEtPTlhnbWkyR2syQloxMlZSRVFsVl9wV0JrdEtXSEZNOE1CVmlKaWJj0gFfQVVfeXFMTk1VWXRBNU9DaFZzcTNlNTBISU5xcGFIV0dLOXVrMmlRVUF5c2hkUnVvTjRVNlI1LUFNSk1Tb0tmX2xMbG5JWUhGS0NHSzZpNXlnQ20yZmpqaGJDanZyb0E?oc=5",
+      "s": "경향신문",
+      "d": "2026-12-06T11:59:00+00:00"
+    },
+    {
+      "t": "미 증시, 6일부터 23시간 거래된다",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcV80Q3F3djRKTG10YjRzX3BNWDY5RC00RFdqMEkwa2lfbzR2Y2VKZk0wUXBUZUJFUWgxLVpRd3JOM2x3RTRPOW44SmwydWtMeE16aWV4QmZSX01JT1BscHdnTHZONlNDSGdV0gFvQVVfeXFMUE04ZWVHNVR2U3ZQUFRuek5SSHJsd2tsdzdjaGdyNWVuVURBRlVjamZVOG16Tk54WW5XMV93NXd5WWdkSUZxM29xV3Q1QVVWMGJZRHpoa3ZrUHNzazhfNUsxQzByTzJPZzdmYm0xcVBZ?oc=5",
+      "s": "한스경제",
+      "d": "2026-12-06T11:30:00+00:00"
+    },
     {
       "t": "삼전 전삼노, ‘반도체 성과급 저지’ 법적 대응",
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LeXZGQzl1RGc1MVUwQ00takpzMVpUcm1aTmxucDY0bGxRRFFfb1JQMEozVGxsS05RTFNNOVVNNmo1ODQwQWxrX1VPelBlVnV2V3dSYlBLd2xuUdIBX0FVX3lxTE5CMVExdXprdDBCRTdOb1VmOVB1cEZyWnMtc0t4Vm4xVkc0eE1JUDFHSW1NMXliZ2J6VzRFNVFrSnlHd2J3TjZHd0NVWmdVWExMWi10a1QybE9qckI2QXhB?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtUFk1Z2RKRHV2OFZIcUlPblBadVpCUTZ4Tktua2ZRN1g4ZHNtTVFObjVmVTUzX2hPRjR3M2lTdFhtdVBadUQzb0ZnYkFUSXpsdTN3MTVkWU5xdw?oc=5",
       "s": "파이낸셜뉴스",
       "d": "2026-12-06T10:34:20+00:00"
-    },
-    {
-      "t": "코스피 V자 반등? 하락 지속? 갑론을박",
-      "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3gzWEp4YUtIemN2SVpIemlOVUZEd09UNG9JSXJidjcxVUdDNWVwSmNqZ1g0VHFQajBoYjlZNmRpX1lKNk15LUR3TmZjTlhkM25rSTUxWmtZOTlQWGU4OElzOW9rNUJGYzJJMml0TEYyTlloSTJsS1FQZVhwdzVMRmw5WlpQc1JfOHJz?oc=5",
-      "s": "국제신문",
-      "d": "2026-12-06T10:16:00+00:00"
-    },
-    {
-      "t": "“장기 긴축, 침체 불러⋯ 한은 물가 목표 2.5%로 높여야”",
-      "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CUDNxdjJOZldzZnZCdG0wNnVnV3BKeTZvLWI5dFhoNlZpU29PMUFkcGlPNW81VEJHb1VfLVZncjdrdFJqdGZVcUktcmlCMVhSSmtKa2Nlc3o?oc=5",
-      "s": "국민일보",
-      "d": "2026-12-06T09:58:59+00:00"
     }
   ],
   "asof": {},
