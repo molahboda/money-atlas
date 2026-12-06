@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-06T12:15:51+00:00",
-  "quotesAt": "2026-12-06T12:15:51+00:00",
-  "newsAt": "2026-12-06T12:15:51+00:00",
+  "fetchedAt": "2026-12-06T12:30:50+00:00",
+  "quotesAt": "2026-12-06T12:30:50+00:00",
+  "newsAt": "2026-12-06T12:30:50+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -29,6 +29,12 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5valg2cXFMZnB4QllZelZkTEIyTDlIOXdoNWQ3S1RhMi0tWDNES011OWRQR3UxOEtPTlhnbWkyR2syQloxMlZSRVFsVl9wV0JrdEtXSEZNOE1CVmlKaWJj0gFfQVVfeXFMTk1VWXRBNU9DaFZzcTNlNTBISU5xcGFIV0dLOXVrMmlRVUF5c2hkUnVvTjRVNlI1LUFNSk1Tb0tmX2xMbG5JWUhGS0NHSzZpNXlnQ20yZmpqaGJDanZyb0E?oc=5",
       "s": "경향신문",
       "d": "2026-12-06T11:59:00+00:00"
+    },
+    {
+      "t": "호주·캐나다 기준금리 8~9일 발표…직전 회의에선 나란히 인상",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55bDRqNm44NG84XzZqRDFRWEh0SmZsMElYRFBPcm1kLS1Ma1JFTHg3dkF2bTQ3OUN3cGFkOFVBWXExcTl4d3dsWHlFWXZRUElnVEZZaGw3VXBZeXVjT1hqOTkwQzhIZw?oc=5",
+      "s": "제민일보",
+      "d": "2026-12-06T11:56:40+00:00"
     },
     {
       "t": "미 증시, 6일부터 23시간 거래된다",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aNHZaS2JZSFNzZGx4N3VwLTY4SUg2amR5d1AzZk9iVlI3LTVqdEN5a0hxSDdPNC1KckgtS1dReEdqcjBmQTJnU0JWbW1zbThpZ0ZrMGtyanNWamFIUFc4Nw?oc=5",
       "s": "KBC광주방송",
       "d": "2026-12-06T10:41:40+00:00"
-    },
-    {
-      "t": "트럼프 \"금리 내려야\" 압박에도…연준 이달 인상 확률 100%",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtUFk1Z2RKRHV2OFZIcUlPblBadVpCUTZ4Tktua2ZRN1g4ZHNtTVFObjVmVTUzX2hPRjR3M2lTdFhtdVBadUQzb0ZnYkFUSXpsdTN3MTVkWU5xdw?oc=5",
-      "s": "파이낸셜뉴스",
-      "d": "2026-12-06T10:34:20+00:00"
     }
   ],
   "asof": {},
