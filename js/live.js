@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-06T21:30:07+00:00",
-  "quotesAt": "2026-12-06T21:30:07+00:00",
-  "newsAt": "2026-12-06T21:30:07+00:00",
+  "fetchedAt": "2026-12-06T21:45:07+00:00",
+  "quotesAt": "2026-12-06T21:45:07+00:00",
+  "newsAt": "2026-12-06T21:45:07+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -25,6 +25,48 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "[뉴욕증시 주간전망] 연준, 25bp 금리 인상 유력...글로벌 증시 '슈퍼 위크' 돌입",
+      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd1dXOHRIVUVrRjM4WWI0TFNWMW5xWTAxbkRKLVNFbGQxTDdWMExKeFNXdzdZb1BTYmpGN1Fja3VfYldPenM2d2ZTck5VQ1pPXzl4YWVaYXp1a0JWRWI3SzJCVzRwQTVQRldOQ2pXQzF5d0ViWGRDMXFzTGZfMTc0YjRVY3c?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-06T21:39:36+00:00"
+    },
+    {
+      "t": "OECD, 한국 성장률 3.8%로 상향…반도체 호황에도 '성장의 불균형' 과제",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xZGd4Y2dSZ0hrckkwSk1PR01hekFsSV9HZnh4VUpHQmNqamYxT3lYeG5sLWJLbG1MVWhaV3pNWkNPQVNXdlpiWmV4NXpDOFR0bldQZmNqMURrcUhTd3JMTnNWNnA?oc=5",
+      "s": "지이코노미",
+      "d": "2026-12-06T21:36:21+00:00"
+    },
+    {
+      "t": "트럼프 \"금리 대폭 내려야\"…인상 전망 속 연준 압박",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SS3pqZnh3X3d6LWMxUjhKSW9oMWxJSF94SmtILXpSZ2ZQcGl6Z092aWpEVDBGR1E0YXRaSEM1VHFzeklNd3ZDYnN1UXk5eDNwT1ByMjZqN19yZw?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-06T21:34:13+00:00"
+    },
+    {
+      "t": "[김근동 박사의 경제칼럼] 왜 한국의 AI용 메모리 반도체 산업계는 첨단 패키징 사업에 매달리고 있을까",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE85U3NTUUZ5WUxGSThzalNIdDdUa25NR3VoMWNMQ3BDazc0bUdyQlNoVmoxam1oMXRjVlJsb1BQQ29uMG95RE1LV3daWF9jN0hpTjJvMF90UjZXcTFTb090ZWI5MW9QdlhtellDcFdTaERZZw?oc=5",
+      "s": "아웃소싱타임스",
+      "d": "2026-12-06T21:34:01+00:00"
+    },
+    {
+      "t": "[뉴욕 주간전망] FOMC 및 미 물가지표에 주목",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SRjlQbU5hYXBzdVdHNEJMUHdLX2N2YmhpbEI3NTFfS2piYWVxWUV3SGItaXNQcVNUd0ZocHBjampRMjBFLU13MV8ySUoyckw2MzlzU2ZER29ZYlJGV092MU51X016TjhPYXdvM2lsTmdiZw?oc=5",
+      "s": "오피니언뉴스",
+      "d": "2026-12-06T21:30:00+00:00"
+    },
+    {
+      "t": "SK하이닉스 319억 담은 상위 고객…반도체만 6종목",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wM2p1RW5rVnI2WDZ6UlNVM3RocEZkUmZIRlNIc3NkcmtzMkQ0OHlpMVp5dVFQelBBTjh2Y29IRzBRdFVqWnNhTFNCWjJ3Ny1LQW5ORXBNejJabFNnVldZcm1xWm41MVU?oc=5",
+      "s": "자본시장뉴스",
+      "d": "2026-12-06T21:30:00+00:00"
+    },
+    {
+      "t": "이번 주 연준 금리 결정, 트럼프 재차 압박 “대폭 인하 필요”",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14WUsta1hQVFJmY01ZeHFNcExDWlQyTjFQODF2RjdFNnI3WnZ4RUJsNkVmdnI1akFheDlUOUNTYXBnYlBMRFRLZlNEd2tjYk4xSmZrZURpYUFFdzg0WWR1WnZDdTZOQQ?oc=5",
+      "s": "KBS 뉴스",
+      "d": "2026-12-06T21:20:00+00:00"
+    },
+    {
       "t": "트럼프 \"높은 금리 연준 잘못…대폭 인하 필요\"",
       "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oc005dUNvX190bmhyMFJuakNIaGhfeFpRQWs4Y1J5RHFENmtFSHJDbUowdE1FaUhBQlpNRlZPd25pdEozbmZUWlgzaFhSSHN4TElmcklyV1hoYVhCbkl6NHF1RmFPdTVwUkHSAWZBVV95cUxNYU9KZVh2QXRNbjNiUU5ZTDJ5UTIyWHpXMkNfMS1uendLTFFsMHN6aER1cWZNcXJPcVd5c0RjeFlWdnNEaW1fdkNfRW1YRWhvRGJJVUNpa2FFWEhCOVJlV1dJdGZvUmc?oc=5",
       "s": "SBS 뉴스",
@@ -41,48 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkUU1RQVhta09saVhYQWZpRlBkTExNV2xjc3ZzWjFSRnZUZzRkSTB5ODNhcXI2YjRFc1BmeWtOMTJHSEdicnI3cmZoV3J6aXFiX1Z6Q2ZuYmNDX0d0Wk8wTWJmV1F0MHlvYjB4Z3hTTkVyaTUySGc?oc=5",
       "s": "데일리카",
       "d": "2026-12-06T21:13:48+00:00"
-    },
-    {
-      "t": "중소기업 대출 변동금리 80% 육박…이자 부담 커지나",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xUXd3Y1A0bEdveTNxMzAxZmt3MUVGZzZqRURfZy13S3NpMmZBMC1XYVVDWWFsNW5QVGFKLUhNVUNhVHlNaS10ZTFKaE4zeURpR0xPc3FMUS1tQnM?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-06T21:13:01+00:00"
-    },
-    {
-      "t": "트럼프 \"금리 크게 내려야\"‥압박에도 인상 전망",
-      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwWkdhUkU3WmlTaURMQ1M3Q1lUc1VQMzlnbWIyWmRJUDhGZk42VzlDZU1yVjlBQURKdW9FeDYybjQ5NnI3dmFnVktjSVk3YXpfYWp3VHFmdFQ2ZC1uV1BUNlJ2YUpaVWpYTFFTdlhZYkdxTmk0Z0M0UVZB0gF6QVVfeXFMUERlMDNnYXN1Q0puUklXWE9menNZWHA5MGlzZVl5dnQxQmlQX1NKT3hCODg3REJyQ1pKV3RrbkdsT1NCV1Blenk4a2x5cHNyRXY5ejRGQko4cHdPbGIwUEJ4UXlqRGdsdGxEVUtEdnNUZWwyb0VodE9IR3c?oc=5",
-      "s": "MBC 뉴스",
-      "d": "2026-12-06T21:10:48+00:00"
-    },
-    {
-      "t": "트럼프, 올해 마지막 FOMC 앞두고 금리 인하 촉구",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vR25nb0lKQlV0OGxYS3RJVkRPOTNTSzNkblQ0WW1HVG5mcDhERkZaQmJONkYzVEp4a0Njd2dIMUg1NGVUVkkwSkZTSmVIWDJ4dnB5STNGV2d5d9IBWEFVX3lxTE9RM1diSDVPSjVtaERPeXFuZFdCQzJLTnU4TVVDYTJMSnRPZkFPZjRmclliaXdrRnFfWUNlMTY0S0JyMnduT1hQa3p6OURhTmw0YWZZRm90SFQ?oc=5",
-      "s": "아주경제",
-      "d": "2026-12-06T21:09:32+00:00"
-    },
-    {
-      "t": "[황병성 칼럼] 반도체의 빛과 그늘",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yVXJZSzcyeGRwM2JZNExCSHpNY0dDV2YxM0lwYTQwalJVOXlsQVkyQUROd3F0azlyUTItNzNwUm5SVmNxTFUzcExxZzc1cEs2VzQxdEJ1V1o4aHNBMDAxZGtyVlR0Z0dUbHc?oc=5",
-      "s": "철강금속신문",
-      "d": "2026-12-06T21:05:00+00:00"
-    },
-    {
-      "t": "오픈AI發 충격에 다시 흔들린 코스피…이번주 FOMC '촉각'",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzLWxxakVlMTlfMGdRXzJXWk0yQUxzVks5bkkyZUhpdHhILUVvNzFuNVJYVkJubTNlTlVGU3phY05oTXZPdmwwS0l0N0tIZldCNUwwR3RoNDRMUlEzaWFJ?oc=5",
-      "s": "MTN 머니투데이방송",
-      "d": "2026-12-06T21:00:30+00:00"
-    },
-    {
-      "t": "[김대호 인물] 케빈워시 연준 FOMC 의장... 트럼프 긴급통화",
-      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTElnZXZsVnRlQ2QyRnYxTnVWTFhrdW1pVDFKQmludHZpcHhhNzJpRnpCZTJhUUNjRzZjZDJqMlI0RjhoOS1Rb28waThUMEJSaHRIWU9KeVR6b1dMUEpXNU40WkVSQXlOVTdvNDBiUzNoVE4yTGhKcnl4Q09jSmNYUFY2cWJocmtu?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-06T21:00:27+00:00"
-    },
-    {
-      "t": "증시 급락에 자산운용사 과반이 3분기 '적자 쇼크'",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aTUtUbEpOY2o4eFR6U1VMdG5uVFNtWjRFUlNjaVF1TXRjbEVXZnJ0MWo3WHo3R3dlTVdlY0pNaGh5Q3psTFhaOVVBdktFRmtCMERpY1hyc3ZIVXRTdmFzTG51UmdTbVJwcHgzejJ4Znc?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-06T21:00:19+00:00"
     }
   ],
   "asof": {},
