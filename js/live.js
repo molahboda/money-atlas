@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-06T11:15:51+00:00",
-  "quotesAt": "2026-12-06T11:15:51+00:00",
-  "newsAt": "2026-12-06T11:15:51+00:00",
+  "fetchedAt": "2026-12-06T11:30:51+00:00",
+  "quotesAt": "2026-12-06T11:30:51+00:00",
+  "newsAt": "2026-12-06T11:30:51+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -24,6 +24,12 @@ window.LIVE_DATA = {
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "이번주 데답 체크리스트(12/7~12/11): 연준 인상·물가·브로드컴이 목요일 하루에, 엔비디아 10-Q 마감",
+      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWVjYktoY1E3U0tIN1IzYmF6bTBJc0h3ZHAwSGVOZ0pONUxVWnBtWHBCb1drc3pLZl9CbGExdVNFYTZVclEzZDMwUnA3bDFRMFVONVJsa0ZoZ1kyenhvWkVSdGhaWFpJWjNjc0xOaVNDSFdENm1zSXJCdUxOS3I1WWh5ZjhIUWFfYVZyZXRtSTNsQUUx?oc=5",
+      "s": "네이버 프리미엄콘텐츠",
+      "d": "2026-12-06T11:19:00+00:00"
+    },
     {
       "t": "멀미 나는 '롤러코스피'…실적 꾸준한 종목으로 피난 갈까 [투자톡]",
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfTlF5TklvcjdIdm1HSjA3cHgxRUtsY0dXRjVMakgtTlpRdzJOZGtOZWVnMm9uSXVxWTlnU0FOMXNEaW5FdTdTOFdfWjU1WjFsX05UcW80TVZydw?oc=5",
@@ -67,22 +73,16 @@ window.LIVE_DATA = {
       "d": "2026-12-06T10:16:00+00:00"
     },
     {
+      "t": "‘10년째 2%’⋯ 한은, 이달 중순 물가목표치 변동여부 결정",
+      "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BQ1ljSWZGLTNpZElFTENqV0dhd1E1dlpYWXoyWnpVT2pqUnFzQjRYZFYyYjJMNE9TUV9xeUNZSlpIakh6bk93alBLbG1UbDcxOXBVeUdKU18?oc=5",
+      "s": "국민일보",
+      "d": "2026-12-06T10:05:15+00:00"
+    },
+    {
       "t": "“장기 긴축, 침체 불러⋯ 한은 물가 목표 2.5%로 높여야”",
       "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CUDNxdjJOZldzZnZCdG0wNnVnV3BKeTZvLWI5dFhoNlZpU29PMUFkcGlPNW81VEJHb1VfLVZncjdrdFJqdGZVcUktcmlCMVhSSmtKa2Nlc3o?oc=5",
       "s": "국민일보",
       "d": "2026-12-06T09:58:59+00:00"
-    },
-    {
-      "t": "트럼프 \"美서 생산 안 하면 300% 관세\"…韓 포함 교역국 압박",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PcHJibzA0eWlkckhxdmJwZkZWWUNHNzdoWGdOdmQ5NnVKMnFaWHRpZEhQTVo4dmU0SzlPZWZ6OFNnV1ZwYlo0UDFjZkhBSTBjTFBTYXBGSGRsVTl0UFFaVFVwWnFkZGpr0gFuQVVfeXFMTzlJUWhtZkI3bmtOdDllZXlpQVpKZHIydWR5Nmw2Z2x1T0pYbFpraGVBT2VSWFk2MVloOTE5ck5pMVRsRDdWdkJzaXBGYnEzcjdIWlpXR0tnWGpPbzhQejRDWjRjUlFaYzRLRFliY3c?oc=5",
-      "s": "머니투데이",
-      "d": "2026-12-06T09:58:37+00:00"
-    },
-    {
-      "t": "트럼프 관세 압박 속 TSMC “투자 확대” SK는 “철회”",
-      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TR3dZYjcwbkF6bFA0RWxNaHNjMUlhNU1ZNWpTWEFPVzVja1N0MDVfRnBPTzRRbEZMdmR6NGxvaXdNV05vNjU1ZzVRVWRybTNBaS1xYtIBVEFVX3lxTE1TR3dZYjcwbkF6bFA0RWxNaHNjMUlhNU1ZNWpTWEFPVzVja1N0MDVfRnBPTzRRbEZMdmR6NGxvaXdNV05vNjU1ZzVRVWRybTNBaS1xYg?oc=5",
-      "s": "세계일보",
-      "d": "2026-12-06T09:44:37+00:00"
     }
   ],
   "asof": {},
