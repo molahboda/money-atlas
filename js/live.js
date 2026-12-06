@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-06T11:30:51+00:00",
-  "quotesAt": "2026-12-06T11:30:51+00:00",
-  "newsAt": "2026-12-06T11:30:51+00:00",
+  "fetchedAt": "2026-12-06T11:45:51+00:00",
+  "quotesAt": "2026-12-06T11:45:51+00:00",
+  "newsAt": "2026-12-06T11:45:51+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -24,6 +24,12 @@ window.LIVE_DATA = {
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "삼전 전삼노, ‘반도체 성과급 저지’ 법적 대응",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LeXZGQzl1RGc1MVUwQ00takpzMVpUcm1aTmxucDY0bGxRRFFfb1JQMEozVGxsS05RTFNNOVVNNmo1ODQwQWxrX1VPelBlVnV2V3dSYlBLd2xuUdIBX0FVX3lxTE5CMVExdXprdDBCRTdOb1VmOVB1cEZyWnMtc0t4Vm4xVkc0eE1JUDFHSW1NMXliZ2J6VzRFNVFrSnlHd2J3TjZHd0NVWmdVWExMWi10a1QybE9qckI2QXhB?oc=5",
+      "s": "경향신문",
+      "d": "2026-12-06T11:26:00+00:00"
+    },
     {
       "t": "이번주 데답 체크리스트(12/7~12/11): 연준 인상·물가·브로드컴이 목요일 하루에, 엔비디아 10-Q 마감",
       "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWVjYktoY1E3U0tIN1IzYmF6bTBJc0h3ZHAwSGVOZ0pONUxVWnBtWHBCb1drc3pLZl9CbGExdVNFYTZVclEzZDMwUnA3bDFRMFVONVJsa0ZoZ1kyenhvWkVSdGhaWFpJWjNjc0xOaVNDSFdENm1zSXJCdUxOS3I1WWh5ZjhIUWFfYVZyZXRtSTNsQUUx?oc=5",
@@ -71,12 +77,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3gzWEp4YUtIemN2SVpIemlOVUZEd09UNG9JSXJidjcxVUdDNWVwSmNqZ1g0VHFQajBoYjlZNmRpX1lKNk15LUR3TmZjTlhkM25rSTUxWmtZOTlQWGU4OElzOW9rNUJGYzJJMml0TEYyTlloSTJsS1FQZVhwdzVMRmw5WlpQc1JfOHJz?oc=5",
       "s": "국제신문",
       "d": "2026-12-06T10:16:00+00:00"
-    },
-    {
-      "t": "‘10년째 2%’⋯ 한은, 이달 중순 물가목표치 변동여부 결정",
-      "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BQ1ljSWZGLTNpZElFTENqV0dhd1E1dlpYWXoyWnpVT2pqUnFzQjRYZFYyYjJMNE9TUV9xeUNZSlpIakh6bk93alBLbG1UbDcxOXBVeUdKU18?oc=5",
-      "s": "국민일보",
-      "d": "2026-12-06T10:05:15+00:00"
     },
     {
       "t": "“장기 긴축, 침체 불러⋯ 한은 물가 목표 2.5%로 높여야”",
