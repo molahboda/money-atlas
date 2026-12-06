@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-06T21:00:58+00:00",
-  "quotesAt": "2026-12-06T21:00:58+00:00",
-  "newsAt": "2026-12-06T15:30:56+00:00",
+  "fetchedAt": "2026-12-06T21:15:07+00:00",
+  "quotesAt": "2026-12-06T21:15:07+00:00",
+  "newsAt": "2026-12-06T21:15:07+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -25,64 +25,64 @@ window.LIVE_DATA = {
   },
   "news": [
     {
-      "t": "[속보] \"일본은행, 기준금리 1.5%로 인상 방침\"",
-      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1aFlCVTVzcTlqVW5XYXJFY2hKYmtiR0JESjRKcmRvQ3laN1Z4WXBiVkN6aEpTOXRielZWcGhNS2dLSmtRakExeXVudw?oc=5",
-      "s": "아이뉴스24",
-      "d": "2026-12-06T12:36:59+00:00"
+      "t": "“데이터센터에 불똥”..美, 中 AI 반도체 우회로 차단",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4za2lIZGpyakhmZGZVYWhKajNNZWVGVnJfMHdHVkYyOXEyajI2MC0zc29aUGFCbDN4b3hrcHpCelVqWTh5aFVxZFRMekhyaU1TeGlSdEU5akRZY1AwaURPbVZzeFV4cmU0ekZ6LXpxUUN4UC0tWEE?oc=5",
+      "s": "데일리카",
+      "d": "2026-12-06T21:13:50+00:00"
     },
     {
-      "t": "은행권 정기예금 금리 줄인상…1년 만기 최고 연 4.15%",
-      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0NPRE50bnJEUXl3NmhvZTFHd1JnRkVaa0o4NE5ndE9YVDdZYzYwdk5Xc2ZNODN0cDJPV1AxNURNdnBCbk43QzhkTHZjZXBveE9BV1pGZ0xCX1oxYWZCaXhFZWM4MU5JNGRtdlpLcXVpQ3lOSlBOek55UGlESjBhZQ?oc=5",
-      "s": "이데일리",
-      "d": "2026-12-06T12:32:43+00:00"
+      "t": "트럼프, 올해 마지막 FOMC 앞두고 금리 인하 촉구",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vR25nb0lKQlV0OGxYS3RJVkRPOTNTSzNkblQ0WW1HVG5mcDhERkZaQmJONkYzVEp4a0Njd2dIMUg1NGVUVkkwSkZTSmVIWDJ4dnB5STNGV2d5d9IBWEFVX3lxTE9RM1diSDVPSjVtaERPeXFuZFdCQzJLTnU4TVVDYTJMSnRPZkFPZjRmclliaXdrRnFfWUNlMTY0S0JyMnduT1hQa3p6OURhTmw0YWZZRm90SFQ?oc=5",
+      "s": "아주경제",
+      "d": "2026-12-06T21:09:32+00:00"
     },
     {
-      "t": "[포토뉴스]선뜻 사기 겁나네…내구재 물가, 17년2개월 만에 최대폭 상승",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NVVl0QTVPQ2hWc3EzZTUwSElOcXBhSFdHSzl1azJpUVVBeXNoZFJ1b040VTZSNS1BTUpNU29LZl9sTGxuSVlIRktDR0s2aTV5Z0NtMmZqamhiQ2p2cm9B0gFfQVVfeXFMTk1VWXRBNU9DaFZzcTNlNTBISU5xcGFIV0dLOXVrMmlRVUF5c2hkUnVvTjRVNlI1LUFNSk1Tb0tmX2xMbG5JWUhGS0NHSzZpNXlnQ20yZmpqaGJDanZyb0E?oc=5",
-      "s": "경향신문",
-      "d": "2026-12-06T11:59:00+00:00"
+      "t": "[황병성 칼럼] 반도체의 빛과 그늘",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yVXJZSzcyeGRwM2JZNExCSHpNY0dDV2YxM0lwYTQwalJVOXlsQVkyQUROd3F0azlyUTItNzNwUm5SVmNxTFUzcExxZzc1cEs2VzQxdEJ1V1o4aHNBMDAxZGtyVlR0Z0dUbHc?oc=5",
+      "s": "철강금속신문",
+      "d": "2026-12-06T21:05:00+00:00"
     },
     {
-      "t": "호주·캐나다 기준금리 8~9일 발표…직전 회의에선 나란히 인상",
-      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55bDRqNm44NG84XzZqRDFRWEh0SmZsMElYRFBPcm1kLS1Ma1JFTHg3dkF2bTQ3OUN3cGFkOFVBWXExcTl4d3dsWHlFWXZRUElnVEZZaGw3VXBZeXVjT1hqOTkwQzhIZw?oc=5",
-      "s": "제민일보",
-      "d": "2026-12-06T11:56:40+00:00"
+      "t": "오픈AI發 충격에 다시 흔들린 코스피…이번주 FOMC '촉각'",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzLWxxakVlMTlfMGdRXzJXWk0yQUxzVks5bkkyZUhpdHhILUVvNzFuNVJYVkJubTNlTlVGU3phY05oTXZPdmwwS0l0N0tIZldCNUwwR3RoNDRMUlEzaWFJ?oc=5",
+      "s": "MTN 머니투데이방송",
+      "d": "2026-12-06T21:00:30+00:00"
     },
     {
-      "t": "미 증시, 6일부터 23시간 거래된다",
-      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcV80Q3F3djRKTG10YjRzX3BNWDY5RC00RFdqMEkwa2lfbzR2Y2VKZk0wUXBUZUJFUWgxLVpRd3JOM2x3RTRPOW44SmwydWtMeE16aWV4QmZSX01JT1BscHdnTHZONlNDSGdV0gFvQVVfeXFMUE04ZWVHNVR2U3ZQUFRuek5SSHJsd2tsdzdjaGdyNWVuVURBRlVjamZVOG16Tk54WW5XMV93NXd5WWdkSUZxM29xV3Q1QVVWMGJZRHpoa3ZrUHNzazhfNUsxQzByTzJPZzdmYm0xcVBZ?oc=5",
-      "s": "한스경제",
-      "d": "2026-12-06T11:30:00+00:00"
+      "t": "[김대호 인물] 케빈워시 연준 FOMC 의장... 트럼프 긴급통화",
+      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTElnZXZsVnRlQ2QyRnYxTnVWTFhrdW1pVDFKQmludHZpcHhhNzJpRnpCZTJhUUNjRzZjZDJqMlI0RjhoOS1Rb28waThUMEJSaHRIWU9KeVR6b1dMUEpXNU40WkVSQXlOVTdvNDBiUzNoVE4yTGhKcnl4Q09jSmNYUFY2cWJocmtu?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-06T21:00:27+00:00"
     },
     {
-      "t": "삼전 전삼노, ‘반도체 성과급 저지’ 법적 대응",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LeXZGQzl1RGc1MVUwQ00takpzMVpUcm1aTmxucDY0bGxRRFFfb1JQMEozVGxsS05RTFNNOVVNNmo1ODQwQWxrX1VPelBlVnV2V3dSYlBLd2xuUdIBX0FVX3lxTE5CMVExdXprdDBCRTdOb1VmOVB1cEZyWnMtc0t4Vm4xVkc0eE1JUDFHSW1NMXliZ2J6VzRFNVFrSnlHd2J3TjZHd0NVWmdVWExMWi10a1QybE9qckI2QXhB?oc=5",
-      "s": "경향신문",
-      "d": "2026-12-06T11:26:00+00:00"
+      "t": "증시 급락에 자산운용사 과반이 3분기 '적자 쇼크'",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aTUtUbEpOY2o4eFR6U1VMdG5uVFNtWjRFUlNjaVF1TXRjbEVXZnJ0MWo3WHo3R3dlTVdlY0pNaGh5Q3psTFhaOVVBdktFRmtCMERpY1hyc3ZIVXRTdmFzTG51UmdTbVJwcHgzejJ4Znc?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-06T21:00:19+00:00"
     },
     {
-      "t": "이번주 데답 체크리스트(12/7~12/11): 연준 인상·물가·브로드컴이 목요일 하루에, 엔비디아 10-Q 마감",
-      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWVjYktoY1E3U0tIN1IzYmF6bTBJc0h3ZHAwSGVOZ0pONUxVWnBtWHBCb1drc3pLZl9CbGExdVNFYTZVclEzZDMwUnA3bDFRMFVONVJsa0ZoZ1kyenhvWkVSdGhaWFpJWjNjc0xOaVNDSFdENm1zSXJCdUxOS3I1WWh5ZjhIUWFfYVZyZXRtSTNsQUUx?oc=5",
+      "t": "증시 조정에 운용사도 실적 쇼크…3분기 순익 93.5% 급감",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IWjdtdmN4c3BZdEpwVVVHMEtKaWgtUk9oLTlwU1k4ZlU1a2FDci1XZVZFVU84SWtmakZTbzh3dFd0Qkc2bXZKb25sZE8yV2lfcFZUcUR0cnhkakFiVGdtaGM2RVFvdUFCQUE?oc=5",
+      "s": "비즈워치",
+      "d": "2026-12-06T21:00:03+00:00"
+    },
+    {
+      "t": "[미리보는 증시재료] 美 FOMC에 쏠린 눈…테슬라·스페이스X 합병 '촉각'",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVUy1ETTI4VGswTHZqU1lhQUhWWW1BQ2pyamxpQU9LcXlDWDdzcEp6dXF6WVVCbTM3bVZIYmpvZ2I4VWtteXFyM2tVYjdCNVFQSUVid3hheVF1Vjdj?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-06T21:00:00+00:00"
+    },
+    {
+      "t": "다시 고꾸라진 코스피…美 금리 인상 횟수 줄면 '추가 상승'",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BMGIxN2l1OWtKX0RLeUgzNFo3ZDFHcFhzYWszaVNLdmdtR21Tb2lnZUtnVXdxQkM3dTlteVJRYzIwb3ZpdmwycUhMY2pIbHA0bHZvMVcxMUN4Q2NDOW9j?oc=5",
+      "s": "뉴스1",
+      "d": "2026-12-06T21:00:00+00:00"
+    },
+    {
+      "t": "오픈AI 매출 성장세 막혔다? 흔들리는 세계 증시",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEY2enNBenV0V1JfM0pBdVlmTlJwVENpa0otcEtBMU9oTEVvejRiMVVGWTZScDRZbDFuZl8wck8taXRTQVhNV0c1dXJLODEzY3hvOFdvelEzWWRPMTU1UFVlVUZrZ20yNndQMFZkd3NaRGVjS01yNDRCU1hwYl96dw?oc=5",
       "s": "네이버 프리미엄콘텐츠",
-      "d": "2026-12-06T11:19:00+00:00"
-    },
-    {
-      "t": "코스피 18% 폭락에도 조용히 웃었다…공통점 살펴보니 [투자톡]",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfTlF5TklvcjdIdm1HSjA3cHgxRUtsY0dXRjVMakgtTlpRdzJOZGtOZWVnMm9uSXVxWTlnU0FOMXNEaW5FdTdTOFdfWjU1WjFsX05UcW80TVZydw?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-06T11:00:01+00:00"
-    },
-    {
-      "t": "[주간증시전망] 엔비디아 악재, 외국인 매도 전환···코스피 5200선 지켜낼까",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lREdIa0lXQ3VwckRMWXQtX3VoRUdhQTFrN1phMVdvT2xpaWJPMXpWMUhCUmRCUTlQalhsMGNsU1k1SWNZazEzMkJDTEt3T0dXZG1vTm9OdmVCNGYzSmo2dUhBQm1TMWJEMHc?oc=5",
-      "s": "서울파이낸스",
-      "d": "2026-12-06T11:00:00+00:00"
-    },
-    {
-      "t": "韓, 연구용원자로 이어 반도체 소재 생산기술까지 “요르단에 수출”",
-      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPc2MtZnJtTDBYM3FWZFJ3WjhwdHdHTWs3eXJBSmFaTjVyRnhaSVJtSDgzalRNUGVZYUJtYktmWDhtdXN6VjBqN2JUblIzVkUwa3VTbXlkdkY0YWJITGVuT0R6SXJEZw?oc=5",
-      "s": "인사이트N파워",
-      "d": "2026-12-06T10:58:57+00:00"
+      "d": "2026-12-06T21:00:00+00:00"
     }
   ],
   "asof": {},
