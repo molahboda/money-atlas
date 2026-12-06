@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-06T21:15:07+00:00",
-  "quotesAt": "2026-12-06T21:15:07+00:00",
-  "newsAt": "2026-12-06T21:15:07+00:00",
+  "fetchedAt": "2026-12-06T21:30:07+00:00",
+  "quotesAt": "2026-12-06T21:30:07+00:00",
+  "newsAt": "2026-12-06T21:30:07+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -25,10 +25,34 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "트럼프 \"높은 금리 연준 잘못…대폭 인하 필요\"",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oc005dUNvX190bmhyMFJuakNIaGhfeFpRQWs4Y1J5RHFENmtFSHJDbUowdE1FaUhBQlpNRlZPd25pdEozbmZUWlgzaFhSSHN4TElmcklyV1hoYVhCbkl6NHF1RmFPdTVwUkHSAWZBVV95cUxNYU9KZVh2QXRNbjNiUU5ZTDJ5UTIyWHpXMkNfMS1uendLTFFsMHN6aER1cWZNcXJPcVd5c0RjeFlWdnNEaW1fdkNfRW1YRWhvRGJJVUNpa2FFWEhCOVJlV1dJdGZvUmc?oc=5",
+      "s": "SBS 뉴스",
+      "d": "2026-12-06T21:15:37+00:00"
+    },
+    {
       "t": "“데이터센터에 불똥”..美, 中 AI 반도체 우회로 차단",
       "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4za2lIZGpyakhmZGZVYWhKajNNZWVGVnJfMHdHVkYyOXEyajI2MC0zc29aUGFCbDN4b3hrcHpCelVqWTh5aFVxZFRMekhyaU1TeGlSdEU5akRZY1AwaURPbVZzeFV4cmU0ekZ6LXpxUUN4UC0tWEE?oc=5",
       "s": "데일리카",
       "d": "2026-12-06T21:13:50+00:00"
+    },
+    {
+      "t": "ASIC의 2028년 AI 반도체 출하량, 엔비디아 GPU 추월 전망..왜?",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkUU1RQVhta09saVhYQWZpRlBkTExNV2xjc3ZzWjFSRnZUZzRkSTB5ODNhcXI2YjRFc1BmeWtOMTJHSEdicnI3cmZoV3J6aXFiX1Z6Q2ZuYmNDX0d0Wk8wTWJmV1F0MHlvYjB4Z3hTTkVyaTUySGc?oc=5",
+      "s": "데일리카",
+      "d": "2026-12-06T21:13:48+00:00"
+    },
+    {
+      "t": "중소기업 대출 변동금리 80% 육박…이자 부담 커지나",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xUXd3Y1A0bEdveTNxMzAxZmt3MUVGZzZqRURfZy13S3NpMmZBMC1XYVVDWWFsNW5QVGFKLUhNVUNhVHlNaS10ZTFKaE4zeURpR0xPc3FMUS1tQnM?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-06T21:13:01+00:00"
+    },
+    {
+      "t": "트럼프 \"금리 크게 내려야\"‥압박에도 인상 전망",
+      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwWkdhUkU3WmlTaURMQ1M3Q1lUc1VQMzlnbWIyWmRJUDhGZk42VzlDZU1yVjlBQURKdW9FeDYybjQ5NnI3dmFnVktjSVk3YXpfYWp3VHFmdFQ2ZC1uV1BUNlJ2YUpaVWpYTFFTdlhZYkdxTmk0Z0M0UVZB0gF6QVVfeXFMUERlMDNnYXN1Q0puUklXWE9menNZWHA5MGlzZVl5dnQxQmlQX1NKT3hCODg3REJyQ1pKV3RrbkdsT1NCV1Blenk4a2x5cHNyRXY5ejRGQko4cHdPbGIwUEJ4UXlqRGdsdGxEVUtEdnNUZWwyb0VodE9IR3c?oc=5",
+      "s": "MBC 뉴스",
+      "d": "2026-12-06T21:10:48+00:00"
     },
     {
       "t": "트럼프, 올해 마지막 FOMC 앞두고 금리 인하 촉구",
@@ -59,30 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aTUtUbEpOY2o4eFR6U1VMdG5uVFNtWjRFUlNjaVF1TXRjbEVXZnJ0MWo3WHo3R3dlTVdlY0pNaGh5Q3psTFhaOVVBdktFRmtCMERpY1hyc3ZIVXRTdmFzTG51UmdTbVJwcHgzejJ4Znc?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-06T21:00:19+00:00"
-    },
-    {
-      "t": "증시 조정에 운용사도 실적 쇼크…3분기 순익 93.5% 급감",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IWjdtdmN4c3BZdEpwVVVHMEtKaWgtUk9oLTlwU1k4ZlU1a2FDci1XZVZFVU84SWtmakZTbzh3dFd0Qkc2bXZKb25sZE8yV2lfcFZUcUR0cnhkakFiVGdtaGM2RVFvdUFCQUE?oc=5",
-      "s": "비즈워치",
-      "d": "2026-12-06T21:00:03+00:00"
-    },
-    {
-      "t": "[미리보는 증시재료] 美 FOMC에 쏠린 눈…테슬라·스페이스X 합병 '촉각'",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVUy1ETTI4VGswTHZqU1lhQUhWWW1BQ2pyamxpQU9LcXlDWDdzcEp6dXF6WVVCbTM3bVZIYmpvZ2I4VWtteXFyM2tVYjdCNVFQSUVid3hheVF1Vjdj?oc=5",
-      "s": "뉴스핌",
-      "d": "2026-12-06T21:00:00+00:00"
-    },
-    {
-      "t": "다시 고꾸라진 코스피…美 금리 인상 횟수 줄면 '추가 상승'",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BMGIxN2l1OWtKX0RLeUgzNFo3ZDFHcFhzYWszaVNLdmdtR21Tb2lnZUtnVXdxQkM3dTlteVJRYzIwb3ZpdmwycUhMY2pIbHA0bHZvMVcxMUN4Q2NDOW9j?oc=5",
-      "s": "뉴스1",
-      "d": "2026-12-06T21:00:00+00:00"
-    },
-    {
-      "t": "오픈AI 매출 성장세 막혔다? 흔들리는 세계 증시",
-      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEY2enNBenV0V1JfM0pBdVlmTlJwVENpa0otcEtBMU9oTEVvejRiMVVGWTZScDRZbDFuZl8wck8taXRTQVhNV0c1dXJLODEzY3hvOFdvelEzWWRPMTU1UFVlVUZrZ20yNndQMFZkd3NaRGVjS01yNDRCU1hwYl96dw?oc=5",
-      "s": "네이버 프리미엄콘텐츠",
-      "d": "2026-12-06T21:00:00+00:00"
     }
   ],
   "asof": {},
