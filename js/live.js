@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-06T13:00:50+00:00",
-  "quotesAt": "2026-12-06T13:00:50+00:00",
-  "newsAt": "2026-12-06T13:00:50+00:00",
+  "fetchedAt": "2026-12-06T13:15:51+00:00",
+  "quotesAt": "2026-12-06T13:15:51+00:00",
+  "newsAt": "2026-12-06T13:15:51+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -38,7 +38,7 @@ window.LIVE_DATA = {
     },
     {
       "t": "[포토뉴스]선뜻 사기 겁나네…내구재 물가, 17년2개월 만에 최대폭 상승",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5valg2cXFMZnB4QllZelZkTEIyTDlIOXdoNWQ3S1RhMi0tWDNES011OWRQR3UxOEtPTlhnbWkyR2syQloxMlZSRVFsVl9wV0JrdEtXSEZNOE1CVmlKaWJj0gFfQVVfeXFMTk1VWXRBNU9DaFZzcTNlNTBISU5xcGFIV0dLOXVrMmlRVUF5c2hkUnVvTjRVNlI1LUFNSk1Tb0tmX2xMbG5JWUhGS0NHSzZpNXlnQ20yZmpqaGJDanZyb0E?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NVVl0QTVPQ2hWc3EzZTUwSElOcXBhSFdHSzl1azJpUVVBeXNoZFJ1b040VTZSNS1BTUpNU29LZl9sTGxuSVlIRktDR0s2aTV5Z0NtMmZqamhiQ2p2cm9B0gFfQVVfeXFMTk1VWXRBNU9DaFZzcTNlNTBISU5xcGFIV0dLOXVrMmlRVUF5c2hkUnVvTjRVNlI1LUFNSk1Tb0tmX2xMbG5JWUhGS0NHSzZpNXlnQ20yZmpqaGJDanZyb0E?oc=5",
       "s": "경향신문",
       "d": "2026-12-06T11:59:00+00:00"
     },
