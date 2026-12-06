@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-06T12:45:50+00:00",
-  "quotesAt": "2026-12-06T12:45:50+00:00",
-  "newsAt": "2026-12-06T12:45:50+00:00",
+  "fetchedAt": "2026-12-06T13:00:50+00:00",
+  "quotesAt": "2026-12-06T13:00:50+00:00",
+  "newsAt": "2026-12-06T13:00:50+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -29,6 +29,12 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1aFlCVTVzcTlqVW5XYXJFY2hKYmtiR0JESjRKcmRvQ3laN1Z4WXBiVkN6aEpTOXRielZWcGhNS2dLSmtRakExeXVudw?oc=5",
       "s": "아이뉴스24",
       "d": "2026-12-06T12:36:59+00:00"
+    },
+    {
+      "t": "은행권 정기예금 금리 줄인상…1년 만기 최고 연 4.15%",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0NPRE50bnJEUXl3NmhvZTFHd1JnRkVaa0o4NE5ndE9YVDdZYzYwdk5Xc2ZNODN0cDJPV1AxNURNdnBCbk43QzhkTHZjZXBveE9BV1pGZ0xCX1oxYWZCaXhFZWM4MU5JNGRtdlpLcXVpQ3lOSlBOek55UGlESjBhZQ?oc=5",
+      "s": "이데일리",
+      "d": "2026-12-06T12:32:43+00:00"
     },
     {
       "t": "[포토뉴스]선뜻 사기 겁나네…내구재 물가, 17년2개월 만에 최대폭 상승",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPc2MtZnJtTDBYM3FWZFJ3WjhwdHdHTWs3eXJBSmFaTjVyRnhaSVJtSDgzalRNUGVZYUJtYktmWDhtdXN6VjBqN2JUblIzVkUwa3VTbXlkdkY0YWJITGVuT0R6SXJEZw?oc=5",
       "s": "인사이트N파워",
       "d": "2026-12-06T10:58:57+00:00"
-    },
-    {
-      "t": "[뉴욕증시-주간전망] 산타랠리 '분수령'···FOMC 점도표·브로드컴 실적 '변수'",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zSTV4clJkSTVTWTYxbGZkdndvSGxPaW5VaW5CMHR1UnlJcmVtUmpaVkdaUkZNbFhzYXhCdUduaEk0WkV0S2FoQml2aVY3d1JtT1NVdHlhTDY1ejFaLXBLckFvc3pzT0FMWmc?oc=5",
-      "s": "서울파이낸스",
-      "d": "2026-12-06T10:43:08+00:00"
     }
   ],
   "asof": {},
