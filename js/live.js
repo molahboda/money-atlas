@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-06T11:00:51+00:00",
-  "quotesAt": "2026-12-06T11:00:51+00:00",
-  "newsAt": "2026-12-06T11:00:51+00:00",
+  "fetchedAt": "2026-12-06T11:15:51+00:00",
+  "quotesAt": "2026-12-06T11:15:51+00:00",
+  "newsAt": "2026-12-06T11:15:51+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "멀미 나는 '롤러코스피'…실적 꾸준한 종목으로 피난 갈까 [투자톡]",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfTlF5TklvcjdIdm1HSjA3cHgxRUtsY0dXRjVMakgtTlpRdzJOZGtOZWVnMm9uSXVxWTlnU0FOMXNEaW5FdTdTOFdfWjU1WjFsX05UcW80TVZydw?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-06T11:00:01+00:00"
+    },
+    {
+      "t": "[주간증시전망] 엔비디아 악재, 외국인 매도 전환···코스피 5200선 지켜낼까",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lREdIa0lXQ3VwckRMWXQtX3VoRUdhQTFrN1phMVdvT2xpaWJPMXpWMUhCUmRCUTlQalhsMGNsU1k1SWNZazEzMkJDTEt3T0dXZG1vTm9OdmVCNGYzSmo2dUhBQm1TMWJEMHc?oc=5",
+      "s": "서울파이낸스",
+      "d": "2026-12-06T11:00:00+00:00"
+    },
     {
       "t": "韓, 연구용원자로 이어 반도체 소재 생산기술까지 “요르단에 수출”",
       "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPc2MtZnJtTDBYM3FWZFJ3WjhwdHdHTWs3eXJBSmFaTjVyRnhaSVJtSDgzalRNUGVZYUJtYktmWDhtdXN6VjBqN2JUblIzVkUwa3VTbXlkdkY0YWJITGVuT0R6SXJEZw?oc=5",
@@ -49,12 +61,6 @@ window.LIVE_DATA = {
       "d": "2026-12-06T10:34:20+00:00"
     },
     {
-      "t": "“일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달”",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WSnMzVkp3djQ5R25TejgtUGZjZ29YZ3pfRnJRcHU3eFNtMlFtYzNFZWkzaXZuR2FRSndDclNvTkxwZXlwZ1hqYjBiUzg1WWFTR1ZOOXpfajgyYUU?oc=5",
-      "s": "KBS 뉴스",
-      "d": "2026-12-06T10:18:00+00:00"
-    },
-    {
       "t": "코스피 V자 반등? 하락 지속? 갑론을박",
       "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3gzWEp4YUtIemN2SVpIemlOVUZEd09UNG9JSXJidjcxVUdDNWVwSmNqZ1g0VHFQajBoYjlZNmRpX1lKNk15LUR3TmZjTlhkM25rSTUxWmtZOTlQWGU4OElzOW9rNUJGYzJJMml0TEYyTlloSTJsS1FQZVhwdzVMRmw5WlpQc1JfOHJz?oc=5",
       "s": "국제신문",
@@ -73,16 +79,10 @@ window.LIVE_DATA = {
       "d": "2026-12-06T09:58:37+00:00"
     },
     {
-      "t": "미, 금리 인상 유력…올해 마지막 정례회의에 눈길",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QT2x6bXFReFNyTlFNWUcyaU9INi1Mdk1abXRnaUxPMUtKTVFWQ2xpSEliMDl5bkx5cWhJYUVTT3dKcmJkejM4alpNb1p2aG5EekNOcE1XZU1kZmk3ZS1HRFZFWWJVZERxSVlDTERFWUd2UQ?oc=5",
-      "s": "한겨레",
-      "d": "2026-12-06T09:44:00+00:00"
-    },
-    {
-      "t": "19년來 최저치 찍은 원·엔 환율…더 떨어진다는데[주末머니]",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HQkExMGlrR0U2bEpCQnhnTDF6VWYtc09RTS1ES2l4N3hKYkh0VkU2dWxEN2VEd1RmWFN0QUZpZkhKX2phYnFILTk4X2hnTGlJT05UamQ3Mk1CWldFYV9xYQ?oc=5",
-      "s": "아시아경제",
-      "d": "2026-12-06T09:41:00+00:00"
+      "t": "트럼프 관세 압박 속 TSMC “투자 확대” SK는 “철회”",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TR3dZYjcwbkF6bFA0RWxNaHNjMUlhNU1ZNWpTWEFPVzVja1N0MDVfRnBPTzRRbEZMdmR6NGxvaXdNV05vNjU1ZzVRVWRybTNBaS1xYtIBVEFVX3lxTE1TR3dZYjcwbkF6bFA0RWxNaHNjMUlhNU1ZNWpTWEFPVzVja1N0MDVfRnBPTzRRbEZMdmR6NGxvaXdNV05vNjU1ZzVRVWRybTNBaS1xYg?oc=5",
+      "s": "세계일보",
+      "d": "2026-12-06T09:44:37+00:00"
     }
   ],
   "asof": {},
