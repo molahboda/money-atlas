@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-06T10:30:51+00:00",
-  "quotesAt": "2026-12-06T10:30:51+00:00",
-  "newsAt": "2026-12-06T10:30:51+00:00",
+  "fetchedAt": "2026-12-06T10:45:51+00:00",
+  "quotesAt": "2026-12-06T10:45:51+00:00",
+  "newsAt": "2026-12-06T10:45:51+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -24,6 +24,12 @@ window.LIVE_DATA = {
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "정기예금 금리 줄줄이 인상…증시 불안 속 예금잔액 7달째↑",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aNHZaS2JZSFNzZGx4N3VwLTY4SUg2amR5d1AzZk9iVlI3LTVqdEN5a0hxSDdPNC1KckgtS1dReEdqcjBmQTJnU0JWbW1zbThpZ0ZrMGtyanNWamFIUFc4Nw?oc=5",
+      "s": "KBC광주방송",
+      "d": "2026-12-06T10:41:40+00:00"
+    },
     {
       "t": "“일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달”",
       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WSnMzVkp3djQ5R25TejgtUGZjZ29YZ3pfRnJRcHU3eFNtMlFtYzNFZWkzaXZuR2FRSndDclNvTkxwZXlwZ1hqYjBiUzg1WWFTR1ZOOXpfajgyYUU?oc=5",
@@ -49,6 +55,12 @@ window.LIVE_DATA = {
       "d": "2026-12-06T09:53:00+00:00"
     },
     {
+      "t": "미, 금리 인상 유력…올해 마지막 정례회의에 눈길",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QT2x6bXFReFNyTlFNWUcyaU9INi1Mdk1abXRnaUxPMUtKTVFWQ2xpSEliMDl5bkx5cWhJYUVTT3dKcmJkejM4alpNb1p2aG5EekNOcE1XZU1kZmk3ZS1HRFZFWWJVZERxSVlDTERFWUd2UQ?oc=5",
+      "s": "한겨레",
+      "d": "2026-12-06T09:44:00+00:00"
+    },
+    {
       "t": "19년來 최저치 찍은 원·엔 환율…더 떨어진다는데[주末머니]",
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HQkExMGlrR0U2bEpCQnhnTDF6VWYtc09RTS1ES2l4N3hKYkh0VkU2dWxEN2VEd1RmWFN0QUZpZkhKX2phYnFILTk4X2hnTGlJT05UamQ3Mk1CWldFYV9xYQ?oc=5",
       "s": "아시아경제",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CRzZ6QUczTWdzYjRHdEhPb3ZzSXNKVWVTd1V4REtoTC11Vks3bzVlbloyVm1mZi1TN2psV0g1c1FkbjBHdnBiTTlMT3JwM0VRUjBjeW1aZkJLOXNhTEZsSXd3?oc=5",
       "s": "매일신문",
       "d": "2026-12-06T09:32:21+00:00"
-    },
-    {
-      "t": "[항동에서] 롤러코스터 탄 반도체 주가 'AI 버블' 때문일까?",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HT0V5UUxaVXdVZTNsWUtYbWRtckozZ0l5Y19iT2NvZU02MHNOcDA3VlZiR01GNzFOeV8xZVlvRVRZanVocTlGQW9rOXBfMFE5NTRkMzhuN1dZbFRKckdnWlBtUHlVM1FtVEJnM2hSUQ?oc=5",
-      "s": "인천일보",
-      "d": "2026-12-06T09:32:00+00:00"
-    },
-    {
-      "t": "트럼프, TSMC 애리조나 5공장 기공식 참석…“관세 정책 성과” 강조",
-      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00Zk1ZRDhPdVNMYUlrVGJfamtkaEJ6cEpsT1FDbWZ0aVpKZ2pxTUNfVjNaaHFvUVdlaW5KbXhPN2xYb2FUV2c5dDVFSEx5dw?oc=5",
-      "s": "전자신문",
-      "d": "2026-12-06T09:29:38+00:00"
     }
   ],
   "asof": {},
