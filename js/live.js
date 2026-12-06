@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-06T10:00:58+00:00",
-  "quotesAt": "2026-12-06T10:00:58+00:00",
-  "newsAt": "2026-12-06T10:00:58+00:00",
+  "fetchedAt": "2026-12-06T10:15:51+00:00",
+  "quotesAt": "2026-12-06T10:15:51+00:00",
+  "newsAt": "2026-12-06T10:15:51+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -25,64 +25,64 @@ window.LIVE_DATA = {
   },
   "news": [
     {
-      "t": "\"반도체 지배하는 자가 미래 지배\"…트럼프, TSMC 공장 착공식서 자신감",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vQ1g5cGZyWkM5T1VESy0zOTIzTnp2WkloLU1DVzRMX3B2cXlIRnBkYzA3V2R5Zi03YTZkU0FQZWRSaE10cXhETnVYQnExaVRpSXdsYlNWeXhNSTJIdmx5eEVJd3NwS0RB0gFuQVVfeXFMT1RPUFJmS1Fjb3AtUU5uMW8zZGpQZ1RGQUFhVV9EeDRaMnBYZ0wxcDdZSkN4QTkwZkJCSk1TX280eGQwcnhFRVgwek1VQWIwVzlWa2dzazYwQ1dQOVdzQ1htMndwWXFXMWo2MEUyeFE?oc=5",
-      "s": "머니투데이",
-      "d": "2026-12-05T19:18:32+00:00"
+      "t": "“장기 긴축, 침체 불러⋯ 한은 물가 목표 2.5%로 높여야”",
+      "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CUDNxdjJOZldzZnZCdG0wNnVnV3BKeTZvLWI5dFhoNlZpU29PMUFkcGlPNW81VEJHb1VfLVZncjdrdFJqdGZVcUktcmlCMVhSSmtKa2Nlc3o?oc=5",
+      "s": "국민일보",
+      "d": "2026-12-06T09:58:59+00:00"
     },
     {
-      "t": "미 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kSlpuOFZULTNIejRyU0g3NjJxZEtiSmh5SGIwc2pWZjI5bVEwUGhVZXhWd3dDc09iMkxiNWZWVGxOUVZuRnJScF9PSHNZVUlmQU95WE1KVVZJNzRUNldwRXdHLXgyRlBPdFE?oc=5",
-      "s": "SBS 뉴스",
-      "d": "2026-12-05T18:27:13+00:00"
+      "t": "안도걸 의원, ‘인공지능반도체 진흥법’ 대표발의…국산 NPU 육성 나선다",
+      "u": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9DaUg3amJVTTJzelVrcGFwdF9yVlJIZDZuMmpkWHphTlJwU1JvME1pNTljUjR3c2FmWEhVdDVRb3k4X3J2?oc=5",
+      "s": "일등방송",
+      "d": "2026-12-06T09:53:00+00:00"
     },
     {
-      "t": "美 국채금리 동반 하락…10년물 한때 5.01%까지 밀려",
-      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY0xwVXdmNkpWYXF1ckhOOU9MSHZqWXdhdkJ5QU9aZlVaSVI5UzEtTEg2a1BXOG5NbmY1aHRDRm9QaTVORVI4SHRiZ3ZwallBelBsVDJHeW9kVjh2ZVYtQkFNSVYwdUxXOWtyZEtFd0dxMkJyLUNmVzRCYVQtS01jUktR?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-05T18:00:00+00:00"
+      "t": "19년來 최저치 찍은 원·엔 환율…더 떨어진다는데[주末머니]",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HQkExMGlrR0U2bEpCQnhnTDF6VWYtc09RTS1ES2l4N3hKYkh0VkU2dWxEN2VEd1RmWFN0QUZpZkhKX2phYnFILTk4X2hnTGlJT05UamQ3Mk1CWldFYV9xYQ?oc=5",
+      "s": "아시아경제",
+      "d": "2026-12-06T09:41:00+00:00"
     },
     {
-      "t": "국제유가, 美 고용 감소에 이틀째 하락…브렌트유 91달러대",
-      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdC1qbktyQkhFa09FOE1zU3RuZVlQX3JyQTIzZ19RUWhSSzBzMmdYNDVQTXJ5dUJlaFFuUlFBNkM4NkJjMmN4OF9vWWxNUGh5YVJSVl9YREJXVmFzQTU1UnRqVzlDeGJHVFJxelVncEpZS2FESDViQ3lYN2pHVk5aTzdJZmE?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-05T18:00:00+00:00"
+      "t": "공공 쏠린 정책·금리 쇼크... 내년 민간 분양은 더 꽁꽁",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Fd3Rqci1COW9vLWpmenN0ZFloUGo5QmRGOElSdVhza0Z2Z0NacVYwaUtsZEl1dWg5X0cwVlY3WjZCZHVwYXdyek50Q0g1WU4ySU9xdlZKazhCdw?oc=5",
+      "s": "파이낸셜뉴스",
+      "d": "2026-12-06T09:33:02+00:00"
     },
     {
-      "t": "내년 할당관세 운영 방식 달라진다…돼지고기는 정기 지원 대상서 제외",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16UmdWYlJ6VVZjV05WdHlnRkttLUNfRUhvcHhGaWMzRjRxdHVtU21iQUFPUEcyUUpmenZXcEhieVJiWFFVWVZta3Z4X1pRd3gxTUZYNFFYY0FBQ0V5R3lkaXktUWo?oc=5",
-      "s": "돼지와사람",
-      "d": "2026-12-05T17:23:51+00:00"
+      "t": "전남광주통합특별시, 빛그린산단에 반도체 대기환경산업 거점 조성",
+      "u": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9nUWVLcHJ0YlFpYXI2eTA0Z1hjeGpMSV9ZT1lrUEhoLUpSZF8wUVZ3QTdjSWZ3TnZYTXRxUE5VSmo1UDNr?oc=5",
+      "s": "일등방송",
+      "d": "2026-12-06T09:33:00+00:00"
     },
     {
-      "t": "오픈AI 충격에 5200선으로 밀린 코스피, 반등 이어갈지는 연준 금리 경로가 결정",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NX1EzX3liaFphaVdqU09qUlRmVTZrcWFxU28ySGMwbUFKREY0N0JRUk1WQ2p4ZHRYbDJZRGVWTlV1NnQ5MGhDazJmeXEwbG1pc3o1ckl1dEJtaUxqX1ZQMDRGcXRFb21TaWdGYVllSQ?oc=5",
-      "s": "마켓잉크",
-      "d": "2026-12-05T17:11:40+00:00"
+      "t": "日 기준금리 31년 만에 최고 1.5%로 인상 추진…엔화 환율 오르나, 일본 여행·직구족 촉각",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CRzZ6QUczTWdzYjRHdEhPb3ZzSXNKVWVTd1V4REtoTC11Vks3bzVlbloyVm1mZi1TN2psV0g1c1FkbjBHdnBiTTlMT3JwM0VRUjBjeW1aZkJLOXNhTEZsSXd3?oc=5",
+      "s": "매일신문",
+      "d": "2026-12-06T09:32:21+00:00"
     },
     {
-      "t": "美 고용 쇼크에 내년 금리 인상 기대 축소…연준 12월 인상 전망은 유지",
-      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaWtCVHliZUlxV1VWUFI3M0N0VkZLSFFYRDMtRk5lZWVfYU9GMG82anVVaXdLRDJ4SHZ1Vmg2ZUs0czUwUUJUWGFLcHJ4MWtiV0Z4YlpVOGR2N0Y0WDl1aTltcU9hUTZFVjNjUnRiS3ltQnBkX0pCUWVfa0ZmMUlZbk1MTEY?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-05T17:00:00+00:00"
+      "t": "[항동에서] 롤러코스터 탄 반도체 주가 'AI 버블' 때문일까?",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HT0V5UUxaVXdVZTNsWUtYbWRtckozZ0l5Y19iT2NvZU02MHNOcDA3VlZiR01GNzFOeV8xZVlvRVRZanVocTlGQW9rOXBfMFE5NTRkMzhuN1dZbFRKckdnWlBtUHlVM1FtVEJnM2hSUQ?oc=5",
+      "s": "인천일보",
+      "d": "2026-12-06T09:32:00+00:00"
     },
     {
-      "t": "연준 금리 인상보다 소통 방식이 변수…월러 ‘0.5%포인트’ 요구 가능성",
-      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORHpZV0E4aS05SEE0VVFKMVloVy1FelJiclIwd0g0WTN0NkprVXJ6OVFGZWFjM0U1SkRQdkdTbC00THNqQXF5bEo3T2ZXamY4Yk5BZ2RLUUR3dk53Q1VCTkJ0Y3BBZzlKMjZST2NRRnlJaThEdllvYUw3VGQ4X2VGTmln?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-05T17:00:00+00:00"
+      "t": "트럼프, TSMC 애리조나 5공장 기공식 참석…“관세 정책 성과” 강조",
+      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00Zk1ZRDhPdVNMYUlrVGJfamtkaEJ6cEpsT1FDbWZ0aVpKZ2pxTUNfVjNaaHFvUVdlaW5KbXhPN2xYb2FUV2c5dDVFSEx5dw?oc=5",
+      "s": "전자신문",
+      "d": "2026-12-06T09:29:38+00:00"
     },
     {
-      "t": "美 11월 소비자물가, 유가 하락에 둔화 전망…근원물가가 관건",
-      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQmxQSUdMUjBYMEs5UmV1Y1JsbkRiWEFldlRpR3pkUHFob1gtazg3dmhjNXdjVVE1MXkxNGt3NmZTZ185OTBGZUFoWFdvM1RPZGxSM0IzZTNWQ2NwLUdFTEM1SlAzRHM1RGlJNm5aZ1hiRFFDTEFwSVUwSm9WRXhTc2FncTRBYUNvZndublBuVDRHaEZYNVc4?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-05T17:00:00+00:00"
+      "t": "경기 둔화 우려에도 물가 방점…美·日·英 연말 긴축 랠리",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGRNWW1wY3NoUkRJdl9SdHFTd0RIZFROR2M5SEhyWFcwUGhYRG5LNFp5aTJJQUstSS1xQ3BoVlVFb2RqRjNhWGpITFB3NENsdF9wZ0lTNDdwc19CZnRSVi1DT0dJT2lncE82ZU96cHFUOE51eWtiUmlZSFQtTEVYdQ?oc=5",
+      "s": "이데일리",
+      "d": "2026-12-06T09:29:27+00:00"
     },
     {
-      "t": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53ZUJxUHlCcExhazgtYUNFZDhWaUVvR3BmTlozWllYMldjdEtsSmY5MkFieEVzMGh0ZnB1WFM0TlUzT0h4d0l5T3Y0dWhEci16S3lPLXJMcVFiMm_SAWBBVV95cUxQRm9GTF9scjc0TGZNV3BFcElHSjRXbFQ4SGxRYTF0bXlrQzVYeTFCbXFEQnA3QmNucVRFLUZJN056Z1YtWnRqT1dIQVJTYWg2SWhYV2l6QXRMZS16Y2NMdWE?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-05T16:34:26+00:00"
+      "t": "[경기반도체 RE100의 길] 1. 외부의 전력 의존 한계…사회적 비용 분담 난제",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sampDaXphZWJjYnpGQWY5bmJYTVk4dFNtMWtjZ3RtU08tc3FSM3VycGRKYTBKN19wN01QbnNDTUNnaHREY25Bb1lZQTZKUzVWZWc5Z0t0dkVCdktPbEpGOG9xUFN1TXhNdkE?oc=5",
+      "s": "인천일보",
+      "d": "2026-12-06T09:29:00+00:00"
     }
   ],
   "asof": {},
