@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-06T21:45:07+00:00",
-  "quotesAt": "2026-12-06T21:45:07+00:00",
-  "newsAt": "2026-12-06T21:45:07+00:00",
+  "fetchedAt": "2026-12-06T22:00:07+00:00",
+  "quotesAt": "2026-12-06T22:00:07+00:00",
+  "newsAt": "2026-12-06T22:00:07+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -25,10 +25,46 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "[한국 부자보고서①] 코스피 76% 뛰자 ‘10억 부자’ 6만9000명 늘었다",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KOWNKeldBVmtpekN3Y203ZHZQMVlBUmhONGJqWmR2TUJ4RzFxYlV3ejFyU1ptSHA4ZlVjWmczQkpCSWNSbHJEaHQ3V3ZYSGFGczZoenFUQ3NYdVkxYWpxb3I2WHV6NDFjYkVYZQ?oc=5",
+      "s": "뉴시안",
+      "d": "2026-12-06T21:50:35+00:00"
+    },
+    {
+      "t": "조직신설 1달 후 6년치 일감 '잭팟'…OCI, 반도체·태양광 양 날개 펼칠까",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpeWtMWnRsNEF3M0NCRmpOU2puVUpFWVVNWm80Y2tVb3dzOHAyWTZfck1DSUtSaElTbjlrUlFSQ2FaNHdiM05FLTdPQldyR0NrR2dicHNuR1o4b21FNndqb3cybWhaWkpCRzJHNA?oc=5",
+      "s": "비즈워치",
+      "d": "2026-12-06T21:50:03+00:00"
+    },
+    {
+      "t": "美 증시, 7일부터 주 5일 하루 23시간 거래…'24시간 시장' 전환 가속",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13dG9PTUJ6bnlUZTN2QWlBVUF0ZHJ4bl95eU9xLTgxLS0yRENsZzBSLXd4ZUg0YTRFRDNGbURaUnplSmpKdnZKSjlQd2NzQkppZVJQOFowLVdzblZq?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-06T21:50:00+00:00"
+    },
+    {
+      "t": "[굿모닝 美 증시] 연준 올해 마지막 금리 결정…AI 투자 지속성도 시험대",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oNHQ3eEp1LUpfOHVMOHZkWmd3amt6QVlSNl9UWFZHMEJiNENFcVV4bVZobUlObFg4REtwUHJFVGNIUnR5Qmc1ZHEzQm9RMzNaYjZFMDR0UEp4RmRqUkNoVXIteFR2dE45WmFkWjVR?oc=5",
+      "s": "아시아투데이",
+      "d": "2026-12-06T21:49:34+00:00"
+    },
+    {
+      "t": "트럼프 \"금리 너무 높은 건 연준 잘못…인하해야\"",
+      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKM1d2eGlFRHNHaXN6dlI4WDB2cjJUZG5mWXhiZXVlcGdwNFRjb3F2WDBpUVVVVHNyaFVUYndvSmNpaGhYT0ktUHV2UjUySTNaWUpSSUc4OWpqQk5yanVyT1Y0MWdTVUd2YjFYS1VwWFJZQnEt?oc=5",
+      "s": "연합뉴스 한민족센터",
+      "d": "2026-12-06T21:47:24+00:00"
+    },
+    {
       "t": "[뉴욕증시 주간전망] 연준, 25bp 금리 인상 유력...글로벌 증시 '슈퍼 위크' 돌입",
       "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd1dXOHRIVUVrRjM4WWI0TFNWMW5xWTAxbkRKLVNFbGQxTDdWMExKeFNXdzdZb1BTYmpGN1Fja3VfYldPenM2d2ZTck5VQ1pPXzl4YWVaYXp1a0JWRWI3SzJCVzRwQTVQRldOQ2pXQzF5d0ViWGRDMXFzTGZfMTc0YjRVY3c?oc=5",
       "s": "글로벌이코노믹",
       "d": "2026-12-06T21:39:36+00:00"
+    },
+    {
+      "t": "아시아 낮 시간 열린 뉴욕 증시 23시간 거래…5944조 원 아시아 자금에 한국·홍콩 거래소 연장 압박",
+      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbVhfVUFVUElBZDVSdnhUWG85Vmk5SDJZZmkwU1FLM2J6TFJXUDByXzN1UVFGbWxsU2pITjlGVEhnUzJMVkp6TExITjRZVXI3MEFrYkQ0OHQ3eGY5bHJaMWw5alVuNk11SzF4aHNidlRVblRkMjFRZkxsV2tSWE5uajFB?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-06T21:39:07+00:00"
     },
     {
       "t": "OECD, 한국 성장률 3.8%로 상향…반도체 호황에도 '성장의 불균형' 과제",
@@ -47,42 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE85U3NTUUZ5WUxGSThzalNIdDdUa25NR3VoMWNMQ3BDazc0bUdyQlNoVmoxam1oMXRjVlJsb1BQQ29uMG95RE1LV3daWF9jN0hpTjJvMF90UjZXcTFTb090ZWI5MW9QdlhtellDcFdTaERZZw?oc=5",
       "s": "아웃소싱타임스",
       "d": "2026-12-06T21:34:01+00:00"
-    },
-    {
-      "t": "[뉴욕 주간전망] FOMC 및 미 물가지표에 주목",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SRjlQbU5hYXBzdVdHNEJMUHdLX2N2YmhpbEI3NTFfS2piYWVxWUV3SGItaXNQcVNUd0ZocHBjampRMjBFLU13MV8ySUoyckw2MzlzU2ZER29ZYlJGV092MU51X016TjhPYXdvM2lsTmdiZw?oc=5",
-      "s": "오피니언뉴스",
-      "d": "2026-12-06T21:30:00+00:00"
-    },
-    {
-      "t": "SK하이닉스 319억 담은 상위 고객…반도체만 6종목",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wM2p1RW5rVnI2WDZ6UlNVM3RocEZkUmZIRlNIc3NkcmtzMkQ0OHlpMVp5dVFQelBBTjh2Y29IRzBRdFVqWnNhTFNCWjJ3Ny1LQW5ORXBNejJabFNnVldZcm1xWm41MVU?oc=5",
-      "s": "자본시장뉴스",
-      "d": "2026-12-06T21:30:00+00:00"
-    },
-    {
-      "t": "이번 주 연준 금리 결정, 트럼프 재차 압박 “대폭 인하 필요”",
-      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14WUsta1hQVFJmY01ZeHFNcExDWlQyTjFQODF2RjdFNnI3WnZ4RUJsNkVmdnI1akFheDlUOUNTYXBnYlBMRFRLZlNEd2tjYk4xSmZrZURpYUFFdzg0WWR1WnZDdTZOQQ?oc=5",
-      "s": "KBS 뉴스",
-      "d": "2026-12-06T21:20:00+00:00"
-    },
-    {
-      "t": "트럼프 \"높은 금리 연준 잘못…대폭 인하 필요\"",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oc005dUNvX190bmhyMFJuakNIaGhfeFpRQWs4Y1J5RHFENmtFSHJDbUowdE1FaUhBQlpNRlZPd25pdEozbmZUWlgzaFhSSHN4TElmcklyV1hoYVhCbkl6NHF1RmFPdTVwUkHSAWZBVV95cUxNYU9KZVh2QXRNbjNiUU5ZTDJ5UTIyWHpXMkNfMS1uendLTFFsMHN6aER1cWZNcXJPcVd5c0RjeFlWdnNEaW1fdkNfRW1YRWhvRGJJVUNpa2FFWEhCOVJlV1dJdGZvUmc?oc=5",
-      "s": "SBS 뉴스",
-      "d": "2026-12-06T21:15:37+00:00"
-    },
-    {
-      "t": "“데이터센터에 불똥”..美, 中 AI 반도체 우회로 차단",
-      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4za2lIZGpyakhmZGZVYWhKajNNZWVGVnJfMHdHVkYyOXEyajI2MC0zc29aUGFCbDN4b3hrcHpCelVqWTh5aFVxZFRMekhyaU1TeGlSdEU5akRZY1AwaURPbVZzeFV4cmU0ekZ6LXpxUUN4UC0tWEE?oc=5",
-      "s": "데일리카",
-      "d": "2026-12-06T21:13:50+00:00"
-    },
-    {
-      "t": "ASIC의 2028년 AI 반도체 출하량, 엔비디아 GPU 추월 전망..왜?",
-      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkUU1RQVhta09saVhYQWZpRlBkTExNV2xjc3ZzWjFSRnZUZzRkSTB5ODNhcXI2YjRFc1BmeWtOMTJHSEdicnI3cmZoV3J6aXFiX1Z6Q2ZuYmNDX0d0Wk8wTWJmV1F0MHlvYjB4Z3hTTkVyaTUySGc?oc=5",
-      "s": "데일리카",
-      "d": "2026-12-06T21:13:48+00:00"
     }
   ],
   "asof": {},
