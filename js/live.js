@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-06T12:30:50+00:00",
-  "quotesAt": "2026-12-06T12:30:50+00:00",
-  "newsAt": "2026-12-06T12:30:50+00:00",
+  "fetchedAt": "2026-12-06T12:45:50+00:00",
+  "quotesAt": "2026-12-06T12:45:50+00:00",
+  "newsAt": "2026-12-06T12:45:50+00:00",
   "quotes": {
     "kospi": 5241.55,
     "spx": 7297.07,
@@ -24,6 +24,12 @@ window.LIVE_DATA = {
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "[속보] \"일본은행, 기준금리 1.5%로 인상 방침\"",
+      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1aFlCVTVzcTlqVW5XYXJFY2hKYmtiR0JESjRKcmRvQ3laN1Z4WXBiVkN6aEpTOXRielZWcGhNS2dLSmtRakExeXVudw?oc=5",
+      "s": "아이뉴스24",
+      "d": "2026-12-06T12:36:59+00:00"
+    },
     {
       "t": "[포토뉴스]선뜻 사기 겁나네…내구재 물가, 17년2개월 만에 최대폭 상승",
       "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5valg2cXFMZnB4QllZelZkTEIyTDlIOXdoNWQ3S1RhMi0tWDNES011OWRQR3UxOEtPTlhnbWkyR2syQloxMlZSRVFsVl9wV0JrdEtXSEZNOE1CVmlKaWJj0gFfQVVfeXFMTk1VWXRBNU9DaFZzcTNlNTBISU5xcGFIV0dLOXVrMmlRVUF5c2hkUnVvTjRVNlI1LUFNSk1Tb0tmX2xMbG5JWUhGS0NHSzZpNXlnQ20yZmpqaGJDanZyb0E?oc=5",
@@ -55,7 +61,7 @@ window.LIVE_DATA = {
       "d": "2026-12-06T11:19:00+00:00"
     },
     {
-      "t": "멀미 나는 '롤러코스피'…실적 꾸준한 종목으로 피난 갈까 [투자톡]",
+      "t": "코스피 18% 폭락에도 조용히 웃었다…공통점 살펴보니 [투자톡]",
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfTlF5TklvcjdIdm1HSjA3cHgxRUtsY0dXRjVMakgtTlpRdzJOZGtOZWVnMm9uSXVxWTlnU0FOMXNEaW5FdTdTOFdfWjU1WjFsX05UcW80TVZydw?oc=5",
       "s": "한국경제",
       "d": "2026-12-06T11:00:01+00:00"
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zSTV4clJkSTVTWTYxbGZkdndvSGxPaW5VaW5CMHR1UnlJcmVtUmpaVkdaUkZNbFhzYXhCdUduaEk0WkV0S2FoQml2aVY3d1JtT1NVdHlhTDY1ejFaLXBLckFvc3pzT0FMWmc?oc=5",
       "s": "서울파이낸스",
       "d": "2026-12-06T10:43:08+00:00"
-    },
-    {
-      "t": "정기예금 금리 줄줄이 인상…증시 불안 속 예금잔액 7달째↑",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aNHZaS2JZSFNzZGx4N3VwLTY4SUg2amR5d1AzZk9iVlI3LTVqdEN5a0hxSDdPNC1KckgtS1dReEdqcjBmQTJnU0JWbW1zbThpZ0ZrMGtyanNWamFIUFc4Nw?oc=5",
-      "s": "KBC광주방송",
-      "d": "2026-12-06T10:41:40+00:00"
     }
   ],
   "asof": {},
