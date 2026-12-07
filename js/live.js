@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-07T07:15:13+00:00",
-  "quotesAt": "2026-12-07T07:15:13+00:00",
-  "newsAt": "2026-12-07T04:45:15+00:00",
+  "fetchedAt": "2026-12-07T07:30:08+00:00",
+  "quotesAt": "2026-12-07T07:30:08+00:00",
+  "newsAt": "2026-12-07T07:30:08+00:00",
   "quotes": {
     "kospi": 5223.94,
     "spx": 7297.07,
     "nikkei": 59623.36,
     "vix": 21.67,
-    "krw": 1313.71,
-    "gold": 3792.5,
-    "wti": 84.33,
-    "dxy": 104.93
+    "krw": 1313.88,
+    "gold": 3789.2,
+    "wti": 84.51,
+    "dxy": 104.92
   },
   "daily": {
     "spx": -1.41,
     "kospi": -5.33,
     "nikkei": -0.54,
-    "krw": -0.2,
-    "dxy": 0.03,
-    "gold": 0.24,
-    "wti": 1.42,
+    "krw": -0.19,
+    "dxy": 0.02,
+    "gold": 0.16,
+    "wti": 1.64,
     "vix": 17.39
   },
   "news": [
     {
-      "t": "10대 그룹사 중 9곳 올해 회사채 순상환…금리 상승에 조달 부담",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUaEZsUWFMSFNmVXBpc3ZCamc0ajBZajFtT2YwelI0N1h6Qm5QOUhSZVRYZWZ0N25faF9KU0RMRU53NFBxOTdJUUVGblQ1djM0cWJpOHBLRldmQkHSAWBBVV95cUxOT0NPLXF1OWlvNVRIT0dDbUVfeEhWcC0zeDg3Tnk3bmkzN2VtRG15NjU3OVNiYUVMMjhCbGVNNThfQjhCVExrNHByZVVvcG02VXR3QVo2X0ZZaFJSandIMmk?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-07T03:32:14+00:00"
+      "t": "금리 상승에 10대 그룹사 중 9곳 올해 회사채 16조 순상환",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BaFc4aklFU1ZkQUVCYWdRZWo0WGYyZ1R2NkprdHVhWnlrSHNreGl0c2hHVXowMDNpMG8zSV9JYzhNRTdKdktSQmdzc1hfaGEyS24zNFhwRXRzMUFaNkVoQ2RDRWpSOWV3bXc?oc=5",
+      "s": "금융소비자뉴스",
+      "d": "2026-12-07T07:24:26+00:00"
     },
     {
-      "t": "아시아 증시, AI 투자 우려와 연준 금리 전망에 대체로 약세",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10LXlqYVhzUlp3STdpT1hsQ2FaUDNQdHp0OVFhcExSWU9JMzFYZ1F4RlhENE1PTXJyblA2cVp5cWdxM0E5NWZlMlBFUUFoa1JkZWN6YkI4eGk0cXVDazJva3Q3aWRxcXVhMTVDMm0yVlM?oc=5",
-      "s": "Investing.com 한국어",
-      "d": "2026-12-07T03:25:00+00:00"
+      "t": "코스피·코스닥 등락 끝 하락…사이버 공격 우려에 보안주 혼자 튀었다",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2QXNNLTRwNWNQZUFxMjd5SVk2SjZDdXBXWkVuOElmWGx0R2hZVWVkODJjNW1KbDhzTWk3ZG90cFFRa25XRXpxRFpDZlluX0VEN2lkc0NUOUJnYURrZHpzZjg5U09tbzhBRmN1U2cwUEQtZw?oc=5",
+      "s": "한겨레",
+      "d": "2026-12-07T07:23:00+00:00"
     },
     {
-      "t": "오늘의 증시",
-      "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Ta0JzQ0lIakFwOXFSblFUN2xDOFBsS0lfREdfcFptS3lpR0h5MjdjRGFSd1RVWnV5NG1FZTBEMmFnVlZObGF4dVBISXBod2ZNSFFPUHRMTXBOVzFqQU1WU01EaXdaLUljSVd0eHN0MWIwOFFRZVhGTNIBeEFVX3lxTE1ZTWVrU292Zm9rMjRJZ2hFMUpDUENXS0kwSXVZLWlUUDh0VmlHeDA5UWdpcXlOSUJBNEZSS0hPVENaRnlvNUpKZzNsOEhmM2pjVGFPd3FBUTRTT1g0dUpkeDM5RkFBMmlUTnVYM0NrYXJ5MFlrTUtMYQ?oc=5",
-      "s": "MBC 뉴스",
-      "d": "2026-12-07T03:22:23+00:00"
+      "t": "코스피, 外人·기관 동반 매도에 '5220선 마감'…코스닥 0.58%↓",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxbmZXajFfLXhwcGRocUlOZk1IbkxkaUlZVkJ4NmYyOFdLV2NhMVAzVWlpbnJReWtKd2w5eEtjUC05RDBsUWNSSW9DM1JWeFd0S2NNMTIxeWRKbFZ0amdhTA?oc=5",
+      "s": "프라임경제",
+      "d": "2026-12-07T07:18:55+00:00"
     },
     {
-      "t": "\"인상 확률 100%\" 전망에도…트럼프, 또 금리인하 압박",
-      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OTE1lUVVlN3FLajhiR0pndTFsc2QzSWVHcllodG1qaC1uNGFyLVRRVUNuUXR6YnVuRFF5MFBTT256VHRCZWVteUlhTXlYeVc3V1RILTJiUkRkd0RxOTV4WlYyeFZITnlETzRxX3VIbS1GV2hx?oc=5",
-      "s": "연합뉴스 한민족센터",
-      "d": "2026-12-07T03:21:31+00:00"
+      "t": "통상본부장 \"美 25% 관세 가능성 크게 우려 안 해\"",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa2lHQlZZZ0xuaVpYRGJ3TGJyQnE1eTdLTTI5azBiN0xFLVJGal9Yb05QbHZEWjh2dGw0Nkt0RVdTYXVvN1FFRWltcjdyU1BYYXFybzJzVFBRUGhraTZPSTMtWE5tUkh4RllIQi1rLTVwejg0Rm9aQXZ2WW9OUFFzbXdmS1JiN2NIbUkyaHVB?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-07T07:18:00+00:00"
     },
     {
-      "t": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\"",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14NXdIVVNrT3dndy1HLV8ybWlKYndobzF5S0RCVG5zdnYyYy0tOHVwWGFYTWl2OTVKRVI1VEJ4QzRnMWVpRkVxQmV4ejdBRGY3eWI0YnczUU1wdmcxQU5uMlhzZEY4LUdwTHp6MUdMQlg?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-07T03:20:29+00:00"
+      "t": "[중국증시-마감] AI주 약세에 하락…정치국 회의 후 낙폭 축소",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE92OGVJTlJNaXpJbWxvbzQ4WFVkM0c3c2ptOTFmS184Znc3RUY5NXVaYlpFUkhPMThjQ2Q5R1Z3alJoYVltbnlsblFOc0VmOEkwQ0FUUHY5UERlU1JtakRGNU9oVkplZnJndU1sOGtrZXZMdw?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-07T07:17:00+00:00"
     },
     {
-      "t": "코스피, 5,300선 회복 시도…코스닥은 710선",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sWmVnMFFGZEppWXNGTnlROTBOQjItZ29iWEtMZUVIclpSUjlTRG1mbWhqaGxXYTJFaWtfNnhqS1FFY0dDSWxpdlpEbFU0QnNpYU04bG12WHhNS0RLSmpfem5nSWtrQkU?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-07T03:19:00+00:00"
+      "t": "서강대 AI 시스템반도체 연구센터, ‘과기정통부 장관상’ 수상",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RZUZ0bXBVQ0pKWk9SdUVIeEpvRzlMeEpKaUlaSWVZVWgydWxQTE16VVUxbDlZRVVWU2MxSDFBNVJ6ZjJPMWZiRzdxLTRKN3E3WGIxakV3?oc=5",
+      "s": "중앙일보",
+      "d": "2026-12-07T07:15:00+00:00"
     },
     {
-      "t": "\"대폭 인하해야\" 연일 압박에도‥금리 인상 '우세'",
-      "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tVEVZSDdnMUNycERQQ2pNVUxsTmlRSmMzS2xBSUZ4Sm9CRHo4RFBpV1k4eC1MU0hCTHZZbzJJVkxWV0x0NFNOV3gxeXl4SHpzOE4tY2xVV1ZQYnpxeG5CSTBNRmw3QnFFUDV2M1p0MlBYbXhkak85cNIBeEFVX3lxTE5LVm1peHNhMWxNV3RYOXVCRjF0eHBzX3huTEFJMmpKTmxkYmt2aF9tMjRtVEJST3J5cmYyOG5ndkpVSENQS1IxWUZJamlydkItNmFVWkR3ZE1CZkpxZGlVMTJuZEpuVEc4ZllFc2cyZzVWZU1FSHc4TA?oc=5",
-      "s": "MBC 뉴스",
-      "d": "2026-12-07T03:13:54+00:00"
+      "t": "엔비디아 악재 속 코스피 하락...반도체 대신 보안주·지주사 순환매",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52MTNvOHVvZm9zZEhPWkhOdHJPa0Z4Z1hHMkZneXpGWUVPY1E4UmtONUFnRzduM1I0TF96VjEyWXE2cmRTT3VJZm8wOXN0dEw5OXl5ZkFPYnAxRE9EejlRakstOE1IVmxpX1E?oc=5",
+      "s": "비즈워치",
+      "d": "2026-12-07T07:14:02+00:00"
     },
     {
-      "t": "\"北, 올해 경제성장 둔화·물가 불안정…내년에도 비슷할 것\"",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ULWF0a1V2XzM0czlXV3Y5M192S29qVXZZdUFZaTlLX1RtbTVrenhQalJHOGJOMXdTcnZCUHRQeGh3LXFzZXpqRWY5RVVEWHFJa0pqNmVQaHozcUnSAWBBVV95cUxPa0RxOVVYOU5MYzk1YXZpS3gyVFQ1bWluZzFPYllHeUtUWFJvX3ltX0w3YjhRMXBEWWtIdVNIOG9VM09ENkIzcE1KOUMzRkxiQjJ2QzhzbzA2ejZIOGJWb18?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-07T03:13:53+00:00"
+      "t": "[마감시황] 외인·기관·개미 '모두 팔자'에…코스피 결국 '음봉 마감'",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13WUxFX1JMVHBWd25wbTJGRVJLZzlGZ1E1d1ZmTTBIRnNrVXg4bHVSOUVJcHVxalotaFFsQk5rTzVHeG5XdzVfLXFvdEZGRGFCZkFSb0p4bzhlUQ?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-07T07:11:33+00:00"
     },
     {
-      "t": "코스피·코스닥, 장중 등락 오가며 '갈팡질팡'",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlRHpnWjEta0paREtNTGtuQWFDOGpoUTdnZTg3RkxzQUlpc2FzOUZLendFS0JieFN2QjJqSHhST3AxQmo4ZVFZcmd0Tm9PZF9TbWNNQ0NDRTJOLXZOVHc?oc=5",
-      "s": "YTN",
-      "d": "2026-12-07T03:10:00+00:00"
+      "t": "코스피, 외국인·기관 매도에 5300 회복 실패…삼전닉스 1%대 하락",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OeUxBSDhPTkE2cWcwZERHeXkweUxPNXFPeFhOekltN2JUeHpfV2VCV3RBanRyNloydExTUjNSSTB4cEx5UjNyZGJqbmp2ay1raWc?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-07T07:11:04+00:00"
     },
     {
-      "t": "iM뱅크, 전기 사용량 줄이면 최고 연 8% 금리 ‘e에너지 적금’ 출시",
-      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sY0NYZ2taRTRyLUh6MDdTa09FOGVoSmdRR0NZaElUYXRreXFQaHphTzE5ZnNxbHJyMUJON0laYnN3YTc2azZVV1Y4UUdETy1CTUVvLUVHaVRMam84MHRsOGpxMzZ3aU9aSWc4WTVsUThqVXlwUHVDZmhR0gF_QVVfeXFMTWRYMUFrS3hyWFhXNzZzSGZialBnQTN2RGN5MWtkVDFQaWY1TVdKXzlaZDZMOC1ZQXNLX0V3dFFLbTlLQm9zc2NQUkp6U3dXVGQyLUU3ZFU2anVCWHBZU0syNEROU1FJS1VEd1RUUGpNSmUxYmdvekFnbC11aHJVNA?oc=5",
-      "s": "뉴데일리 대구경북",
-      "d": "2026-12-07T03:08:00+00:00"
+      "t": "코스피, 장중 210p 출렁이다 0.3% 하락 마감",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5va3lkSnJBbUMyTWFNeWJPa09nRkl5dzAwaVNpam5YaFp5dF9XR2NiUnoyeTZ1QnVMTVEzZ1JWU2s5TG1MdWVQNE5BVTdlcU5CQXUxTzJpMktJSk85NDB3VnJCcnE?oc=5",
+      "s": "서울경제TV",
+      "d": "2026-12-07T07:10:11+00:00"
     }
   ],
   "asof": {},
