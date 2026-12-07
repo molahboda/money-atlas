@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-07T02:15:16+00:00",
-  "quotesAt": "2026-12-07T02:15:16+00:00",
-  "newsAt": "2026-12-07T02:15:16+00:00",
+  "fetchedAt": "2026-12-07T02:30:07+00:00",
+  "quotesAt": "2026-12-07T02:30:07+00:00",
+  "newsAt": "2026-12-07T02:30:07+00:00",
   "quotes": {
-    "kospi": 5240.72,
+    "kospi": 5283.99,
     "spx": 7297.07,
-    "nikkei": 59771.54,
+    "nikkei": 59891.53,
     "vix": 21.67,
-    "krw": 1315.11,
-    "gold": 3796.6,
-    "wti": 84.02,
-    "dxy": 105
+    "krw": 1316.22,
+    "gold": 3792.5,
+    "wti": 84.2,
+    "dxy": 105.04
   },
   "daily": {
     "spx": -1.41,
-    "kospi": -5.03,
-    "nikkei": -0.29,
-    "krw": -0.1,
-    "dxy": 0.09,
-    "gold": 0.35,
-    "wti": 1.05,
+    "kospi": -4.25,
+    "nikkei": -0.09,
+    "krw": -0.01,
+    "dxy": 0.13,
+    "gold": 0.24,
+    "wti": 1.26,
     "vix": 17.39
   },
   "news": [
     {
-      "t": "[한국 부자보고서①] 코스피 76% 뛰자 ‘10억 부자’ 6만9000명 늘었다",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KOWNKeldBVmtpekN3Y203ZHZQMVlBUmhONGJqWmR2TUJ4RzFxYlV3ejFyU1ptSHA4ZlVjWmczQkpCSWNSbHJEaHQ3V3ZYSGFGczZoenFUQ3NYdVkxYWpxb3I2WHV6NDFjYkVYZQ?oc=5",
-      "s": "뉴시안",
-      "d": "2026-12-06T21:50:35+00:00"
-    },
-    {
-      "t": "조직신설 1달 후 6년치 일감 '잭팟'…OCI, 반도체·태양광 양 날개 펼칠까",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpeWtMWnRsNEF3M0NCRmpOU2puVUpFWVVNWm80Y2tVb3dzOHAyWTZfck1DSUtSaElTbjlrUlFSQ2FaNHdiM05FLTdPQldyR0NrR2dicHNuR1o4b21FNndqb3cybWhaWkpCRzJHNA?oc=5",
-      "s": "비즈워치",
-      "d": "2026-12-06T21:50:03+00:00"
-    },
-    {
-      "t": "美 증시, 7일부터 주 5일 하루 23시간 거래…'24시간 시장' 전환 가속",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13dG9PTUJ6bnlUZTN2QWlBVUF0ZHJ4bl95eU9xLTgxLS0yRENsZzBSLXd4ZUg0YTRFRDNGbURaUnplSmpKdnZKSjlQd2NzQkppZVJQOFowLVdzblZq?oc=5",
-      "s": "뉴스핌",
-      "d": "2026-12-06T21:50:00+00:00"
-    },
-    {
-      "t": "[굿모닝 美 증시] 연준 올해 마지막 금리 결정…AI 투자 지속성도 시험대",
-      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oNHQ3eEp1LUpfOHVMOHZkWmd3amt6QVlSNl9UWFZHMEJiNENFcVV4bVZobUlObFg4REtwUHJFVGNIUnR5Qmc1ZHEzQm9RMzNaYjZFMDR0UEp4RmRqUkNoVXIteFR2dE45WmFkWjVR?oc=5",
-      "s": "아시아투데이",
-      "d": "2026-12-06T21:49:34+00:00"
-    },
-    {
-      "t": "트럼프 \"금리 너무 높은 건 연준 잘못…인하해야\"",
-      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKM1d2eGlFRHNHaXN6dlI4WDB2cjJUZG5mWXhiZXVlcGdwNFRjb3F2WDBpUVVVVHNyaFVUYndvSmNpaGhYT0ktUHV2UjUySTNaWUpSSUc4OWpqQk5yanVyT1Y0MWdTVUd2YjFYS1VwWFJZQnEt?oc=5",
+      "t": "한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 제외시 1.6%\"(종합)",
+      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrQ0FFSFE1ZktEdTR1M1JIOEwtZVRQaWFONVFjOWx1djlKREVzVFhYOUVDX05nNzNpbDl5TTdjeHpZQ3NDdnJJeEVmX0RXNlV3Sk96UGxlV21XakhMY05XUFljZ0xjZWIyLWp1Ym12TlpUejBJ?oc=5",
       "s": "연합뉴스 한민족센터",
-      "d": "2026-12-06T21:47:24+00:00"
+      "d": "2026-12-07T02:24:29+00:00"
     },
     {
-      "t": "[뉴욕증시 주간전망] 연준, 25bp 금리 인상 유력...글로벌 증시 '슈퍼 위크' 돌입",
-      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd1dXOHRIVUVrRjM4WWI0TFNWMW5xWTAxbkRKLVNFbGQxTDdWMExKeFNXdzdZb1BTYmpGN1Fja3VfYldPenM2d2ZTck5VQ1pPXzl4YWVaYXp1a0JWRWI3SzJCVzRwQTVQRldOQ2pXQzF5d0ViWGRDMXFzTGZfMTc0YjRVY3c?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-06T21:39:36+00:00"
+      "t": "증시 찬바람에…3분기 자산운용사 순이익, 전 분기보다 94% 급감",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RZUQ3QWlveXdnTjlPV1lPTTVYX2VndjZrd05KUGhSTkVBbUlnQkM1MUZKNkMyelhiZ0FzZUtFSjJ3NUtOWkt2a1NXQTRBSGJ0TUFoQ3gzdTFxQdIBX0FVX3lxTE50UWNodExvZkRtN3prNF9ZR1Q1NDlJYVdMakdXMHBrTy1OUm9sRDhBTzk4bFJzNktRZVVoelNvRERNQ1dSLTdGNUtnY09kY05CNXFud3paWEVPVFZ4RWk4?oc=5",
+      "s": "경향신문",
+      "d": "2026-12-07T02:23:00+00:00"
     },
     {
-      "t": "아시아 낮 시간 열린 뉴욕 증시 23시간 거래…5944조 원 아시아 자금에 한국·홍콩 거래소 연장 압박",
-      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbVhfVUFVUElBZDVSdnhUWG85Vmk5SDJZZmkwU1FLM2J6TFJXUDByXzN1UVFGbWxsU2pITjlGVEhnUzJMVkp6TExITjRZVXI3MEFrYkQ0OHQ3eGY5bHJaMWw5alVuNk11SzF4aHNidlRVblRkMjFRZkxsV2tSWE5uajFB?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-06T21:39:07+00:00"
+      "t": "내년 한국경제 성장률 3.9%…반도체 제외 땐 1.6%",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrcHFjU2xYWEVvMjFTRFBJbmxwR0s0T19zTEtIQWozTERZTjZPaEpFVkcwRU1teVE1MkkyWWh2V3FlSVhMV3h6QnhqQVJ5TmtkR2QzZUtWbHFFSXBFT19oanctaDg?oc=5",
+      "s": "한국세정신문",
+      "d": "2026-12-07T02:15:23+00:00"
     },
     {
-      "t": "OECD, 한국 성장률 3.8%로 상향…반도체 호황에도 '성장의 불균형' 과제",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xZGd4Y2dSZ0hrckkwSk1PR01hekFsSV9HZnh4VUpHQmNqamYxT3lYeG5sLWJLbG1MVWhaV3pNWkNPQVNXdlpiWmV4NXpDOFR0bldQZmNqMURrcUhTd3JMTnNWNnA?oc=5",
-      "s": "지이코노미",
-      "d": "2026-12-06T21:36:21+00:00"
+      "t": "일본 증시, 강세 출발…닛케이 1%대 상승",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Jcm5qVDBRMkxfV0hJaWtCTmdRWFFqeWpOcGZ6djZ4eE95ZE8yZzBtcEJJbml5SjFCR0RiYVVhMG9JR0lkMjBEY2M2QmY5dURVcm8zMW1ENzBnamtMSnFGZzhYMFFnd0Jrd056RWlTZWo?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-07T02:14:41+00:00"
     },
     {
-      "t": "트럼프 \"금리 대폭 내려야\"…인상 전망 속 연준 압박",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SS3pqZnh3X3d6LWMxUjhKSW9oMWxJSF94SmtILXpSZ2ZQcGl6Z092aWpEVDBGR1E0YXRaSEM1VHFzeklNd3ZDYnN1UXk5eDNwT1ByMjZqN19yZw?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-06T21:34:13+00:00"
+      "t": "\"차 반도체 전략품목은 국내 육성…선별적으로 내재화해야\"",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZWW9CdlQyY1ItdWRPOG5idUk0Q05yNDJGU3FBdVhxMG1FdEZJS21YRzQyb3FMeDBFSXJkN3Z6NFRKQXo1NjA3M2pTSEhoWHNZd09FTEl0cUZSSzjSAWBBVV95cUxQVVJnWURFV0txcmtYZXAxVzhMTTRGSmhDLW5Mbm1mZU1GTWpweTRVY1A0d0V2bVlJUHV1VVJRZXFmS0s1bFd6VU9RTThEMWZBS1hkZFNhcGdubnNmZ0hpQ1U?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-07T02:13:53+00:00"
     },
     {
-      "t": "[김근동 박사의 경제칼럼] 왜 한국의 AI용 메모리 반도체 산업계는 첨단 패키징 사업에 매달리고 있을까",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE85U3NTUUZ5WUxGSThzalNIdDdUa25NR3VoMWNMQ3BDazc0bUdyQlNoVmoxam1oMXRjVlJsb1BQQ29uMG95RE1LV3daWF9jN0hpTjJvMF90UjZXcTFTb090ZWI5MW9QdlhtellDcFdTaERZZw?oc=5",
-      "s": "아웃소싱타임스",
-      "d": "2026-12-06T21:34:01+00:00"
+      "t": "中, AI반도체 독자 생태계 구축 가속…화웨이 칩으로 모델 훈련",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tYkNITFZmVGlXQVRvM291SjcxRE54eWlhVTJlLURrb1phcUZUVkc4TUlUUnNkMEJlelJiZlJwclNjWEc5bjBoODJiUXI3RXBwaUNzY2xoQTlWaUXSAWBBVV95cUxPdDNCb2luYUoxbHFRZ1RjUWFSYk5ac1NFX3NUcXNIQmJLeG5wYjlwbFFZRElpUWVLN3ZwMVhmVEVxN1R1S0JBbkI3MHlqT3hEbnZXRTV5a2JYOFY4TmZ6cVM?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-07T02:11:17+00:00"
+    },
+    {
+      "t": "국채선물 강보합 출발…美 금리 연동 속 외국인 순매도",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wa25NNS1pVEVSMDR3VTBLbWotTDhBeDNmZDVQeEJ4dFozSExoTnRxZ0tPTVp3UkF1d1pEVC02cm1rVDhsdHVPU0dfYWJqWG16MW1uYTR2RE9KdHhhZW9WQzdZLS1EMDNnaUxGTWN4SlA?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-07T02:09:47+00:00"
+    },
+    {
+      "t": "안덕수 신임 국세청장 첫 작품은…자본시장? 부동산? 물가?",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxV212U3doNkoweTVfUXQ1d2wxbWlfUVRVRUZFU1hYTWRtVUNNcHhTbUJhR1ZMTHBtU0VSSm9iS0hrN0d2WGZnMmxFejU2MGE1Ylh0c1JjdUk3TDZ2Mzd1MTBmcjQ?oc=5",
+      "s": "한국세정신문",
+      "d": "2026-12-07T02:08:36+00:00"
+    },
+    {
+      "t": "전남광주시, '삼전닉스' 출신 반도체 사령탑 2명 임명",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IRG9VWTQ4Smh3VGJoVG9rTVVpbXNLSWNZek00ZHlZbDkySHhCcnZZaTBXSkY1cWlBbnVNQ2FOb1JmNkJub0VXVk5LU1ZOX1lHTVh6Y0tRcWVKT1nSAWBBVV95cUxOdHpkXzF5YnRtZkZLckpfMFZQUERYeldZVUZXcWV6SEtfMFFqRHgwVVdVZTIxT0ZaNTBJcDRtLUxkVHdwdktEMTk0Y3c2SjBOSnFmS211ZWpaMldqTzJ6Wlc?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-07T02:02:06+00:00"
+    },
+    {
+      "t": "월가 전문가 \"연준, 역사적 생산성 향상 간과…12월 금리 인상은 실수\"",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLYXRZNl9hTm1BSEVMRko0M2JpT0ozTVZRVVJOOFZFNzluT25xZlYydlBoYl9iSDZsbmN5RmlMdHFKR3RMdGZ3YzBzTF9ydmh4OWJmX1QwQ3ZDdWFIeDZNendPQ2VwTGI3T1VWQ2FoaU7SAXRBVV95cUxORTZKLXFfb2xPN3hlVHhUMU9BMGtpWVR6Y1EzVTFoSDkzZlZGdllfTldzRnMxYjFVeVB1ajhodWxoYkl4N0lIWEo1NTA4U2ZSMDhwdHRIa25hb2d0STVfTnBjMUJkVlZGR3VldEI2QlU4dlotSA?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-07T02:01:33+00:00"
     }
   ],
   "asof": {},
