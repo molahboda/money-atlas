@@ -1,29 +1,59 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-07T21:45:08+00:00",
-  "quotesAt": "2026-12-07T21:45:08+00:00",
-  "newsAt": "2026-12-07T21:45:08+00:00",
+  "fetchedAt": "2026-12-07T22:00:08+00:00",
+  "quotesAt": "2026-12-07T22:00:08+00:00",
+  "newsAt": "2026-12-07T22:00:08+00:00",
   "quotes": {
     "kospi": 5223.94,
     "spx": 7222.54,
     "nikkei": 59623.36,
     "vix": 23.26,
-    "krw": 1312.25,
-    "gold": 3802.2,
-    "wti": 81.3,
-    "dxy": 104.67
+    "krw": 1312.1,
+    "gold": 3802.1,
+    "wti": 81.25,
+    "dxy": 104.65
   },
   "daily": {
     "spx": -2.48,
     "kospi": -5.33,
     "nikkei": -0.54,
-    "krw": -0.31,
-    "dxy": -0.22,
+    "krw": -0.33,
+    "dxy": -0.23,
     "gold": 0.5,
-    "wti": -2.22,
+    "wti": -2.29,
     "vix": 7.34
   },
   "news": [
+    {
+      "t": "뉴욕증시, 엔비디아發 불안·테슬라 쇼크 속 일제히 하락 마감",
+      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR1RxT1F5eHFPQU9TR2FFTkZnVWM5Sng2Q3lmRjVaZVN6REpQV1BuVG5DY21VSTFfN1hHSVF3djE2MFNHSjJXQ1NnZkFjQkZFaDFXM1NmbnNJRy1mTERYSUE3TmxqbHA3TDNRR244YXZwYi1jU2w5Zm5xaEVFT3A0UUFHMmVuMGlXb2c3dVc5NXdGOG5iTnpkR3IzQ0k5UdIBsgFBVV95cUxOYmZhSi1vV2FWZktyQ1dXV3Ewa2JLV25yOEt2SGpLSzA4cmxDS0RJM3hDQXhuTTBlYXl5OFBLdndFcUpWLXZQZTg4QWpCcVJnVk1mNWRheGM5dnNEMVFLcUZ2TnVSN3ljWnNvZW1yZUJwMFF0NzZ3eU4xelhjTTJwZDI5TVNvWXk2UEJTVV9IbmQtTkVCRzdhNTFVTkQzSDhOeVFKUmRFT1dTNk8za3g4ZUNR?oc=5",
+      "s": "Chosunbiz",
+      "d": "2026-12-07T21:52:00+00:00"
+    },
+    {
+      "t": "美연준 0.25%p 인상 유력…내년 점도표가 증시 가른다",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mUFhiT3lMdGVoNHdRT0xEeDc2QzhLSGRxYW40Z3pnOFkxbFNnWGhFdVA1RW1mUUpmRUFReTlwWnY4ZnhqNEpycU5DNmlTaFJSYlNOYXVsZGx5TDhxOEpUYjFHUmdTYUo1eWFBLQ?oc=5",
+      "s": "뉴시안",
+      "d": "2026-12-07T21:48:26+00:00"
+    },
+    {
+      "t": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
+      "s": "아시아경제",
+      "d": "2026-12-07T21:47:42+00:00"
+    },
+    {
+      "t": "엔비디아·테슬라 동반 급락…뉴욕증시 이틀째 하락, 반도체 4%↓",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xelVmSnpieUZtVU9zU3JvU1hRc3o4aUpFMVBlRDRDYVpRbTNSbUZKOXF3cmZQNVA1RE44VWxtUXB0T2I0RlJGU18xeFMteFduR1BpMGE4SlFBNDlHb014Y3ZoQURhc2JBajVBXw?oc=5",
+      "s": "뉴시안",
+      "d": "2026-12-07T21:46:35+00:00"
+    },
+    {
+      "t": "中, “2027년 경제 안정·고용·증시 부양 총력”… 당 기강 확립도 주문",
+      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZnA3U2w4RXRjbzd6UHRUc1FlbUt0cDhyRnBrUnFWODQtVmV5Q1FuR3hZUE5leXJSYnBLY0hXbHJ3MEdNSjQxVVNOSE5qZTd6LVM4Z0N2bmVwUi0tY2J0R1llanB1NTJnb09BZDVQbTVfTWVVa3czTGMtTmU0VEYzWlRn?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-07T21:45:00+00:00"
+    },
     {
       "t": "[굿모닝 미 증시] 엔비디아·테슬라 급락에 뉴욕증시 일제히 하락…AI 투자 수익성 우려 확산",
       "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nQ1Z6aHVLMy1KS0NWTjQtMnFhTnFNbnhwRk9DcHV0bUQ3bzhsbzBQakllWFJYSjN3R3ZMcDdSYmlXRldpa3hFS0NPNndDWUJldGtVU19YcUhmZzVVLUExQjgtc3QxRGlmRlZPNE5B?oc=5",
@@ -43,46 +73,16 @@ window.LIVE_DATA = {
       "d": "2026-12-07T21:33:04+00:00"
     },
     {
+      "t": "[N2 모닝 경제 브리핑-12월 8일] 美 증시, AI주 매도세에 3대 지수 동반 하락…나스닥 1.49%↓",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3N4a1hJTThIMHN4b2M1aFc5VTNKS2hfaVlPN2pfSHZzcHNucG1Uci1BUmlGVWFkSVlLeXV1LUR4QmtzY003TDBDcTJqeVNQelJrd2ZhejBqYW5jMVE?oc=5",
+      "s": "뉴스투데이",
+      "d": "2026-12-07T21:31:33+00:00"
+    },
+    {
       "t": "[뉴욕마켓워치] AI 불안에 기름 부은 테슬라…주식·달러↓채권↑",
       "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Uanp1ZjZrUTZJQXZWcGo1ZXloQlpjZ2FfbzNtQnlNRW5lQTN3bTViRVE0WXd2YmtLMW5MeHBhcUlzZGNQYkxUTFRJdWY4UmZfYUFwTm93Z0V5c2RXNmtRYzlVU2lyQTh1OTdYUW5Gbjc3QQ?oc=5",
       "s": "KB Think",
       "d": "2026-12-07T21:30:20+00:00"
-    },
-    {
-      "t": "[N2 모닝 경제 브리핑-12월 8일] 美 증시, AI주 매도세에 3대 지수 동반 하락…나스닥 1.49%↓",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3N4a1hJTThIMHN4b2M1aFc5VTNKS2hfaVlPN2pfSHZzcHNucG1Uci1BUmlGVWFkSVlLeXV1LUR4QmtzY003TDBDcTJqeVNQelJrd2ZhejBqYW5jMVE?oc=5",
-      "s": "뉴스투데이",
-      "d": "2026-12-07T21:30:17+00:00"
-    },
-    {
-      "t": "[뉴욕증시] 엔비디아·테슬라 투매로 나스닥 360P 하락",
-      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX1ljRVZhZmFuZXJiM2FDM2lTZ0M2YnJERkFXNS0xQlRZS3hFTm1OX3doRldyRDN2R0QwWlY4blJjRjY0clZQaTFtZjl6TmVZTGM5eUZwWmZ6aE9Sdk0xNzVFcEFHbjdmMDRtM01fVW1tZDlrdTRGSF91cml6U1hlQWNOMUQ?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-07T21:30:14+00:00"
-    },
-    {
-      "t": "우리금융연구소 “연말 코스피 5500포인트 회복 전망” [코주부]",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Dc3BmUFFpX2ZpcUtKbDRUdGpfZ1JVbGhWVXRzLUVJNndpanVVQzMxOHJRamltem1TbkxnUk52WXl2NUFPb0EzZEpFR0EyRjlIbmfSAVNBVV95cUxQakJiQ2htN3A5c0t5bl9qNlVXUldoQ2VnNmdneVp2RENHcVhoaVdfbWhzMUdXZ0xXaWRza0JpUXhtWURpdC1obnZEUjFxZjhjS2pIYw?oc=5",
-      "s": "서울경제",
-      "d": "2026-12-07T21:30:05+00:00"
-    },
-    {
-      "t": "내년에도 ‘반도체만 호황’ 청년고용 빙하기 ‘지속’",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zVV9RclMydXk1d2ptX3dtQ1Z1UHIyLTJHZWxsU2Vlc2ZaSUtMWF9PTWFwclQ2aWU2RUtGZ2RsUVNCQ0dJcHlvN2JpOGlad3VBcEJuUExzM1NDV19DcEVDbHBDNUJ6VHB3emJTSGZ2VWs?oc=5",
-      "s": "매일노동뉴스",
-      "d": "2026-12-07T21:30:03+00:00"
-    },
-    {
-      "t": "화물연대 “물가상승 밑도는 안전운임, 생계 위협”",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10S245cDBNTEtfMEExLWdoYzZ2WHZmWlV4TlBYOTNkZjI5TS0ycWVFR2E5R2dBVkk5Rl9ybF9wRFNiWmpYcmI5LVhCVmxzajZuX0txcjd1Yk1sR2hYb2tTN3E3ODF5ZTFXSWc5MmxieVA?oc=5",
-      "s": "매일노동뉴스",
-      "d": "2026-12-07T21:30:03+00:00"
-    },
-    {
-      "t": "뉴욕증시, 기술주 약세에 일제히 하락…테슬라 10%↓",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CSUs1emF0WVJYU1JEVXh4eVRCa29BeEE1Z3pZeEdVVE9uWmNMdGJzajZNaGl0akZzSkxvSnljR3dFcDZfZEMwdnp1SGMxTkFJZDJmSjA1bEYyZWvSAWBBVV95cUxPODNOMEpTOHlVM3ZqR1hyamhaMDQ3M0J0VXRaRGcxZkcxdzByV0Z6U3ZCSVlQVTEzMnA2MHJlekNHOWNJM1lkMV9GbUhuNGRCVzdhTFJkQ2lpa3B5Sy1KZWk?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-07T21:27:51+00:00"
     }
   ],
   "asof": {},
