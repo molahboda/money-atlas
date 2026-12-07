@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-07T03:15:07+00:00",
-  "quotesAt": "2026-12-07T03:15:07+00:00",
-  "newsAt": "2026-12-07T03:15:07+00:00",
+  "fetchedAt": "2026-12-07T03:30:07+00:00",
+  "quotesAt": "2026-12-07T03:30:07+00:00",
+  "newsAt": "2026-12-07T03:30:07+00:00",
   "quotes": {
-    "kospi": 5258.26,
+    "kospi": 5295.25,
     "spx": 7297.07,
     "nikkei": 59918.48,
     "vix": 21.67,
-    "krw": 1315.96,
-    "gold": 3803.4,
-    "wti": 84.25,
-    "dxy": 105.03
+    "krw": 1315.07,
+    "gold": 3801.8,
+    "wti": 84.24,
+    "dxy": 105.02
   },
   "daily": {
     "spx": -1.41,
-    "kospi": -4.71,
+    "kospi": -4.04,
     "nikkei": -0.04,
-    "krw": -0.03,
-    "dxy": 0.13,
-    "gold": 0.53,
-    "wti": 1.32,
+    "krw": -0.1,
+    "dxy": 0.12,
+    "gold": 0.49,
+    "wti": 1.31,
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "아시아 증시, AI 투자 우려와 연준 금리 전망에 대체로 약세",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10LXlqYVhzUlp3STdpT1hsQ2FaUDNQdHp0OVFhcExSWU9JMzFYZ1F4RlhENE1PTXJyblA2cVp5cWdxM0E5NWZlMlBFUUFoa1JkZWN6YkI4eGk0cXVDazJva3Q3aWRxcXVhMTVDMm0yVlM?oc=5",
+      "s": "Investing.com 한국어",
+      "d": "2026-12-07T03:25:00+00:00"
+    },
+    {
+      "t": "오늘의 증시",
+      "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Ta0JzQ0lIakFwOXFSblFUN2xDOFBsS0lfREdfcFptS3lpR0h5MjdjRGFSd1RVWnV5NG1FZTBEMmFnVlZObGF4dVBISXBod2ZNSFFPUHRMTXBOVzFqQU1WU01EaXdaLUljSVd0eHN0MWIwOFFRZVhGTNIBeEFVX3lxTE1ZTWVrU292Zm9rMjRJZ2hFMUpDUENXS0kwSXVZLWlUUDh0VmlHeDA5UWdpcXlOSUJBNEZSS0hPVENaRnlvNUpKZzNsOEhmM2pjVGFPd3FBUTRTT1g0dUpkeDM5RkFBMmlUTnVYM0NrYXJ5MFlrTUtMYQ?oc=5",
+      "s": "MBC 뉴스",
+      "d": "2026-12-07T03:22:23+00:00"
+    },
+    {
+      "t": "\"인상 확률 100%\" 전망에도…트럼프, 또 금리인하 압박",
+      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OTE1lUVVlN3FLajhiR0pndTFsc2QzSWVHcllodG1qaC1uNGFyLVRRVUNuUXR6YnVuRFF5MFBTT256VHRCZWVteUlhTXlYeVc3V1RILTJiUkRkd0RxOTV4WlYyeFZITnlETzRxX3VIbS1GV2hx?oc=5",
+      "s": "연합뉴스 한민족센터",
+      "d": "2026-12-07T03:21:31+00:00"
+    },
+    {
+      "t": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\"",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14NXdIVVNrT3dndy1HLV8ybWlKYndobzF5S0RCVG5zdnYyYy0tOHVwWGFYTWl2OTVKRVI1VEJ4QzRnMWVpRkVxQmV4ejdBRGY3eWI0YnczUU1wdmcxQU5uMlhzZEY4LUdwTHp6MUdMQlg?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-07T03:20:29+00:00"
+    },
+    {
+      "t": "코스피, 5,300선 회복 시도…코스닥은 710선",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sWmVnMFFGZEppWXNGTnlROTBOQjItZ29iWEtMZUVIclpSUjlTRG1mbWhqaGxXYTJFaWtfNnhqS1FFY0dDSWxpdlpEbFU0QnNpYU04bG12WHhNS0RLSmpfem5nSWtrQkU?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-07T03:19:00+00:00"
+    },
+    {
+      "t": "\"대폭 인하해야\" 연일 압박에도‥금리 인상 '우세'",
+      "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tVEVZSDdnMUNycERQQ2pNVUxsTmlRSmMzS2xBSUZ4Sm9CRHo4RFBpV1k4eC1MU0hCTHZZbzJJVkxWV0x0NFNOV3gxeXl4SHpzOE4tY2xVV1ZQYnpxeG5CSTBNRmw3QnFFUDV2M1p0MlBYbXhkak85cNIBeEFVX3lxTE5LVm1peHNhMWxNV3RYOXVCRjF0eHBzX3huTEFJMmpKTmxkYmt2aF9tMjRtVEJST3J5cmYyOG5ndkpVSENQS1IxWUZJamlydkItNmFVWkR3ZE1CZkpxZGlVMTJuZEpuVEc4ZllFc2cyZzVWZU1FSHc4TA?oc=5",
+      "s": "MBC 뉴스",
+      "d": "2026-12-07T03:13:54+00:00"
+    },
+    {
+      "t": "\"北, 올해 경제성장 둔화·물가 불안정…내년에도 비슷할 것\"",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ULWF0a1V2XzM0czlXV3Y5M192S29qVXZZdUFZaTlLX1RtbTVrenhQalJHOGJOMXdTcnZCUHRQeGh3LXFzZXpqRWY5RVVEWHFJa0pqNmVQaHozcUnSAWBBVV95cUxPa0RxOVVYOU5MYzk1YXZpS3gyVFQ1bWluZzFPYllHeUtUWFJvX3ltX0w3YjhRMXBEWWtIdVNIOG9VM09ENkIzcE1KOUMzRkxiQjJ2QzhzbzA2ejZIOGJWb18?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-07T03:13:53+00:00"
+    },
+    {
+      "t": "코스피·코스닥, 장중 등락 오가며 '갈팡질팡'",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlRHpnWjEta0paREtNTGtuQWFDOGpoUTdnZTg3RkxzQUlpc2FzOUZLendFS0JieFN2QjJqSHhST3AxQmo4ZVFZcmd0Tm9PZF9TbWNNQ0NDRTJOLXZOVHc?oc=5",
+      "s": "YTN",
+      "d": "2026-12-07T03:10:00+00:00"
+    },
+    {
+      "t": "iM뱅크, 전기 사용량 줄이면 최고 연 8% 금리 ‘e에너지 적금’ 출시",
+      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sY0NYZ2taRTRyLUh6MDdTa09FOGVoSmdRR0NZaElUYXRreXFQaHphTzE5ZnNxbHJyMUJON0laYnN3YTc2azZVV1Y4UUdETy1CTUVvLUVHaVRMam84MHRsOGpxMzZ3aU9aSWc4WTVsUThqVXlwUHVDZmhR0gF_QVVfeXFMTWRYMUFrS3hyWFhXNzZzSGZialBnQTN2RGN5MWtkVDFQaWY1TVdKXzlaZDZMOC1ZQXNLX0V3dFFLbTlLQm9zc2NQUkp6U3dXVGQyLUU3ZFU2anVCWHBZU0syNEROU1FJS1VEd1RUUGpNSmUxYmdvekFnbC11aHJVNA?oc=5",
+      "s": "뉴데일리 대구경북",
+      "d": "2026-12-07T03:08:00+00:00"
+    },
     {
       "t": "美 증시, 오늘 오전 11시부터 ‘23시간 거래’",
       "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44UEsxaE40RU9aUHlkcUx5a3hWMDBVcFZJNy1YVk45Rndfc215RDJleWZWRXBSQldfVnZhRmxHTmtRSkZXR0ZPc2d1NTZnTmd3?oc=5",
       "s": "문화일보",
       "d": "2026-12-07T03:04:50+00:00"
-    },
-    {
-      "t": "AI·반도체 창업 기업 대출 부실… 당국 제재 안받는다",
-      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZm9PS2VpX2tZX194NV90MzlTM0otUFJUWUZ2TUwzWEJQbjVZVVh1TFVrem5FYzh0NEtYSENpZndyZWNMOW40T3RiS05ydl9ncDZCLXZCT0JjeWViNFpGcEZnMXZSZElYbW9yOWQyZV95LXJhb3hSMzVlY3E1VnZRd9IBlAFBVV95cUxPY1U3dDlHMEliU0dyZXNmRnNucElTS29xOHRoNTI0Wnd0eURiQ245U3JKNHB4Q0NtTE9ibzJSSHN0QmphZUljTnhoVnV2WFExdkhyN0tSRXlIVVJzQmtCY05kQXRtTktBblUxQy1KbFFUU1JCMy14a0dkSlg0eS1jRkVEUHFNN3BPMGNPUU5vRTRicW5S?oc=5",
-      "s": "Chosunbiz",
-      "d": "2026-12-07T03:02:59+00:00"
-    },
-    {
-      "t": "올해 관세 고액·상습 체납… 1.5조 안낸 258명 공개",
-      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpMms4VUFRUjlKMVIyMTNUcmFva0pOdTN0U2VkYm9hTEdCTGlWNC1leEx6cjI5TDJuLWNVNUoxU0JkMTVuWVdwcW41YU9IQ0lE?oc=5",
-      "s": "문화일보",
-      "d": "2026-12-07T02:56:04+00:00"
-    },
-    {
-      "t": "한경연 “내년 성장률 3.9%… 반도체 빼면 1.6% 그칠 것”",
-      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03YkJ0ck56eXpza1Qwdm92TUVnWmNtS0FFYV9Tb3g2VTJXdlhZM2Z3eURpOGVyRHo4U0xXS21LM0JXX29VZ1h5dW1EaExZa0cz?oc=5",
-      "s": "문화일보",
-      "d": "2026-12-07T02:55:52+00:00"
-    },
-    {
-      "t": "한경연 “내년 한국경제 3.9% 성장 전망…반도체 제외 땐 1.6%”",
-      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSV9kRnp5VWpieVBZTFBhSnkyU0M5OXRDTE9tR2p1X0dDeTFHeWdSNVdEMnhEcXp5WEpLVm9fQXNWb1UyV3B4eXBCcjk0S0FZS2NFVWg0Zzd2SmQ4aGdoSlg1ZFc4cGkwMHNIcjNzdm85SEhldEdLTGg5OXU3dS0yM0Vva3dBeGlmTHFQdHpR?oc=5",
-      "s": "국제신문",
-      "d": "2026-12-07T02:55:00+00:00"
-    },
-    {
-      "t": "美 지수선물, AI 투자 우려·연준 금리 결정 앞두고 약세",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WcGlrakszSWFNaVdVREI3bkJDejVvTC1aaW4xX2ZCZkpnamxTYnhIWXNlcnBxZHdnRXg5bl9oVmN4enh1WW9sX1N6RmxKenBfZTE5WGVfNFI1a3lwUVpHdzVjaEtnR0NzR0pBdlpJS0E?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-07T02:52:13+00:00"
-    },
-    {
-      "t": "반도체 호조에도 체감경기 부진과 LG엔솔 생산 중단까지 이시각 주요뉴스",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80Y3U0SF9DNnFZNFNvdXYxaTEwOWlrMnRfRHhrdkwyay1RTTZaUW90UnFsNTZ3XzQ0dnk3S0MwOHlhSnNWcmpLUnhTc09GUlFSTEpHTTJtODR1M0FQd0lPemh6S0RJNEpGX0hCLW9GWTjSAXRBVV95cUxORVFVYzBQOGJ2ZGNEVll1T0RIeHFjRG03NnJGaTJnQnVLUno1MV96MkRRNWtEcGd1R29qOUg3d010cFhHYW82UG5YV1paT2QyTE1VX19nLVRfWUJVV0xkTEpoOFNwdkwzRTFXN2QwSy04dkNpYg?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-07T02:47:35+00:00"
-    },
-    {
-      "t": "코스피 7월 폭락 맞힌 남자 “내년 이 신호 뜨면 탈출해라”",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lVVFoWlZtY2NTRWV0UU9pcnNUWE92M3dTUGJxQ3JNSFBLWUVTSXczT1AyZGpWcmszcjRaRnc3UlQtd2VxYjExS3Z1V1NTaHZDYUNoMk9R?oc=5",
-      "s": "중앙일보",
-      "d": "2026-12-07T02:45:38+00:00"
-    },
-    {
-      "t": "대만 엔비디아 직원들, 對中 반도체 밀수 혐의로 기소",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QSEo0UFVKMEhQSHlnMGgtdC1HcGFrX1FhMVpvVVltekhfTS1CMnpvUTNjRm52U3NzRERJaU9PRFVqQUJILUhlaUNvSDBQUF9jSktDTE1wTGl2XzctbG9kQzVabUxmWTBjYXlQSF9HQUo?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-07T02:41:30+00:00"
-    },
-    {
-      "t": "국고채 금리 대체로 하락…3년물 장중 연 3.738%",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wX2lxRGZIMGF5NmdDQXEtYlFnTjRybnhjLVF6NjlCd1MzRmZNcGxxVngxZmVWeW1LSDAyMGg2bXBRV05XdmZPQzE1Wmx5dzBER2c?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-07T02:40:18+00:00"
     }
   ],
   "asof": {},
