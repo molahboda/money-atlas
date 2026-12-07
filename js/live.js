@@ -1,29 +1,59 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-07T03:00:07+00:00",
-  "quotesAt": "2026-12-07T03:00:07+00:00",
-  "newsAt": "2026-12-07T03:00:07+00:00",
+  "fetchedAt": "2026-12-07T03:15:07+00:00",
+  "quotesAt": "2026-12-07T03:15:07+00:00",
+  "newsAt": "2026-12-07T03:15:07+00:00",
   "quotes": {
-    "kospi": 5258.97,
+    "kospi": 5258.26,
     "spx": 7297.07,
     "nikkei": 59918.48,
     "vix": 21.67,
-    "krw": 1316.08,
-    "gold": 3794.8,
-    "wti": 84.21,
-    "dxy": 105.04
+    "krw": 1315.96,
+    "gold": 3803.4,
+    "wti": 84.25,
+    "dxy": 105.03
   },
   "daily": {
     "spx": -1.41,
-    "kospi": -4.7,
+    "kospi": -4.71,
     "nikkei": -0.04,
-    "krw": -0.02,
+    "krw": -0.03,
     "dxy": 0.13,
-    "gold": 0.3,
-    "wti": 1.27,
+    "gold": 0.53,
+    "wti": 1.32,
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "美 증시, 오늘 오전 11시부터 ‘23시간 거래’",
+      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44UEsxaE40RU9aUHlkcUx5a3hWMDBVcFZJNy1YVk45Rndfc215RDJleWZWRXBSQldfVnZhRmxHTmtRSkZXR0ZPc2d1NTZnTmd3?oc=5",
+      "s": "문화일보",
+      "d": "2026-12-07T03:04:50+00:00"
+    },
+    {
+      "t": "AI·반도체 창업 기업 대출 부실… 당국 제재 안받는다",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZm9PS2VpX2tZX194NV90MzlTM0otUFJUWUZ2TUwzWEJQbjVZVVh1TFVrem5FYzh0NEtYSENpZndyZWNMOW40T3RiS05ydl9ncDZCLXZCT0JjeWViNFpGcEZnMXZSZElYbW9yOWQyZV95LXJhb3hSMzVlY3E1VnZRd9IBlAFBVV95cUxPY1U3dDlHMEliU0dyZXNmRnNucElTS29xOHRoNTI0Wnd0eURiQ245U3JKNHB4Q0NtTE9ibzJSSHN0QmphZUljTnhoVnV2WFExdkhyN0tSRXlIVVJzQmtCY05kQXRtTktBblUxQy1KbFFUU1JCMy14a0dkSlg0eS1jRkVEUHFNN3BPMGNPUU5vRTRicW5S?oc=5",
+      "s": "Chosunbiz",
+      "d": "2026-12-07T03:02:59+00:00"
+    },
+    {
+      "t": "올해 관세 고액·상습 체납… 1.5조 안낸 258명 공개",
+      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpMms4VUFRUjlKMVIyMTNUcmFva0pOdTN0U2VkYm9hTEdCTGlWNC1leEx6cjI5TDJuLWNVNUoxU0JkMTVuWVdwcW41YU9IQ0lE?oc=5",
+      "s": "문화일보",
+      "d": "2026-12-07T02:56:04+00:00"
+    },
+    {
+      "t": "한경연 “내년 성장률 3.9%… 반도체 빼면 1.6% 그칠 것”",
+      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03YkJ0ck56eXpza1Qwdm92TUVnWmNtS0FFYV9Tb3g2VTJXdlhZM2Z3eURpOGVyRHo4U0xXS21LM0JXX29VZ1h5dW1EaExZa0cz?oc=5",
+      "s": "문화일보",
+      "d": "2026-12-07T02:55:52+00:00"
+    },
+    {
+      "t": "한경연 “내년 한국경제 3.9% 성장 전망…반도체 제외 땐 1.6%”",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSV9kRnp5VWpieVBZTFBhSnkyU0M5OXRDTE9tR2p1X0dDeTFHeWdSNVdEMnhEcXp5WEpLVm9fQXNWb1UyV3B4eXBCcjk0S0FZS2NFVWg0Zzd2SmQ4aGdoSlg1ZFc4cGkwMHNIcjNzdm85SEhldEdLTGg5OXU3dS0yM0Vva3dBeGlmTHFQdHpR?oc=5",
+      "s": "국제신문",
+      "d": "2026-12-07T02:55:00+00:00"
+    },
     {
       "t": "美 지수선물, AI 투자 우려·연준 금리 결정 앞두고 약세",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WcGlrakszSWFNaVdVREI3bkJDejVvTC1aaW4xX2ZCZkpnamxTYnhIWXNlcnBxZHdnRXg5bl9oVmN4enh1WW9sX1N6RmxKenBfZTE5WGVfNFI1a3lwUVpHdzVjaEtnR0NzR0pBdlpJS0E?oc=5",
@@ -53,36 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wX2lxRGZIMGF5NmdDQXEtYlFnTjRybnhjLVF6NjlCd1MzRmZNcGxxVngxZmVWeW1LSDAyMGg2bXBRV05XdmZPQzE1Wmx5dzBER2c?oc=5",
       "s": "매일경제 마켓",
       "d": "2026-12-07T02:40:18+00:00"
-    },
-    {
-      "t": "반도체에 레이저 비춰 '뇌 신경세포·시냅스' 동시 구현",
-      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TVTJZSDJJT2JoUkpFTHE3c3R4alBYaGJxb0dub1BDM3VvWGxLVnVvQnpRMm1JUXN4cnZoR0Z0bjB2V3ZiTkI3Zy04NlVmQkV3cGFSRA?oc=5",
-      "s": "DongA Science",
-      "d": "2026-12-07T02:39:00+00:00"
-    },
-    {
-      "t": "[오전시황] 낙폭 딛고 '양전' 코스피…'23시간 거래' 엔비디아는 1%대 하락",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qc3o5ZjZScVItM2tROGI0QnhxaEhzbmR3TThGUUtzRmtvMzFIQlBoZnNGLXJEX0NZdU02aUVuMnhvbmJualdYTnluRU95dkZGSnVJZm9Mb2cyQQ?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-07T02:38:32+00:00"
-    },
-    {
-      "t": "트럼프 300% 관세압박에 삼성·SK 고심…미국 추가투자 나서나",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QUnVUUFhtUkNta1ZzLWFTdDBhMmZ2dWFqOWdlaEdUTTRlM2JQMW9hcGJ5TmMzQ0ZDZ2hpODh6Nko3N0xOWklKT0pTQ1BoNG1KcEE?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-07T02:32:08+00:00"
-    },
-    {
-      "t": "한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 제외시 1.6%\"(종합)",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHSkFiRm4wQU5tRVRUTFhzNGlqclFtX3g4S1ZtU1VBdC1jelBPb0VjWUJmaUVORDE5N0lhUHcwX1dUZzlma01hUHY4S29LLUg4QlE?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-07T02:24:29+00:00"
-    },
-    {
-      "t": "증시 찬바람에…3분기 자산운용사 순이익, 전 분기보다 94% 급감",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RZUQ3QWlveXdnTjlPV1lPTTVYX2VndjZrd05KUGhSTkVBbUlnQkM1MUZKNkMyelhiZ0FzZUtFSjJ3NUtOWkt2a1NXQTRBSGJ0TUFoQ3gzdTFxQdIBX0FVX3lxTE50UWNodExvZkRtN3prNF9ZR1Q1NDlJYVdMakdXMHBrTy1OUm9sRDhBTzk4bFJzNktRZVVoelNvRERNQ1dSLTdGNUtnY09kY05CNXFud3paWEVPVFZ4RWk4?oc=5",
-      "s": "경향신문",
-      "d": "2026-12-07T02:23:00+00:00"
     }
   ],
   "asof": {},
