@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-07T03:30:07+00:00",
-  "quotesAt": "2026-12-07T03:30:07+00:00",
-  "newsAt": "2026-12-07T03:30:07+00:00",
+  "fetchedAt": "2026-12-07T03:45:07+00:00",
+  "quotesAt": "2026-12-07T03:45:07+00:00",
+  "newsAt": "2026-12-07T03:45:07+00:00",
   "quotes": {
-    "kospi": 5295.25,
+    "kospi": 5284.4,
     "spx": 7297.07,
-    "nikkei": 59918.48,
+    "nikkei": 59841.19,
     "vix": 21.67,
-    "krw": 1315.07,
-    "gold": 3801.8,
-    "wti": 84.24,
-    "dxy": 105.02
+    "krw": 1314.78,
+    "gold": 3795.1,
+    "wti": 84.31,
+    "dxy": 105
   },
   "daily": {
     "spx": -1.41,
-    "kospi": -4.04,
-    "nikkei": -0.04,
-    "krw": -0.1,
-    "dxy": 0.12,
-    "gold": 0.49,
-    "wti": 1.31,
+    "kospi": -4.24,
+    "nikkei": -0.17,
+    "krw": -0.12,
+    "dxy": 0.09,
+    "gold": 0.31,
+    "wti": 1.4,
     "vix": 17.39
   },
   "news": [
+    {
+      "t": "10대 그룹사 중 9곳 올해 회사채 순상환…금리 상승에 조달 부담",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUaEZsUWFMSFNmVXBpc3ZCamc0ajBZajFtT2YwelI0N1h6Qm5QOUhSZVRYZWZ0N25faF9KU0RMRU53NFBxOTdJUUVGblQ1djM0cWJpOHBLRldmQkHSAWBBVV95cUxOT0NPLXF1OWlvNVRIT0dDbUVfeEhWcC0zeDg3Tnk3bmkzN2VtRG15NjU3OVNiYUVMMjhCbGVNNThfQjhCVExrNHByZVVvcG02VXR3QVo2X0ZZaFJSandIMmk?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-07T03:32:14+00:00"
+    },
     {
       "t": "아시아 증시, AI 투자 우려와 연준 금리 전망에 대체로 약세",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10LXlqYVhzUlp3STdpT1hsQ2FaUDNQdHp0OVFhcExSWU9JMzFYZ1F4RlhENE1PTXJyblA2cVp5cWdxM0E5NWZlMlBFUUFoa1JkZWN6YkI4eGk0cXVDazJva3Q3aWRxcXVhMTVDMm0yVlM?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sY0NYZ2taRTRyLUh6MDdTa09FOGVoSmdRR0NZaElUYXRreXFQaHphTzE5ZnNxbHJyMUJON0laYnN3YTc2azZVV1Y4UUdETy1CTUVvLUVHaVRMam84MHRsOGpxMzZ3aU9aSWc4WTVsUThqVXlwUHVDZmhR0gF_QVVfeXFMTWRYMUFrS3hyWFhXNzZzSGZialBnQTN2RGN5MWtkVDFQaWY1TVdKXzlaZDZMOC1ZQXNLX0V3dFFLbTlLQm9zc2NQUkp6U3dXVGQyLUU3ZFU2anVCWHBZU0syNEROU1FJS1VEd1RUUGpNSmUxYmdvekFnbC11aHJVNA?oc=5",
       "s": "뉴데일리 대구경북",
       "d": "2026-12-07T03:08:00+00:00"
-    },
-    {
-      "t": "美 증시, 오늘 오전 11시부터 ‘23시간 거래’",
-      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44UEsxaE40RU9aUHlkcUx5a3hWMDBVcFZJNy1YVk45Rndfc215RDJleWZWRXBSQldfVnZhRmxHTmtRSkZXR0ZPc2d1NTZnTmd3?oc=5",
-      "s": "문화일보",
-      "d": "2026-12-07T03:04:50+00:00"
     }
   ],
   "asof": {},
