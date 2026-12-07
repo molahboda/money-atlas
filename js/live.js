@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-07T21:30:08+00:00",
-  "quotesAt": "2026-12-07T21:30:08+00:00",
-  "newsAt": "2026-12-07T14:00:15+00:00",
+  "fetchedAt": "2026-12-07T21:45:08+00:00",
+  "quotesAt": "2026-12-07T21:45:08+00:00",
+  "newsAt": "2026-12-07T21:45:08+00:00",
   "quotes": {
     "kospi": 5223.94,
     "spx": 7222.54,
     "nikkei": 59623.36,
     "vix": 23.26,
-    "krw": 1312.41,
-    "gold": 3803.6,
-    "wti": 81.29,
-    "dxy": 104.68
+    "krw": 1312.25,
+    "gold": 3802.2,
+    "wti": 81.3,
+    "dxy": 104.67
   },
   "daily": {
     "spx": -2.48,
     "kospi": -5.33,
     "nikkei": -0.54,
-    "krw": -0.3,
-    "dxy": -0.21,
-    "gold": 0.54,
-    "wti": -2.24,
+    "krw": -0.31,
+    "dxy": -0.22,
+    "gold": 0.5,
+    "wti": -2.22,
     "vix": 7.34
   },
   "news": [
     {
-      "t": "금리 상승에 10대 그룹사 중 9곳 올해 회사채 16조 순상환",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BaFc4aklFU1ZkQUVCYWdRZWo0WGYyZ1R2NkprdHVhWnlrSHNreGl0c2hHVXowMDNpMG8zSV9JYzhNRTdKdktSQmdzc1hfaGEyS24zNFhwRXRzMUFaNkVoQ2RDRWpSOWV3bXc?oc=5",
-      "s": "금융소비자뉴스",
-      "d": "2026-12-07T07:24:26+00:00"
+      "t": "[굿모닝 미 증시] 엔비디아·테슬라 급락에 뉴욕증시 일제히 하락…AI 투자 수익성 우려 확산",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nQ1Z6aHVLMy1KS0NWTjQtMnFhTnFNbnhwRk9DcHV0bUQ3bzhsbzBQakllWFJYSjN3R3ZMcDdSYmlXRldpa3hFS0NPNndDWUJldGtVU19YcUhmZzVVLUExQjgtc3QxRGlmRlZPNE5B?oc=5",
+      "s": "아시아투데이",
+      "d": "2026-12-07T21:35:17+00:00"
     },
     {
-      "t": "코스피·코스닥 등락 끝 하락…사이버 공격 우려에 보안주 혼자 튀었다",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2QXNNLTRwNWNQZUFxMjd5SVk2SjZDdXBXWkVuOElmWGx0R2hZVWVkODJjNW1KbDhzTWk3ZG90cFFRa25XRXpxRFpDZlluX0VEN2lkc0NUOUJnYURrZHpzZjg5U09tbzhBRmN1U2cwUEQtZw?oc=5",
-      "s": "한겨레",
-      "d": "2026-12-07T07:23:00+00:00"
+      "t": "美 부통령 \"젠슨 황 청문회서 반도체 수출통제 강화 필요성 제기\"",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NMl9QU3E3ZDFvYzFJQ0ZLeHJPT1N2dUNMOUsyUFVsYU9rZThuQXZmZU9SRFUwU2JpSG9tNnFzNzNuYXlBMTVFM0NhZUh1VHFCTVBka0tZMThDRVF3aklldFdNWVVFRGJxY2x1VXh1c0c?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-07T21:34:36+00:00"
     },
     {
-      "t": "코스피, 外人·기관 동반 매도에 '5220선 마감'…코스닥 0.58%↓",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxbmZXajFfLXhwcGRocUlOZk1IbkxkaUlZVkJ4NmYyOFdLV2NhMVAzVWlpbnJReWtKd2w5eEtjUC05RDBsUWNSSW9DM1JWeFd0S2NNMTIxeWRKbFZ0amdhTA?oc=5",
-      "s": "프라임경제",
-      "d": "2026-12-07T07:18:55+00:00"
+      "t": "국제유가, 글로벌 원유공급 과잉전망에 3거래일 연속 하락",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BOEE3X0RlWG5NNDRrLVZ6Uk90VFM3X0JIdVZ6QnlZdFFMSml3azV5NkxUZVhnZGJjbDNudHcxY180dHg0WXJ2NTFtMV9xYXZxYl9veXNleFVmN190N3Br?oc=5",
+      "s": "포커스온경제",
+      "d": "2026-12-07T21:33:04+00:00"
     },
     {
-      "t": "통상본부장 \"美 25% 관세 가능성 크게 우려 안 해\"",
-      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa2lHQlZZZ0xuaVpYRGJ3TGJyQnE1eTdLTTI5azBiN0xFLVJGal9Yb05QbHZEWjh2dGw0Nkt0RVdTYXVvN1FFRWltcjdyU1BYYXFybzJzVFBRUGhraTZPSTMtWE5tUkh4RllIQi1rLTVwejg0Rm9aQXZ2WW9OUFFzbXdmS1JiN2NIbUkyaHVB?oc=5",
-      "s": "조선일보",
-      "d": "2026-12-07T07:18:00+00:00"
-    },
-    {
-      "t": "[중국증시-마감] AI주 약세에 하락…정치국 회의 후 낙폭 축소",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE92OGVJTlJNaXpJbWxvbzQ4WFVkM0c3c2ptOTFmS184Znc3RUY5NXVaYlpFUkhPMThjQ2Q5R1Z3alJoYVltbnlsblFOc0VmOEkwQ0FUUHY5UERlU1JtakRGNU9oVkplZnJndU1sOGtrZXZMdw?oc=5",
+      "t": "[뉴욕마켓워치] AI 불안에 기름 부은 테슬라…주식·달러↓채권↑",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Uanp1ZjZrUTZJQXZWcGo1ZXloQlpjZ2FfbzNtQnlNRW5lQTN3bTViRVE0WXd2YmtLMW5MeHBhcUlzZGNQYkxUTFRJdWY4UmZfYUFwTm93Z0V5c2RXNmtRYzlVU2lyQTh1OTdYUW5Gbjc3QQ?oc=5",
       "s": "KB Think",
-      "d": "2026-12-07T07:17:00+00:00"
+      "d": "2026-12-07T21:30:20+00:00"
     },
     {
-      "t": "서강대 AI 시스템반도체 연구센터, ‘과기정통부 장관상’ 수상",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RZUZ0bXBVQ0pKWk9SdUVIeEpvRzlMeEpKaUlaSWVZVWgydWxQTE16VVUxbDlZRVVWU2MxSDFBNVJ6ZjJPMWZiRzdxLTRKN3E3WGIxakV3?oc=5",
-      "s": "중앙일보",
-      "d": "2026-12-07T07:15:00+00:00"
+      "t": "[N2 모닝 경제 브리핑-12월 8일] 美 증시, AI주 매도세에 3대 지수 동반 하락…나스닥 1.49%↓",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3N4a1hJTThIMHN4b2M1aFc5VTNKS2hfaVlPN2pfSHZzcHNucG1Uci1BUmlGVWFkSVlLeXV1LUR4QmtzY003TDBDcTJqeVNQelJrd2ZhejBqYW5jMVE?oc=5",
+      "s": "뉴스투데이",
+      "d": "2026-12-07T21:30:17+00:00"
     },
     {
-      "t": "엔비디아 악재 속 코스피 하락...반도체 대신 보안주·지주사 순환매",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52MTNvOHVvZm9zZEhPWkhOdHJPa0Z4Z1hHMkZneXpGWUVPY1E4UmtONUFnRzduM1I0TF96VjEyWXE2cmRTT3VJZm8wOXN0dEw5OXl5ZkFPYnAxRE9EejlRakstOE1IVmxpX1E?oc=5",
-      "s": "비즈워치",
-      "d": "2026-12-07T07:14:02+00:00"
+      "t": "[뉴욕증시] 엔비디아·테슬라 투매로 나스닥 360P 하락",
+      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX1ljRVZhZmFuZXJiM2FDM2lTZ0M2YnJERkFXNS0xQlRZS3hFTm1OX3doRldyRDN2R0QwWlY4blJjRjY0clZQaTFtZjl6TmVZTGM5eUZwWmZ6aE9Sdk0xNzVFcEFHbjdmMDRtM01fVW1tZDlrdTRGSF91cml6U1hlQWNOMUQ?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-07T21:30:14+00:00"
     },
     {
-      "t": "[마감시황] 외인·기관·개미 '모두 팔자'에…코스피 결국 '음봉 마감'",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13WUxFX1JMVHBWd25wbTJGRVJLZzlGZ1E1d1ZmTTBIRnNrVXg4bHVSOUVJcHVxalotaFFsQk5rTzVHeG5XdzVfLXFvdEZGRGFCZkFSb0p4bzhlUQ?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-07T07:11:33+00:00"
+      "t": "우리금융연구소 “연말 코스피 5500포인트 회복 전망” [코주부]",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Dc3BmUFFpX2ZpcUtKbDRUdGpfZ1JVbGhWVXRzLUVJNndpanVVQzMxOHJRamltem1TbkxnUk52WXl2NUFPb0EzZEpFR0EyRjlIbmfSAVNBVV95cUxQakJiQ2htN3A5c0t5bl9qNlVXUldoQ2VnNmdneVp2RENHcVhoaVdfbWhzMUdXZ0xXaWRza0JpUXhtWURpdC1obnZEUjFxZjhjS2pIYw?oc=5",
+      "s": "서울경제",
+      "d": "2026-12-07T21:30:05+00:00"
     },
     {
-      "t": "코스피, 외국인·기관 매도에 5300 회복 실패…삼전닉스 1%대 하락",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OeUxBSDhPTkE2cWcwZERHeXkweUxPNXFPeFhOekltN2JUeHpfV2VCV3RBanRyNloydExTUjNSSTB4cEx5UjNyZGJqbmp2ay1raWc?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-07T07:11:04+00:00"
+      "t": "내년에도 ‘반도체만 호황’ 청년고용 빙하기 ‘지속’",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zVV9RclMydXk1d2ptX3dtQ1Z1UHIyLTJHZWxsU2Vlc2ZaSUtMWF9PTWFwclQ2aWU2RUtGZ2RsUVNCQ0dJcHlvN2JpOGlad3VBcEJuUExzM1NDV19DcEVDbHBDNUJ6VHB3emJTSGZ2VWs?oc=5",
+      "s": "매일노동뉴스",
+      "d": "2026-12-07T21:30:03+00:00"
     },
     {
-      "t": "코스피, 장중 210p 출렁이다 0.3% 하락 마감",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5va3lkSnJBbUMyTWFNeWJPa09nRkl5dzAwaVNpam5YaFp5dF9XR2NiUnoyeTZ1QnVMTVEzZ1JWU2s5TG1MdWVQNE5BVTdlcU5CQXUxTzJpMktJSk85NDB3VnJCcnE?oc=5",
-      "s": "서울경제TV",
-      "d": "2026-12-07T07:10:11+00:00"
+      "t": "화물연대 “물가상승 밑도는 안전운임, 생계 위협”",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10S245cDBNTEtfMEExLWdoYzZ2WHZmWlV4TlBYOTNkZjI5TS0ycWVFR2E5R2dBVkk5Rl9ybF9wRFNiWmpYcmI5LVhCVmxzajZuX0txcjd1Yk1sR2hYb2tTN3E3ODF5ZTFXSWc5MmxieVA?oc=5",
+      "s": "매일노동뉴스",
+      "d": "2026-12-07T21:30:03+00:00"
+    },
+    {
+      "t": "뉴욕증시, 기술주 약세에 일제히 하락…테슬라 10%↓",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CSUs1emF0WVJYU1JEVXh4eVRCa29BeEE1Z3pZeEdVVE9uWmNMdGJzajZNaGl0akZzSkxvSnljR3dFcDZfZEMwdnp1SGMxTkFJZDJmSjA1bEYyZWvSAWBBVV95cUxPODNOMEpTOHlVM3ZqR1hyamhaMDQ3M0J0VXRaRGcxZkcxdzByV0Z6U3ZCSVlQVTEzMnA2MHJlekNHOWNJM1lkMV9GbUhuNGRCVzdhTFJkQ2lpa3B5Sy1KZWk?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-07T21:27:51+00:00"
     }
   ],
   "asof": {},
