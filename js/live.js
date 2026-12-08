@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-08T15:45:42+00:00",
-  "quotesAt": "2026-12-08T15:45:42+00:00",
-  "newsAt": "2026-12-08T06:15:15+00:00",
+  "fetchedAt": "2026-12-08T16:00:34+00:00",
+  "quotesAt": "2026-12-08T16:00:34+00:00",
+  "newsAt": "2026-12-08T16:00:34+00:00",
   "quotes": {
     "kospi": 5328.41,
-    "spx": 7214.56,
+    "spx": 7212.1,
     "nikkei": 60012.33,
-    "vix": 22.48,
-    "krw": 1321.1,
-    "gold": 3796.9,
-    "wti": 81.8,
-    "dxy": 104.89
+    "vix": 23.38,
+    "krw": 1320.88,
+    "gold": 3804.7,
+    "wti": 81.61,
+    "dxy": 104.78
   },
   "daily": {
-    "spx": -1.13,
+    "spx": -1.16,
     "kospi": 1.66,
     "nikkei": 0.65,
-    "krw": 0.39,
-    "dxy": 0.24,
-    "gold": 0.32,
-    "wti": 0.26,
-    "vix": -3.35
+    "krw": 0.38,
+    "dxy": 0.13,
+    "gold": 0.53,
+    "wti": 0.02,
+    "vix": 0.52
   },
   "news": [
     {
-      "t": "코스피 하락과 역대 두 번째 경상수지 흑자까지 이시각 주요뉴스",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNOU56czd5RGdheUkwQkhTWXFWZnhLM1dTVFlZZkRTNkdRVzRId0ZEdXExSnBZYUpsRW15UGJOU2JZM2plcmVydXN4WXBtMUlKR2RoSGZGbEh1TmpSakp6Vmw4eHYwb0JYSl9pY1dGbGfSAXRBVV95cUxPYlVSN0xZcjVvQ0NCMzRmbGZJTnljLS1tQTFkMllHNmplbExwVFN4QzFpeDQxamNsQlU5TC1xajl5Tk1GMEl5QmtfejJpbGFHSm1kMEI3cUtIbDRmdlZVVFpJdUlsUGdrV1BDV0k3VkpaY0Y0cQ?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-08T02:43:47+00:00"
-    },
-    {
-      "t": "코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1McEtvVGVpU2NaMWZNN3doRDJXV0l4RU1QV25FblRkZ3pOV0Zzb1VqdC1QWU9uSWVjaGhGSllIRjlQeDBEWjRiR2hkREV0MjhWQXJKLUMxM3NpUQ?oc=5",
+      "t": "\"Fed의 금리 인상은 실수\"…엔비디아 자사주 매입 발목?[박신영의 개장전 요것만]",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4ZmYwblNLSVpjNFM5SG1MOHpqU0stMlVWSzlyQnJkeUNQRzNxc0hhTTZVVW9tcDNxc2hIeW5IamRiRGFjSGc1TjVTRWRTcVl6QUVRaGlPaU5RQQ?oc=5",
       "s": "한국경제",
-      "d": "2026-12-08T02:43:27+00:00"
+      "d": "2026-12-08T15:29:26+00:00"
     },
     {
-      "t": "국고채 금리 일제히 하락…3년물 장중 연 3.659%",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWdHFnUldSd1lfdFB1bGcwdTEwTHBvWGxHYTZEMUVRaGJfZ1RPTzRQcmVKOFl0RlZYQldrRk9TVUhiTWQyZjNmcjB0X3ZqalhyMkE?oc=5",
+      "t": "엔비디아 충격 딛고 반등 출발한 美 증시…소프트웨어주 강세 [월가 업&다운]",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PdFV0NTZkRFZ3YVpTUXZ6Q3FwQ1ZYZGJncmRpQ1FhZnUySnFLWTYxYUtMMnZUaXo0M2FfUUxVdWRqUHh0cldvbTdzMmF2YXB5YU5RV2o5cDRlQQ?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-08T15:19:17+00:00"
+    },
+    {
+      "t": "[김한진의 마켓 나우] 한국은 ‘반도체 산유국’이 됐다",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqWE1FNUVzd0NIRjN6ZFh2YTJ5ZUhlbDJONWJONS1uc1V1Mm1KUHBTaTlmR3pSQWRlazdoVkx1ckE2ZzhGY2cyRHhqRVlsSEJXaE1SMUJn?oc=5",
+      "s": "중앙일보",
+      "d": "2026-12-08T15:04:00+00:00"
+    },
+    {
+      "t": "팍팍해 지는 가계살림.. 밥상 물가 상승 이어 공공요금도 인상 준비",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WV0syR0VBNkZqU1JrYVdhbHh5dE1GTlhSNGJPYkM0dXlqRDhzQnBOMUhGX2piS25ZUDVqWmJXazlwRFotTjdSa2RpQS1Sa0dWejl3NUh5b2VaOFk?oc=5",
+      "s": "강원일보",
+      "d": "2026-12-08T15:00:00+00:00"
+    },
+    {
+      "t": "[김대호 진단] 금리인상 당장 멈춰! 트럼프 4가지 전략",
+      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbTc2TkJubGxpaTJLYnN0WTZWRDNjc3RyRDNXVE90TExaV1R3RnVpcTFyZ0VVWXNxcFV2eFd0STJ0OVVFZlZQWEhqa1c0anBadU54WTFQeFMxajV5TjFrX3cwS0tFX2d0QTVCQkpXZUdib0h0QnpDaWs1MnlmRkRmQlBjTk4?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-08T15:00:00+00:00"
+    },
+    {
+      "t": "\"아직은 반도체 시간 아니다\"…FOMC 앞둔 증시, 보안·데이터센터 SI주 주목",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4MmNPTndJeTNzUGNCMllLYXc4UUFJbmJvSW53TXBvZWZjYmdBNng4ZTNjUGtnNFlWYndLWFRFOEVTT2hCdkJFTHhSd1hSRXIzdDZEaTRFWlZ4aHUxdnF0U9IBeEFVX3lxTE5abERMQzZ4WTJqTENzeWdMTlRCdzEySEZSd0VoWkNjcUtiWXNldGljb2FTU1U0T1pJY2UzeVVWVzZ4OHo5M25TV1JvZzF4bk9JdmxkdGhYd3BTYWo5aDRoVHJ5LXZKbXp3eUxkOE5SMnJjSXlBVHE5Yg?oc=5",
+      "s": "뉴시스",
+      "d": "2026-12-08T15:00:00+00:00"
+    },
+    {
+      "t": "美 뉴욕증시, 기술주 강세에 상승 출발",
+      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlVVTjB1cWlGM0RscUhVZU0yQ2k4R3RRVV9qR1hfNl9BWHNGcEk2VU5UeEE4SmU3OHZZR2k0SnFtX05uUjhzeG1mMVVWNG9QNFlWRU0taDNiQnRQbWRMb1ktMU45Q2o4blY0dkl2TDZTOU1NMTVRZGlEdkhfOFdVMFUtS2t4LWtxYUIteDZvYVVNb3I4OFVCYVVYZXNXd9IBsgFBVV95cUxNY3V4U3d4TUV2SEs0V0pZVGtJYkVWUE5GSmkybDFpb3pTbV9UYjUtVlh3b2FpcFlybEJoN1NfVkxmbGhrUjNRZHpOY3gyMGZDZ2c5bERBNzZnbXp2b0lDaEJ4dkR6ZUpsN2EwaXg4aERyWVZoVHE3Y3dIM3Z1RGJmZkFPVXd1U2pDd0ZTWHVMd0pfdDVqNC1aYkYwckRBcXZWYWlobE1aYzYyeHpXdWFGS3VR?oc=5",
+      "s": "Chosunbiz",
+      "d": "2026-12-08T14:59:00+00:00"
+    },
+    {
+      "t": "뉴욕증시, 저가매수세에 상승 출발",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VVmJuOTFJSXA1RTNISkVtMG84YTZDVENSSEdZeWN6N01DT3F3R3VBdkI2UlBpb1VleGZjTFpnMHVRZGZqaUlsYkZsTFBIaEEyTHc?oc=5",
       "s": "매일경제 마켓",
-      "d": "2026-12-08T02:42:27+00:00"
+      "d": "2026-12-08T14:58:16+00:00"
     },
     {
-      "t": "“미국 주식 올랐는데 환율이 깎아먹네요”…서학개미 수익률 셈법 ‘복잡’",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92aWNjeU9QeS0xR2NKRVFKQml5Mk5hcjhaVkR6X19SMnVuOGwxbVktR1FuVzJCblBORFpTV3lRcVY3dUUtWkIwYzJsRDlGcXJoVVE?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-08T02:28:43+00:00"
-    },
-    {
-      "t": "코스피, 기관 매수세에 상승 전환…코스닥도 낙폭 축소",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wZi0xYkhtVlNZVDdZUzZJblZLcjN0VDVFOE1lNHJPYThFcTJaZzE3Tm52UnNkeS1kUi1DYTJqOThLTEdDNk56Y3NNOGtqNE1YSnBZbFAxRjc3UWROTnpXSDBXSVFFTkVUQzFIaEhfWQ?oc=5",
-      "s": "전남일보|진일보",
-      "d": "2026-12-08T02:27:52+00:00"
-    },
-    {
-      "t": "화성특례시, 반도체산업발전협의회 개최... 반도체 산업 미래 발전 전략 모색",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ORjlKNkp0WHV5R3VuVnJUb0xKUmo2VFo0ckNuTmotRjFqU1JsOXVOLXRhQ0N1MEpibkt4bi1ELUd5QW1vYVF5NGNlSkhsd2hSdHFOQVctWmh6dmVwRWxV?oc=5",
-      "s": "세계환경신문",
-      "d": "2026-12-08T02:25:43+00:00"
-    },
-    {
-      "t": "화성시, 내년 상반기 반도체 육성 종합계획 수립…자문회의 개최",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CQVdqT2x6NUVZc1VndnlZVFNmbVVac2dWaUpURGhuQ3l0ZV8wb19lUkFUeWUySUVMS1hnVWktcVBPSlRkaXlCSWYydzE5ZWhxX2x2bXFUOHRNbzTSAWBBVV95cUxPeFdVZ2FCRmUzTV84cVlUWGFuX2dJaU9CMTMydXE0SEg3TG9BdUVhbU9BSll3Z05uckRodl9SQnJtcWd3eTRjUGxQNTJFNkpLMno4X2FhUDJiWGdvYVBFQmM?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-08T02:24:09+00:00"
-    },
-    {
-      "t": "코스피, 기관 매수에 강보합 전환…코스닥은 낙폭 축소",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05b0d6bnkxWFF5MlVseG90R1JGWnQ3Q05wUGlrV3Z1c1FUd3hrdEVLTFVGVW43LXFhdWhBd0xEd3J6Vm1qX1BpMko2cWY4b21RcDhXaEFQWUZpRm_SAWBBVV95cUxPR3ZuV2VUWVBnX3ZDc2Y0RTJyNHJZT1hsNV9jNU5heldYaUI1Z1E5bXlLNmFianFpcnVIMGhOcmdRZWJwRkdoUmRONzVTdnV3czBaZVU1MjBrT1pOM0REYlI?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-08T02:22:29+00:00"
-    },
-    {
-      "t": "코스피, 2%대 하락 딛고 상승 전환…기관·기타법인 4천700억 순매수",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4bzFSVEJhY1lfWklBOHhvMTM1bi1FOEVWT2lSdXpvZTFnczl2enJzY3JNMFRfb3h1NTR1WTFsbHVLcDRoemRZbWxnYzNJV19KQVJBeHNZaTU0Uks0dTRSMXZkd2kyQXNWeFp1Y0d2ZmQ?oc=5",
+      "t": "ECB 수석 이코노미스트 12월 금리 인상 지지 시사…\"에너지 문제 변함없어\"",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0VUx3bHNWSlZpTmNmRTBkem5JM2FtMXpGV2NGSHE4M3c3WlRMb2FGT1FLWDlhNTZFcHh2SUZKYlhfLUprM1BLNVN6cHpXRjdjUFNkWFUtWlpYUFZRTktwcjRETEIxeHhacHBzTndvSUo?oc=5",
       "s": "연합인포맥스",
-      "d": "2026-12-08T02:21:52+00:00"
+      "d": "2026-12-08T14:45:20+00:00"
     },
     {
-      "t": "호르무즈 해협 봉쇄 유지에도 국제유가 급락세 이유는",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvbXJqemdRWEswTVFyakVOa1luUXhfR3BDR09oQ0RnaWhpRGJzaG9wNzNSY2xaNXlYVmhGYWxxQmd1U19oeUxXbDN3cGRKbXpHR2pWamJ6UjhtVHBFWUtfZ1pQaG1xaDR6TmJkYlotN1I?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-08T02:19:18+00:00"
+      "t": "트럼프 관세도 못 막았다…美 무역적자 15% 급증",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWUjAta3pHQzI3MVNkT0NzR2U2anNIdUJNMEdydlNzeTJPeVR4NE4xOFp5R292cFVhQXBmelhIc0pURG5wczZ3WHZqbFNyY1hybjBDVjFKX1lvdw?oc=5",
+      "s": "파이낸셜뉴스",
+      "d": "2026-12-08T14:29:38+00:00"
     }
   ],
   "asof": {},
