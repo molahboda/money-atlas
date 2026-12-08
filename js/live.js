@@ -1,29 +1,47 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-08T02:45:07+00:00",
-  "quotesAt": "2026-12-08T02:45:07+00:00",
-  "newsAt": "2026-12-08T02:45:07+00:00",
+  "fetchedAt": "2026-12-08T03:00:07+00:00",
+  "quotesAt": "2026-12-08T03:00:07+00:00",
+  "newsAt": "2026-12-08T03:00:07+00:00",
   "quotes": {
-    "kospi": 5243.35,
+    "kospi": 5282.17,
     "spx": 7222.54,
     "nikkei": 59357.21,
     "vix": 23.26,
-    "krw": 1315.26,
-    "gold": 3812.2,
-    "wti": 81.14,
-    "dxy": 104.72
+    "krw": 1316.78,
+    "gold": 3800,
+    "wti": 81.06,
+    "dxy": 104.71
   },
   "daily": {
     "spx": -2.48,
-    "kospi": 0.03,
+    "kospi": 0.77,
     "nikkei": -0.45,
-    "krw": -0.05,
+    "krw": 0.07,
     "dxy": 0.07,
-    "gold": 0.72,
-    "wti": -0.55,
+    "gold": 0.4,
+    "wti": -0.65,
     "vix": 7.34
   },
   "news": [
+    {
+      "t": "코스피 하락과 역대 두 번째 경상수지 흑자까지 이시각 주요뉴스",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNOU56czd5RGdheUkwQkhTWXFWZnhLM1dTVFlZZkRTNkdRVzRId0ZEdXExSnBZYUpsRW15UGJOU2JZM2plcmVydXN4WXBtMUlKR2RoSGZGbEh1TmpSakp6Vmw4eHYwb0JYSl9pY1dGbGfSAXRBVV95cUxPYlVSN0xZcjVvQ0NCMzRmbGZJTnljLS1tQTFkMllHNmplbExwVFN4QzFpeDQxamNsQlU5TC1xajl5Tk1GMEl5QmtfejJpbGFHSm1kMEI3cUtIbDRmdlZVVFpJdUlsUGdrV1BDV0k3VkpaY0Y0cQ?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-08T02:43:47+00:00"
+    },
+    {
+      "t": "코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1McEtvVGVpU2NaMWZNN3doRDJXV0l4RU1QV25FblRkZ3pOV0Zzb1VqdC1QWU9uSWVjaGhGSllIRjlQeDBEWjRiR2hkREV0MjhWQXJKLUMxM3NpUQ?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-08T02:43:27+00:00"
+    },
+    {
+      "t": "국고채 금리 일제히 하락…3년물 장중 연 3.659%",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWdHFnUldSd1lfdFB1bGcwdTEwTHBvWGxHYTZEMUVRaGJfZ1RPTzRQcmVKOFl0RlZYQldrRk9TVUhiTWQyZjNmcjB0X3ZqalhyMkE?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-08T02:42:27+00:00"
+    },
     {
       "t": "“미국 주식 올랐는데 환율이 깎아먹네요”…서학개미 수익률 셈법 ‘복잡’",
       "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92aWNjeU9QeS0xR2NKRVFKQml5Mk5hcjhaVkR6X19SMnVuOGwxbVktR1FuVzJCblBORFpTV3lRcVY3dUUtWkIwYzJsRDlGcXJoVVE?oc=5",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvbXJqemdRWEswTVFyakVOa1luUXhfR3BDR09oQ0RnaWhpRGJzaG9wNzNSY2xaNXlYVmhGYWxxQmd1U19oeUxXbDN3cGRKbXpHR2pWamJ6UjhtVHBFWUtfZ1pQaG1xaDR6TmJkYlotN1I?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-08T02:19:18+00:00"
-    },
-    {
-      "t": "내년 코스피 전망 상단 ‘6850’ 최하 나왔다…“반도체주 견인 어려줘”",
-      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zOU9iSDNQS2NPMzNadkdpOF9mTjJlUDJrQ05pdXVfRDNIeXY5bDJucHQwTFFPYjF5MVVWc3cwSllhd3FWRnFtMlFxeERCZWZ1?oc=5",
-      "s": "문화일보",
-      "d": "2026-12-08T02:17:45+00:00"
-    },
-    {
-      "t": "“반도체만으론 어렵다”…다올투자증권, 내년 코스피 상단 6850 제시",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CWHJLSjQ2ck11XzFsWUp0RmVoNW5rSGgwWURpbXZpR3lrQlBtREZHSGJ6OU9TRENsRmlNSlgyV1JtNmoyQi11c0RoanpSMG1OUXJOWHFHT1gwQ1NNbEVOUHpna2I?oc=5",
-      "s": "디지털데일리",
-      "d": "2026-12-08T02:14:25+00:00"
-    },
-    {
-      "t": "차기 ECB 총재 “재정우위 없다”…물가안정 원칙 재확인",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XWFpVd2V2WjhIdENPZDR1NkVkX2Itd1pteDBORXI2X05NM2tub0NkeWZDYTg3ZXQyb0hzdENubm11X3VwODA3YTQ5MWdRczBfZFREQTMxdV9ZdkU?oc=5",
-      "s": "KBS 뉴스",
-      "d": "2026-12-08T02:11:00+00:00"
     }
   ],
   "asof": {},
