@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-08T02:00:16+00:00",
-  "quotesAt": "2026-12-08T02:00:16+00:00",
-  "newsAt": "2026-12-08T02:00:16+00:00",
+  "fetchedAt": "2026-12-08T02:15:07+00:00",
+  "quotesAt": "2026-12-08T02:15:07+00:00",
+  "newsAt": "2026-12-08T02:15:07+00:00",
   "quotes": {
-    "kospi": 5192.51,
+    "kospi": 5224.67,
     "spx": 7222.54,
-    "nikkei": 59046.48,
+    "nikkei": 59114.49,
     "vix": 23.26,
-    "krw": 1313.94,
-    "gold": 3808.6,
-    "wti": 81.09,
-    "dxy": 104.64
+    "krw": 1314.44,
+    "gold": 3811.5,
+    "wti": 81.07,
+    "dxy": 104.69
   },
   "daily": {
     "spx": -2.48,
-    "kospi": -0.94,
-    "nikkei": -0.97,
-    "krw": -0.15,
-    "dxy": -0.01,
-    "gold": 0.63,
-    "wti": -0.61,
+    "kospi": -0.32,
+    "nikkei": -0.85,
+    "krw": -0.11,
+    "dxy": 0.04,
+    "gold": 0.71,
+    "wti": -0.64,
     "vix": 7.34
   },
   "news": [
     {
-      "t": "뉴욕증시, 엔비디아發 불안·테슬라 쇼크 속 일제히 하락 마감",
-      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR1RxT1F5eHFPQU9TR2FFTkZnVWM5Sng2Q3lmRjVaZVN6REpQV1BuVG5DY21VSTFfN1hHSVF3djE2MFNHSjJXQ1NnZkFjQkZFaDFXM1NmbnNJRy1mTERYSUE3TmxqbHA3TDNRR244YXZwYi1jU2w5Zm5xaEVFT3A0UUFHMmVuMGlXb2c3dVc5NXdGOG5iTnpkR3IzQ0k5UdIBsgFBVV95cUxOYmZhSi1vV2FWZktyQ1dXV3Ewa2JLV25yOEt2SGpLSzA4cmxDS0RJM3hDQXhuTTBlYXl5OFBLdndFcUpWLXZQZTg4QWpCcVJnVk1mNWRheGM5dnNEMVFLcUZ2TnVSN3ljWnNvZW1yZUJwMFF0NzZ3eU4xelhjTTJwZDI5TVNvWXk2UEJTVV9IbmQtTkVCRzdhNTFVTkQzSDhOeVFKUmRFT1dTNk8za3g4ZUNR?oc=5",
-      "s": "Chosunbiz",
-      "d": "2026-12-07T21:52:00+00:00"
+      "t": "금리 인상·주식 하락에 수도권 분양 전망 큰 폭 악화",
+      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTXBKZlVLVE5nY0R4enJlSEFiZ1RpRThEUVd3S2FHVmRJdHA3Qjc0dVgzNnF2QnRrLXF6X2pRbmcwTE5vbVpGTVFTbWNUMms4OG13UklBZEs1YlRXUmNqU09rb0wxU0FMSS05N016VzNZMzBfMndCUXlkVkJPaFRBMDhxdGstMEJ1?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-08T02:04:09+00:00"
     },
     {
-      "t": "美연준 0.25%p 인상 유력…내년 점도표가 증시 가른다",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mUFhiT3lMdGVoNHdRT0xEeDc2QzhLSGRxYW40Z3pnOFkxbFNnWGhFdVA1RW1mUUpmRUFReTlwWnY4ZnhqNEpycU5DNmlTaFJSYlNOYXVsZGx5TDhxOEpUYjFHUmdTYUo1eWFBLQ?oc=5",
-      "s": "뉴시안",
-      "d": "2026-12-07T21:48:26+00:00"
-    },
-    {
-      "t": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
-      "s": "아시아경제",
-      "d": "2026-12-07T21:47:42+00:00"
-    },
-    {
-      "t": "엔비디아·테슬라 동반 급락…뉴욕증시 이틀째 하락, 반도체 4%↓",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xelVmSnpieUZtVU9zU3JvU1hRc3o4aUpFMVBlRDRDYVpRbTNSbUZKOXF3cmZQNVA1RE44VWxtUXB0T2I0RlJGU18xeFMteFduR1BpMGE4SlFBNDlHb014Y3ZoQURhc2JBajVBXw?oc=5",
-      "s": "뉴시안",
-      "d": "2026-12-07T21:46:35+00:00"
-    },
-    {
-      "t": "中, “2027년 경제 안정·고용·증시 부양 총력”… 당 기강 확립도 주문",
-      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZnA3U2w4RXRjbzd6UHRUc1FlbUt0cDhyRnBrUnFWODQtVmV5Q1FuR3hZUE5leXJSYnBLY0hXbHJ3MEdNSjQxVVNOSE5qZTd6LVM4Z0N2bmVwUi0tY2J0R1llanB1NTJnb09BZDVQbTVfTWVVa3czTGMtTmU0VEYzWlRn?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-07T21:45:00+00:00"
-    },
-    {
-      "t": "[굿모닝 미 증시] 엔비디아·테슬라 급락에 뉴욕증시 일제히 하락…AI 투자 수익성 우려 확산",
-      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nQ1Z6aHVLMy1KS0NWTjQtMnFhTnFNbnhwRk9DcHV0bUQ3bzhsbzBQakllWFJYSjN3R3ZMcDdSYmlXRldpa3hFS0NPNndDWUJldGtVU19YcUhmZzVVLUExQjgtc3QxRGlmRlZPNE5B?oc=5",
-      "s": "아시아투데이",
-      "d": "2026-12-07T21:35:17+00:00"
-    },
-    {
-      "t": "美 부통령 \"젠슨 황 청문회서 반도체 수출통제 강화 필요성 제기\"",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NMl9QU3E3ZDFvYzFJQ0ZLeHJPT1N2dUNMOUsyUFVsYU9rZThuQXZmZU9SRFUwU2JpSG9tNnFzNzNuYXlBMTVFM0NhZUh1VHFCTVBka0tZMThDRVF3aklldFdNWVVFRGJxY2x1VXh1c0c?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-07T21:34:36+00:00"
-    },
-    {
-      "t": "국제유가, 글로벌 원유공급 과잉전망에 3거래일 연속 하락",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BOEE3X0RlWG5NNDRrLVZ6Uk90VFM3X0JIdVZ6QnlZdFFMSml3azV5NkxUZVhnZGJjbDNudHcxY180dHg0WXJ2NTFtMV9xYXZxYl9veXNleFVmN190N3Br?oc=5",
-      "s": "포커스온경제",
-      "d": "2026-12-07T21:33:04+00:00"
-    },
-    {
-      "t": "[N2 모닝 경제 브리핑-12월 8일] 美 증시, AI주 매도세에 3대 지수 동반 하락…나스닥 1.49%↓",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3N4a1hJTThIMHN4b2M1aFc5VTNKS2hfaVlPN2pfSHZzcHNucG1Uci1BUmlGVWFkSVlLeXV1LUR4QmtzY003TDBDcTJqeVNQelJrd2ZhejBqYW5jMVE?oc=5",
-      "s": "뉴스투데이",
-      "d": "2026-12-07T21:31:33+00:00"
-    },
-    {
-      "t": "[뉴욕마켓워치] AI 불안에 기름 부은 테슬라…주식·달러↓채권↑",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Uanp1ZjZrUTZJQXZWcGo1ZXloQlpjZ2FfbzNtQnlNRW5lQTN3bTViRVE0WXd2YmtLMW5MeHBhcUlzZGNQYkxUTFRJdWY4UmZfYUFwTm93Z0V5c2RXNmtRYzlVU2lyQTh1OTdYUW5Gbjc3QQ?oc=5",
+      "t": "RBA 기대감 속 증시 주시하며 강세…국고 3년 4.3bp↓",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JQjN5eThqMGJXemkySTlpV2ZwMmRPUUVhTGpmNVQzMHlyYUlRdnpyN2VIQzlNX1hnZ0d4SEg2U0NSbjBZcjdRNE5DQXZnVzNzWUVVZXRObWJSczBfaTN2Smdrd2M0b245UExUb194R3lDUQ?oc=5",
       "s": "KB Think",
-      "d": "2026-12-07T21:30:20+00:00"
+      "d": "2026-12-08T01:56:24+00:00"
+    },
+    {
+      "t": "차기 ECB 총재 \"재정우위 없다\"…물가안정 원칙 재확인",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10THJycmhEamp2RlZGWHc1aWJsSDJPSF9iT1Rsd2ctYnVmZHdIX05aY3VxSXlqeTZGam1PMEI3cXh2eDh3cTNXV1pxeXM1cU0zYlE?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-08T01:50:48+00:00"
+    },
+    {
+      "t": "하나은행 본점 외벽 가득 채운 환율 데이터",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xRGZaZkJsSVFPRlhsenNQZTgwdjY4cnVjXzFJcWVWeVUxM3JJQmowVUNXVF83WjBhTm04dFhEOGxRc0Z5ZGgtemVMY0JvNi1SanE3dHRrdUZwN2dwYXoxV0FMLTdKYXdBcFFKU05JQWo?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-08T01:44:38+00:00"
+    },
+    {
+      "t": "반도체 호황에도 체감경기 제자리…“일자리·소득으로 연결해야”",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zLWxSQW5tX0tqOEcxVFRKSkFxV2pnUGQtbU02LUxUdWlvQ1QzZkRxYk9MSEhma2xRYjRQSU92SGFpS3g2SXB4V0ZpRUpWSTQ2dHk3VlJ4b3cwTmJDa1U3TmRWTzd1bERMendOZ3k3WXprQQ?oc=5",
+      "s": "한양경제",
+      "d": "2026-12-08T01:43:51+00:00"
+    },
+    {
+      "t": "코스피-코스닥, 미국 증시 약세 영향에 동반 하락 '낙폭은 크지 않아'",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xVWtBT0ZPeU55X0VKeWJGdFJfNUxQNEV0UHhFMnJ0bmdIVTNEU2hyczlJUUFXRGdxUE05YzNMUkdmWTlzOG9TVXpwYUNPSVFCNk9mZEl5bTczdzJmNVZ4VFBIQUMzYlZOdEg3dw?oc=5",
+      "s": "베이비타임즈",
+      "d": "2026-12-08T01:35:58+00:00"
+    },
+    {
+      "t": "[오늘의 경제 5대 뉴스] 코스피 하락, 강남 빌딩 불패 신화 ‘균열’",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HMWhsOU9rQkUwMXdjMW9kZ1o2Wm92a1J4RTBDbk1CZUVzMFNSbm9JTGQ0SUNuTURLUmhQZlYzdnc2dndWWWtDRENrUjk3cHZRTEpzOFNmaVpsQWEwOE9KZmw5NW4?oc=5",
+      "s": "용인신문",
+      "d": "2026-12-08T01:34:14+00:00"
+    },
+    {
+      "t": "BNP파리바 \"ECB, 다음주 금리 인상이 마지막…인플레 2028년 2% 도달\"",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE10Zk5QcE1PSElpTk9iQmxsbjRpVV81UF90aG11TVlTbEEyaFdkWGp1N2pva0IwX0Y4Z2drRVZlX0pvNG1UbTlHYkhkdmdBejVId3prbzZqWjQwLXdZaUQ3ODZCVGdqQzV0R19yaTdpMDRhUQ?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-08T01:31:51+00:00"
+    },
+    {
+      "t": "\"미국 금리 올려도 코스피 5500 간다\"…'산타랠리' 기대하는 이유는?",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VNkotV1pYdzQtMnI2a0U0NW9xX0dUOEdGRm0tS3ZfTVhGS2xlejNPa21BZ2pxQkY4Vm02Yk1vWHJQZGtwMWI3bk1wd0RMc0FjS21FM0c4Wi1HRU9jaDdnV3FNR3ZETHBHQy1wNVV5WQ?oc=5",
+      "s": "조세일보",
+      "d": "2026-12-08T01:30:00+00:00"
+    },
+    {
+      "t": "코스피, 5,200선 회복…코스닥 700선 등락",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ydm0zT3B4c2hLb01BZk54bFhSZ1Fhbm5wSEFsTFdEbUVHdzI2S3FtZVRlU2haODRnS0NJT0R2anB1U2IyLVRWVmZ4T1g2M2ZBTjRhQVlhVGhxNUdxR3FKWWM4TUw4eDQ?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-08T01:24:00+00:00"
     }
   ],
   "asof": {},
