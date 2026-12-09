@@ -1,29 +1,47 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-09T10:15:34+00:00",
-  "quotesAt": "2026-12-09T10:15:34+00:00",
-  "newsAt": "2026-12-09T10:15:34+00:00",
+  "fetchedAt": "2026-12-09T10:30:34+00:00",
+  "quotesAt": "2026-12-09T10:30:34+00:00",
+  "newsAt": "2026-12-09T10:30:34+00:00",
   "quotes": {
     "kospi": 5260.88,
     "spx": 7257.08,
     "nikkei": 59354.99,
-    "vix": 23.02,
-    "krw": 1320.62,
-    "gold": 3810.9,
-    "wti": 82.18,
-    "dxy": 104.73
+    "vix": 23.03,
+    "krw": 1320.5,
+    "gold": 3804.1,
+    "wti": 82.14,
+    "dxy": 104.74
   },
   "daily": {
     "spx": -0.55,
     "kospi": 0.71,
     "nikkei": -1.1,
-    "krw": 0.68,
-    "dxy": -0.01,
-    "gold": 0.36,
-    "wti": -0.13,
-    "vix": 5.45
+    "krw": 0.67,
+    "dxy": 0,
+    "gold": 0.18,
+    "wti": -0.18,
+    "vix": 5.5
   },
   "news": [
+    {
+      "t": "“이제 중국도 빼면 좀 서운합니다”…반도체 드림팀 ETF 나온다",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oWnAyajhMVmJsNUl6LVBZRWI1YVpGNzNzQlNCQmRTNGN5a0ZHSVhsRzhIQlVTMWFiY2pjWWRUVjA4ZXFqbmpraFV0YkFhd2VjLXc?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-09T10:22:39+00:00"
+    },
+    {
+      "t": "[亞증시-종합] 일제히 하락…美 FOMC 결과 대기",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83Q0xNYndZUld2V1BlYmF1VzlLbmxsTVFJZ2pBUVNITnJSVkVRemxiODFjc1lTbXZabzJoanFrMFRCN0VJMGh0SjhkMm5qYXdNN2pRY3RhVDRlc25DdFh2eXdQNWx0b1duSktOeFRYcmY?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-09T10:19:29+00:00"
+    },
+    {
+      "t": "트럼프 통상 압박에 현명하게 대처하는 법 [세상읽기]",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGUXM2QWZBNnE4d3ZBNEpnVmZtb3FTUk9YLUtsUVZmclhlVVZ5ZUF1eElwUk5hTjBrZTZmb3lhSjBwX1J0WUJ3NVNEVzZ3bGVoRUxhakxsenBjcFp1N2V4MTVyRmdndw?oc=5",
+      "s": "한겨레",
+      "d": "2026-12-09T10:18:00+00:00"
+    },
     {
       "t": "美정부는 中 반도체 막고, 월가는 中 AI 키웠다...'AI 규제의 역설'",
       "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90cUlvV2F0X2Z6V0dqbUJYU05PT0tXcTl0YjJSRXFfaDJpcnB0dEhUeldNOHhHc1hqX0RnTktSd0NRdExEcWw3ejJHTWpiMXN4b2FSdWVIMTg1c0RCSWpPNUNoYUh1UGs2REhZ?oc=5",
@@ -61,28 +79,10 @@ window.LIVE_DATA = {
       "d": "2026-12-09T09:18:00+00:00"
     },
     {
-      "t": "iHW, AA 건전지로 돌아가는 AI 반도체 인퍼트론 개발 성공",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YYjBFdWJLSFVwLVl6SFh6anFEOGQxaldjOGxtaXRVbnJFOWN5LWc4MU9jbVFrWWxBYUk1MnBTRFBFLUZrRHpVdjBrY0hxVjF5cEpiajJsWmc0UUpzSlY4?oc=5",
-      "s": "헬로티",
-      "d": "2026-12-09T09:01:12+00:00"
-    },
-    {
-      "t": "Nvidia 10-Q 제출 마감·연준 금리 결정 앞두고 시장 주목",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9USWkybFJwU1hoQVU5SjJZd1JOQWtNYmhuQTFxZmVJUU9UNFV0MEtfNEthNWZvY3VhS3kzWDdOVWFPZFo2Z1R1ZzhlWkxaY3oxSTdUc3lVbVRDQlNuZXpFd21FYXladEJFaWc?oc=5",
+      "t": "유로존 국채 금리, 연준 결정 앞두고 4개월 최저치 부근",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aNmZ6ajdZSUpWWUxXS3VnVWlVQk9qTERheThSX1BEbzMxa01DajVaQjRCd0o2OHktQ05XVmNiT3Q1bDlBOE52ZTJsNGJmZ1R4TGRjREZhVVdiNmlXaks2UnhSbzd6SFk?oc=5",
       "s": "Investing.com 한국어",
-      "d": "2026-12-09T09:01:00+00:00"
-    },
-    {
-      "t": "기준금리 상승세 예금금리 다시 꿈틀… 가계대출 규제에 수신 경쟁은 ‘글쎄’",
-      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbFNabzRMUzlOQ016dDRyUEZuNVB4MU9YX2Y5TXlRS0R2eEQwSkhwRnhpV3F3REdjdm52aUFDTzFmYlBFa24zdmZNR0hXcWhBZEdvWkczOC1MX3VxRGJHVjRWQllDMFd5V25yYzg4Vlg2d3dFcTB1YW1COVRaY1NLSVpHS0M?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-09T09:00:00+00:00"
-    },
-    {
-      "t": "[도쿄증시-마감] FOMC 관망세 속 장 내내 약세",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoOTFZSGxzMk5aaE93UWNuVTB0OGJ4TnZheGtjQ1Q1NHF2amp2YmV0b3l4d0tLblhVa0FqMEpDT1NpX3lmMTVDZlhXR2lsMGdlbkp5WnYxQ252Slg4cF9lTGtINmJBal9Qd1UzYWNQT2M?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-09T08:54:53+00:00"
+      "d": "2026-12-09T09:17:00+00:00"
     }
   ],
   "asof": {},
