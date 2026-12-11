@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-11T04:45:52+00:00",
-  "quotesAt": "2026-12-11T04:45:52+00:00",
-  "newsAt": "2026-12-10T10:00:39+00:00",
+  "fetchedAt": "2026-12-11T05:00:43+00:00",
+  "quotesAt": "2026-12-11T05:00:43+00:00",
+  "newsAt": "2026-12-11T05:00:43+00:00",
   "quotes": {
-    "kospi": 5110.04,
+    "kospi": 5112.79,
     "spx": 7046.57,
-    "nikkei": 57986.52,
+    "nikkei": 57928.88,
     "vix": 26.23,
-    "krw": 1331.28,
-    "gold": 3670.3,
-    "wti": 79.83,
-    "dxy": 105.68
+    "krw": 1330.38,
+    "gold": 3671,
+    "wti": 79.82,
+    "dxy": 105.65
   },
   "daily": {
     "spx": -2.9,
-    "kospi": -2.87,
-    "nikkei": -3.06,
-    "krw": 1.08,
-    "dxy": 0.99,
-    "gold": -3.46,
-    "wti": -2.66,
+    "kospi": -2.81,
+    "nikkei": -3.15,
+    "krw": 1.01,
+    "dxy": -0.02,
+    "gold": -2,
+    "wti": -2.55,
     "vix": 26.53
   },
   "news": [
     {
-      "t": "미 국채가, 트럼프 금리 인하 압박 속 강세…FOMC 대기",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZdTQwZFZFSm5fcVp2T1oxN3JyWXdfdjdEUlpVZ1NDZklKZmNhMHlaZXZrMGR5SUlnWkNzZEtsRUVFeUFjMDdVSFN6RkdfWEdPN0FvQ2tJandZdGZ3TmQyQnZ1dnBiSmRRZmdxYURsOFI?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-09T15:44:30+00:00"
+      "t": "공소청, ’삼성 반도체 기술유출’ 대형로펌 전 대표변호사 구속기소",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiNTA1LWpsQzQ2bE1jRWhzcWRzeV9nWjFVeTdJT2toLWM5WjVqWE1TOHF0OTdrelkxS3hqVG04YkhOakphM3JESWV5TmRIR2RqX2VqQXpBOVAtRFBRUXFiV2s3VXFPbTg?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-11T04:55:00+00:00"
     },
     {
-      "t": "캐나다, 기준금리 2.75%로 인상…두 차례 연속",
-      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YNXRsdkdxaDNrX2l4dXVSLXc0VzM2VEpxY184enVqam1YdGJlUm9kbENmclJPNXZoRThsM2JDM09IRGNqSTNhWlNYdU5nczU3?oc=5",
-      "s": "블루밍비트",
-      "d": "2026-12-09T15:39:00+00:00"
+      "t": "코스피, 개장 7분 만에 매도 사이드카…‘미 AI 자금난’ 우려에 5100대",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aVUFsZXRRdVgxNXFqUWs2SlZ1WHliVzV3aDJYamhGeGVxaXZyNWVxYTgwVVlEWV9idkNoM3dlQ05HUGtrS1k1a1FXYTVzNE96Z3UyVkFZS290UDNSRmxYaTN1aUM4UDBEUTdUdWFyNEVfUQ?oc=5",
+      "s": "한겨레",
+      "d": "2026-12-11T04:44:00+00:00"
     },
     {
-      "t": "철근 묶는 AI 로봇-차세대 반도체… K산업, 기술로 미래 연다",
-      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YbUNlNzBGcllEVzZpank3LUV1OWhHR092REJNYWVuRjEtNDVsSjVqcC01ZzVRT3M5NE1INks0c3NmeC04OEIyWVd4Wk84MmlKSXVId21WLUdnS0hYWmF2VXZtZWV1eTJKZ19XWHB1VWZCZTJVTEHSAWZBVV95cUxOQzR4NV9Oal93MnBvN0pVRlRsNWVXWVRLbTVtZkhSUnNVeVU4cFF3LWRsV3V4T0hHVVJXdDZER2x5VWZtb0dmX3hYOXlkUzhQQjFWeVR0MXFHUWY1TUphdm02aVdjS3c?oc=5",
-      "s": "동아일보",
-      "d": "2026-12-09T15:30:00+00:00"
+      "t": "[테마시황] 코스피 4%대 급락 속 테마 차별화…로봇·차부품 선방 vs 반도체·AI인프라 급락 By 인포스탁데일리",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94b2VWQXJBM3FXWHhzM3hXVWYxRU9abnJMWnRIWjRreWQ0eGNfVXRYYmVmTWREcjlnMk5MS2ZDQU1MdFhrc2tiY0laUnZ6Z2NSVWNlYkt1VDdjOC1NaWdILVp0eTFBR3FLU3RDR0VuME8?oc=5",
+      "s": "Investing.com 한국어",
+      "d": "2026-12-11T04:44:00+00:00"
     },
     {
-      "t": "美 11월 기존주택 판매 전월比 6.2% 감소…모기지금리 영향",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UbV92Vkc0ZmgtUlJXeEhrLXVvYjJmLUdBb3JDdVp3WVJwS0tNb0FsTHU4Y3JyUEZFaXhRcVhKbkY2UlZrQWtGQ1Vldl9WWEJqTVdnbzhJVmxqQkFuSURMVk1GbE81Wm1aV2xzVVNtR2FBZw?oc=5",
+      "t": "일본은행, 기준금리 1.5%로 인상 추진…31년 만에 최고 수준 By 알파경제 alphabiz",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NcHVGQWNpZmk1cU5reVhzTGhDTm1lUGNvaWdDTld0cmRGUUthYW4tY1dRdWxDTE92Nk1zWWlsMENsVnFkdkxLVzc4b3AwcXp4NnpQeHBKMmhPR0haeURiYXZSMzFOOHN6ZHFOS1ZPamQ?oc=5",
+      "s": "Investing.com 한국어",
+      "d": "2026-12-11T04:44:00+00:00"
+    },
+    {
+      "t": "12월 초순 수출 377억달러 '역대 최대'…반도체 비중 48% 돌파",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ETi1TbzNpQmRaaklmaUhEU2RMbXBWN1hBaWsxZWRfaHNveG4xdnN0TVo2bzRuYXVKUzZlSGUwa3N3X0dHY0pSbFZjV0VBTkpWU041ZEZmNWRlYUxEYVFNNzBVbXdSRUpmQjZV?oc=5",
+      "s": "해사신문",
+      "d": "2026-12-11T04:41:45+00:00"
+    },
+    {
+      "t": "경제를 살리는 건 금리가 아니라 기대다",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DZ1NweFVmc2wwdjd0NVNSMmJrSDE5MWo3c2VuY0VaMW43ellBNVdpcWhxNGhHcHIxeTZQSlVHRExhRzhFZUgwdkdMWVB6OXpOSXY4b01HMkwyZmdvUEhQTVFWc1N6Ulk?oc=5",
+      "s": "M이코노미뉴스",
+      "d": "2026-12-11T04:34:57+00:00"
+    },
+    {
+      "t": "[월가 톡톡] 워시 연준 의장, 日 기자와 동문서답 주고받은 사정",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkMFBFcENreVQ1aTA2aTlhbE9PUGw2RjZNakVJQ2UtbWdJVjV6LVVPanVKRHJBVUFRNjRWZkhKOVMyWWg1TkxBWVpGcDA5YkFkQXlFODRkZUhiQ0s1MnRmNmlFZlo5eEJLYVkwUWQ5U19HZw?oc=5",
       "s": "KB Think",
-      "d": "2026-12-09T15:27:23+00:00"
+      "d": "2026-12-11T04:33:01+00:00"
     },
     {
-      "t": "트럼프, Fed 이사들에게 이메일로 금리 인하 요구",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLMnMydE9nclN3OEFUM1JTZEkwcjVrYVVnUjZuY1FCVjJVMnN6c0pydDlSY1J6WHdTU29jZVFyX09mR3lsZlZWbTI3bmNPWGItWURpczlxbWI3TFRXTGN1TA?oc=5",
-      "s": "아시아경제",
-      "d": "2026-12-09T15:25:39+00:00"
+      "t": "12월 1~10일 수출 377억불 또 ‘역대 최대’...반도체 243% 증가",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeHhOeGJyRXp2aHlmYTFiZGpkdjVaM2FacWt5WDBxVkYwdHFtMks0S1RELS04Tm1IS3ZEbmRxbzVxamk2cUFIU0laamNob0hQbFpzZU9DOFE0Qnd2UUdnNXNOd2cxTnVkeHdRR2pVQVlYRzQzT3E5alF6ZVJMRnV2MlhVcGZYQ2U1V3lyanh3?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-11T04:20:00+00:00"
     },
     {
-      "t": "美 금리 인상 확률 95%에도…뉴욕증시 3대 지수 일제히 상승",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBybjRfTjBXV094eXZiaWtoVGhZRjllRDBTTEI0TEhSNURlalBHMEdUUUtHSFVJdEp6NV81bjVvWkYwU0hTSW5pUGNBbjBnNUZRWGxSVnl0VlJVNjlHc0dYX9IBeEFVX3lxTFAwZ1UydF9PWXh5S19Pem44ZWlzRFZQYnNxc2YtNTRnR2hBVnJDd09nWWtwWUV6SEdFX0U1RERHaURBM3U5QVhCdXhQLTJhQ3ctaUFFMU1MaFZKa2NmX01aa0ZOdE8yVlBkVGRweWQwcjloaVZzT29BQw?oc=5",
-      "s": "뉴시스",
-      "d": "2026-12-09T15:24:15+00:00"
+      "t": "삼성 반도체 기술 유출 혐의 변호사 구속 기소",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wcnhlb2hOT2N5c3JaODUxeGdhTW9EMjNDZ2NMVER4UEFtZTBRMDRUdUdLQWNnZWx2QmxXOVR2SXBSX0JMNTVENW1rOGtWYkJsbENHRmFQZ1FlR3pYUG1VZ2JLNVdZZ2NrNXZsbWx30gFyQVVfeXFMTTgwWlhmOFBLTXdfblV4NUtPRHJYeWZiVHVNUWVYQlZyMEV6NmZaN1dmOG1WSi1lUDRrN2pVaEd1OXZiTHpsSVNCS0xUaDZHWlJORzdOcmhndzF0c3lFTzk3dGdISDF0RURZUzlBeGdqTFlB?oc=5",
+      "s": "법률신문",
+      "d": "2026-12-11T04:09:20+00:00"
     },
     {
-      "t": "[조현숙의 시시각각] 금리라는 이름의 괴물",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WbnJ4V25xU3ZjdEhYR3o0bTZTUk5lZTVjZnZnZmFfUHFNUkl1X1BuZWFRMWFVSFduSldETlZYZkx0cVdGNUtYU1FuTjh5M19fRzRaOEFn?oc=5",
-      "s": "중앙일보",
-      "d": "2026-12-09T15:20:00+00:00"
-    },
-    {
-      "t": "뉴욕증시, 반도체주 강세에 상승 전환…마이크론 9% 급등",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9peWZJeEs4U3RJWjhQckRxVXNLa0hUemdmcFk5SmF0NmktWE1kVkNMWGVPWDdCbFhIcHRKM3Vsb1NIbzczREVsOTlQbWVBbmlUZ3dkTzAyOXZ6UlBIOU16RFplNWlqQXRHYjJlZw?oc=5",
-      "s": "뉴시안",
-      "d": "2026-12-09T15:18:42+00:00"
-    },
-    {
-      "t": "[뉴욕증시]Fed 금리 인상 전망 속 일제히 상승세",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zM0ZRQ1NWbGJzTnhwbXByd092dm1JcDlwTl9yOVhnczBiYVBoMEVxU2pDSVE2QW0zNXRRQ3d2RV9PaTNzR0RWWkNVaUtod3lyRUppaUJOQnJaa3h0djNhWA?oc=5",
-      "s": "아시아경제",
-      "d": "2026-12-09T15:17:47+00:00"
-    },
-    {
-      "t": "‘네 마녀의 날’ 코스피 흔들까…FOMC·미국 물가까지 겹친 10일 주목",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNdU4yclhlSFVnUk1xa0Nmc0MxNFRTMmx6dnpGbjFjWWJSaFpNd0ktd1B6UjNfTnR2bVhIR0xLcXUtcEV6OFRlUHo4cW1OaThfQ09UQ0RHemRBWlRzNXM5d2tkbUxNRVpsWkNvMDNVaw?oc=5",
-      "s": "전남일보|진일보",
-      "d": "2026-12-09T15:15:00+00:00"
+      "t": "엔비디아, AI 반도체 판매 대신 임대 추진…네오클라우드 자금난 완화하나",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Bc0VYcTRtM1dPbEZYNVlVREVPNVVzaUFpTkg0LXFtOGM3NXpPYkdZRnlraVlPQjV4azRzdlFGaVVXQXpyU2lWdzFVbWF1Q2hobnpiRmdnYm5LemtLV1lHUzkwZEFJQzFoU3JVVjQzSTM?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-11T04:02:24+00:00"
     }
   ],
   "asof": {},
