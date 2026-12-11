@@ -1,29 +1,53 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-11T05:30:43+00:00",
-  "quotesAt": "2026-12-11T05:30:43+00:00",
-  "newsAt": "2026-12-11T05:30:43+00:00",
+  "fetchedAt": "2026-12-11T05:45:43+00:00",
+  "quotesAt": "2026-12-11T05:45:43+00:00",
+  "newsAt": "2026-12-11T05:45:43+00:00",
   "quotes": {
-    "kospi": 5087.56,
+    "kospi": 5090.65,
     "spx": 7046.57,
-    "nikkei": 57840.69,
+    "nikkei": 57819.49,
     "vix": 26.23,
-    "krw": 1330.68,
-    "gold": 3677.3,
-    "wti": 79.68,
-    "dxy": 105.6
+    "krw": 1330.58,
+    "gold": 3676.6,
+    "wti": 79.56,
+    "dxy": 105.62
   },
   "daily": {
     "spx": -2.9,
-    "kospi": -3.29,
-    "nikkei": -3.3,
-    "krw": 1.03,
-    "dxy": -0.06,
-    "gold": -1.83,
-    "wti": -2.72,
+    "kospi": -3.24,
+    "nikkei": -3.33,
+    "krw": 1.02,
+    "dxy": -0.05,
+    "gold": -1.85,
+    "wti": -2.87,
     "vix": 26.53
   },
   "news": [
+    {
+      "t": "“코스피 또 폭락 사태 올 것…‘이것’ 사야 두발 뻗고 7% 번다”",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fNHRlbDh1YmE4eHV0ZHB3ZEtxNG83NTVKT2twSXRPdFFkT0pwVnM1NXBUbEJuUm9TbUxOcnVCelJNM2JhaDNpU1VhVFF0TFBpMWlfZGZ3?oc=5",
+      "s": "중앙일보",
+      "d": "2026-12-11T05:41:41+00:00"
+    },
+    {
+      "t": "코스피 4%대 급락에 5,100선 '휘청'...장중 매도 사이드카",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaWThOY09VSTlHSlFMMkZubHlaZWxjMld1Z0JhNmh0MHhZTDA1eHA5ZGpSanUxSGRCVmJPaU96akJYQW9Vb3RpaWlGaHdMekwzNk11dkF1bkZvaVlYSUE?oc=5",
+      "s": "YTN",
+      "d": "2026-12-11T05:36:00+00:00"
+    },
+    {
+      "t": "달러 강세에도 원·달러 환율 하락",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qSF9yNkpfejEtN0Q4RmVQV3lDWGJmU2R2OV9CUm4yWEVjbkVzcVNYZ1BiUGUyWEpmMk03ZkhkYy1FVkRjNEhlUzlEbThUWGFwSF8zVk5PMGNwLXpVNFYtbVFOQndQTzhGX2ZhOTFLOE0?oc=5",
+      "s": "신아일보",
+      "d": "2026-12-11T05:30:28+00:00"
+    },
+    {
+      "t": "\"반도체 하락에 3배 베팅\"…초고수 서학개미의 선택은",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZNndkZ1hQd0c3eHo0VWhLNXExMl95ajJiNDNtdWJfSDhTLWxZWUY1aENzTVBNQlpqeGJzc1gxQTJBZk9EeDZHVHQwekJ0Mzk5YzJOMkNydEROZw?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-11T05:17:59+00:00"
+    },
     {
       "t": "코스피 4%대 급락…장초반 매도 사이드카",
       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aNWxQNUdzX3Z0MzZqZ2pFS0FDUll2ZU9mN2ZvVGttTnFrRlY5ZExiYUhyLXJLUU9BVU1DVXhqeGhiTFA5RGRtX2tCdmRNYzJ0X3B0NEt4RDhWUEE?oc=5",
@@ -59,30 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JbDV1ZUtjRXRUaTFPMUIwZWdPb1VYeDA3emZFZXpfeEdqMlM3ZFpvREZyRkUzc0hjMkd1VVBhekU5N2hKQXk3MXhaMUt5RTh1MHJBVTM0dm9KcG55VlJsVkV2ZzQ2c0lDemV3S3BMR0E?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-11T05:00:06+00:00"
-    },
-    {
-      "t": "공소청, ’삼성 반도체 기술유출’ 대형로펌 전 대표변호사 구속기소",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiNTA1LWpsQzQ2bE1jRWhzcWRzeV9nWjFVeTdJT2toLWM5WjVqWE1TOHF0OTdrelkxS3hqVG04YkhOakphM3JESWV5TmRIR2RqX2VqQXpBOVAtRFBRUXFiV2s3VXFPbTg?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-11T04:55:00+00:00"
-    },
-    {
-      "t": "이재명 대통령 “코스피 5000, 임기 말에나 가능할 줄…이제 조정 국면”",
-      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15M2J0eEhDdVJ0Tjhtd19ncUVGOUdFc0F1UkdwRHI0NVB0Vm5wQzJQbmhJcG1PQTVEOGxqdTV1X2xaV0JSb2p5Y1NEbHFFMkVqY2Zlaw?oc=5",
-      "s": "JTBC",
-      "d": "2026-12-11T04:51:00+00:00"
-    },
-    {
-      "t": "코스피, 개장 7분 만에 매도 사이드카…‘미 AI 자금난’ 우려에 5100대",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aVUFsZXRRdVgxNXFqUWs2SlZ1WHliVzV3aDJYamhGeGVxaXZyNWVxYTgwVVlEWV9idkNoM3dlQ05HUGtrS1k1a1FXYTVzNE96Z3UyVkFZS290UDNSRmxYaTN1aUM4UDBEUTdUdWFyNEVfUQ?oc=5",
-      "s": "한겨레",
-      "d": "2026-12-11T04:44:00+00:00"
-    },
-    {
-      "t": "[테마시황] 코스피 4%대 급락 속 테마 차별화…로봇·차부품 선방 vs 반도체·AI인프라 급락 By 인포스탁데일리",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94b2VWQXJBM3FXWHhzM3hXVWYxRU9abnJMWnRIWjRreWQ0eGNfVXRYYmVmTWREcjlnMk5MS2ZDQU1MdFhrc2tiY0laUnZ6Z2NSVWNlYkt1VDdjOC1NaWdILVp0eTFBR3FLU3RDR0VuME8?oc=5",
-      "s": "Investing.com 한국어",
-      "d": "2026-12-11T04:44:00+00:00"
     }
   ],
   "asof": {},
