@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-11T05:00:43+00:00",
-  "quotesAt": "2026-12-11T05:00:43+00:00",
-  "newsAt": "2026-12-11T05:00:43+00:00",
+  "fetchedAt": "2026-12-11T05:15:43+00:00",
+  "quotesAt": "2026-12-11T05:15:43+00:00",
+  "newsAt": "2026-12-11T05:15:43+00:00",
   "quotes": {
-    "kospi": 5112.79,
+    "kospi": 5093.6,
     "spx": 7046.57,
-    "nikkei": 57928.88,
+    "nikkei": 57906.76,
     "vix": 26.23,
-    "krw": 1330.38,
-    "gold": 3671,
-    "wti": 79.82,
-    "dxy": 105.65
+    "krw": 1330.32,
+    "gold": 3678,
+    "wti": 79.69,
+    "dxy": 105.61
   },
   "daily": {
     "spx": -2.9,
-    "kospi": -2.81,
-    "nikkei": -3.15,
-    "krw": 1.01,
-    "dxy": -0.02,
-    "gold": -2,
-    "wti": -2.55,
+    "kospi": -3.18,
+    "nikkei": -3.19,
+    "krw": 1,
+    "dxy": -0.06,
+    "gold": -1.81,
+    "wti": -2.71,
     "vix": 26.53
   },
   "news": [
+    {
+      "t": "[환율 전망] 조선과 반도체의 평행이론",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mRHFlVGtUeXB3LVFWcElMZ2hQRGhXbnNIM2l4VWdhczlZUmJXOVZ0cUVTal9oZHM0SnhEa1NPcE9ickFySU8tZ1J2ZDZmWUdBM0lfOFN6UWFDU25JaTFPeQ?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-11T05:00:30+00:00"
+    },
     {
       "t": "공소청, ’삼성 반도체 기술유출’ 대형로펌 전 대표변호사 구속기소",
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiNTA1LWpsQzQ2bE1jRWhzcWRzeV9nWjFVeTdJT2toLWM5WjVqWE1TOHF0OTdrelkxS3hqVG04YkhOakphM3JESWV5TmRIR2RqX2VqQXpBOVAtRFBRUXFiV2s3VXFPbTg?oc=5",
@@ -39,12 +45,6 @@ window.LIVE_DATA = {
     {
       "t": "[테마시황] 코스피 4%대 급락 속 테마 차별화…로봇·차부품 선방 vs 반도체·AI인프라 급락 By 인포스탁데일리",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94b2VWQXJBM3FXWHhzM3hXVWYxRU9abnJMWnRIWjRreWQ0eGNfVXRYYmVmTWREcjlnMk5MS2ZDQU1MdFhrc2tiY0laUnZ6Z2NSVWNlYkt1VDdjOC1NaWdILVp0eTFBR3FLU3RDR0VuME8?oc=5",
-      "s": "Investing.com 한국어",
-      "d": "2026-12-11T04:44:00+00:00"
-    },
-    {
-      "t": "일본은행, 기준금리 1.5%로 인상 추진…31년 만에 최고 수준 By 알파경제 alphabiz",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NcHVGQWNpZmk1cU5reVhzTGhDTm1lUGNvaWdDTld0cmRGUUthYW4tY1dRdWxDTE92Nk1zWWlsMENsVnFkdkxLVzc4b3AwcXp4NnpQeHBKMmhPR0haeURiYXZSMzFOOHN6ZHFOS1ZPamQ?oc=5",
       "s": "Investing.com 한국어",
       "d": "2026-12-11T04:44:00+00:00"
     },
@@ -73,16 +73,16 @@ window.LIVE_DATA = {
       "d": "2026-12-11T04:20:00+00:00"
     },
     {
-      "t": "삼성 반도체 기술 유출 혐의 변호사 구속 기소",
-      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wcnhlb2hOT2N5c3JaODUxeGdhTW9EMjNDZ2NMVER4UEFtZTBRMDRUdUdLQWNnZWx2QmxXOVR2SXBSX0JMNTVENW1rOGtWYkJsbENHRmFQZ1FlR3pYUG1VZ2JLNVdZZ2NrNXZsbWx30gFyQVVfeXFMTTgwWlhmOFBLTXdfblV4NUtPRHJYeWZiVHVNUWVYQlZyMEV6NmZaN1dmOG1WSi1lUDRrN2pVaEd1OXZiTHpsSVNCS0xUaDZHWlJORzdOcmhndzF0c3lFTzk3dGdISDF0RURZUzlBeGdqTFlB?oc=5",
-      "s": "법률신문",
-      "d": "2026-12-11T04:09:20+00:00"
+      "t": "한국 증시서 무려 '237조' 빼갔다…외국인 '역대급 이탈'",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUN09tNmV4ZGpMV1hoWGZKd1VXVWVHaktpdEZIajZ3VTdJdWlNak5PNTJMS0g4endMWEUtNnVaQ3J1T2VEbWx5TElRenRiZ0xyTi1pS0tLUnRuZw?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-11T04:16:04+00:00"
     },
     {
-      "t": "엔비디아, AI 반도체 판매 대신 임대 추진…네오클라우드 자금난 완화하나",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Bc0VYcTRtM1dPbEZYNVlVREVPNVVzaUFpTkg0LXFtOGM3NXpPYkdZRnlraVlPQjV4azRzdlFGaVVXQXpyU2lWdzFVbWF1Q2hobnpiRmdnYm5LemtLV1lHUzkwZEFJQzFoU3JVVjQzSTM?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-11T04:02:24+00:00"
+      "t": "외인·기관 3조원대 매도에 코스피 4% 급락⋯삼전닉스 5~7%↓",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FcUJ4WU8wdF9DUGxmeDRTUFkxS1NDQ3VnWEhsQVJIdWhPWnpoZFA1b1BSZTlYZExrUTRnSDY1bHVYdVQ3TDdPaGFHUFlqZm9lb2hPdg?oc=5",
+      "s": "이투데이",
+      "d": "2026-12-11T04:13:00+00:00"
     }
   ],
   "asof": {},
