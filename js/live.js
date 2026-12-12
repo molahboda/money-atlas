@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-12T07:45:48+00:00",
-  "quotesAt": "2026-12-12T07:45:48+00:00",
-  "newsAt": "2026-12-12T05:00:49+00:00",
+  "fetchedAt": "2026-12-12T08:00:41+00:00",
+  "quotesAt": "2026-12-12T08:00:41+00:00",
+  "newsAt": "2026-12-12T08:00:41+00:00",
   "quotes": {
     "kospi": 5064.32,
     "spx": 7066.17,
@@ -25,64 +25,64 @@ window.LIVE_DATA = {
   },
   "news": [
     {
-      "t": "환율은 내렸는데 점심값은 왜 그대로일까",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85ZTg3NVA4cXJSVUE4ZkJ5THNCbkNkYkJWZzdDcTdSU2loRDVXRFJ5WEhWZTI2LWliTW11Ym1kb2l0MU9FQkYzUlg2Nmk5Sm1GR3Y5NmIxZTVyM3J6THVJMU43aWttM2M4eUZIMXJndGTSAXRBVV95cUxNdWxCVGYxN3pCTkx0MWpDX1MxYUxqcUwtVTlyUlU4elczNW5NWi0wTl9aOHlOR3RobnFDTEdXNENlTGZ2YU5XdHRYQnU3SmxrZGdGRzBnb19BWDNlNmo4UThOS051QVlld0p4Ni1oVlFMb2lYaw?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-12T01:05:01+00:00"
+      "t": "반도체株 반토막, 1998년 숨 고르기일까 2000년 붕괴일까[주末머니]",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VbEYtcml5bGVabVJ2R2xqY1I5N3pfTmlIbmcyMXZOdjNjNzl4bWtBajdRZVc4Mi1GbUg5akZiTU8tWklQR2RIaWV6YThpczM2bGd6TXpyQ1lWT0FvME5iSw?oc=5",
+      "s": "아시아경제",
+      "d": "2026-12-12T07:34:00+00:00"
     },
     {
-      "t": "[기자수첩] 증시 활성화 정책의 성적표",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xeVZlZUVoYnVGMXZCbWNBVi15MXVwaWUtc0lOc25pMnN4UGhpOG1DRFlQY3lGbE1WQnBkNzNsS3pXN01lMS1Danpic3pwamRXbWhST2lPYWVDX0ZOQkRXM3JfdmN4U283b2c?oc=5",
-      "s": "서울파이낸스",
-      "d": "2026-12-12T01:00:00+00:00"
+      "t": "‘1만피’는커녕 ‘7천피’도 장담 못 한다?…글로벌 IB들 전망 줄하향",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJUFNHWnJPaEpDclZPeXJSem95bTJodGZ2UnVwN2dpT2h1TnZfaFZEVTJZVmJESk9TOXEtdDhZSUNsNWZDc2EwWU5Eczl2bzJPSU1UZnpENWp0TU0?oc=5",
+      "s": "경기일보",
+      "d": "2026-12-12T06:51:17+00:00"
     },
     {
-      "t": "美 반도체 규제에 중국 3사 투자 54% 삭감, 동남아 데이터센터 가동 늦춘다",
-      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWWNhWF8yb1RkekJrZ095YWRsbDFkb0xKREJIcDQySEkzanhHdGxfaXdkSmxkVGpZZXlpMVpkZW1QXzkyQ0xKWDkyd1JMNEJlWGVNLUZpVWJpaEwwOW82RkEyczVleUVFS01ON0VFOHRtTWhmZTdnaW1IVmc4Z3pDOVJn?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-12T00:56:18+00:00"
+      "t": "전·현직 미 상무 장관 반도체·장비 대중 수출 책임 공방",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DdkRrSmVUV28wZzJzSmRLN2ZLemRMbzRSV2U0MlM4amlpdnhTdnRQd3NSLU5PZVlQdnpjZWpvajNPRjNHdXhjZEprcjJ3QTVDYzNES3RBMVpOUQ?oc=5",
+      "s": "브릿지경제",
+      "d": "2026-12-12T06:49:00+00:00"
     },
     {
-      "t": "美 23시간 거래 첫주 53조원 몰려, 반도체 3배 레버리지 ETF 'SOXL' 1위",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vdmJFZFE3dkxjV3ZMMXVEV1hnSXJBNFNUajFISTZGTkxaTGJMZ19RSy1GWHM0R0JER0I5amgxalpBbDJLczJXLWJrdFE5b25VN3ZFRDdDcUotN3pSemIxTDVNYkQ?oc=5",
-      "s": "서울경제TV",
-      "d": "2026-12-12T00:56:02+00:00"
+      "t": "美 연준 당국자들, 인플레 경계 지속…추가 금리인상 필요성 제기",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmV29zMGtkQXR1eEVfUmlmaTUyZklySmFmMTctS0RuX0JPYm1hT1NEZGNnR2VNblFPQWZmS0p0b04xSWk2cFpJUFlhTEVXWDlWRFgxSmdsMFFUcnB6S09NX3FMNERlYnBv0gFsQVVfeXFMTzJjNXM3MHE4T2F6TzlUUHh1MjNvRGZzdkl6ejRyLXcwSXdVMWRUaDM1REFQNXczVEdKYWRDRDgtOC0zOGhUX1Vrb2JhTUFJRlFONXlPWkk2N1B0QjR3Z21OMEZRamp6NFZKaFNl?oc=5",
+      "s": "블로터",
+      "d": "2026-12-12T06:00:00+00:00"
     },
     {
-      "t": "뉴욕증시, 반도체주 반등·국제유가 급락에 투자심리 개선…나스닥 1.09%↑",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93eVBBOEFwUjJNYlZveVNRRjJEZ2Rqd3VlQk5LNkhMV2RNZ19kN1EtNTYzWi1KTHM1ZC0zSUJGQXJaU2lKd096N285X05aWFFER2l6b0U5NmZzUHBhRWNXa1JGbzNyRm9Jdmk1MzhxQ1XSAXRBVV95cUxQNDNSWnk1Z2M2TXZBWDNiR1NGaVllVUdmNWhwOHBoOE51NGFRelpOME12ZkNKTzBDbHUxYlBCWFR6OGIxYU80bnV0amtOVHZwQmI3QXl6V0plcWxmLVRtbGU4eVE1dUdjVEUyaWNtWGZNRllhRg?oc=5",
-      "s": "산경투데이",
-      "d": "2026-12-12T00:54:37+00:00"
+      "t": "슈카 \"2027년 생각보다 안 어려울 수도\"…금리 인상에도 긍정 전망",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85RlRJeDM0bkdabnNlS0RMTU9Ndkw0U0NCc2xfdEQzM2VUNDJudmxrMTBBZVhIUFVGNDV3N0Vic3lnUTByVUVhRGNkRlktRVphWlRfUkNfZFpqenlZYXlaTtIBeEFVX3lxTE4yN01zZkIxZEkwajFTa1hRcHBQMzR0bnlFNXN4MnhQdlg3T3Jka2dHM3RfcnhfTng1WUptUGF6TnJqU284YUlfTkZCQTlhcTBnYUR6V2Y4ZldhV1B6clMtb0t3TmxyOUk3MTRyMk1oRXB1eFdQY1g1Rg?oc=5",
+      "s": "뉴시스",
+      "d": "2026-12-12T05:49:00+00:00"
     },
     {
-      "t": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 의도",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBybzM2UVFIRF9wQ2ZOUGlDSDVPcmtSRXJZWThCc1pkbnZfaldpb0dHUklYZGVLWVNkMF9OUnpiTTB4TFhsY0lHNHk1Q2ZvaXlEdGFsSFFtdXBKV1l0SXZIRkg2UkVMbXpPU2RQMk1Tdw?oc=5",
+      "t": "빚에 기댄 수익률…서울 부동산, 대출 70% 끼니 연 12.2%",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kWlhFU2dfLWNsSHd0VW5mdTJLWW9WODdaZmxtenFaN0lwd1VJc1diWl9Tby0xNDdyVmdJUzRLcTVNdHRzTENWZjdnRXhxNFFVaURndUQyTTdzZzQ3Uk41MGFrRXphblU?oc=5",
       "s": "한겨레",
-      "d": "2026-12-12T00:46:00+00:00"
+      "d": "2026-12-12T05:42:00+00:00"
     },
     {
-      "t": "美 야간거래 첫주 53조원…반도체·레버리지 ETF 쏠림",
-      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxN1JCRFdOdzN0RXE1SEhFaW4xWkFBNjNwblV2R1czU0t5dU93NXAtQmZ2ck1kRngzS3QyZTdxbnY0SDBXeW00NE9FT1lVanhWRnlJQm5oOUNvb2RXVVV3c0lSRWhUOTJ2MWNGX1doeXVlY0V0?oc=5",
-      "s": "연합뉴스 한민족센터",
-      "d": "2026-12-12T00:45:09+00:00"
+      "t": "12월 초 수출 83% 급증해 역대 최대… 반도체가 전체의 절반 육박",
+      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rYjhlMVdEUjJ5cEhZSUszbzdYOVB6cm5WenhKaTBxQUZtbTl6aTFYMTVvczF5T3JHQnNTZGNTdHg5RHNNNmFfWlExdUJKUlh0aXVhb1NKRVcxZ2szTUJuZ0RVcWZrdXJ3NU1rc2p0NnBHM1BDdVF1SkFHYUhVUQ?oc=5",
+      "s": "비즈한국",
+      "d": "2026-12-12T05:33:12+00:00"
     },
     {
-      "t": "[김대호 진단] 국제유가 돌연 급락...왜?",
-      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYV9TQ2xjUVBWb1p2eFhZYWM5S2o3Rlc2X2owNUQxS2xvbTY4WWlycVZkazNsakRyS0o0SC1Xd05nZ2Y2Wm5Jd1A3OXJ6QUxMZnNiZWppczRIQmdXVHk5V2RHaG1jVmdoZERYY1BCLW9YY1BuTlh6Mk5iY2dxOGt0dGw2QWg?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-12T00:43:50+00:00"
+      "t": "\"이대로 연말까지 버텨야 하나\"…코스피 5% 급락, 다음 주가 고비",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NVFZ6akN3OGpiSFZNRjMxLTRPeU5oNnI4MGF0RVkxV2NUdWJadnVwTXZSYUpLZldmdTV4LV9Bd2RmTk9ZWUJQY3dXdUZtYm85cEZVTGtFS2dJdlNzYzVGUExEZFAxUmh30gFuQVVfeXFMTUQwUkJJUGRuckM2aTZtaUZ5SEUtU0o3UFNudWVzNDdMQXFZWDRPaDVGZHZka1RFMUkwdVp1VFVJUzBnMTlSSVZrN3dLWVhkbXV5T2hPbHhwckR0eXQtdkNHZjNJeGo4U0dIaGx5eEE?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-12T05:17:14+00:00"
     },
     {
-      "t": "[외환] 유가 급락·기술주 반등에 1,320원 중반대 마감",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHZ1lmQnY3RTYtVGZwUEhmNVUwT0dqem5LV3R4bVRvWE84N0VkaUlEbWdyc2NRWW1NQXNjSkViTzZvRG90TGtPUU44bWZURHJ4Z29iWWNVU0J2cGprTlZHZkxjT2V5aEN4S1o1ZWhxc1U?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-12T00:38:05+00:00"
+      "t": "반도체 도시가 보여주는 희망과 절망",
+      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zSTVGekZPS0w0b3ZwTmVPWGxEWFZoSVFjY2wzMDVIS2FUU2pqNWd4SDM2d0s3NWZKZXBjenpUYUhZaXhJY3pkbWJjSkhrcjdZWVhWeVNSRWVUVVhfZTE0NGJEaVdjWXV3MjEtclV5QTdvcWVIT3ZJ0gF0QVVfeXFMTVJNM1JTTlgzbGNMMnFrRU4wM1BGaS1FdHN4VlNuRzFqQXpiQ1dGdk5zRVZFZkx4MUdvR1Z6bzNqT2xhSlktUWItMElCdmplbWQzLUZ5bWl6a0wwNDRlMi1maEswTnpkcXBiakQ2SHU4SlRhaTE?oc=5",
+      "s": "OhmyNews",
+      "d": "2026-12-12T05:13:00+00:00"
     },
     {
-      "t": "뉴욕증시 혼조 마감…반도체 웃고 네오클라우드 울었다",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XT0QyTFgyemJxTEVuTGlhMldVaVJlcy1udTNhMUE0NUR2T19QclVwUkpPeDdWQjNNUzlkV0NSQnJHdUtvM3VQNWtzMGF2QUV3dmhkeXhFWkFmTE9YSkZvSkNlWS14aXM?oc=5",
-      "s": "강원도민일보",
-      "d": "2026-12-12T00:31:22+00:00"
+      "t": "\"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYLTRhWTB1NEpSYUVxcmxReC0yVDQ5Q3dNR0lma0VZOXIzbUc3MkJKbnlZRVByS0VTMnA2MlhkeXcydHZNZ3RjQ3I0amNTLXZ3S1hkSmJYLUVzYWJ5V281YdIBeEFVX3lxTE5rc1UxSzloMGI0cHhTVDBQRmU3OFBDMFFza1RGMGw1VHYxcDl3VXlFdTlSb2VvZ2M3ZW1odmZHekNtZGMxLXdDMW1ZbUdWc1pxcjctV0xGazFmY1pIWXplSHl1c0JYRVBPcGFTU1V1MWZLQVliRWlrZQ?oc=5",
+      "s": "뉴시스",
+      "d": "2026-12-12T05:01:00+00:00"
     }
   ],
   "asof": {},
