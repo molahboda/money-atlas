@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-12T08:00:41+00:00",
-  "quotesAt": "2026-12-12T08:00:41+00:00",
-  "newsAt": "2026-12-12T08:00:41+00:00",
+  "fetchedAt": "2026-12-12T08:15:41+00:00",
+  "quotesAt": "2026-12-12T08:15:41+00:00",
+  "newsAt": "2026-12-12T08:15:41+00:00",
   "quotes": {
     "kospi": 5064.32,
     "spx": 7066.17,
@@ -11,19 +11,31 @@ window.LIVE_DATA = {
     "krw": 1323.7,
     "gold": 3743.7,
     "wti": 77.2,
-    "dxy": 105.49
+    "dxy": 105.51
   },
   "daily": {
     "spx": -2.64,
     "kospi": -3.74,
     "nikkei": -3.76,
     "krw": 0.5,
-    "dxy": -0.17,
+    "dxy": -0.15,
     "gold": -0.06,
     "wti": -5.75,
     "vix": -11.36
   },
   "news": [
+    {
+      "t": "국제유가 하락에 휘발유값 안정 기대",
+      "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWjVuTU9fZjREeGNNU0N2VTkzZWdaTms0OFpJd0JXYVpsRUg5M1p2OVZTVUE5TWNQX0NocmZQSk52M2hnSGdhM1c2cVhnb3RYMWxjazZaTGc1TVpUc2FSMG14dEQ5c3B3WjE5c2ZZM1VOeERpTTA3SWY0M3lnMHlrSVEtRjlpMkJPOVM3U1NSaWlRNl84QVhGVmVJekdoM294WGtHX0hHTTBnLXF2enFSMkpBalFnU2N3cENnX0dxS3JyMGJNNkNYX09ZaENhYXBncHFoNEhaUWJXN094cWxhSkY1RG5CWl93Z0FkNTltVGdsR2dHUk5IcHFKOWhTQUtScXQxUg?oc=5",
+      "s": "위클리코리아",
+      "d": "2026-12-12T08:09:24+00:00"
+    },
+    {
+      "t": "미국, 수입 배터리 국가안보 조사…중국산 추가관세 겨냥",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51dkJheEJpYXJmV3o5cjVIMDlaTFhMTm1kNnBMZF9YaHFrWk5VNmhHZGgyUExObno5dlNzaXpXLVl2UDhlTkpHWDhEMlRQOGJsYVktLW9EUjEyVDJHVGdqUQ?oc=5",
+      "s": "뉴스토마토",
+      "d": "2026-12-12T08:00:09+00:00"
+    },
     {
       "t": "반도체株 반토막, 1998년 숨 고르기일까 2000년 붕괴일까[주末머니]",
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VbEYtcml5bGVabVJ2R2xqY1I5N3pfTmlIbmcyMXZOdjNjNzl4bWtBajdRZVc4Mi1GbUg5akZiTU8tWklQR2RIaWV6YThpczM2bGd6TXpyQ1lWT0FvME5iSw?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NVFZ6akN3OGpiSFZNRjMxLTRPeU5oNnI4MGF0RVkxV2NUdWJadnVwTXZSYUpLZldmdTV4LV9Bd2RmTk9ZWUJQY3dXdUZtYm85cEZVTGtFS2dJdlNzYzVGUExEZFAxUmh30gFuQVVfeXFMTUQwUkJJUGRuckM2aTZtaUZ5SEUtU0o3UFNudWVzNDdMQXFZWDRPaDVGZHZka1RFMUkwdVp1VFVJUzBnMTlSSVZrN3dLWVhkbXV5T2hPbHhwckR0eXQtdkNHZjNJeGo4U0dIaGx5eEE?oc=5",
       "s": "머니투데이",
       "d": "2026-12-12T05:17:14+00:00"
-    },
-    {
-      "t": "반도체 도시가 보여주는 희망과 절망",
-      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zSTVGekZPS0w0b3ZwTmVPWGxEWFZoSVFjY2wzMDVIS2FUU2pqNWd4SDM2d0s3NWZKZXBjenpUYUhZaXhJY3pkbWJjSkhrcjdZWVhWeVNSRWVUVVhfZTE0NGJEaVdjWXV3MjEtclV5QTdvcWVIT3ZJ0gF0QVVfeXFMTVJNM1JTTlgzbGNMMnFrRU4wM1BGaS1FdHN4VlNuRzFqQXpiQ1dGdk5zRVZFZkx4MUdvR1Z6bzNqT2xhSlktUWItMElCdmplbWQzLUZ5bWl6a0wwNDRlMi1maEswTnpkcXBiakQ2SHU4SlRhaTE?oc=5",
-      "s": "OhmyNews",
-      "d": "2026-12-12T05:13:00+00:00"
-    },
-    {
-      "t": "\"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYLTRhWTB1NEpSYUVxcmxReC0yVDQ5Q3dNR0lma0VZOXIzbUc3MkJKbnlZRVByS0VTMnA2MlhkeXcydHZNZ3RjQ3I0amNTLXZ3S1hkSmJYLUVzYWJ5V281YdIBeEFVX3lxTE5rc1UxSzloMGI0cHhTVDBQRmU3OFBDMFFza1RGMGw1VHYxcDl3VXlFdTlSb2VvZ2M3ZW1odmZHekNtZGMxLXdDMW1ZbUdWc1pxcjctV0xGazFmY1pIWXplSHl1c0JYRVBPcGFTU1V1MWZLQVliRWlrZQ?oc=5",
-      "s": "뉴시스",
-      "d": "2026-12-12T05:01:00+00:00"
     }
   ],
   "asof": {},
