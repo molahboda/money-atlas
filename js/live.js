@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-12T00:30:43+00:00",
-  "quotesAt": "2026-12-12T00:30:43+00:00",
-  "newsAt": "2026-12-12T00:30:43+00:00",
+  "fetchedAt": "2026-12-12T00:45:43+00:00",
+  "quotesAt": "2026-12-12T00:45:43+00:00",
+  "newsAt": "2026-12-12T00:45:43+00:00",
   "quotes": {
     "kospi": 5064.32,
     "spx": 7066.17,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": -11.36
   },
   "news": [
+    {
+      "t": "[김대호 진단] 국제유가 돌연 급락...왜?",
+      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYV9TQ2xjUVBWb1p2eFhZYWM5S2o3Rlc2X2owNUQxS2xvbTY4WWlycVZkazNsakRyS0o0SC1Xd05nZ2Y2Wm5Jd1A3OXJ6QUxMZnNiZWppczRIQmdXVHk5V2RHaG1jVmdoZERYY1BCLW9YY1BuTlh6Mk5iY2dxOGt0dGw2QWg?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-12T00:43:50+00:00"
+    },
+    {
+      "t": "[외환] 유가 급락·기술주 반등에 1,320원 중반대 마감",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHZ1lmQnY3RTYtVGZwUEhmNVUwT0dqem5LV3R4bVRvWE84N0VkaUlEbWdyc2NRWW1NQXNjSkViTzZvRG90TGtPUU44bWZURHJ4Z29iWWNVU0J2cGprTlZHZkxjT2V5aEN4S1o1ZWhxc1U?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-12T00:38:05+00:00"
+    },
     {
       "t": "[뉴욕증시] 기술주 반등 '혼조', 반도체 4.2%↑···유가 급락·항공주 '훨훨'",
       "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KcVBLYThPdnpPS1dRcjdxQUpjNXlEd0JGZnJMVDlLR2hRNWhockhSeTYtOTRQY0ZVNUJ5T2pqeGl2ZXZMR2tMNHhsdFlIaFM5Q0E4S3NpQXFISzlkczlRUmdXTDJaTlo5UFE?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3QmlCTERJOWl0aDZNT3g1VUk4SVEtWG84TDBHX2J6S0ZPTWlBMXdYN19OeXNSSmJ0OW8yaUtndGRjMnlZUEFLY0c2OTQ1UzNLcko0eWQ4ZVo4YklQMHZRY2JIa3dnNjdtb0lTLVN1aWE?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-11T23:40:07+00:00"
-    },
-    {
-      "t": "월러 연준 이사 \"트럼프 금리인하 이메일, 읽고 바로 지웠다\"",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sYTJ4RnR2cnYxeGVneGVIMjcyMzB6R3M3clhRSEdxUTRRWnlYMGx0ZG1XRmJHTl9EdjJnSnNLaTc2RG10czQ1Y2d4b2xKQ2wyWmhWWTktemw5eDZTeEpGT1RHS2s?oc=5",
-      "s": "서울경제TV",
-      "d": "2026-12-11T23:38:02+00:00"
-    },
-    {
-      "t": "AI 쇼크 하루 만에 숨 돌린 뉴욕증시…나스닥 1.09%↑·다우 0.31%↓ 혼조 마감",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uREVRdVZjb2xhRmRpQUhkOXRpTGJWUXpzWmFTRzlubzc3dkRBcmtlNC1hZFhGTk1iT1RDOUZ4NDNYbkcyZVR2M1BteGI1M1FEdy1SWHlCeFRnSEJjT3dQeA?oc=5",
-      "s": "https://www.theconnectmoney.com/",
-      "d": "2026-12-11T23:28:00+00:00"
     }
   ],
   "asof": {},
