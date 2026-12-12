@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-12T08:15:41+00:00",
-  "quotesAt": "2026-12-12T08:15:41+00:00",
-  "newsAt": "2026-12-12T08:15:41+00:00",
+  "fetchedAt": "2026-12-12T08:30:41+00:00",
+  "quotesAt": "2026-12-12T08:30:41+00:00",
+  "newsAt": "2026-12-12T08:30:41+00:00",
   "quotes": {
     "kospi": 5064.32,
     "spx": 7066.17,
@@ -11,14 +11,14 @@ window.LIVE_DATA = {
     "krw": 1323.7,
     "gold": 3743.7,
     "wti": 77.2,
-    "dxy": 105.51
+    "dxy": 105.49
   },
   "daily": {
     "spx": -2.64,
     "kospi": -3.74,
     "nikkei": -3.76,
     "krw": 0.5,
-    "dxy": -0.15,
+    "dxy": -0.17,
     "gold": -0.06,
     "wti": -5.75,
     "vix": -11.36
@@ -79,10 +79,10 @@ window.LIVE_DATA = {
       "d": "2026-12-12T05:33:12+00:00"
     },
     {
-      "t": "\"이대로 연말까지 버텨야 하나\"…코스피 5% 급락, 다음 주가 고비",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NVFZ6akN3OGpiSFZNRjMxLTRPeU5oNnI4MGF0RVkxV2NUdWJadnVwTXZSYUpLZldmdTV4LV9Bd2RmTk9ZWUJQY3dXdUZtYm85cEZVTGtFS2dJdlNzYzVGUExEZFAxUmh30gFuQVVfeXFMTUQwUkJJUGRuckM2aTZtaUZ5SEUtU0o3UFNudWVzNDdMQXFZWDRPaDVGZHZka1RFMUkwdVp1VFVJUzBnMTlSSVZrN3dLWVhkbXV5T2hPbHhwckR0eXQtdkNHZjNJeGo4U0dIaGx5eEE?oc=5",
-      "s": "머니투데이",
-      "d": "2026-12-12T05:17:14+00:00"
+      "t": "\"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYLTRhWTB1NEpSYUVxcmxReC0yVDQ5Q3dNR0lma0VZOXIzbUc3MkJKbnlZRVByS0VTMnA2MlhkeXcydHZNZ3RjQ3I0amNTLXZ3S1hkSmJYLUVzYWJ5V281YdIBeEFVX3lxTE5rc1UxSzloMGI0cHhTVDBQRmU3OFBDMFFza1RGMGw1VHYxcDl3VXlFdTlSb2VvZ2M3ZW1odmZHekNtZGMxLXdDMW1ZbUdWc1pxcjctV0xGazFmY1pIWXplSHl1c0JYRVBPcGFTU1V1MWZLQVliRWlrZQ?oc=5",
+      "s": "뉴시스",
+      "d": "2026-12-12T05:01:00+00:00"
     }
   ],
   "asof": {},
