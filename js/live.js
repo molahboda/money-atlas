@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-12T12:45:47+00:00",
-  "quotesAt": "2026-12-12T12:45:47+00:00",
-  "newsAt": "2026-12-12T12:45:47+00:00",
+  "fetchedAt": "2026-12-12T13:00:41+00:00",
+  "quotesAt": "2026-12-12T13:00:41+00:00",
+  "newsAt": "2026-12-12T13:00:41+00:00",
   "quotes": {
     "kospi": 5064.32,
     "spx": 7066.17,
@@ -25,64 +25,64 @@ window.LIVE_DATA = {
   },
   "news": [
     {
-      "t": "국제유가 하락에 휘발유값 안정 기대",
-      "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWjVuTU9fZjREeGNNU0N2VTkzZWdaTms0OFpJd0JXYVpsRUg5M1p2OVZTVUE5TWNQX0NocmZQSk52M2hnSGdhM1c2cVhnb3RYMWxjazZaTGc1TVpUc2FSMG14dEQ5c3B3WjE5c2ZZM1VOeERpTTA3SWY0M3lnMHlrSVEtRjlpMkJPOVM3U1NSaWlRNl84QVhGVmVJekdoM294WGtHX0hHTTBnLXF2enFSMkpBalFnU2N3cENnX0dxS3JyMGJNNkNYX09ZaENhYXBncHFoNEhaUWJXN094cWxhSkY1RG5CWl93Z0FkNTltVGdsR2dHUk5IcHFKOWhTQUtScXQxUg?oc=5",
-      "s": "위클리코리아",
-      "d": "2026-12-12T08:09:24+00:00"
+      "t": "공소청 연(年) 5100억원 노린 `반도체 기술 유출`...대형로펌 전(前) 대표 구속기소",
+      "u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0xa3RwMVdGakk3MmlqS3VwRmVsWWxnMlZEUmlxeFR5QV96eFFNTzBrc1JOYXV0WFRfWndqRFlqUGMxcGtfRHJF?oc=5",
+      "s": "www.pinenews.co.kr",
+      "d": "2026-12-12T12:40:00+00:00"
     },
     {
-      "t": "미국, 수입 배터리 국가안보 조사…중국산 추가관세 겨냥",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51dkJheEJpYXJmV3o5cjVIMDlaTFhMTm1kNnBMZF9YaHFrWk5VNmhHZGgyUExObno5dlNzaXpXLVl2UDhlTkpHWDhEMlRQOGJsYVktLW9EUjEyVDJHVGdqUQ?oc=5",
-      "s": "뉴스토마토",
-      "d": "2026-12-12T08:00:09+00:00"
+      "t": "\"차라리 텃밭 가꿀 판\" 치솟는 美 채소·과일값‥금리 인상·주가 하락 도미노 오나",
+      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZMXJtOFhmcTlqOEV6Y19vV2NaeU9ISmNFUm94Q2pEc3FMU2dEZ2xuOTdMQmpIV2htOTJrX2NYcC1kUWlpYUpYd3Q1WW03THhRczB3WjVHVEpURzB2eEVVbVBFcTA2ZjhFbGM4QUxyc21ybV83cFlpVG5R0gF6QVVfeXFMUDc3dy1MTnQ0VEpKUzhKOFppRXNia1E0Y1VDSl9qRXJocm1MQWJWdjBVcEVQTkE2ajl6TDhjbnJxdzlaTWNrYXVmWktfMnlDdkNpR2NkaDJqZ2FNcFZtU2pGU2FwVjdMUmJUY1FSWVV0QTJqTlZfUW5IZ1E?oc=5",
+      "s": "MBC 뉴스",
+      "d": "2026-12-12T12:36:19+00:00"
     },
     {
-      "t": "반도체株 반토막, 1998년 숨 고르기일까 2000년 붕괴일까[주末머니]",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VbEYtcml5bGVabVJ2R2xqY1I5N3pfTmlIbmcyMXZOdjNjNzl4bWtBajdRZVc4Mi1GbUg5akZiTU8tWklQR2RIaWV6YThpczM2bGd6TXpyQ1lWT0FvME5iSw?oc=5",
-      "s": "아시아경제",
-      "d": "2026-12-12T07:34:00+00:00"
+      "t": "이란 전쟁 완화 기대감에 12월11일 국제유가 하락",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LLXpXNG1zYmJ1TUEtX1VvUW1tNThQS3BFV0VYQThGMmdUbVlyQmNPYTZsTzJZVmx0Y0h0aFhtcUxiYlk1cTN2WVA0MU5QSHNvczBvd1RXZ3d4bmpNQWJTVVlWRlBvaWUxWEdsaDNRSGdjUQ?oc=5",
+      "s": "에너지신문",
+      "d": "2026-12-12T12:14:30+00:00"
     },
     {
-      "t": "‘1만피’는커녕 ‘7천피’도 장담 못 한다?…글로벌 IB들 전망 줄하향",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJUFNHWnJPaEpDclZPeXJSem95bTJodGZ2UnVwN2dpT2h1TnZfaFZEVTJZVmJESk9TOXEtdDhZSUNsNWZDc2EwWU5Eczl2bzJPSU1UZnpENWp0TU0?oc=5",
-      "s": "경기일보",
-      "d": "2026-12-12T06:51:17+00:00"
+      "t": "한국 진출 30주년 앞둔 트럼프, 반도체 장비 서비스 인력 늘린다 -③",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GaFgxbjJiXzE1bnZzWHZOcVAteGZySHRoaVRUV1VUTkRXVFdpNU45Z25NRHdmY0draER2YjhMZTBMM1loQ2dPdWxld2JqaG93bUpzOXl6ZGk4R09Ca3BPWC1DZ2tCQQ?oc=5",
+      "s": "www.mfgkr.com",
+      "d": "2026-12-12T12:00:15+00:00"
     },
     {
-      "t": "전·현직 미 상무 장관 반도체·장비 대중 수출 책임 공방",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DdkRrSmVUV28wZzJzSmRLN2ZLemRMbzRSV2U0MlM4amlpdnhTdnRQd3NSLU5PZVlQdnpjZWpvajNPRjNHdXhjZEprcjJ3QTVDYzNES3RBMVpOUQ?oc=5",
-      "s": "브릿지경제",
-      "d": "2026-12-12T06:49:00+00:00"
+      "t": "트럼프 반도체 사업 연 매출 10억 유로 이상 - ②",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0NjI2RTlFNl9iSGwyU1g3Rmppa25jQnpLRG9SMFpRbnVtblVfOTVVeXJqZGt1Q21kUDRieGhabzZkU3h2QmZnQmJmNTFZZklZb2ktbjB3V3NWM3IyUG1wMmJZaGMxQQ?oc=5",
+      "s": "MFG Inc",
+      "d": "2026-12-12T12:00:15+00:00"
     },
     {
-      "t": "美 연준 당국자들, 인플레 경계 지속…추가 금리인상 필요성 제기",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmV29zMGtkQXR1eEVfUmlmaTUyZklySmFmMTctS0RuX0JPYm1hT1NEZGNnR2VNblFPQWZmS0p0b04xSWk2cFpJUFlhTEVXWDlWRFgxSmdsMFFUcnB6S09NX3FMNERlYnBv0gFsQVVfeXFMTzJjNXM3MHE4T2F6TzlUUHh1MjNvRGZzdkl6ejRyLXcwSXdVMWRUaDM1REFQNXczVEdKYWRDRDgtOC0zOGhUX1Vrb2JhTUFJRlFONXlPWkk2N1B0QjR3Z21OMEZRamp6NFZKaFNl?oc=5",
-      "s": "블로터",
-      "d": "2026-12-12T06:00:00+00:00"
+      "t": "AI 반도체는 왜 빛으로 데이터를 주고받을까 -⑥",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45Q3RCNzlTN3NIUllIeFVWc2lfTElLdktSdUR3MlVxaFB6Y0s1WkNuTkpoN1B5UUd1R1FfcUlsemdCMzEwczU4YlV1ZDRRLTE3SG9rdEw3ZUVCcWJjbEhtVlQ2c1FLUQ?oc=5",
+      "s": "www.mfgkr.com",
+      "d": "2026-12-12T12:00:15+00:00"
     },
     {
-      "t": "슈카 \"2027년 생각보다 안 어려울 수도\"…금리 인상에도 긍정 전망",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85RlRJeDM0bkdabnNlS0RMTU9Ndkw0U0NCc2xfdEQzM2VUNDJudmxrMTBBZVhIUFVGNDV3N0Vic3lnUTByVUVhRGNkRlktRVphWlRfUkNfZFpqenlZYXlaTtIBeEFVX3lxTE4yN01zZkIxZEkwajFTa1hRcHBQMzR0bnlFNXN4MnhQdlg3T3Jka2dHM3RfcnhfTng1WUptUGF6TnJqU284YUlfTkZCQTlhcTBnYUR6V2Y4ZldhV1B6clMtb0t3TmxyOUk3MTRyMk1oRXB1eFdQY1g1Rg?oc=5",
-      "s": "뉴시스",
-      "d": "2026-12-12T05:49:00+00:00"
+      "t": "다이아몬드에 전기가 흐르는 길을 새기다 -⑤",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rVklHYVpkcXRpNll3MU9jOW94djdSckdqWnItUWVfak9kbjVSbXpRWmlBRDZVUHllZjlXUjNrNFYwV0VhdzBWdGpqLWpqX3ZIUGU2UWt0VHUzYjV6Q08zLV9oUk9Edw?oc=5",
+      "s": "www.mfgkr.com",
+      "d": "2026-12-12T12:00:15+00:00"
     },
     {
-      "t": "빚에 기댄 수익률…서울 부동산, 대출 70% 끼니 연 12.2%",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kWlhFU2dfLWNsSHd0VW5mdTJLWW9WODdaZmxtenFaN0lwd1VJc1diWl9Tby0xNDdyVmdJUzRLcTVNdHRzTENWZjdnRXhxNFFVaURndUQyTTdzZzQ3Uk41MGFrRXphblU?oc=5",
-      "s": "한겨레",
-      "d": "2026-12-12T05:42:00+00:00"
+      "t": "트럼프 “AI 칩의 미래는 제조 기술에서 시작된다”- ①",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAweEx6WUdJNU1hX2FoRG1laHFUX1B4WkdEdnlGUW1GZ3ktVjNTYUx3XzlqSnR0a0FwdENxVGM4b0hsdFVYZ3RENXM0TExleUszMWMzSk5nbGVNbnBVbHJNOG1sbWRfZw?oc=5",
+      "s": "MFG Inc",
+      "d": "2026-12-12T11:59:43+00:00"
     },
     {
-      "t": "12월 초 수출 83% 급증해 역대 최대… 반도체가 전체의 절반 육박",
-      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rYjhlMVdEUjJ5cEhZSUszbzdYOVB6cm5WenhKaTBxQUZtbTl6aTFYMTVvczF5T3JHQnNTZGNTdHg5RHNNNmFfWlExdUJKUlh0aXVhb1NKRVcxZ2szTUJuZ0RVcWZrdXJ3NU1rc2p0NnBHM1BDdVF1SkFHYUhVUQ?oc=5",
-      "s": "비즈한국",
-      "d": "2026-12-12T05:33:12+00:00"
+      "t": "12월 23일 미국 PCE, 소비 회복을 볼 두 숫자",
+      "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWTJaV3BZWXozOU5ZaXBLd1gwajRZVUIwUzJEbjlQeGZHOWxHZmo0a04wYWV4clIxNzhPZk1fbkZxOTRnVGJydnNuRWpoME1zUDl2eWllc3VCMVJFVF9sOTBEem5YXzJEcFBFTVB4VzFHcjhHV1Bvd2JDTV9DQzdkQXEwaXJFVFpjZWt0RGhiWHQ?oc=5",
+      "s": "네이버 프리미엄콘텐츠",
+      "d": "2026-12-12T11:50:00+00:00"
     },
     {
-      "t": "\"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYLTRhWTB1NEpSYUVxcmxReC0yVDQ5Q3dNR0lma0VZOXIzbUc3MkJKbnlZRVByS0VTMnA2MlhkeXcydHZNZ3RjQ3I0amNTLXZ3S1hkSmJYLUVzYWJ5V281YdIBeEFVX3lxTE5rc1UxSzloMGI0cHhTVDBQRmU3OFBDMFFza1RGMGw1VHYxcDl3VXlFdTlSb2VvZ2M3ZW1odmZHekNtZGMxLXdDMW1ZbUdWc1pxcjctV0xGazFmY1pIWXplSHl1c0JYRVBPcGFTU1V1MWZLQVliRWlrZQ?oc=5",
-      "s": "뉴시스",
-      "d": "2026-12-12T05:01:00+00:00"
+      "t": "미국 과잉생산 관세 예고···대구 '절반 대상', 경북 '전기·기계' 비상",
+      "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE45aFI4bjBHNjEyLXNlVFJ1U2R6S2RZTUdrTjROSl96eDlnclBnRm5oQnl0dmkyVlA2d2N4aFNHd3NjS1A0M1B2U3k3U3Y?oc=5",
+      "s": "대구MBC",
+      "d": "2026-12-12T11:30:00+00:00"
     }
   ],
   "asof": {},
