@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-12T00:45:43+00:00",
-  "quotesAt": "2026-12-12T00:45:43+00:00",
-  "newsAt": "2026-12-12T00:45:43+00:00",
+  "fetchedAt": "2026-12-12T01:00:43+00:00",
+  "quotesAt": "2026-12-12T01:00:43+00:00",
+  "newsAt": "2026-12-12T01:00:43+00:00",
   "quotes": {
     "kospi": 5064.32,
     "spx": 7066.17,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": -11.36
   },
   "news": [
+    {
+      "t": "美 23시간 거래 첫주 53조원 몰려, 반도체 3배 레버리지 ETF 'SOXL' 1위",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vdmJFZFE3dkxjV3ZMMXVEV1hnSXJBNFNUajFISTZGTkxaTGJMZ19RSy1GWHM0R0JER0I5amgxalpBbDJLczJXLWJrdFE5b25VN3ZFRDdDcUotN3pSemIxTDVNYkQ?oc=5",
+      "s": "서울경제TV",
+      "d": "2026-12-12T00:56:02+00:00"
+    },
+    {
+      "t": "美 야간거래 첫주 53조원…반도체·레버리지 ETF 쏠림",
+      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxN1JCRFdOdzN0RXE1SEhFaW4xWkFBNjNwblV2R1czU0t5dU93NXAtQmZ2ck1kRngzS3QyZTdxbnY0SDBXeW00NE9FT1lVanhWRnlJQm5oOUNvb2RXVVV3c0lSRWhUOTJ2MWNGX1doeXVlY0V0?oc=5",
+      "s": "연합뉴스 한민족센터",
+      "d": "2026-12-12T00:45:09+00:00"
+    },
     {
       "t": "[김대호 진단] 국제유가 돌연 급락...왜?",
       "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYV9TQ2xjUVBWb1p2eFhZYWM5S2o3Rlc2X2owNUQxS2xvbTY4WWlycVZkazNsakRyS0o0SC1Xd05nZ2Y2Wm5Jd1A3OXJ6QUxMZnNiZWppczRIQmdXVHk5V2RHaG1jVmdoZERYY1BCLW9YY1BuTlh6Mk5iY2dxOGt0dGw2QWg?oc=5",
@@ -67,22 +79,10 @@ window.LIVE_DATA = {
       "d": "2026-12-12T00:00:23+00:00"
     },
     {
-      "t": "장기보유 ‘연 수익률’ 서울부동산 12.2%, 코스피·S&P500 압도…“세금·대출제도가 작용”",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kWlhFU2dfLWNsSHd0VW5mdTJLWW9WODdaZmxtenFaN0lwd1VJc1diWl9Tby0xNDdyVmdJUzRLcTVNdHRzTENWZjdnRXhxNFFVaURndUQyTTdzZzQ3Uk41MGFrRXphblU?oc=5",
-      "s": "한겨레",
-      "d": "2026-12-12T00:00:00+00:00"
-    },
-    {
       "t": "네타냐후 퇴진에 국제유가 급락…4개월 만에 최저",
       "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDY0tSem5FR3JEVS10YjlqT3Z0RHJCR0Z3Q01xY1NFdUZLQ0kwNXBNUnFFdUpPdnBja2oyX2lTRUxlZlZ5RkpzUXJMVG9aX2NzdGtCUGxCSjRwNjRYMXF5bVlQZW9IM0lCNHllVTcxd3AwQV9T?oc=5",
       "s": "연합뉴스 한민족센터",
       "d": "2026-12-11T23:45:54+00:00"
-    },
-    {
-      "t": "[뉴욕마켓워치] 유가 6% 급락에 인플레 우려 후퇴…주식 혼조·채권↑달러↓",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3QmlCTERJOWl0aDZNT3g1VUk4SVEtWG84TDBHX2J6S0ZPTWlBMXdYN19OeXNSSmJ0OW8yaUtndGRjMnlZUEFLY0c2OTQ1UzNLcko0eWQ4ZVo4YklQMHZRY2JIa3dnNjdtb0lTLVN1aWE?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-11T23:40:07+00:00"
     }
   ],
   "asof": {},
