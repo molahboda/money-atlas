@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-12T00:15:49+00:00",
-  "quotesAt": "2026-12-12T00:15:49+00:00",
-  "newsAt": "2026-12-12T00:15:49+00:00",
+  "fetchedAt": "2026-12-12T00:30:43+00:00",
+  "quotesAt": "2026-12-12T00:30:43+00:00",
+  "newsAt": "2026-12-12T00:30:43+00:00",
   "quotes": {
     "kospi": 5064.32,
     "spx": 7066.17,
@@ -25,64 +25,64 @@ window.LIVE_DATA = {
   },
   "news": [
     {
-      "t": "[오후시황] 개미 1.9조 순매수도 역부족...코스피 5100선도 뚫려",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tSFBGeGJnOWRERC13Qk43S1ZJMVB1bk1JalFHcTh5MC1jSVlOUExadWlaWjUzbjlsbFFZN2VPTUZyZ3MzSjUxVHFRc21UV1J5R0NDamVDaEwwdw?oc=5",
+      "t": "[뉴욕증시] 기술주 반등 '혼조', 반도체 4.2%↑···유가 급락·항공주 '훨훨'",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KcVBLYThPdnpPS1dRcjdxQUpjNXlEd0JGZnJMVDlLR2hRNWhockhSeTYtOTRQY0ZVNUJ5T2pqeGl2ZXZMR2tMNHhsdFlIaFM5Q0E4S3NpQXFISzlkczlRUmdXTDJaTlo5UFE?oc=5",
+      "s": "서울파이낸스",
+      "d": "2026-12-12T00:23:13+00:00"
+    },
+    {
+      "t": "서학개미 최애 ‘속슬(SOXL)’, 사자마자 33% 폭락…지난주 사들인 반도체지수 3배 추종 상품에 6700억 물렸다",
+      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16MV9mYnZmUjd3THZzS1hzcHQ2ajZ0amFQS01mNmZSVWFycDRZSGY5QWNpTXF0RFNyaEF1WnR1Ni1JUGRSYXJqdlNhUkNuc2dX?oc=5",
+      "s": "문화일보",
+      "d": "2026-12-12T00:14:35+00:00"
+    },
+    {
+      "t": "“읽고 지웠다”… 트럼프 ‘금리 인하’ 이메일 무시한 연준 이사",
+      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPa3NCWE1uTGZybVRtSklnV0E5RFNRTHdBWk1zRnRlZExnRWhYM09Kb0VwMnV2am9WenBsWTdMdFZYcE5xMDRkT1dwX0pCcjB3?oc=5",
+      "s": "문화일보",
+      "d": "2026-12-12T00:06:43+00:00"
+    },
+    {
+      "t": "유가 폭락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\" [김현석의 월스트리트나우]",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GWnd2eloyalVXUVFHVFJoMmxtdXB6cGFINEtUbVV0X09md1UwbHZnd0lJSUpVdktvNlBpTUpjVGUtanpEV0ZrMVhnVEh6NDc4UDFVVXlRTHMyZw?oc=5",
       "s": "한국경제",
-      "d": "2026-12-11T05:54:20+00:00"
+      "d": "2026-12-12T00:02:03+00:00"
     },
     {
-      "t": "로베코 \"삼성닉스 여전히 싸다…美 증시로 갈 때 아냐\"",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RUWZDZnFRdC0yNC1Ibkdncy1ad1AzZS05eDZmdk9DOHlGRVQyZl8xckxnallVTm44bV9hOU45T1pmRXpyOFBjcXhOdG5NY1hHTnhTcjVBYlFUQQ?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-11T05:47:55+00:00"
+      "t": "반도체만 믿는 대한민국, AI 거품이 꺼지면 무엇으로 버틸 것인가?",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85bHVWVnc2NGJlSTRlQWVWQzdjOUVTNHRocjlBTkJSLTRSTHByWlJWZFlWRkxjWlgzOURiaDY0eWlrX1NFV1dadExUbHRWZ0hvU1ZNUzdjejFPamFvX2dRaFF3?oc=5",
+      "s": "시사매거진",
+      "d": "2026-12-12T00:00:23+00:00"
     },
     {
-      "t": "AI 인프라 투자 우려에 아시아 증시 반도체-기술주 동반 급락세",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiNzRkcThEWmlLdWt3MW0wUFY3TVdhQkZxVWlyRTc5V1BTWmtxRmtsMU9nT0VWQTVBQ195RHFUSFdWVEo5cEtLVWh2Z2ZWWGtUcnhrS1hyMG1ZXzkydS0waXJRc3A2RmpPc2FhMA?oc=5",
-      "s": "베이비타임즈",
-      "d": "2026-12-11T05:42:54+00:00"
+      "t": "장기보유 ‘연 수익률’ 서울부동산 12.2%, 코스피·S&P500 압도…“세금·대출제도가 작용”",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kWlhFU2dfLWNsSHd0VW5mdTJLWW9WODdaZmxtenFaN0lwd1VJc1diWl9Tby0xNDdyVmdJUzRLcTVNdHRzTENWZjdnRXhxNFFVaURndUQyTTdzZzQ3Uk41MGFrRXphblU?oc=5",
+      "s": "한겨레",
+      "d": "2026-12-12T00:00:00+00:00"
     },
     {
-      "t": "\"연준 의지하는 PCE 물가 지표가 과대 평가됐다면\"",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE02ZmRkVU1Ga2dIWGkxOEI1N0ozZ254UlJqU0dJM2RlMXYxQ1phWENiYzJyeWN1WWQ4Qkx4YUtscWtiQUdtSUR4M1RuazhTTThKMHI2Wm5HZzVHdTVxZm1kMHRJeUI2TnQ2czY0U25sTXhMdw?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-11T05:41:50+00:00"
+      "t": "네타냐후 퇴진에 국제유가 급락…4개월 만에 최저",
+      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDY0tSem5FR3JEVS10YjlqT3Z0RHJCR0Z3Q01xY1NFdUZLQ0kwNXBNUnFFdUpPdnBja2oyX2lTRUxlZlZ5RkpzUXJMVG9aX2NzdGtCUGxCSjRwNjRYMXF5bVlQZW9IM0lCNHllVTcxd3AwQV9T?oc=5",
+      "s": "연합뉴스 한민족센터",
+      "d": "2026-12-11T23:45:54+00:00"
     },
     {
-      "t": "“코스피 또 폭락 사태 올 것…‘이것’ 사야 두발 뻗고 7% 번다”",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fNHRlbDh1YmE4eHV0ZHB3ZEtxNG83NTVKT2twSXRPdFFkT0pwVnM1NXBUbEJuUm9TbUxOcnVCelJNM2JhaDNpU1VhVFF0TFBpMWlfZGZ3?oc=5",
-      "s": "중앙일보",
-      "d": "2026-12-11T05:41:41+00:00"
+      "t": "[뉴욕마켓워치] 유가 6% 급락에 인플레 우려 후퇴…주식 혼조·채권↑달러↓",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3QmlCTERJOWl0aDZNT3g1VUk4SVEtWG84TDBHX2J6S0ZPTWlBMXdYN19OeXNSSmJ0OW8yaUtndGRjMnlZUEFLY0c2OTQ1UzNLcko0eWQ4ZVo4YklQMHZRY2JIa3dnNjdtb0lTLVN1aWE?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-11T23:40:07+00:00"
     },
     {
-      "t": "코스피 4%대 급락에 5,100선 '휘청'...장중 매도 사이드카",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLRWg4bGhpYnZuZ09pZ0JxQUFjdEM3cFZFZ3JmZzRnenZDb2tPX19MaDgyS01McXRiZUNIX1BJWmxlaTdOajZGbjJjdTFqMlRIM2VsMHBzX2R3Zmg2VjBNTXZ5ZmFuOW43d3JFaWtORQ?oc=5",
-      "s": "YTN",
-      "d": "2026-12-11T05:36:00+00:00"
+      "t": "월러 연준 이사 \"트럼프 금리인하 이메일, 읽고 바로 지웠다\"",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sYTJ4RnR2cnYxeGVneGVIMjcyMzB6R3M3clhRSEdxUTRRWnlYMGx0ZG1XRmJHTl9EdjJnSnNLaTc2RG10czQ1Y2d4b2xKQ2wyWmhWWTktemw5eDZTeEpGT1RHS2s?oc=5",
+      "s": "서울경제TV",
+      "d": "2026-12-11T23:38:02+00:00"
     },
     {
-      "t": "달러 강세에도 원·달러 환율 하락",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qSF9yNkpfejEtN0Q4RmVQV3lDWGJmU2R2OV9CUm4yWEVjbkVzcVNYZ1BiUGUyWEpmMk03ZkhkYy1FVkRjNEhlUzlEbThUWGFwSF8zVk5PMGNwLXpVNFYtbVFOQndQTzhGX2ZhOTFLOE0?oc=5",
-      "s": "신아일보",
-      "d": "2026-12-11T05:30:28+00:00"
-    },
-    {
-      "t": "\"반도체 하락에 3배 베팅\"…초고수 서학개미의 선택은",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZNndkZ1hQd0c3eHo0VWhLNXExMl95ajJiNDNtdWJfSDhTLWxZWUY1aENzTVBNQlpqeGJzc1gxQTJBZk9EeDZHVHQwekJ0Mzk5YzJOMkNydEROZw?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-11T05:17:59+00:00"
-    },
-    {
-      "t": "코스피 4%대 급락…장초반 매도 사이드카",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aNWxQNUdzX3Z0MzZqZ2pFS0FDUll2ZU9mN2ZvVGttTnFrRlY5ZExiYUhyLXJLUU9BVU1DVXhqeGhiTFA5RGRtX2tCdmRNYzJ0X3B0NEt4RDhWUEE?oc=5",
-      "s": "KBS 뉴스",
-      "d": "2026-12-11T05:15:00+00:00"
-    },
-    {
-      "t": "한미반도체, 200억원 규모 자사주 취득 신탁계약 체결",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qN2stakFJVUlEbEV6RzNaWGE4QXZoUmloZU9URDBBbXJabk1acXUwbjVBbWtkSXcwVENxeW1GOG1zQ2dhemlHdkdoZnVzRW5MZFNNSFdOUVBKT03SAWBBVV95cUxOV1h3LVFDYjA1MHdMZ0IwcWxNRFc2bWFobkdzei10VHZpN3JheHR2LWNCMC1wRHFFelBVNk81b0ZpdGxyVFZRRFYycURGeGNWZm1Td20tN3hVay1zX25PM0g?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-11T05:14:08+00:00"
+      "t": "AI 쇼크 하루 만에 숨 돌린 뉴욕증시…나스닥 1.09%↑·다우 0.31%↓ 혼조 마감",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uREVRdVZjb2xhRmRpQUhkOXRpTGJWUXpzWmFTRzlubzc3dkRBcmtlNC1hZFhGTk1iT1RDOUZ4NDNYbkcyZVR2M1BteGI1M1FEdy1SWHlCeFRnSEJjT3dQeA?oc=5",
+      "s": "https://www.theconnectmoney.com/",
+      "d": "2026-12-11T23:28:00+00:00"
     }
   ],
   "asof": {},
