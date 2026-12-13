@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-13T14:30:41+00:00",
-  "quotesAt": "2026-12-13T14:30:41+00:00",
-  "newsAt": "2026-12-13T14:30:41+00:00",
+  "fetchedAt": "2026-12-13T14:45:41+00:00",
+  "quotesAt": "2026-12-13T14:45:41+00:00",
+  "newsAt": "2026-12-13T14:45:41+00:00",
   "quotes": {
     "kospi": 5064.32,
     "spx": 7066.17,
@@ -24,6 +24,30 @@ window.LIVE_DATA = {
     "vix": -11.36
   },
   "news": [
+    {
+      "t": "반도체 생산·AI 데이터센터 운영·첨단 냉각장비 제조까지…전남광주시, ‘대한민국 AI 산업 핵심 거점’ 도약",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fMlpaZlZ0OGJJVENDaVo5emo0OTdHcGJpZ0NJY3ZJd003S3pfV2ptcjhoeVBmSDJXQ2V6Y3Y3bmFUbVBEQ1UzSDRTYXZUVkdWclFkR1dNd0VwV1QyREFRdVRYVGZvQk16QTN0Sw?oc=5",
+      "s": "호남타임즈",
+      "d": "2026-12-13T14:38:42+00:00"
+    },
+    {
+      "t": "SK하이닉스, ‘GSA 어워즈’ 우수 아시아 태평양 반도체 기업상…2년 연속",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TZjA3b1pPMTV2R2VNY3U3WlJrU05VTE12eVJEMThjNmNoNHhmbUNzaTdBTXZUS2pEQ1NZVmU4ZWxyM1NIVEhpOWJyQVhURTBQT2JWbmRMVXJFRXQ1eTVYbExGTlVOTUtPelBz?oc=5",
+      "s": "라이센스뉴스",
+      "d": "2026-12-13T14:32:35+00:00"
+    },
+    {
+      "t": "미국 11월 생산자물가·소매판매 15~16일 발표…17일엔 수출입물가",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaa2VEWVFZUU5CTzAwRkpOUEpwcmdUYkNIZ193cGplR1N6STlDbDVfWU9BM3F3d19WNHBSUEJrS0pxSVRKcFAwV01ac3JWM0sxQ0ZqMFoxN2lnUURqLUtzS0U3QXViZw?oc=5",
+      "s": "제민일보",
+      "d": "2026-12-13T14:08:50+00:00"
+    },
+    {
+      "t": "[마켓인사이트] 아이젠코트가 촉발시킨 국제유가 급락",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LOE1FNGFyNjdYNEo3NE5URXBDNFVfaHFCRkg2ZzI3dnNvTlo0enhXNDdrclg2YUlOTjNKcl82RzZtU2RTYWpjUXlkWjhlLU9VRXpuYVpnV3VJX29TMEE?oc=5",
+      "s": "뉴스투데이",
+      "d": "2026-12-13T14:03:00+00:00"
+    },
     {
       "t": "외국인 다시 떠난 코스피…반도체주 운명 달린 ‘오라클·마이크론’ [증시 예보]",
       "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FUFVoUXJNSVFTcldzdVQ5aFdfUzBYMFEtcHEtUGlDQ3FYUnJVRXFLU3lLWllMRlVlSVlNeTlKU2U4N1pkQ29NZ2lYZk1VU0pMcldEOWZR?oc=5",
@@ -59,30 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rdTFVbFJ1Y0FSZjYwNjhSMzJzTXl1aE5MNk1XUU9KQjlzWDZXX2o3bUdZdEZ5SWRrdjhYdlFWQS1DUE9Kajk5dlhTU09hNUhncnhIWWhFYmU3N2NZRGpCVFFZSllHbmstNDZIbmlQZk84ZUXSAXNBVV95cUxPa3UxVWxSdWNBUmY2MDY4UjMyc015dWhOTDZNV1FPSkI5c1g2V19qN21HWXRGeUlka3Y4WHZRVkEtQ1BPSmo5OXZYU1NPYTVIZ3J4SFloRWJlNzdjWURqQlRRWUpZR25rLTQ2SG5pUGZPOGVF?oc=5",
       "s": "한국일보",
       "d": "2026-12-13T12:23:00+00:00"
-    },
-    {
-      "t": "美, G20 앞두고 멕시코에 ’301조' 압박… 추가 관세 가능성",
-      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxONjIyOE5mU3o3QW51TXc4cE1EN3djaE1kcUlraUxwZGRNaTd2alpwUERkbEhKU3h1Q1JVcmRxNDNFNTVxd1dKQ0RiX3JfUXFoZzl0a1FRVlhsUkFZdl8zZ2JfaXM4Y0k0SlpjR044ckJXNldkNDJsOEtBT093NTN4a0Nac1lmVEtyMGZKLS1UOV8zSHpqbEhRaU1mSWZ5d9IBsgFBVV95cUxQc2RpaXBiVS1nSERWOEdIMmdGSDhoXzlRbS1mOXVCQWFIa1dYVFVEWEVOVU5iMU5qQWFTV3ZzN1RDalpHdGo5YktJOVR3QnRaczdYYmtiS1p1VU52VDMyU2U5ejNVUG5yVzZHSGw1TldNWVNEXy16NG45XzdNblBHRWpCZUJTbk1Sc2hfODBBamtpZmo2RHFVU0xpb053emdwN25oMFg1TFlZc0YtLU51Ykhn?oc=5",
-      "s": "Chosunbiz",
-      "d": "2026-12-13T12:18:00+00:00"
-    },
-    {
-      "t": "삼성전자·SK하이닉스, 마이크론과 차별화된 성장 주목…메모리 반도체 경쟁 재편",
-      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KMko2Q2VGSld4TDh4OFpCbVVyYU9tRTA3Vi01bVp6WVBkdUJ3N3hNYVlEMFFkdEJJcEpJckMwRzU2T3RydUVFXzRiN21zQ2RVY1IwZkJGalFjRnBiZEo3XzNDeHNMZw?oc=5",
-      "s": "제민일보",
-      "d": "2026-12-13T12:16:21+00:00"
-    },
-    {
-      "t": "‘슈퍼 엘니뇨’에 밥상 물가 또 위협",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13eWo1UlFVYU9oMUtlLW9EUU9wbGZ1MWpRaG41RnlpR0h4eV95LXI1NnhDY3B0SHJ2d01CTzNtRWlpYkc2UTJJSlhpV3dSTTlEOURmZVB1MHNKZw?oc=5",
-      "s": "경향신문",
-      "d": "2026-12-13T12:14:00+00:00"
-    },
-    {
-      "t": "“韓증시 투자하기 좋은 시절 왔다…‘김용범 랠리’ 기대해볼 만” [매플 특강]",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WM0Y3UG5Ha3Fldkh0NE00enFaemN4SEs4WXhXZWxsZVc0UnlzTkt1WTdia1c1bTNjUGtjODg2NjlUZXZpeXhlOVJZemZUQmhnVEE?oc=5",
-      "s": "매일경제",
-      "d": "2026-12-13T11:58:07+00:00"
     }
   ],
   "asof": {},
