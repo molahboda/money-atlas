@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-13T14:45:41+00:00",
-  "quotesAt": "2026-12-13T14:45:41+00:00",
-  "newsAt": "2026-12-13T14:45:41+00:00",
+  "fetchedAt": "2026-12-13T15:00:41+00:00",
+  "quotesAt": "2026-12-13T15:00:41+00:00",
+  "newsAt": "2026-12-13T15:00:41+00:00",
   "quotes": {
     "kospi": 5064.32,
     "spx": 7066.17,
@@ -24,6 +24,12 @@ window.LIVE_DATA = {
     "vix": -11.36
   },
   "news": [
+    {
+      "t": "반도체산업지원실장에 주은기 전 삼성전자 부사장 과학기술수석에 전용주 전 SK하이닉스 상무 임명",
+      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qQV9FNFFfVHc4RjVTYlZuZ2ZkNmdwbDFRRDRWTHNRZDB1S3A1QTc5ZDB2SXE1TGNxV3AyM294S1J3Tmo3b1lvMjgyRQ?oc=5",
+      "s": "더코리아",
+      "d": "2026-12-13T14:54:16+00:00"
+    },
     {
       "t": "반도체 생산·AI 데이터센터 운영·첨단 냉각장비 제조까지…전남광주시, ‘대한민국 AI 산업 핵심 거점’ 도약",
       "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fMlpaZlZ0OGJJVENDaVo5emo0OTdHcGJpZ0NJY3ZJd003S3pfV2ptcjhoeVBmSDJXQ2V6Y3Y3bmFUbVBEQ1UzSDRTYXZUVkdWclFkR1dNd0VwV1QyREFRdVRYVGZvQk16QTN0Sw?oc=5",
@@ -47,12 +53,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LOE1FNGFyNjdYNEo3NE5URXBDNFVfaHFCRkg2ZzI3dnNvTlo0enhXNDdrclg2YUlOTjNKcl82RzZtU2RTYWpjUXlkWjhlLU9VRXpuYVpnV3VJX29TMEE?oc=5",
       "s": "뉴스투데이",
       "d": "2026-12-13T14:03:00+00:00"
-    },
-    {
-      "t": "외국인 다시 떠난 코스피…반도체주 운명 달린 ‘오라클·마이크론’ [증시 예보]",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FUFVoUXJNSVFTcldzdVQ5aFdfUzBYMFEtcHEtUGlDQ3FYUnJVRXFLU3lLWllMRlVlSVlNeTlKU2U4N1pkQ29NZ2lYZk1VU0pMcldEOWZR?oc=5",
-      "s": "헤럴드경제",
-      "d": "2026-12-13T13:39:00+00:00"
     },
     {
       "t": "골드만삭스가 본 미국 5년물 국채, 금리 인상에도 주식의 완충재가 될까",
