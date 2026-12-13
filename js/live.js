@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-13T15:30:41+00:00",
-  "quotesAt": "2026-12-13T15:30:41+00:00",
-  "newsAt": "2026-12-13T15:30:41+00:00",
+  "fetchedAt": "2026-12-13T15:45:41+00:00",
+  "quotesAt": "2026-12-13T15:45:41+00:00",
+  "newsAt": "2026-12-13T15:45:41+00:00",
   "quotes": {
     "kospi": 5064.32,
     "spx": 7066.17,
@@ -25,6 +25,30 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "전남광주통합특별시, 800조 호남권 반도체 클러스터 전격전",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WZC0xbVduWWxnUmViOHYxb2M2VlkxME9kTldrQ2hFY3N2VjBxdDVQUWhMSUZnd3E3RC1NTlhqYk9aNHkxN3Nld1kxMXRjSHV6WGJuMEgxWFdXRm5ITUszQlp1NlpBMC11Qy1rOA?oc=5",
+      "s": "나주투데이",
+      "d": "2026-12-13T15:35:59+00:00"
+    },
+    {
+      "t": "‘슈퍼 엘니뇨’에 팜유-카카오-설탕 생산량 줄듯… 식탁 물가 비상",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XMkh1OU5fS3dEWW5USUp2N3h2d0FOQXFCY1RFdF9RVHI0eFVZNnBna1JsVkp2R09nMm92ZjBTbXMyM3ZKY0xNeEhLWmwzZ2NRTFZjQmI2cnYxazZKMUpaZ3diOTBXM0xGbE5RQmJyNU1aT3NnS1HSAWZBVV95cUxQdWJBV0drM2ZHN1d6VXdqc3FxY3d2UkVWWGFoeUJiSElOVDZkVjJDRHlZRHFqbTU3c0JPc3pURFN3bGFpb0R1V3ZhT2pqRzRGTVpFZ0pfSmxLUW1NOTdHZkpreTY2amc?oc=5",
+      "s": "동아일보",
+      "d": "2026-12-13T15:30:00+00:00"
+    },
+    {
+      "t": "베트남, 미국과 무역협정 통해 미 산업재 관세 철폐",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XQkpRcXVMNHlqbnBrOXk2c25oNGV1b2ctTTYxSWw1elQzUllaWW5mc2kxWV9oRFd4c0pBbzdhQWo5bTBSelg5VHZCUmV5SkJQWWxhTVVLNllrR0l0ZVAyTlpsRXo5Mi0tQVE?oc=5",
+      "s": "Investing.com 한국어",
+      "d": "2026-12-13T15:30:00+00:00"
+    },
+    {
+      "t": "\"인공태양·반도체 일자리 창출\"…나주시, 175개 과제 추진",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56enVaVW1VOVIzbHJBQmlzZDRhN0pvY204WFFDMXdmQUZUd3liVWxYNno4RFFYMkVDWGF5VXFwcV82Z0FUNzBFTWQzY1FxemFuOUJvSno3aTJlcFltVkFNc2VRMDBUMERoSzI1eA?oc=5",
+      "s": "나주투데이",
+      "d": "2026-12-13T15:29:11+00:00"
+    },
+    {
       "t": "하늘길 막히고 유가·환율 치솟고…‘준 코로나’로 뒤집힌 봄",
       "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OOHQ4dFpfTnJJOUdKUUxmeWMyWS0tVEREMkZ0NllCa1RtWF8xS2h5bWpsbnFIbjk3d3VjT2M2dF9JU0pjam1VYlFVVG5tQVJndlgtQ0hWWjVWRVF5WHFlWHJwNUNwS1BOTnhVOEtGRXc3QQ?oc=5",
       "s": "여행신문",
@@ -39,7 +63,7 @@ window.LIVE_DATA = {
     {
       "t": "연준, 기준금리 4%대 진입…내년에도 두 차례 추가 인상 시사",
       "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92dmVvNFY2YW0xVnBHeWYtSEF5ZmwtN0t5bW50dnhERmduX0htbHJqZlhOWmlQWlRrQ2RQNTktOXpXRjFPVXNwSWZ2aDc5dHRHMExmLW1lUQ?oc=5",
-      "s": "technovalue.com",
+      "s": "https://technovalue.com/",
       "d": "2026-12-13T15:10:29+00:00"
     },
     {
@@ -59,30 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jVS1xSC1JeEViOFUydE5MdWoxODE1S3BjR2dzeUxZRXBHMFlfTS04aTJBVzMxSzFMTjF0aWJkX2RfbDUyTHBsNmNERHJ4dUlqcWlJM1RZaW1vZXhG?oc=5",
       "s": "뉴스핌",
       "d": "2026-12-13T15:01:00+00:00"
-    },
-    {
-      "t": "[김대호 진단] 원-달러 환율 \"연말 이상하락\" ... 대체 무슨 일?",
-      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaFhEOXAyY2ZPdUx0QjNaeGM1U1JDaUJmSXMydkJOT3Rjamc2TWxsb21HWkVydDlOM0ZLMzJEeVZOeWFyVERSZUl3WDJVQnFrenBKaHVxSEtrNEFHT2hwaFBVZG1KakVKYVRUVXdGNDQwcEJSSm00ejdzVGJfblU1UHd0VXU?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-13T15:00:00+00:00"
-    },
-    {
-      "t": "\"이번 주가 폭락은 전대미문\"…코스피 48% 급락 원인은",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40Ul9jUFR0VU5KOTF6YUR4a3RtTF84YzJLRm82dEx0VHlXdXNxaTM3OFFLQVd4aFphTlZPSWg1Z29tS3dmaHFTdnhKVG5oVlQwckJDeEdIRlQzSm5yRnZWRNIBeEFVX3lxTE9VTVppYnlxRm0wSHFVcl9ab0hHdzBhSnNYUEFsNXBaN0FWaXJyWFdvSmNHc09uQzZvQmhKM0hsTElPS1hpWHNjUDcteElRUHl4Nnk5NHIzOEc4NU1Tc2dWVnlUakxoUERvYk05Z0ZUcldESHRyTVBzbw?oc=5",
-      "s": "뉴시스",
-      "d": "2026-12-13T15:00:00+00:00"
-    },
-    {
-      "t": "반도체산업지원실장에 주은기 전 삼성전자 부사장 과학기술수석에 전용주 전 SK하이닉스 상무 임명",
-      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qQV9FNFFfVHc4RjVTYlZuZ2ZkNmdwbDFRRDRWTHNRZDB1S3A1QTc5ZDB2SXE1TGNxV3AyM294S1J3Tmo3b1lvMjgyRQ?oc=5",
-      "s": "더코리아",
-      "d": "2026-12-13T14:54:16+00:00"
-    },
-    {
-      "t": "반도체 생산·AI 데이터센터 운영·첨단 냉각장비 제조까지…전남광주시, ‘대한민국 AI 산업 핵심 거점’ 도약",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fMlpaZlZ0OGJJVENDaVo5emo0OTdHcGJpZ0NJY3ZJd003S3pfV2ptcjhoeVBmSDJXQ2V6Y3Y3bmFUbVBEQ1UzSDRTYXZUVkdWclFkR1dNd0VwV1QyREFRdVRYVGZvQk16QTN0Sw?oc=5",
-      "s": "호남타임즈",
-      "d": "2026-12-13T14:38:42+00:00"
     }
   ],
   "asof": {},
