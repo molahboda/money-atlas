@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-13T15:15:41+00:00",
-  "quotesAt": "2026-12-13T15:15:41+00:00",
-  "newsAt": "2026-12-13T15:15:41+00:00",
+  "fetchedAt": "2026-12-13T15:30:41+00:00",
+  "quotesAt": "2026-12-13T15:30:41+00:00",
+  "newsAt": "2026-12-13T15:30:41+00:00",
   "quotes": {
     "kospi": 5064.32,
     "spx": 7066.17,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": -11.36
   },
   "news": [
+    {
+      "t": "하늘길 막히고 유가·환율 치솟고…‘준 코로나’로 뒤집힌 봄",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OOHQ4dFpfTnJJOUdKUUxmeWMyWS0tVEREMkZ0NllCa1RtWF8xS2h5bWpsbnFIbjk3d3VjT2M2dF9JU0pjam1VYlFVVG5tQVJndlgtQ0hWWjVWRVF5WHFlWHJwNUNwS1BOTnhVOEtGRXc3QQ?oc=5",
+      "s": "여행신문",
+      "d": "2026-12-13T15:20:00+00:00"
+    },
+    {
+      "t": "[부경호의 미래를 묻다] 메모리 반도체 점유율 1위 한국…40년 전 일본처럼 안 되려면",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RQ2xVZ24ydG90a2prb0w1Q0hqN2o4RW9ONDVKT19TTklqWktXQlNZaUZtUGlrNktpMTRPeVh1UUdvc0xMb3BhQjMxbWZ4VEpjR0Y2NGxn?oc=5",
+      "s": "중앙일보",
+      "d": "2026-12-13T15:14:00+00:00"
+    },
     {
       "t": "연준, 기준금리 4%대 진입…내년에도 두 차례 추가 인상 시사",
       "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92dmVvNFY2YW0xVnBHeWYtSEF5ZmwtN0t5bW50dnhERmduX0htbHJqZlhOWmlQWlRrQ2RQNTktOXpXRjFPVXNwSWZ2aDc5dHRHMExmLW1lUQ?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fMlpaZlZ0OGJJVENDaVo5emo0OTdHcGJpZ0NJY3ZJd003S3pfV2ptcjhoeVBmSDJXQ2V6Y3Y3bmFUbVBEQ1UzSDRTYXZUVkdWclFkR1dNd0VwV1QyREFRdVRYVGZvQk16QTN0Sw?oc=5",
       "s": "호남타임즈",
       "d": "2026-12-13T14:38:42+00:00"
-    },
-    {
-      "t": "SK하이닉스, ‘GSA 어워즈’ 우수 아시아 태평양 반도체 기업상…2년 연속",
-      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TZjA3b1pPMTV2R2VNY3U3WlJrU05VTE12eVJEMThjNmNoNHhmbUNzaTdBTXZUS2pEQ1NZVmU4ZWxyM1NIVEhpOWJyQVhURTBQT2JWbmRMVXJFRXQ1eTVYbExGTlVOTUtPelBz?oc=5",
-      "s": "라이센스뉴스",
-      "d": "2026-12-13T14:32:35+00:00"
-    },
-    {
-      "t": "미국 11월 생산자물가·소매판매 15~16일 발표…17일엔 수출입물가",
-      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaa2VEWVFZUU5CTzAwRkpOUEpwcmdUYkNIZ193cGplR1N6STlDbDVfWU9BM3F3d19WNHBSUEJrS0pxSVRKcFAwV01ac3JWM0sxQ0ZqMFoxN2lnUURqLUtzS0U3QXViZw?oc=5",
-      "s": "제민일보",
-      "d": "2026-12-13T14:08:50+00:00"
     }
   ],
   "asof": {},
