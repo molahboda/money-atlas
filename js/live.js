@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-13T14:15:41+00:00",
-  "quotesAt": "2026-12-13T14:15:41+00:00",
-  "newsAt": "2026-12-13T14:15:41+00:00",
+  "fetchedAt": "2026-12-13T14:30:41+00:00",
+  "quotesAt": "2026-12-13T14:30:41+00:00",
+  "newsAt": "2026-12-13T14:30:41+00:00",
   "quotes": {
     "kospi": 5064.32,
     "spx": 7066.17,
@@ -25,6 +25,12 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "외국인 다시 떠난 코스피…반도체주 운명 달린 ‘오라클·마이크론’ [증시 예보]",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FUFVoUXJNSVFTcldzdVQ5aFdfUzBYMFEtcHEtUGlDQ3FYUnJVRXFLU3lLWllMRlVlSVlNeTlKU2U4N1pkQ29NZ2lYZk1VU0pMcldEOWZR?oc=5",
+      "s": "헤럴드경제",
+      "d": "2026-12-13T13:39:00+00:00"
+    },
+    {
       "t": "골드만삭스가 본 미국 5년물 국채, 금리 인상에도 주식의 완충재가 될까",
       "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcFQ1TDFzTVItZTNZRnJ2TnY5QlQyYWt1eW9hUmhTT2g2aE1fWFFQQnVSemNYdjBCSzNZUnpCUDAwRWtaMVNJT2FDR2lwS19fZmQ0XzdXQXlqSHA4Tm5QbGxPc01lOHN6c1UyZEkxOHF3R1lNSGd0ZktxTFVwQ3g2b0k1VEpRa3RkUDdPbVRIVW8?oc=5",
       "s": "네이버 프리미엄콘텐츠",
@@ -46,7 +52,7 @@ window.LIVE_DATA = {
       "t": "\"5개월 만에 반토막 난 코스피, 바닥 지났을 확률 50% 이상\"…세무사의 진단",
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XYmtnQXhsN0RIRVd1Zkt0QWl1aDNpVGNTMjZfd3FQMVgyV290dVJyVUpta2djWWFtNEdNdDMxamFXV0tJNFMtc0pjbDBOU2lySkFHcmhZcjJsYVhKcnBHdNIBeEFVX3lxTFBWU1NTRnlYUi1PYnZsd3Q3V2lmaUh0dHJScVcyU2RRLVVhcWtyRUFUWVFBR2tIYlRSZWQzazlMMlZEeXpZbVhJdHYxRzN4UmdZblMyRzBXMTc5Q0k5SVNvRlEzVVQxNmZMNzBaOXdfdjRWbGxsVlUyZQ?oc=5",
       "s": "뉴시스",
-      "d": "2026-12-13T12:26:24+00:00"
+      "d": "2026-12-13T12:24:00+00:00"
     },
     {
       "t": "트럼프가 맺어준 관계… 캐나다·인도, 관세 95% 인하·철폐",
@@ -74,15 +80,9 @@ window.LIVE_DATA = {
     },
     {
       "t": "“韓증시 투자하기 좋은 시절 왔다…‘김용범 랠리’ 기대해볼 만” [매플 특강]",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DQV9HWWZDWUZURmtnMDM2VFdzeU05M283a1RXNldodm13Z28yV1RhQVNiUEp1dlVya25Xck5qOHR0NVVJWEgzN0J3d0pSTWliVHc?oc=5",
-      "s": "매일경제 마켓",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WM0Y3UG5Ha3Fldkh0NE00enFaemN4SEs4WXhXZWxsZVc0UnlzTkt1WTdia1c1bTNjUGtjODg2NjlUZXZpeXhlOVJZemZUQmhnVEE?oc=5",
+      "s": "매일경제",
       "d": "2026-12-13T11:58:07+00:00"
-    },
-    {
-      "t": "코스피, AI 불안 넘을까.. 삼성전자·SK하이닉스 반등 시험대 > 뉴스",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MUEtkTGtldHYtRmczU0VNODNYaUM4SHE4MXpQQTBZRldadHg2WTVjNWROTzd3aDFIZTZBQ21YT1FNbVd6YmdoTmkzUHY2eDlBRnYtdm10Unp6U2p2MGNJeWQzUnhvR01IRVY4NA?oc=5",
-      "s": "지데일리",
-      "d": "2026-12-13T11:50:00+00:00"
     }
   ],
   "asof": {},
