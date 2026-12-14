@@ -1,34 +1,52 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-14T17:45:41+00:00",
-  "quotesAt": "2026-12-14T17:45:41+00:00",
-  "newsAt": "2026-12-14T17:45:41+00:00",
+  "fetchedAt": "2026-12-14T18:00:41+00:00",
+  "quotesAt": "2026-12-14T18:00:41+00:00",
+  "newsAt": "2026-12-14T18:00:41+00:00",
   "quotes": {
     "kospi": 5131.24,
-    "spx": 7020.28,
+    "spx": 7015.57,
     "nikkei": 58683.56,
-    "vix": 24.68,
-    "krw": 1323.31,
-    "gold": 3684.4,
-    "wti": 78.08,
-    "dxy": 105.91
+    "vix": 24.07,
+    "krw": 1323.28,
+    "gold": 3684.1,
+    "wti": 78.06,
+    "dxy": 105.92
   },
   "daily": {
-    "spx": -0.37,
+    "spx": -0.44,
     "kospi": -4.11,
     "nikkei": 1.94,
     "krw": -0.2,
     "dxy": 0.39,
-    "gold": -1.58,
-    "wti": 1.14,
-    "vix": 6.15
+    "gold": -1.59,
+    "wti": 1.11,
+    "vix": 3.53
   },
   "news": [
+    {
+      "t": "트럼프 \"관세 덕분\" vs 시진핑 \"보호주의로 못 지켜\"…G20 첫날 면전 반박",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaV9ZdTlOV0xkSExvWHhIUFZ3bVhjSzNJUWhEQU9EWlNSTWlqbkxOV3dYSklXZXpFY1NMd2pxTTNKdERDUTBJRjgtdFZhWTNXbzkzTGw1T0RCUlJnc2pMNF9vYzFHaGhHV3k3cXMxb0ZOUi1BblN0SWdwcEJhdGdTYw?oc=5",
+      "s": "이데일리",
+      "d": "2026-12-14T17:48:34+00:00"
+    },
+    {
+      "t": "시진핑, 트럼프 면전서 관세 비판…\"보호무역 경쟁력 못 높여\"",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Jb0FIVVdGRFNKX0lvdXI0VVRZcFM3eklESUJxNUtrX3pQdnA5cmJkTWNkQVVCc2Jicy0wTFBzYUhRSXVuOWRUZ2w0Z1dxN0NTWEZsdUlqVkRtZw?oc=5",
+      "s": "파이낸셜뉴스",
+      "d": "2026-12-14T17:30:19+00:00"
+    },
     {
       "t": "이상일 용인시장, ‘경강선 연장’ 국가철도망 신규사업 반영 촉구…반도체 교통망 확충 시급",
       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6SnZhbUdEUWY0Vm1MSU5Tb2t4NGFwWGxpSXhsZ1oxdUg2cTZYdjE3QzRDRW5VM3lwYkxiR25YWkIweEcweGJCblBraVBqYWZiNzBYR1NpZFhmWm8?oc=5",
       "s": "에너지경제신문",
       "d": "2026-12-14T17:22:43+00:00"
+    },
+    {
+      "t": "[속보]李대통령 \"반도체·AIDC·피지컬 AI 등 3대 메가에 과감 투자\"",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82VjBlbFcybHdwaWczcFZIaFVBZG9fNktGaHo3YlhFVm9DN0YzcTRHeE9nOC1YcTNYOXRxbUZlYTAyQzgycU9TMmhmeEJJbnZBZllOcUp0NkM4QQ?oc=5",
+      "s": "파이낸셜뉴스",
+      "d": "2026-12-14T17:09:18+00:00"
     },
     {
       "t": "멕시코, 트럼프에 車 관세 인하 요구…가스 투자 협력 제안",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tMzl2amVVWHVQcXVJbFJpRThfWWVMVDNVbFIxTE5JbWFVSE53aXFYMWRVa3NCcnFnZE9Kc3lmX0pIVmRMZ3pMTEZ5QkJ1R2U5WEdrY3hFOGFtWERQZmpXODQ3b1REUXY0N3F2MzBXRQ?oc=5",
       "s": "기호일보",
       "d": "2026-12-14T16:06:37+00:00"
-    },
-    {
-      "t": "국제 금값 1.2% 하락…유가 반등에 추가 금리 인상 우려",
-      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQl8tMlNoTFRkZVM3QzVrRVNYbWtmSjBRRGJWQjVzeTd4OTh6bkFRT1p2SXVHWlpxTjAxTHZYZktOdnl2WWNyZUpmeW1MYVFMUTkxckpqTkpHTm1OY1V4eS1QaE5OUWRWWFdtWmx4WWJMeEpxdUdnNXl2a3FPYTZrVQ?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-14T16:00:00+00:00"
-    },
-    {
-      "t": "엔비디아 中 핵심 협력사, 반도체 구매 보증 절반 축소 추진",
-      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRC04SFhBSTMzTjlLVGdVMzA4TGZWUjFxYUdtVE1RMF96eHpIenhDMDNsemF5Xy13NmYtZzlYRl9NU05TWjBYcXpDLTBhbEtyOUZNN3pVcnA5LTJYRXVTc3hsQUI1WWdFcGVDVVA0VHFWcGRmZ0IyZUgzTTFFWG5IZlVn?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-14T16:00:00+00:00"
-    },
-    {
-      "t": "미 국채가, 이벤트 경계+증시 살피며 소폭 강세 |",
-      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10bGctT1pWdkxfRk5OZEdEU01qblAxZDIzVk9ZcUV4OEh2My1mdGs3ZVZ4aDVWVXlUVlM2V3VQRnNaNDdzZ2NiSWxOWjRuVS1LZUprT1N4bjlNWGdpcW1FR2NhdmZoOFB6bXdtNG5Kc2trWlBU?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-14T15:53:22+00:00"
     }
   ],
   "asof": {},
