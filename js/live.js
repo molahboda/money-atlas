@@ -1,40 +1,34 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-14T17:30:41+00:00",
-  "quotesAt": "2026-12-14T17:30:41+00:00",
-  "newsAt": "2026-12-14T17:30:41+00:00",
+  "fetchedAt": "2026-12-14T17:45:41+00:00",
+  "quotesAt": "2026-12-14T17:45:41+00:00",
+  "newsAt": "2026-12-14T17:45:41+00:00",
   "quotes": {
     "kospi": 5131.24,
-    "spx": 7005.65,
+    "spx": 7020.28,
     "nikkei": 58683.56,
-    "vix": 23.7,
-    "krw": 1323.58,
-    "gold": 3680.8,
-    "wti": 77.9,
+    "vix": 24.68,
+    "krw": 1323.31,
+    "gold": 3684.4,
+    "wti": 78.08,
     "dxy": 105.91
   },
   "daily": {
-    "spx": -0.58,
+    "spx": -0.37,
     "kospi": -4.11,
     "nikkei": 1.94,
-    "krw": -0.18,
-    "dxy": 0.38,
-    "gold": -1.68,
-    "wti": 0.91,
-    "vix": 1.94
+    "krw": -0.2,
+    "dxy": 0.39,
+    "gold": -1.58,
+    "wti": 1.14,
+    "vix": 6.15
   },
   "news": [
     {
       "t": "이상일 용인시장, ‘경강선 연장’ 국가철도망 신규사업 반영 촉구…반도체 교통망 확충 시급",
-      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16U1FpU1lUYmJoUXFmYy1Pb0UzMHBibU91X1loVG43YXRVU3pydFhTMXpfQkRrU3dhRExXRXNJYnVvdzdkSnE1N1liaGFMVTg2MnhaLWFoQ2toOGJtOHZRV2JNRQ?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6SnZhbUdEUWY0Vm1MSU5Tb2t4NGFwWGxpSXhsZ1oxdUg2cTZYdjE3QzRDRW5VM3lwYkxiR25YWkIweEcweGJCblBraVBqYWZiNzBYR1NpZFhmWm8?oc=5",
       "s": "에너지경제신문",
       "d": "2026-12-14T17:22:43+00:00"
-    },
-    {
-      "t": "[속보]李대통령 \"반도체·AIDC·피지컬 AI 등 3대 메가에 과감 투자\"",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82VjBlbFcybHdwaWczcFZIaFVBZG9fNktGaHo3YlhFVm9DN0YzcTRHeE9nOC1YcTNYOXRxbUZlYTAyQzgycU9TMmhmeEJJbnZBZllOcUp0NkM4QQ?oc=5",
-      "s": "파이낸셜뉴스",
-      "d": "2026-12-14T17:09:18+00:00"
     },
     {
       "t": "멕시코, 트럼프에 車 관세 인하 요구…가스 투자 협력 제안",
@@ -83,6 +77,12 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRC04SFhBSTMzTjlLVGdVMzA4TGZWUjFxYUdtVE1RMF96eHpIenhDMDNsemF5Xy13NmYtZzlYRl9NU05TWjBYcXpDLTBhbEtyOUZNN3pVcnA5LTJYRXVTc3hsQUI1WWdFcGVDVVA0VHFWcGRmZ0IyZUgzTTFFWG5IZlVn?oc=5",
       "s": "글로벌이코노믹",
       "d": "2026-12-14T16:00:00+00:00"
+    },
+    {
+      "t": "미 국채가, 이벤트 경계+증시 살피며 소폭 강세 |",
+      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10bGctT1pWdkxfRk5OZEdEU01qblAxZDIzVk9ZcUV4OEh2My1mdGs3ZVZ4aDVWVXlUVlM2V3VQRnNaNDdzZ2NiSWxOWjRuVS1LZUprT1N4bjlNWGdpcW1FR2NhdmZoOFB6bXdtNG5Kc2trWlBU?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-14T15:53:22+00:00"
     }
   ],
   "asof": {},
