@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-14T17:00:51+00:00",
-  "quotesAt": "2026-12-14T17:00:51+00:00",
-  "newsAt": "2026-12-14T17:00:51+00:00",
+  "fetchedAt": "2026-12-14T17:15:41+00:00",
+  "quotesAt": "2026-12-14T17:15:41+00:00",
+  "newsAt": "2026-12-14T17:15:41+00:00",
   "quotes": {
     "kospi": 5131.24,
-    "spx": 7049.42,
+    "spx": 7038.58,
     "nikkei": 58683.56,
-    "vix": 23.11,
-    "krw": 1323.9,
-    "gold": 3685,
+    "vix": 23.52,
+    "krw": 1323.67,
+    "gold": 3686.4,
     "wti": 77.7,
-    "dxy": 105.87
+    "dxy": 105.96
   },
   "daily": {
-    "spx": 0.04,
+    "spx": -0.11,
     "kospi": -4.11,
     "nikkei": 1.94,
-    "krw": -0.15,
-    "dxy": 0.35,
-    "gold": -1.57,
+    "krw": -0.17,
+    "dxy": 0.43,
+    "gold": -1.53,
     "wti": 0.65,
-    "vix": -0.6
+    "vix": 1.16
   },
   "news": [
     {
-      "t": "3조원 반도체 투자 현실로…나주시, 협력 기업 유치 선점",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9temlDNGt2WFZWRHE1dXRwRkNJTTdjVlQ0SmxHc0sxRmpHc1QtOUtNRnVSWTZaM191UGpTLVJ3OFp1WDQ5V3J5YVZTamNURjVvbkpqblE1MkJjMHZzajR4dmc5YWNQOEhsZE1IYg?oc=5",
-      "s": "나주투데이",
-      "d": "2026-12-13T15:44:12+00:00"
+      "t": "멕시코, 트럼프에 車 관세 인하 요구…가스 투자 협력 제안",
+      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY1dOYk8tQjUzZk9IYnVDZUlwT0ZKWjVtZEE1NTBqZkFBVU5IODNCYjNpQWVaaHZWbHFFODJycDVUYmtwRGlSTzJUSXBuRzRKWkNFOTFRdVNkQ0FhaWFuWWl5alRtTWdqTkNjbnQ0OGdCT3FDS2l2eERsNDdVQlJ5SEtn?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-14T17:00:00+00:00"
     },
     {
-      "t": "전남광주통합특별시, 800조 호남권 반도체 클러스터 전격전",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WZC0xbVduWWxnUmViOHYxb2M2VlkxME9kTldrQ2hFY3N2VjBxdDVQUWhMSUZnd3E3RC1NTlhqYk9aNHkxN3Nld1kxMXRjSHV6WGJuMEgxWFdXRm5ITUszQlp1NlpBMC11Qy1rOA?oc=5",
-      "s": "나주투데이",
-      "d": "2026-12-13T15:35:59+00:00"
+      "t": "세인트루이스 연은 총재 \"몇 차례 추가 금리 인상 필요\"",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GdUtlWTZ6ZFV4SnZNUk11N1Z5U1ZzWkxRaTd0cDJQUmJuWTFsLXIwb0NWNkQ2RHdfRTllSmVyTVpuSHJCWVVrWlJSVngxZndjRm5Rdk42MUF6VmJaRm5DekVwcjZlWGItRnRfSUZsZmw?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-14T16:50:50+00:00"
     },
     {
-      "t": "‘슈퍼 엘니뇨’에 팜유-카카오-설탕 생산량 줄듯… 식탁 물가 비상",
-      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XMkh1OU5fS3dEWW5USUp2N3h2d0FOQXFCY1RFdF9RVHI0eFVZNnBna1JsVkp2R09nMm92ZjBTbXMyM3ZKY0xNeEhLWmwzZ2NRTFZjQmI2cnYxazZKMUpaZ3diOTBXM0xGbE5RQmJyNU1aT3NnS1HSAWZBVV95cUxQdWJBV0drM2ZHN1d6VXdqc3FxY3d2UkVWWGFoeUJiSElOVDZkVjJDRHlZRHFqbTU3c0JPc3pURFN3bGFpb0R1V3ZhT2pqRzRGTVpFZ0pfSmxLUW1NOTdHZkpreTY2amc?oc=5",
-      "s": "동아일보",
-      "d": "2026-12-13T15:30:00+00:00"
+      "t": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보)",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE40NlJ4MnBkOFBFcjFHYTlYeHFRY2JkeHRCc0JNdXJ3UjdyVmhJcGNhb3cyZGcyNmhVZF9SNExXVVAzTHd3Nm4xTXMyd09TMVlqRnFwQ3NkSHdTT3IyckI2dXBsQ1VnR1BEdmNMRktDZ2FBQQ?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-14T16:29:39+00:00"
     },
     {
-      "t": "베트남, 미국과 무역협정 통해 미 산업재 관세 철폐",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XQkpRcXVMNHlqbnBrOXk2c25oNGV1b2ctTTYxSWw1elQzUllaWW5mc2kxWV9oRFd4c0pBbzdhQWo5bTBSelg5VHZCUmV5SkJQWWxhTVVLNllrR0l0ZVAyTlpsRXo5Mi0tQVE?oc=5",
-      "s": "Investing.com 한국어",
-      "d": "2026-12-13T15:30:00+00:00"
+      "t": "부자들만의 '그림자 증시' 팽창…전세계 유니콘 몸값 9천조원대",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nenIwZnkteW1Pa1k5ZkdnTlFOel9tcDRuYk9lVXROSU04cE9ZV1p3YmI2MWxaV3kzSHczU2hJSm84d3UzZlF5dTRtX0hIQ0daWXd3SlRpLWNTc2PSAWBBVV95cUxQdUlUcmtoQXM5X3NGT3A5R3gyZWZ4OGZsbXcyYXQyV3JVbEtlLTJVd1E5SldONnUtU0lJNnA3cVZSbEQxUENmMWVTZlBTOWZ4LVUyM0RiQTZuSFlnU0xaTWk?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-14T16:09:50+00:00"
     },
     {
-      "t": "\"인공태양·반도체 일자리 창출\"…나주시, 175개 과제 추진",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56enVaVW1VOVIzbHJBQmlzZDRhN0pvY204WFFDMXdmQUZUd3liVWxYNno4RFFYMkVDWGF5VXFwcV82Z0FUNzBFTWQzY1FxemFuOUJvSno3aTJlcFltVkFNc2VRMDBUMERoSzI1eA?oc=5",
-      "s": "나주투데이",
-      "d": "2026-12-13T15:29:11+00:00"
+      "t": "정부, ‘반도체 클러스터 지정계획’ 공고…경기도, 지자체 유치전 참전",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tMzl2amVVWHVQcXVJbFJpRThfWWVMVDNVbFIxTE5JbWFVSE53aXFYMWRVa3NCcnFnZE9Kc3lmX0pIVmRMZ3pMTEZ5QkJ1R2U5WEdrY3hFOGFtWERQZmpXODQ3b1REUXY0N3F2MzBXRQ?oc=5",
+      "s": "기호일보",
+      "d": "2026-12-14T16:06:37+00:00"
     },
     {
-      "t": "하늘길 막히고 유가·환율 치솟고…‘준 코로나’로 뒤집힌 봄",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OOHQ4dFpfTnJJOUdKUUxmeWMyWS0tVEREMkZ0NllCa1RtWF8xS2h5bWpsbnFIbjk3d3VjT2M2dF9JU0pjam1VYlFVVG5tQVJndlgtQ0hWWjVWRVF5WHFlWHJwNUNwS1BOTnhVOEtGRXc3QQ?oc=5",
-      "s": "여행신문",
-      "d": "2026-12-13T15:20:00+00:00"
+      "t": "국제 금값 1.2% 하락…유가 반등에 추가 금리 인상 우려",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQl8tMlNoTFRkZVM3QzVrRVNYbWtmSjBRRGJWQjVzeTd4OTh6bkFRT1p2SXVHWlpxTjAxTHZYZktOdnl2WWNyZUpmeW1MYVFMUTkxckpqTkpHTm1OY1V4eS1QaE5OUWRWWFdtWmx4WWJMeEpxdUdnNXl2a3FPYTZrVQ?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-14T16:00:00+00:00"
     },
     {
-      "t": "[부경호의 미래를 묻다] 메모리 반도체 점유율 1위 한국…40년 전 일본처럼 안 되려면",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RQ2xVZ24ydG90a2prb0w1Q0hqN2o4RW9ONDVKT19TTklqWktXQlNZaUZtUGlrNktpMTRPeVh1UUdvc0xMb3BhQjMxbWZ4VEpjR0Y2NGxn?oc=5",
-      "s": "중앙일보",
-      "d": "2026-12-13T15:14:00+00:00"
+      "t": "엔비디아 中 핵심 협력사, 반도체 구매 보증 절반 축소 추진",
+      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRC04SFhBSTMzTjlLVGdVMzA4TGZWUjFxYUdtVE1RMF96eHpIenhDMDNsemF5Xy13NmYtZzlYRl9NU05TWjBYcXpDLTBhbEtyOUZNN3pVcnA5LTJYRXVTc3hsQUI1WWdFcGVDVVA0VHFWcGRmZ0IyZUgzTTFFWG5IZlVn?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-14T16:00:00+00:00"
     },
     {
-      "t": "연준, 기준금리 4%대 진입…내년에도 두 차례 추가 인상 시사",
-      "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92dmVvNFY2YW0xVnBHeWYtSEF5ZmwtN0t5bW50dnhERmduX0htbHJqZlhOWmlQWlRrQ2RQNTktOXpXRjFPVXNwSWZ2aDc5dHRHMExmLW1lUQ?oc=5",
-      "s": "https://technovalue.com/",
-      "d": "2026-12-13T15:10:29+00:00"
+      "t": "이 대통령 \"한·미 관세합의 잘 지켜질 것…알래스카, 검토 과제\"",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yQjFPWWVobWFkQmxmNkZxTE1KM2NOMW1UczR2VldpZ2RYVGNJWHFNeE1CZ1dGSWo3ZDZKaEw0dkhVcXRvMjE1U1FQVnlqYlB0ZUpHbXBfdVgxUQ?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-14T15:52:00+00:00"
     },
     {
-      "t": "[신승진의 마켓 나우] 2027년 증시를 관통할 세 가지 포인트",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zelZES3Y4eVkweFNlbUljX1daa01wOHhISy0tSFFFWTNmdWd4S3dQTEZ5TWhhS0VpbGlzWDhtVGpyMXh3ZEdCbEtNRk5NLWdESERjS09B?oc=5",
-      "s": "중앙일보",
-      "d": "2026-12-13T15:04:00+00:00"
+      "t": "미 국채가, 이벤트 경계+증시 살피며 소폭 강세",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5selZZQ0JmZjF1bTBmTFIwTTV3SG9YMWc1MEtGRWNPcmNWa2xmdHp0ems4THlfZVNsSnFvZlFXWFZXT2JQeXJNN0wwdlFWZXctOF9tQllBcWdzNHZvVjlBR3lYa2pDOWVRU1VUY21Tb3M?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-14T15:47:31+00:00"
     },
     {
-      "t": "[유상철의 중국 읽기] 중국산 완구와 미 관세",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LcndyMVB5dlpfTVN4YWtuWU83MUFxM1czM29TSzE0NVJzZURQbG1jTWo3ZFZoVzlaeVA4dUhUMFl1ZFdRcFpnMENJXzFTSjAwc3FGSmd3?oc=5",
-      "s": "중앙일보",
-      "d": "2026-12-13T15:02:00+00:00"
+      "t": "전문가들 “G20 계기로 에너지·AI 협력 넓혀야”…미한 SMR·반도체 협력 주목",
+      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5X2VSby1mRE85WFd0ZVRhai1NNm9ld2UtdWNHT0tpbVdOZEJ5Nm5GZnlDUTNPOWNHd2VPUG5WSEhKa3dvbEFfaTZteFlCZk5Z0gFTQVVfeXFMUFFaamJpajFTOU1IcEpja1NTSGJBcjQ0LUdZYlpsTWRKVy1iTUo5c1BMMGxtU0dFM2tTR0pZYWlQTGFpNUlnX3h3YnZ4QjREV0h6UG8?oc=5",
+      "s": "VOA 한국어 홈페이지",
+      "d": "2026-12-14T15:38:47+00:00"
     }
   ],
   "asof": {},
