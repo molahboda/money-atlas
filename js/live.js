@@ -1,29 +1,41 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-14T17:15:41+00:00",
-  "quotesAt": "2026-12-14T17:15:41+00:00",
-  "newsAt": "2026-12-14T17:15:41+00:00",
+  "fetchedAt": "2026-12-14T17:30:41+00:00",
+  "quotesAt": "2026-12-14T17:30:41+00:00",
+  "newsAt": "2026-12-14T17:30:41+00:00",
   "quotes": {
     "kospi": 5131.24,
-    "spx": 7038.58,
+    "spx": 7005.65,
     "nikkei": 58683.56,
-    "vix": 23.52,
-    "krw": 1323.67,
-    "gold": 3686.4,
-    "wti": 77.7,
-    "dxy": 105.96
+    "vix": 23.7,
+    "krw": 1323.58,
+    "gold": 3680.8,
+    "wti": 77.9,
+    "dxy": 105.91
   },
   "daily": {
-    "spx": -0.11,
+    "spx": -0.58,
     "kospi": -4.11,
     "nikkei": 1.94,
-    "krw": -0.17,
-    "dxy": 0.43,
-    "gold": -1.53,
-    "wti": 0.65,
-    "vix": 1.16
+    "krw": -0.18,
+    "dxy": 0.38,
+    "gold": -1.68,
+    "wti": 0.91,
+    "vix": 1.94
   },
   "news": [
+    {
+      "t": "이상일 용인시장, ‘경강선 연장’ 국가철도망 신규사업 반영 촉구…반도체 교통망 확충 시급",
+      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16U1FpU1lUYmJoUXFmYy1Pb0UzMHBibU91X1loVG43YXRVU3pydFhTMXpfQkRrU3dhRExXRXNJYnVvdzdkSnE1N1liaGFMVTg2MnhaLWFoQ2toOGJtOHZRV2JNRQ?oc=5",
+      "s": "에너지경제신문",
+      "d": "2026-12-14T17:22:43+00:00"
+    },
+    {
+      "t": "[속보]李대통령 \"반도체·AIDC·피지컬 AI 등 3대 메가에 과감 투자\"",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82VjBlbFcybHdwaWczcFZIaFVBZG9fNktGaHo3YlhFVm9DN0YzcTRHeE9nOC1YcTNYOXRxbUZlYTAyQzgycU9TMmhmeEJJbnZBZllOcUp0NkM4QQ?oc=5",
+      "s": "파이낸셜뉴스",
+      "d": "2026-12-14T17:09:18+00:00"
+    },
     {
       "t": "멕시코, 트럼프에 車 관세 인하 요구…가스 투자 협력 제안",
       "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY1dOYk8tQjUzZk9IYnVDZUlwT0ZKWjVtZEE1NTBqZkFBVU5IODNCYjNpQWVaaHZWbHFFODJycDVUYmtwRGlSTzJUSXBuRzRKWkNFOTFRdVNkQ0FhaWFuWWl5alRtTWdqTkNjbnQ0OGdCT3FDS2l2eERsNDdVQlJ5SEtn?oc=5",
@@ -35,6 +47,12 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GdUtlWTZ6ZFV4SnZNUk11N1Z5U1ZzWkxRaTd0cDJQUmJuWTFsLXIwb0NWNkQ2RHdfRTllSmVyTVpuSHJCWVVrWlJSVngxZndjRm5Rdk42MUF6VmJaRm5DekVwcjZlWGItRnRfSUZsZmw?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-14T16:50:50+00:00"
+    },
+    {
+      "t": "미 신용카드 금리 10% 상한 추진…은행권 반발",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tTndrMk9uUkE1Vkc2eGFKMk05eWQ4b1VGbkl5S3pkNEdMX01vNkJDd2dkRTlmQ0ltZ3dDNnluY0dTaW9CUmNoNXFNNHpZdzZKY0loVFJEMXBmTFNPNUlmOWQyRjQ?oc=5",
+      "s": "라디오코리아",
+      "d": "2026-12-14T16:31:10+00:00"
     },
     {
       "t": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보)",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRC04SFhBSTMzTjlLVGdVMzA4TGZWUjFxYUdtVE1RMF96eHpIenhDMDNsemF5Xy13NmYtZzlYRl9NU05TWjBYcXpDLTBhbEtyOUZNN3pVcnA5LTJYRXVTc3hsQUI1WWdFcGVDVVA0VHFWcGRmZ0IyZUgzTTFFWG5IZlVn?oc=5",
       "s": "글로벌이코노믹",
       "d": "2026-12-14T16:00:00+00:00"
-    },
-    {
-      "t": "이 대통령 \"한·미 관세합의 잘 지켜질 것…알래스카, 검토 과제\"",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yQjFPWWVobWFkQmxmNkZxTE1KM2NOMW1UczR2VldpZ2RYVGNJWHFNeE1CZ1dGSWo3ZDZKaEw0dkhVcXRvMjE1U1FQVnlqYlB0ZUpHbXBfdVgxUQ?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-14T15:52:00+00:00"
-    },
-    {
-      "t": "미 국채가, 이벤트 경계+증시 살피며 소폭 강세",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5selZZQ0JmZjF1bTBmTFIwTTV3SG9YMWc1MEtGRWNPcmNWa2xmdHp0ems4THlfZVNsSnFvZlFXWFZXT2JQeXJNN0wwdlFWZXctOF9tQllBcWdzNHZvVjlBR3lYa2pDOWVRU1VUY21Tb3M?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-14T15:47:31+00:00"
-    },
-    {
-      "t": "전문가들 “G20 계기로 에너지·AI 협력 넓혀야”…미한 SMR·반도체 협력 주목",
-      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5X2VSby1mRE85WFd0ZVRhai1NNm9ld2UtdWNHT0tpbVdOZEJ5Nm5GZnlDUTNPOWNHd2VPUG5WSEhKa3dvbEFfaTZteFlCZk5Z0gFTQVVfeXFMUFFaamJpajFTOU1IcEpja1NTSGJBcjQ0LUdZYlpsTWRKVy1iTUo5c1BMMGxtU0dFM2tTR0pZYWlQTGFpNUlnX3h3YnZ4QjREV0h6UG8?oc=5",
-      "s": "VOA 한국어 홈페이지",
-      "d": "2026-12-14T15:38:47+00:00"
     }
   ],
   "asof": {},
