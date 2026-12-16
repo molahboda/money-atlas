@@ -1,40 +1,46 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-16T13:00:41+00:00",
-  "quotesAt": "2026-12-16T13:00:41+00:00",
-  "newsAt": "2026-12-16T13:00:41+00:00",
+  "fetchedAt": "2026-12-16T13:15:41+00:00",
+  "quotesAt": "2026-12-16T13:15:41+00:00",
+  "newsAt": "2026-12-16T13:15:41+00:00",
   "quotes": {
     "kospi": 5039.69,
     "spx": 6893.46,
     "nikkei": 58033.11,
-    "vix": 24.28,
-    "krw": 1351.46,
-    "gold": 3680.9,
-    "wti": 77.47,
+    "vix": 24.25,
+    "krw": 1352.33,
+    "gold": 3672.9,
+    "wti": 77.78,
     "dxy": 106.29
   },
   "daily": {
     "spx": -2.44,
     "kospi": -1.78,
     "nikkei": -0.28,
-    "krw": 2.13,
+    "krw": 2.2,
     "dxy": 0.54,
-    "gold": -1.53,
-    "wti": 1.83,
-    "vix": -4.41
+    "gold": -1.74,
+    "wti": 2.23,
+    "vix": -4.53
   },
   "news": [
+    {
+      "t": "뉴욕증시 프리뷰, 기술주 저가 매수에 나스닥 선물 1.4% 상승…소매판매·PMI 주목",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xbDBkRlRwYTk4UUJMRzMzNldRZFo3Q0NpN0tJVEtqLXBlM0dWT0JVc0NMN1d3WDdHTDJYSnFNWGJFekd6RTh3aXhBbUUwZk5xTUFHeUpPekV1V1lm?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-16T13:11:00+00:00"
+    },
+    {
+      "t": "트럼프, 시진핑에게 밝혀…미국, 중국에 반도체 수출 확대 방침",
+      "u": "https://news.google.com/rss/articles/CBMigANBVV95cUxOR003aUhvR0NIT3RBdzlGcDB0WTM3NkdGU0pad3BUYXBrNGx2bjNXSnA2ZXNiN3BnWlVvYW5EWDVyN3h4SlZMTHlqQld3U2FFTFJSMkVOTEdKSVZaaWpKd1k5Rng2YnFYOC12Y2VxOFNKWmx4UlN3OGRiZFJzR01yeEFGelRheTEtdF9RVmVtcHAtYi1rRHZabHFnSFdvSXluQkJiUjZ4bW1Vd18xMFJyQ3E1dEllZVlyMWpfUE1oRzJDa0dzWWpiTzJZTmlxdlQ5X3NUQXlsd2pKeU9UUzByekwyQnBtMXFKTlBXeFhJVXA1NnhQWEFEcFQ4eW5QU29DdkdXUlVPVE1veE5IaDE0eTl1Z2oySXZaLVF0UnEwWTk2bDRsSEtQZ2dSal9waEFZUkRxV1YtblQyNmFmMDBsd0NyaEMyRmh6cjhKbmNMbVpfbzQ5MUExakp3U0tMOVNUblM3UDUyWkpVcHI4UTNPN2FkM2JYbEpSZEVLVEFLS3U?oc=5",
+      "s": "IDNFinancials",
+      "d": "2026-12-16T13:00:00+00:00"
+    },
     {
       "t": "전남광주, 반도체로 미래를 열다…시정부·의회·교육청 한뜻",
       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sV3FuMkNpYTBoYlVMQmNsMVZNaEsyV1BaUndrYW9jTXBoX2hEUzVuSW5aS3NKdUhsRkMyc0JvNWc2Njk2bElTR3pZOElkSzhiVHd3eTJMTXR2MmN3OVBhelRVdFc?oc=5",
       "s": "매일일보",
       "d": "2026-12-16T12:31:00+00:00"
-    },
-    {
-      "t": "뉴욕증시 선물 상승, AI주 반등…나스닥100 선물 0.96%↑",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pUU1SbjJpM0RGNF9BR0dXWjN6Rm53NUV2ZnFzM2QyVXlnYk9jbEZ0bEw5LTJuNkdpU0dFc21uMU4ySnFkV0JyN3ZEQWlfcnFyZ2VPY25xd2NLWnEtZnQ2MUYwYjNQTEE?oc=5",
-      "s": "제민일보",
-      "d": "2026-12-16T12:18:14+00:00"
     },
     {
       "t": "관세 장벽 높이는 美…해법은 15% 상한 수호와 밀착 지원",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM0FnRy1nZXZpMGdfaEs1SUQ3aGpqNWZGUThFV2VHUnhxNzVCSlF6Uk1ybXl5RVF4MWVsclBCbnhoYU16MldTZTRYazFUeVZNZ2N1NEpVUllJWFJSdEVwanExb1F4V1VlU1NDNlJOUFg?oc=5",
       "s": "인천일보",
       "d": "2026-12-16T10:51:00+00:00"
-    },
-    {
-      "t": "[수도권 규제의 벽] 규제가 가른 입지… 반도체 호황에도 이천 '울상'",
-      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OdURjSjdSV1lidW4xalJocGJzalk1M0taczZ3ZTdLdHpGU3ZVZW5majdYMjJ6ZnJxU19GRGVsMGtFRW1uTFpkMlpSZWdPZTdTdzgzaHhsSnh3OVN0MlltQmtFTGxMTEJiMGZMdlFR?oc=5",
-      "s": "중부일보",
-      "d": "2026-12-16T10:37:22+00:00"
     }
   ],
   "asof": {},
