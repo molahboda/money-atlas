@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-16T13:45:41+00:00",
-  "quotesAt": "2026-12-16T13:45:41+00:00",
-  "newsAt": "2026-12-16T13:45:41+00:00",
+  "fetchedAt": "2026-12-16T14:00:41+00:00",
+  "quotesAt": "2026-12-16T14:00:41+00:00",
+  "newsAt": "2026-12-16T14:00:41+00:00",
   "quotes": {
     "kospi": 5039.69,
     "spx": 6893.46,
     "nikkei": 58033.11,
-    "vix": 24.34,
-    "krw": 1352.81,
-    "gold": 3650.5,
-    "wti": 77.91,
-    "dxy": 106.27
+    "vix": 24.46,
+    "krw": 1352.82,
+    "gold": 3664.5,
+    "wti": 78.11,
+    "dxy": 106.26
   },
   "daily": {
     "spx": -2.44,
     "kospi": -1.78,
     "nikkei": -0.28,
-    "krw": 2.23,
-    "dxy": 0.52,
-    "gold": -2.34,
-    "wti": 2.41,
-    "vix": -4.17
+    "krw": 2.24,
+    "dxy": 0.51,
+    "gold": -1.97,
+    "wti": 2.67,
+    "vix": -3.7
   },
   "news": [
+    {
+      "t": "코스피, 5,030선 사수…외국인 9거래일째 매도",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sd2JGUmNtUHVVdU1fVzgxWEFvaWp3QkpQaWNqYjNhYU5YV1ctWjczMnpnVm41OVdId1BrRVVwSXVTTUo0WFpuYnBDS3FrVnJLVVVIT1NuODRVaElGRHZTaGVqWXVWT2c?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-16T13:53:00+00:00"
+    },
     {
       "t": "중국 법원, 반도체 기술 유출 제보한 韓기술자에 징역 8년 선고",
       "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3RGFiZnExU19BQWRBaGVKM1VzWmx2YnJBalQ3YTE5VXhFb0QwaE9ndmRYcmNiTXBtTjJ1ODF1aTdMXzJia1JxOFlnWm1XLTJsaTJERjhB?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0VEdaMnNzSktia2loNWpOTkhGTnBQZDJVZnFMMmdMN0lhY2tNcVJWZjBfYkxDWVhwNDhjU0lUaVBFWEZFcGF3NldKcUIxUHY5QzJ3ek5pbHpuVDMyU05DWU4xZWZpMkpKME9QMTMxWXNfSTFLeTNkVGpR?oc=5",
       "s": "MBC 뉴스",
       "d": "2026-12-16T11:04:35+00:00"
-    },
-    {
-      "t": "경기도의회, '반도체 지원 특위' 구성 의결",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM0FnRy1nZXZpMGdfaEs1SUQ3aGpqNWZGUThFV2VHUnhxNzVCSlF6Uk1ybXl5RVF4MWVsclBCbnhoYU16MldTZTRYazFUeVZNZ2N1NEpVUllJWFJSdEVwanExb1F4V1VlU1NDNlJOUFg?oc=5",
-      "s": "인천일보",
-      "d": "2026-12-16T10:51:00+00:00"
     }
   ],
   "asof": {},
