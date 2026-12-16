@@ -1,34 +1,64 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-16T04:15:41+00:00",
-  "quotesAt": "2026-12-16T04:15:41+00:00",
-  "newsAt": "2026-12-16T04:15:41+00:00",
+  "fetchedAt": "2026-12-16T04:30:41+00:00",
+  "quotesAt": "2026-12-16T04:30:41+00:00",
+  "newsAt": "2026-12-16T04:30:41+00:00",
   "quotes": {
-    "kospi": 5045.08,
+    "kospi": 5049.26,
     "spx": 6893.46,
-    "nikkei": 58141.54,
+    "nikkei": 58091.51,
     "vix": 25.4,
-    "krw": 1348.68,
-    "gold": 3711.8,
-    "wti": 76.61,
+    "krw": 1348.98,
+    "gold": 3713.1,
+    "wti": 76.69,
     "dxy": 105.99
   },
   "daily": {
     "spx": -2.44,
-    "kospi": -1.68,
-    "nikkei": -0.1,
-    "krw": 1.92,
-    "dxy": 0.06,
-    "gold": 0.6,
-    "wti": -1.17,
+    "kospi": -1.6,
+    "nikkei": -0.18,
+    "krw": 1.95,
+    "dxy": 0.07,
+    "gold": 0.64,
+    "wti": -1.07,
     "vix": 3.21
   },
   "news": [
+    {
+      "t": "하락세 이어지는 亞 증시…日 1.23% 하락 [Asia오전]",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44R0dNZG94NXN3UmR3bFlBSzZYZzUySkhuU2kwT0FKSWhOc1lkRk4xTjdVZ19FMzF0UDR1NFp0dFo5VHp2UVUxRWJxUlc0d2ZhaEpCVmxkc1dFeDMxTWxDTmNwN2NRV0xM0gFuQVVfeXFMTWlTMUd6aWxVSXZlekJzYkNSZlZCSWRuaVo3VW9CSTd4dmxqcGxlYTl3RzZPa25iVllLVkt5bEhLaldDeVZTVTl3VEZZX0t3eDZpaVhnSUFlZ2xQSEc5OTF3SjhQTnYzVFMyNFVUN2c?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-16T04:23:11+00:00"
+    },
+    {
+      "t": "평택세관, 수출 2.5배 성장…반도체·자동차 쌍끌이",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGMWxYU0p5MWU3UHdpdnNGY0FpOWZ0d1FRSUd5RWE2S3VKMVpyUnB1bDljb2ZBZ1AxSWVyWDQzTklic3ZxZFBHUHdjeUxWRk5sRkh0aHF2bzJ1V3dHQzltU1RZMDk?oc=5",
+      "s": "서울경제TV",
+      "d": "2026-12-16T04:18:42+00:00"
+    },
+    {
+      "t": "[속보] 미·중, 정상 회담에서 상호 이익을 위한 반도체 분야 협력 합의",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jOTVlV0xZM1J6Z3pMY0MwZ3VETWxWNWRnWll6a1NJWlV2WVd1X1dwYnF0Z05vUkMwUUFqYmt5RUYzWWVNMDB0V2FidHVZTEhzUnJCejhfbmRENDFCMzVmNkdvOFFTRlE?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-16T04:18:00+00:00"
+    },
+    {
+      "t": "세키스이코리아, 2030년 매출 두 배 목표…주력은 반도체로",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sZXhwenBUYWttYzFrT2VReXp0cTljQkdub0pFZkZMMXY2NWVjRWxXaXItbEtkb3lRRjB0UTFhSng2N3pHRmFZMWpmQkk1OWtyTkEtbEdUSDYyUUlHWW5SNFJERnd6UQ?oc=5",
+      "s": "디일렉",
+      "d": "2026-12-16T04:17:36+00:00"
+    },
     {
       "t": "트럼프 \"반도체 수출 확대\" 미중 정상, 칩 협력 합의, 신화통신",
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oaS1vN19YSkt6ZzlxN1Baa3RwVWt5ZU9JVEg3SVNHRGVOLVlVM3Q0bmlVM0xUejV3aUI4cTFPVVMzc2FndnZHNDFNcHBFamNFTHNKRnVnQW41Y2sw?oc=5",
       "s": "뉴스핌",
       "d": "2026-12-16T04:12:00+00:00"
+    },
+    {
+      "t": "[속보] 트럼프 \"美, 중국에 더 많은 반도체 수출 용의\"",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OQWNRNEk2U1ptcExWa3VISWJDVmVVcVhmUHhZSWRtSWNoWDhVMWFWR0xxUmtiRnVseFVNbXVlSVlRZGZsYVpKQjNvcnl4NlNvYUVoTENEQ3Q1bDQ?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-16T04:11:37+00:00"
     },
     {
       "t": "5천선 밑돈 코스피에 오전 내내 국고 3년 3.5% 하회",
@@ -53,36 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EQU90TGt3ZzVXMEI4SjEyWm1PYWpNRTRzUVJMazRCY1hhVXJMbjBtSWxXYzRoZ2pvX1RKUFVRN0hqOENoTnFMNVZybzVpM29vci1uRXAwaGZpVGMwRmktQXZ3RndqUnBINGw0?oc=5",
       "s": "강남내일신문",
       "d": "2026-12-16T03:58:35+00:00"
-    },
-    {
-      "t": "월가 전문가 \"美 국채금리 역전, 침체 경고…연준 금리 인상은 실수\"",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBULXNtTDk1U0dHMkU0aF8xY3hqelRWVDQ0UlJTWlVFaXdDVmlXTUxnaWFNMlQ0ZzR4TV9BYkFYRFhxSGpMMnM1cVR3M2pKakM4S2E3MG5ONW9BeElsalJZNXo4SEhpUlRhd2g5RE54UEo?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-16T03:55:19+00:00"
-    },
-    {
-      "t": "호남 반도체 국가산단 438만평으로 확대…국무회의 의결",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GamNoM3pxSll5YnlqSWdULTNfbjlHRXdBX2JuNUl2TGt1MTlyMnVsVFhVOFg4YWhSOTYzX3lybTJNX0ROc1pXWGNyaDVTU3VpQ2dtQVlVSEREV2s?oc=5",
-      "s": "에너지경제신문",
-      "d": "2026-12-16T03:53:48+00:00"
-    },
-    {
-      "t": "청와대 “한미 관세 15% 틀 안에서 협의 진행…알래스카 투자 초기 검토 단계”",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lekpNa3FZc0c4VzRyc0Q2OVNyN3lkMUZ1TThZdmdjTENhVTVDS00zREEweXlWcF94UV9sTHoxMmxCVmZYTmZpVnRVRGYwUDBSdFVDVHF3OVpKckU?oc=5",
-      "s": "KBS 뉴스",
-      "d": "2026-12-16T03:44:00+00:00"
-    },
-    {
-      "t": "특징주, 삼성전기-반도체 기판(FC-BGA/PCB/MLB 등) 테마 상승세에 5.06% ↑",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WUWZPaGR2azBSLVZjcTFRd3FhRVBHX1dNTHZYYmhPd3NwcnZDR1JOOWVjNGVqT3lvRWEwZHpCbjB2UnVnRWViX1lSVVBHT0V2Wmc?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-16T03:33:04+00:00"
-    },
-    {
-      "t": "오늘의 증시",
-      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rYmhCWmdNZU1YNGYxczc3RW1wd0NZSlpKYVFVV0Q0dTBLTXBSMW5XVldBZjdtdFVBTFFZbGNwOFBKQXJpOEU5cVFCdnZxSTVNMVpubzNScWhMbWY2ZnFwR3E1ZWtvVU1oZlgyYzVRTzBvbFl6LWxsLUFB0gF6QVVfeXFMUGRfT3BKUmNjV09iVUZvdFFZd2dWRGN1V3FRbUFQcDREcGlxT1JxOFdJeDRYRGhjS2JBZjZ0andfQ1NNT0tTRUJWNnFHekMzdU9PRWhPaTJlVk5ZaTVhaC0tU3JNTExmT25VRTloVWJVZmlRSnV2WUdKbkE?oc=5",
-      "s": "MBC 뉴스",
-      "d": "2026-12-16T03:23:42+00:00"
     }
   ],
   "asof": {},
