@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-16T13:15:41+00:00",
-  "quotesAt": "2026-12-16T13:15:41+00:00",
-  "newsAt": "2026-12-16T13:15:41+00:00",
+  "fetchedAt": "2026-12-16T13:30:41+00:00",
+  "quotesAt": "2026-12-16T13:30:41+00:00",
+  "newsAt": "2026-12-16T13:30:41+00:00",
   "quotes": {
     "kospi": 5039.69,
     "spx": 6893.46,
     "nikkei": 58033.11,
-    "vix": 24.25,
-    "krw": 1352.33,
-    "gold": 3672.9,
-    "wti": 77.78,
-    "dxy": 106.29
+    "vix": 24.43,
+    "krw": 1352.38,
+    "gold": 3659.1,
+    "wti": 78.2,
+    "dxy": 106.3
   },
   "daily": {
     "spx": -2.44,
     "kospi": -1.78,
     "nikkei": -0.28,
     "krw": 2.2,
-    "dxy": 0.54,
-    "gold": -1.74,
-    "wti": 2.23,
-    "vix": -4.53
+    "dxy": 0.55,
+    "gold": -2.11,
+    "wti": 2.79,
+    "vix": -3.82
   },
   "news": [
+    {
+      "t": "최태원 “반도체 의존 너무 커…해법 못 찾으면 60년 성장 신화 사라질 수도”",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QMkl0cnVwVTVVNnVrTHNQQjhoLVlvLWQ0aWhOVWdGbHZLR3BIQWE0NDFKdGNOU3VCOUlXZm85YUtfNjdaTlYyZTdMWU00bWpnWHJRTG1xQlFvZTQ?oc=5",
+      "s": "경기일보",
+      "d": "2026-12-16T13:22:58+00:00"
+    },
     {
       "t": "뉴욕증시 프리뷰, 기술주 저가 매수에 나스닥 선물 1.4% 상승…소매판매·PMI 주목",
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xbDBkRlRwYTk4UUJMRzMzNldRZFo3Q0NpN0tJVEtqLXBlM0dWT0JVc0NMN1d3WDdHTDJYSnFNWGJFekd6RTh3aXhBbUUwZk5xTUFHeUpPekV1V1lm?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0VEdaMnNzSktia2loNWpOTkhGTnBQZDJVZnFMMmdMN0lhY2tNcVJWZjBfYkxDWVhwNDhjU0lUaVBFWEZFcGF3NldKcUIxUHY5QzJ3ek5pbHpuVDMyU05DWU4xZWZpMkpKME9QMTMxWXNfSTFLeTNkVGpR?oc=5",
       "s": "MBC 뉴스",
       "d": "2026-12-16T11:04:35+00:00"
-    },
-    {
-      "t": "경기도의회, '반도체 지원 특위' 구성 의결",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM0FnRy1nZXZpMGdfaEs1SUQ3aGpqNWZGUThFV2VHUnhxNzVCSlF6Uk1ybXl5RVF4MWVsclBCbnhoYU16MldTZTRYazFUeVZNZ2N1NEpVUllJWFJSdEVwanExb1F4V1VlU1NDNlJOUFg?oc=5",
-      "s": "인천일보",
-      "d": "2026-12-16T10:51:00+00:00"
     }
   ],
   "asof": {},
