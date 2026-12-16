@@ -1,29 +1,41 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-16T03:45:41+00:00",
-  "quotesAt": "2026-12-16T03:45:41+00:00",
-  "newsAt": "2026-12-16T03:45:41+00:00",
+  "fetchedAt": "2026-12-16T04:00:41+00:00",
+  "quotesAt": "2026-12-16T04:00:41+00:00",
+  "newsAt": "2026-12-16T04:00:41+00:00",
   "quotes": {
-    "kospi": 5032.99,
+    "kospi": 5055.84,
     "spx": 6893.46,
-    "nikkei": 58031.2,
+    "nikkei": 58218.32,
     "vix": 25.4,
-    "krw": 1352.08,
-    "gold": 3704,
-    "wti": 76.68,
-    "dxy": 106
+    "krw": 1351.65,
+    "gold": 3708.3,
+    "wti": 76.63,
+    "dxy": 105.99
   },
   "daily": {
     "spx": -2.44,
-    "kospi": -1.91,
-    "nikkei": -0.29,
-    "krw": 2.18,
+    "kospi": -1.47,
+    "nikkei": 0.03,
+    "krw": 2.15,
     "dxy": 0.07,
-    "gold": 0.39,
-    "wti": -1.08,
+    "gold": 0.51,
+    "wti": -1.15,
     "vix": 3.21
   },
   "news": [
+    {
+      "t": "호남 반도체 국가산단 438만평으로 확대…국무회의 의결",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GamNoM3pxSll5YnlqSWdULTNfbjlHRXdBX2JuNUl2TGt1MTlyMnVsVFhVOFg4YWhSOTYzX3lybTJNX0ROc1pXWGNyaDVTU3VpQ2dtQVlVSEREV2s?oc=5",
+      "s": "에너지경제신문",
+      "d": "2026-12-16T03:53:48+00:00"
+    },
+    {
+      "t": "청와대 “한미 관세 15% 틀 안에서 협의 진행…알래스카 투자 초기 검토 단계”",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lekpNa3FZc0c4VzRyc0Q2OVNyN3lkMUZ1TThZdmdjTENhVTVDS00zREEweXlWcF94UV9sTHoxMmxCVmZYTmZpVnRVRGYwUDBSdFVDVHF3OVpKckU?oc=5",
+      "s": "KBS 뉴스",
+      "d": "2026-12-16T03:44:00+00:00"
+    },
     {
       "t": "특징주, 삼성전기-반도체 기판(FC-BGA/PCB/MLB 등) 테마 상승세에 5.06% ↑",
       "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WUWZPaGR2azBSLVZjcTFRd3FhRVBHX1dNTHZYYmhPd3NwcnZDR1JOOWVjNGVqT3lvRWEwZHpCbjB2UnVnRWViX1lSVVBHT0V2Wmc?oc=5",
@@ -31,16 +43,16 @@ window.LIVE_DATA = {
       "d": "2026-12-16T03:33:04+00:00"
     },
     {
+      "t": "오늘의 증시",
+      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rYmhCWmdNZU1YNGYxczc3RW1wd0NZSlpKYVFVV0Q0dTBLTXBSMW5XVldBZjdtdFVBTFFZbGNwOFBKQXJpOEU5cVFCdnZxSTVNMVpubzNScWhMbWY2ZnFwR3E1ZWtvVU1oZlgyYzVRTzBvbFl6LWxsLUFB0gF6QVVfeXFMUGRfT3BKUmNjV09iVUZvdFFZd2dWRGN1V3FRbUFQcDREcGlxT1JxOFdJeDRYRGhjS2JBZjZ0andfQ1NNT0tTRUJWNnFHekMzdU9PRWhPaTJlVk5ZaTVhaC0tU3JNTExmT25VRTloVWJVZmlRSnV2WUdKbkE?oc=5",
+      "s": "MBC 뉴스",
+      "d": "2026-12-16T03:23:42+00:00"
+    },
+    {
       "t": "월가 내년 증시 낙관론에도 'AI 투자 둔화' 최대 복병",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tdVN4WHFvU0k0QWZaQ19UdVBYRGZrRUpZdFR2UWNNSWVyck43aXZyVFZyS1JmYnFuRXlrb0g1emVJTmhCM3lMTThCS3Znd19qTzBZVmFrZ2o1TFpmR3BvZWxqem42bnhkcGhUem91OXI?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-16T03:15:08+00:00"
-    },
-    {
-      "t": "특징주, 기가비스-반도체 기판(FC-BGA/PCB/MLB 등) 테마 상승세에 10.33% ↑",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82OGNhSHpYNmh5VW1jdWVnaEJfaWd6akRPV3hpZURySVhjbGhWbmFpRFF0c1ZwX1lodHlzZ3FZLU8yNmg4ZENwMnd4UEM2X1V1NFE?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-16T03:13:18+00:00"
     },
     {
       "t": "특징주, 인텍플러스-반도체 기판(FC-BGA/PCB/MLB 등) 테마 상승세에 5.88% ↑",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RN3NYNUhpUnpTMVFBbnozalQtQmNCR2lxSXM1bTBUZ1RNZnM1aUt0Vlc0bmpXVVdoNVA0VW9uMnB1OXVDUnFKN1NBRHZNb25aWDdSUGtseEJFOE3SAWBBVV95cUxPWk5uN29NWmVRUzVnQUhiWVpVZTV0QWtaQ0FvdzlDZWVTNmhUZE9LYy1wUjdMZ2dGb2RnMVhuVmd4M20weGZ3S1AtYXJzdXBkQ0FYcDRqN3U1MVRqT2RseUs?oc=5",
       "s": "연합뉴스",
       "d": "2026-12-16T03:00:05+00:00"
-    },
-    {
-      "t": "엔비디아 스캔들, 경쟁 반도체 제조사들에 기회일까?",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mV09FcmsyWEJOd0k0RE5rcjUzS3lTRHJRZzYtaDRGUHNnY1hpY1FQalhWeFNJaVJJZ1lxNzgyeXVyVGRJX1FSaHlJQnlYc1hYc2o5V1NBLXItUkxEZWfSAWNBVV95cUxNdnU3Y0taclNXa2Zfanlqal9VRFk5eDg0S2ZCSDI4OXNpRmUtRnZSSkFKamM2UUNOaVNlakRZTnhFRVpPTF9NczNWTFV0S1RJYW1aRVpIUFlIdHByUkZ1VHVDR1E?oc=5",
-      "s": "BBC",
-      "d": "2026-12-16T02:54:52+00:00"
-    },
-    {
-      "t": "국고채 금리, 증시 약세에 하락…3년물 최종금리 컨센 3.5% 하회",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wQnZ0UGhTSXpwakVYT3RqR0x0dUM4TTFhZVlOcVJyQlhsU3BXYk5TcFJkd2o1STFiMXZtbGh1RlgzQWlKNFE4cjlTaFF3SXJQWTZBaTBrbVZGRnc?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-16T02:49:45+00:00"
     }
   ],
   "asof": {},
