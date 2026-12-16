@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-16T13:30:41+00:00",
-  "quotesAt": "2026-12-16T13:30:41+00:00",
-  "newsAt": "2026-12-16T13:30:41+00:00",
+  "fetchedAt": "2026-12-16T13:45:41+00:00",
+  "quotesAt": "2026-12-16T13:45:41+00:00",
+  "newsAt": "2026-12-16T13:45:41+00:00",
   "quotes": {
     "kospi": 5039.69,
     "spx": 6893.46,
     "nikkei": 58033.11,
-    "vix": 24.43,
-    "krw": 1352.38,
-    "gold": 3659.1,
-    "wti": 78.2,
-    "dxy": 106.3
+    "vix": 24.34,
+    "krw": 1352.81,
+    "gold": 3650.5,
+    "wti": 77.91,
+    "dxy": 106.27
   },
   "daily": {
     "spx": -2.44,
     "kospi": -1.78,
     "nikkei": -0.28,
-    "krw": 2.2,
-    "dxy": 0.55,
-    "gold": -2.11,
-    "wti": 2.79,
-    "vix": -3.82
+    "krw": 2.23,
+    "dxy": 0.52,
+    "gold": -2.34,
+    "wti": 2.41,
+    "vix": -4.17
   },
   "news": [
+    {
+      "t": "중국 법원, 반도체 기술 유출 제보한 韓기술자에 징역 8년 선고",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3RGFiZnExU19BQWRBaGVKM1VzWmx2YnJBalQ3YTE5VXhFb0QwaE9ndmRYcmNiTXBtTjJ1ODF1aTdMXzJia1JxOFlnWm1XLTJsaTJERjhB?oc=5",
+      "s": "중앙일보",
+      "d": "2026-12-16T13:33:24+00:00"
+    },
     {
       "t": "최태원 “반도체 의존 너무 커…해법 못 찾으면 60년 성장 신화 사라질 수도”",
       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QMkl0cnVwVTVVNnVrTHNQQjhoLVlvLWQ0aWhOVWdGbHZLR3BIQWE0NDFKdGNOU3VCOUlXZm85YUtfNjdaTlYyZTdMWU00bWpnWHJRTG1xQlFvZTQ?oc=5",
@@ -35,12 +41,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xbDBkRlRwYTk4UUJMRzMzNldRZFo3Q0NpN0tJVEtqLXBlM0dWT0JVc0NMN1d3WDdHTDJYSnFNWGJFekd6RTh3aXhBbUUwZk5xTUFHeUpPekV1V1lm?oc=5",
       "s": "뉴스핌",
       "d": "2026-12-16T13:11:00+00:00"
-    },
-    {
-      "t": "트럼프, 시진핑에게 밝혀…미국, 중국에 반도체 수출 확대 방침",
-      "u": "https://news.google.com/rss/articles/CBMigANBVV95cUxOR003aUhvR0NIT3RBdzlGcDB0WTM3NkdGU0pad3BUYXBrNGx2bjNXSnA2ZXNiN3BnWlVvYW5EWDVyN3h4SlZMTHlqQld3U2FFTFJSMkVOTEdKSVZaaWpKd1k5Rng2YnFYOC12Y2VxOFNKWmx4UlN3OGRiZFJzR01yeEFGelRheTEtdF9RVmVtcHAtYi1rRHZabHFnSFdvSXluQkJiUjZ4bW1Vd18xMFJyQ3E1dEllZVlyMWpfUE1oRzJDa0dzWWpiTzJZTmlxdlQ5X3NUQXlsd2pKeU9UUzByekwyQnBtMXFKTlBXeFhJVXA1NnhQWEFEcFQ4eW5QU29DdkdXUlVPVE1veE5IaDE0eTl1Z2oySXZaLVF0UnEwWTk2bDRsSEtQZ2dSal9waEFZUkRxV1YtblQyNmFmMDBsd0NyaEMyRmh6cjhKbmNMbVpfbzQ5MUExakp3U0tMOVNUblM3UDUyWkpVcHI4UTNPN2FkM2JYbEpSZEVLVEFLS3U?oc=5",
-      "s": "IDNFinancials",
-      "d": "2026-12-16T13:00:00+00:00"
     },
     {
       "t": "전남광주, 반도체로 미래를 열다…시정부·의회·교육청 한뜻",
@@ -73,16 +73,16 @@ window.LIVE_DATA = {
       "d": "2026-12-16T11:46:18+00:00"
     },
     {
-      "t": "[사설] K반도체 심장 경기도부터 반도체클러스터 지정해야",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zZUtYSENweGt5dmdYZlIyallpSjFpUkFydlNmY0UzNjVRSzFHcXUyb1NmTEtIOWxtUUFtRDRNeHAyQmR3YV9DVWxCRkFhUl8zNkE?oc=5",
-      "s": "경인일보",
-      "d": "2026-12-16T11:25:04+00:00"
-    },
-    {
       "t": "시진핑에 올인한 트럼프‥4번째 회담 후 中, \"반도체 더 판다고 해\"",
       "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0VEdaMnNzSktia2loNWpOTkhGTnBQZDJVZnFMMmdMN0lhY2tNcVJWZjBfYkxDWVhwNDhjU0lUaVBFWEZFcGF3NldKcUIxUHY5QzJ3ek5pbHpuVDMyU05DWU4xZWZpMkpKME9QMTMxWXNfSTFLeTNkVGpR?oc=5",
       "s": "MBC 뉴스",
       "d": "2026-12-16T11:04:35+00:00"
+    },
+    {
+      "t": "경기도의회, '반도체 지원 특위' 구성 의결",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM0FnRy1nZXZpMGdfaEs1SUQ3aGpqNWZGUThFV2VHUnhxNzVCSlF6Uk1ybXl5RVF4MWVsclBCbnhoYU16MldTZTRYazFUeVZNZ2N1NEpVUllJWFJSdEVwanExb1F4V1VlU1NDNlJOUFg?oc=5",
+      "s": "인천일보",
+      "d": "2026-12-16T10:51:00+00:00"
     }
   ],
   "asof": {},
