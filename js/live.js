@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-16T12:00:49+00:00",
-  "quotesAt": "2026-12-16T12:00:49+00:00",
-  "newsAt": "2026-12-16T12:00:49+00:00",
+  "fetchedAt": "2026-12-16T12:15:41+00:00",
+  "quotesAt": "2026-12-16T12:15:41+00:00",
+  "newsAt": "2026-12-16T12:15:41+00:00",
   "quotes": {
     "kospi": 5039.69,
     "spx": 6893.46,
     "nikkei": 58033.11,
-    "vix": 24.5,
-    "krw": 1354.02,
-    "gold": 3675.6,
-    "wti": 77.02,
-    "dxy": 106.34
+    "vix": 24.6,
+    "krw": 1352.38,
+    "gold": 3673.9,
+    "wti": 77.1,
+    "dxy": 106.33
   },
   "daily": {
     "spx": -2.44,
     "kospi": -1.78,
     "nikkei": -0.28,
-    "krw": 2.33,
+    "krw": 2.2,
     "dxy": 0.58,
-    "gold": -1.67,
-    "wti": 1.24,
-    "vix": -3.54
+    "gold": -1.72,
+    "wti": 1.34,
+    "vix": -3.15
   },
   "news": [
     {
-      "t": "삼성 내년 전략은?…반도체 굳히기, 완제품 뒤집기",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TSU1sejZjNTZKOV9BZTl6RmJsZjdXTkdxTktJTnFtWC1nUEthQzNvcndreW9oaHZGMjdYeVhHM0Z0cTFRRHRhb2dyLUR1aEpzMnNBZ3l6R2RaT3VneWdMYW5HRTZCT2lMMjFWWA?oc=5",
-      "s": "비즈워치",
-      "d": "2026-12-16T04:48:03+00:00"
+      "t": "[올댓차이나] 홍콩 증시, 美 기술주 약세에 속락 마감…H주 0.63%↓",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PR1dSaEN1eVZyU0NFQS1vV1NfcWh5QWg2TEp2UFpnMXVHX3JKRzZzSERBbU13bS12R25CNnRUdndnOXJVYjZYNnRRRmY0a2VMTW1vQ0tXMVY2aVI0TGxmTtIBeEFVX3lxTFAySEFmNVc4QllDRVZvdW1QYi1xTUpKOTVTNnpjdnZ3eG5jazE2dmg3d0NSemMyOTRlVFQzbzhXdmU2d1Ytc1pOWmZQSlhKQm9jMTBNOHhwaWJRQ2lwYU9PU1NsVkdHOXYydDBsYWR0WVphb196NzdEWg?oc=5",
+      "s": "뉴시스",
+      "d": "2026-12-16T11:46:18+00:00"
     },
     {
-      "t": "中 \"트럼프, 중국에 반도체 수출 확대 의향…시진핑과 협력 합의\"",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lTHBlT1Z0dkN6bTR5NjNhODloOXRBUnZvaS1yb08zNHpJcnVvQ0dZOE5yWm5WVnAwZmdmZGxsaHkzQm5JZmNQSmhkc1RGcng1Y2dzbC1QNTU5d00wdzRFNQ?oc=5",
-      "s": "KBC광주방송",
-      "d": "2026-12-16T04:47:38+00:00"
+      "t": "시진핑에 올인한 트럼프‥4번째 회담 후 中, \"반도체 더 판다고 해\"",
+      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0VEdaMnNzSktia2loNWpOTkhGTnBQZDJVZnFMMmdMN0lhY2tNcVJWZjBfYkxDWVhwNDhjU0lUaVBFWEZFcGF3NldKcUIxUHY5QzJ3ek5pbHpuVDMyU05DWU4xZWZpMkpKME9QMTMxWXNfSTFLeTNkVGpR?oc=5",
+      "s": "MBC 뉴스",
+      "d": "2026-12-16T11:04:35+00:00"
     },
     {
-      "t": "“내년에도 반도체가 증시 주도”…토스증권, 2027년 전망 보고서 ‘QnA 2027’ 발간",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5T29WT2Jncl9JYktsNDlLenNUUEtyd0tnNWg0azJLNm1pS2ZETTQ4dXkxcXh4cGJzcE5Ba21zY0VkemttWU1fY2czbUdSUl9oeUE?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-16T04:47:00+00:00"
+      "t": "코스피, 장중 '5천선' 이탈…5040으로 반등",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sOXZPZjVldXU0M08zNXpEUzZfOG5GYzZRQkUyd1BqdTdEMlA5Qm1CRjZNVHB4N3BMTW4yYTFham8tRWtDNmJ1cHZCVzc3OWNSb1NYZ2l2cnphOU04YkpXamlfMDJGWktzclUtc2lpWTY?oc=5",
+      "s": "코리아리포트",
+      "d": "2026-12-16T11:01:30+00:00"
     },
     {
-      "t": "한미 금리 인상에도 국내 은행주 급락…이자마진 반등·자사주 소각 변수",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvV1cyeWZIeEg4cDI2ZlQ0dHUxdTJvbkZEUmhNR0g0WG8wWnRLSi1mOTlyd3NFZVg4NENOdGxlR0hPT1BLVlhSNl8tZXhfTF9kM1BxX1d6LTFmUHlu?oc=5",
-      "s": "뉴스핌",
-      "d": "2026-12-16T04:46:00+00:00"
+      "t": "경기도의회, '반도체 지원 특위' 구성 의결",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM0FnRy1nZXZpMGdfaEs1SUQ3aGpqNWZGUThFV2VHUnhxNzVCSlF6Uk1ybXl5RVF4MWVsclBCbnhoYU16MldTZTRYazFUeVZNZ2N1NEpVUllJWFJSdEVwanExb1F4V1VlU1NDNlJOUFg?oc=5",
+      "s": "인천일보",
+      "d": "2026-12-16T10:51:00+00:00"
     },
     {
-      "t": "일본은행, 18일 기준금리 1.50%로 인상 전망…내년 2%까지 올리나",
-      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45ZjFzY2lHeExtblpOQU5jRVlwOENLSW13WHVxY3FQQkV5RlR2S2JuSzFNX3JSdlJzbm1feVdxVzVZWmg5QWUwOUo2eThPS3JOa29sOUhxTmNCbDZrQ0lLbkx5VWtWdmlFTVBoRFN3RjktOU5u?oc=5",
-      "s": "조세일보",
-      "d": "2026-12-16T04:44:52+00:00"
+      "t": "[수도권 규제의 벽] 규제가 가른 입지… 반도체 호황에도 이천 '울상'",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OdURjSjdSV1lidW4xalJocGJzalk1M0taczZ3ZTdLdHpGU3ZVZW5majdYMjJ6ZnJxU19GRGVsMGtFRW1uTFpkMlpSZWdPZTdTdzgzaHhsSnh3OVN0MlltQmtFTGxMTEJiMGZMdlFR?oc=5",
+      "s": "중부일보",
+      "d": "2026-12-16T10:37:22+00:00"
     },
     {
-      "t": "3분기 기업 매출 증가율 30% 돌파… 반도체 산업 호황에 '역대 최고'",
-      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcXZLbkpUMjlJM3R6MmFTZEdJcUpvLUhUSnVkNG1MX1JORWpFMjNzRGZHd0Z2ZFZwLVBZNUNhUWhjWGV6Vy1wREFCYy1VOXI4Nnc1Y21YZ0YzRzI4RDRYLVZSazFqMTUxLV9xUVhYOHBTS2FHSDZQbDc1cHRVbWhVekotNA?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-16T04:41:59+00:00"
+      "t": "대만 TSMC, 美 텍사스에 31조 반도체 공장 짓는다",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mSi1jbXBiRVZxQkVOY1dMTWNtUzladlZwQWtzTUFYNHdPZ3p0MUUyNEhPOXhqNjZqeUkxRkxqSUhRajh1SlluT0pQVkNkYmpzWGdJcnVBeHg4OUQ1NW05bUxoZWFKb3hX0gFuQVVfeXFMT1VjZ0MyUFBVZjBfTENBQ0pkWlR4aWM0NG1zQ2FYemUydG8wbEJRT05oR0xxTS1vZHhyRmpDRFNYX0p6dnloNlR3bnVVbXY5R3hIdEIwU3lKNjVRMHVoZVhNdFVFS210VDB1LTU1QXc?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-16T10:33:04+00:00"
     },
     {
-      "t": "오천피 맴도는 증시, 수급 회복 조건은…\"외국인\" vs \"개인·기관\" [분석+]",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sVDFCRGdsbndfOEhPQmp0NGZvTXRMRS1YLWdkOVdNTTdKWElfdW9jaTloT3pEY3ROdUpheXJoU3ppNm5TblBCVVJhdEVfS20wWDBxajhLVmZBZw?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-16T04:41:11+00:00"
+      "t": "IRS 금리 전 구간 하락…外人 매수에 중단기 위주 강세",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50b20xVXFncTJySUFJc1dTdHlZaHNCMTRncGZsVXFWZjZGYnRybk1VcFBaTXZVZnZrZjVhczhEWFlVMDNfMjhYV2s4cnhJdTNIYU9JVUhmUlMzX1pjV2lzMG5uZGpQdFF6akZ1TlpMX1HSAXRBVV95cUxOdTEycnl1QV9xbFRwWjg5MkdmcGdzd3VrRUlvMFAwRmtyVUZTR3NMRzR6MnBKNTdFcFl6Rm4wUUZvNHJGSFFjR3RyZVVHcE5LeWZDX1lFblhaYmp3ZHM5cGktTHhBcGVEdjlHRk5RSG1VRUdJaQ?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-16T10:00:04+00:00"
     },
     {
-      "t": "미중 정상, G20 회담서 한반도 문제·반도체 수출 등 논의",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyYWVCRlRTU3d0d3pZWk5YbTIzc2Q2LTlrdDY5am0xRVR5TThtOGowc2Vhbm5nczFxeWlzMGoteHhTQ3Rnb0c3cWFuQ3g1VDlQWGRKWHpXN0NLZ2fSAWBBVV95cUxQcTJzLTBjZDZoQTVJeVpqeVFkYmU0cDluSE52OXVuNHVrNjlXdXNyMkxmamMyN0haSTRrTUZSRmljS25hRXhDbkZuNUNOOVJobUxOUEs5V2o3WTNTYXE1ekk?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-16T04:40:47+00:00"
-    },
-    {
-      "t": "트럼프·시진핑, 반도체 협력 합의… “中에 더 많은 반도체 수출”",
-      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWmNCc0VSX0l1enVJa2JiVFZMaW5sYUI1X0cxWW0ya05EdHFTZHJDX2tqZVB1TFp4U3h4cmdDR0s4MVRhVjE2SEt1eVVTXzFSeExrcWNVek9GQVRMX090NGN4QWZZNnhDQ214dHFQZ0xMbEtyVHZWX2RmalFZWU45ZlVlbzQ2Nld1enJiM05yeVdsT3ZlcGdYN1Q1Qzk1QdIBsgFBVV95cUxQajhial9sb2ktNkszaFRjZ2I2VDhjTm01YTkzNkZ5SklTSGJGVXVNc002MHZLWlBXTUhhT0pDOFdpYzMzOC1hejdBVWYtTUFzbFc0OVRyY001bWFmejFIQXotMC15RU1KT21OMTg2dy0wZ1J4MFd3VF9iMkc3Yl9rVWh3OU9jSEFLSUg4Q04wOHpiN2d0cGk5OTVFcFpDemtaWURsS0ctOTQ0RGVISDVSSW1R?oc=5",
-      "s": "Chosunbiz",
-      "d": "2026-12-16T04:40:00+00:00"
-    },
-    {
-      "t": "장중 5천피 붕괴…미 금리 인상·AI불확실성 여파",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lVDZ6aUowdS1Gb0U0WWJNTHZkMHU4aWEzRXNyT1NXRy04N21rMlRySGRVcmx0SnR5ZWdlQ1c4NmVGNTlqMEh2clRmWlFmRjBUbFNWYWItRW9YV094LTQycU52WW4zWUE?oc=5",
+      "t": "코스피, 5,000선 강보합 마감…코스닥은 하락",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsWlUxRlhVSmNwRHRmN0gyVGx6VDdsdFY3ZEZwNUdaMXZEUUJ4R09RYjJjanRpNHlVWTc4MGcxQVZXSVFYWjdLYjVxLS11X1UtT2oxY0dhRWVQcFFuQVp1LW5BRDExOFU?oc=5",
       "s": "연합뉴스TV",
-      "d": "2026-12-16T04:39:00+00:00"
+      "d": "2026-12-16T09:50:00+00:00"
+    },
+    {
+      "t": "695조 '반도체' 매출 절반 휩쓴 '메모리'..삼전닉스 존재감 더 커졌다",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YMzBlak5JYzl5MTRFbnFVaktSYVdNcEZoMlZkMVFsdDJkdVRkckU1Z2pvdmpBaDkxZ1FpX1hTSHUzME45bTlQak1oeDVZMTg3MVh4VllKVTU0M0xiby0tWm82bHV5NWVFa2tpVtIBckFVX3lxTE1mRUhyY09VTnFqZU1neFhkQ0JQd2RHUlN3U3FKMExHUzh2UG1oNmYyQnFZX3pDZGtFYkEyQzlvLWFUYTJJYmNVdjk5YUtXM0xqTy1CaXZaLWNnVVlPRnRiYnlTdmxTWk9GUlZzZlJRR0x3UQ?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-16T09:49:47+00:00"
+    },
+    {
+      "t": "돈 몰린 韓 최대 ETF의 역설…분배금이 코스피 흔들었나",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pN1VxUk5TSnFHX21aX0hRLW5nZzNWaVphQWxHRlhCNGluVExqYUxFeVFIS2ZZZDF3S3gzbnhBOUF4Q09DLVNiNnNNc2RMS1REMVdmX2QxQW9TR1hzYXV1T3F6T1M5blBU0gFuQVVfeXFMTWFLRnZRVUlaRkhHMjZKdy1YbHNBSzdvSzRCZTZmeUhYbmtYTk1IY3d0NUh0d3lKd3pTUm5VcU9KcHVPNDJ4NHBfOERqeG1sYzFZU1RjN3lVSTRwZVFCeGUyZkQ4WEE3MjBEWjhzLUE?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-16T09:33:25+00:00"
     }
   ],
   "asof": {},
