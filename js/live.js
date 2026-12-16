@@ -1,29 +1,41 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-16T12:30:42+00:00",
-  "quotesAt": "2026-12-16T12:30:42+00:00",
-  "newsAt": "2026-12-16T12:30:42+00:00",
+  "fetchedAt": "2026-12-16T12:45:41+00:00",
+  "quotesAt": "2026-12-16T12:45:41+00:00",
+  "newsAt": "2026-12-16T12:45:41+00:00",
   "quotes": {
     "kospi": 5039.69,
     "spx": 6893.46,
     "nikkei": 58033.11,
-    "vix": 24.47,
-    "krw": 1353.28,
-    "gold": 3676.3,
-    "wti": 77.19,
-    "dxy": 106.4
+    "vix": 24.41,
+    "krw": 1351.67,
+    "gold": 3679.6,
+    "wti": 77.31,
+    "dxy": 106.33
   },
   "daily": {
     "spx": -2.44,
     "kospi": -1.78,
     "nikkei": -0.28,
-    "krw": 2.27,
-    "dxy": 0.65,
-    "gold": -1.65,
-    "wti": 1.46,
-    "vix": -3.66
+    "krw": 2.15,
+    "dxy": 0.58,
+    "gold": -1.56,
+    "wti": 1.62,
+    "vix": -3.9
   },
   "news": [
+    {
+      "t": "전남광주, 반도체로 미래를 열다…시정부·의회·교육청 한뜻",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sV3FuMkNpYTBoYlVMQmNsMVZNaEsyV1BaUndrYW9jTXBoX2hEUzVuSW5aS3NKdUhsRkMyc0JvNWc2Njk2bElTR3pZOElkSzhiVHd3eTJMTXR2MmN3OVBhelRVdFc?oc=5",
+      "s": "매일일보",
+      "d": "2026-12-16T12:31:00+00:00"
+    },
+    {
+      "t": "뉴욕증시 선물 상승, AI주 반등…나스닥100 선물 0.96%↑",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pUU1SbjJpM0RGNF9BR0dXWjN6Rm53NUV2ZnFzM2QyVXlnYk9jbEZ0bEw5LTJuNkdpU0dFc21uMU4ySnFkV0JyN3ZEQWlfcnFyZ2VPY25xd2NLWnEtZnQ2MUYwYjNQTEE?oc=5",
+      "s": "제민일보",
+      "d": "2026-12-16T12:18:14+00:00"
+    },
     {
       "t": "관세 장벽 높이는 美…해법은 15% 상한 수호와 밀착 지원",
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56NG81SVBKNE9pUkdGcVkxeTBXMVpqZTJTeHp0VzQ0LWFncHVvOGJISDVsMmU1M3F2djBpX2RRejNRMWNubl94M1o1UEJuQ0dmZjNLWHBOOHFCZklSQWlmWlhwM3QwZnc?oc=5",
@@ -31,7 +43,7 @@ window.LIVE_DATA = {
       "d": "2026-12-16T12:17:55+00:00"
     },
     {
-      "t": "美의회는 빗장 더 잠그자는데…트럼프,\"中에 반도체수출 늘릴 용의\"",
+      "t": "美 의회는 빗장 더 잠그자는데…트럼프 \"中에 반도체수출 늘릴 용의\"",
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02UEpQdy1tWUw2TEtTYkQxNkNFNUJYbEtqSW9nTUN6eE9xZW54dnRFd0VJdWhteHlkNGNvc2xrQWxhWS15QnpYWk5samNRMEF1NVZXVE9tbGxsQQ?oc=5",
       "s": "한국경제",
       "d": "2026-12-16T12:16:23+00:00"
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OdURjSjdSV1lidW4xalJocGJzalk1M0taczZ3ZTdLdHpGU3ZVZW5majdYMjJ6ZnJxU19GRGVsMGtFRW1uTFpkMlpSZWdPZTdTdzgzaHhsSnh3OVN0MlltQmtFTGxMTEJiMGZMdlFR?oc=5",
       "s": "중부일보",
       "d": "2026-12-16T10:37:22+00:00"
-    },
-    {
-      "t": "대만 TSMC, 美 텍사스에 31조 반도체 공장 짓는다",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mSi1jbXBiRVZxQkVOY1dMTWNtUzladlZwQWtzTUFYNHdPZ3p0MUUyNEhPOXhqNjZqeUkxRkxqSUhRajh1SlluT0pQVkNkYmpzWGdJcnVBeHg4OUQ1NW05bUxoZWFKb3hX0gFuQVVfeXFMT1VjZ0MyUFBVZjBfTENBQ0pkWlR4aWM0NG1zQ2FYemUydG8wbEJRT05oR0xxTS1vZHhyRmpDRFNYX0p6dnloNlR3bnVVbXY5R3hIdEIwU3lKNjVRMHVoZVhNdFVFS210VDB1LTU1QXc?oc=5",
-      "s": "머니투데이",
-      "d": "2026-12-16T10:33:04+00:00"
-    },
-    {
-      "t": "IRS 금리 전 구간 하락…外人 매수에 중단기 위주 강세",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50b20xVXFncTJySUFJc1dTdHlZaHNCMTRncGZsVXFWZjZGYnRybk1VcFBaTXZVZnZrZjVhczhEWFlVMDNfMjhYV2s4cnhJdTNIYU9JVUhmUlMzX1pjV2lzMG5uZGpQdFF6akZ1TlpMX1HSAXRBVV95cUxOdTEycnl1QV9xbFRwWjg5MkdmcGdzd3VrRUlvMFAwRmtyVUZTR3NMRzR6MnBKNTdFcFl6Rm4wUUZvNHJGSFFjR3RyZVVHcE5LeWZDX1lFblhaYmp3ZHM5cGktTHhBcGVEdjlHRk5RSG1VRUdJaQ?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-16T10:00:04+00:00"
     }
   ],
   "asof": {},
