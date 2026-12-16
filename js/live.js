@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-16T03:30:49+00:00",
-  "quotesAt": "2026-12-16T03:30:49+00:00",
-  "newsAt": "2026-12-16T00:15:48+00:00",
+  "fetchedAt": "2026-12-16T03:45:41+00:00",
+  "quotesAt": "2026-12-16T03:45:41+00:00",
+  "newsAt": "2026-12-16T03:45:41+00:00",
   "quotes": {
-    "kospi": 5038.35,
+    "kospi": 5032.99,
     "spx": 6893.46,
-    "nikkei": 57484.78,
+    "nikkei": 58031.2,
     "vix": 25.4,
-    "krw": 1351.88,
-    "gold": 3707.8,
-    "wti": 76.64,
-    "dxy": 105.96
+    "krw": 1352.08,
+    "gold": 3704,
+    "wti": 76.68,
+    "dxy": 106
   },
   "daily": {
     "spx": -2.44,
-    "kospi": -1.81,
-    "nikkei": -1.23,
-    "krw": 2.16,
-    "dxy": 0.04,
-    "gold": 0.49,
-    "wti": -1.14,
+    "kospi": -1.91,
+    "nikkei": -0.29,
+    "krw": 2.18,
+    "dxy": 0.07,
+    "gold": 0.39,
+    "wti": -1.08,
     "vix": 3.21
   },
   "news": [
     {
-      "t": "트럼프 \"관세 덕분\" vs 시진핑 \"보호주의로 못 지켜\"…G20 첫날 면전 반박",
-      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaV9ZdTlOV0xkSExvWHhIUFZ3bVhjSzNJUWhEQU9EWlNSTWlqbkxOV3dYSklXZXpFY1NMd2pxTTNKdERDUTBJRjgtdFZhWTNXbzkzTGw1T0RCUlJnc2pMNF9vYzFHaGhHV3k3cXMxb0ZOUi1BblN0SWdwcEJhdGdTYw?oc=5",
-      "s": "이데일리",
-      "d": "2026-12-14T17:48:34+00:00"
+      "t": "특징주, 삼성전기-반도체 기판(FC-BGA/PCB/MLB 등) 테마 상승세에 5.06% ↑",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WUWZPaGR2azBSLVZjcTFRd3FhRVBHX1dNTHZYYmhPd3NwcnZDR1JOOWVjNGVqT3lvRWEwZHpCbjB2UnVnRWViX1lSVVBHT0V2Wmc?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-16T03:33:04+00:00"
     },
     {
-      "t": "시진핑, 트럼프 면전서 관세 비판…\"보호무역 경쟁력 못 높여\"",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Jb0FIVVdGRFNKX0lvdXI0VVRZcFM3eklESUJxNUtrX3pQdnA5cmJkTWNkQVVCc2Jicy0wTFBzYUhRSXVuOWRUZ2w0Z1dxN0NTWEZsdUlqVkRtZw?oc=5",
-      "s": "파이낸셜뉴스",
-      "d": "2026-12-14T17:30:19+00:00"
-    },
-    {
-      "t": "이상일 용인시장, ‘경강선 연장’ 국가철도망 신규사업 반영 촉구…반도체 교통망 확충 시급",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6SnZhbUdEUWY0Vm1MSU5Tb2t4NGFwWGxpSXhsZ1oxdUg2cTZYdjE3QzRDRW5VM3lwYkxiR25YWkIweEcweGJCblBraVBqYWZiNzBYR1NpZFhmWm8?oc=5",
-      "s": "에너지경제신문",
-      "d": "2026-12-14T17:22:43+00:00"
-    },
-    {
-      "t": "[속보]李대통령 \"반도체·AIDC·피지컬 AI 등 3대 메가에 과감 투자\"",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82VjBlbFcybHdwaWczcFZIaFVBZG9fNktGaHo3YlhFVm9DN0YzcTRHeE9nOC1YcTNYOXRxbUZlYTAyQzgycU9TMmhmeEJJbnZBZllOcUp0NkM4QQ?oc=5",
-      "s": "파이낸셜뉴스",
-      "d": "2026-12-14T17:09:18+00:00"
-    },
-    {
-      "t": "멕시코, 트럼프에 車 관세 인하 요구…가스 투자 협력 제안",
-      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY1dOYk8tQjUzZk9IYnVDZUlwT0ZKWjVtZEE1NTBqZkFBVU5IODNCYjNpQWVaaHZWbHFFODJycDVUYmtwRGlSTzJUSXBuRzRKWkNFOTFRdVNkQ0FhaWFuWWl5alRtTWdqTkNjbnQ0OGdCT3FDS2l2eERsNDdVQlJ5SEtn?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-14T17:00:00+00:00"
-    },
-    {
-      "t": "세인트루이스 연은 총재 \"몇 차례 추가 금리 인상 필요\"",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GdUtlWTZ6ZFV4SnZNUk11N1Z5U1ZzWkxRaTd0cDJQUmJuWTFsLXIwb0NWNkQ2RHdfRTllSmVyTVpuSHJCWVVrWlJSVngxZndjRm5Rdk42MUF6VmJaRm5DekVwcjZlWGItRnRfSUZsZmw?oc=5",
+      "t": "월가 내년 증시 낙관론에도 'AI 투자 둔화' 최대 복병",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tdVN4WHFvU0k0QWZaQ19UdVBYRGZrRUpZdFR2UWNNSWVyck43aXZyVFZyS1JmYnFuRXlrb0g1emVJTmhCM3lMTThCS3Znd19qTzBZVmFrZ2o1TFpmR3BvZWxqem42bnhkcGhUem91OXI?oc=5",
       "s": "연합인포맥스",
-      "d": "2026-12-14T16:50:50+00:00"
+      "d": "2026-12-16T03:15:08+00:00"
     },
     {
-      "t": "미 신용카드 금리 10% 상한 추진…은행권 반발",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tTndrMk9uUkE1Vkc2eGFKMk05eWQ4b1VGbkl5S3pkNEdMX01vNkJDd2dkRTlmQ0ltZ3dDNnluY0dTaW9CUmNoNXFNNHpZdzZKY0loVFJEMXBmTFNPNUlmOWQyRjQ?oc=5",
-      "s": "라디오코리아",
-      "d": "2026-12-14T16:31:10+00:00"
+      "t": "특징주, 기가비스-반도체 기판(FC-BGA/PCB/MLB 등) 테마 상승세에 10.33% ↑",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82OGNhSHpYNmh5VW1jdWVnaEJfaWd6akRPV3hpZURySVhjbGhWbmFpRFF0c1ZwX1lodHlzZ3FZLU8yNmg4ZENwMnd4UEM2X1V1NFE?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-16T03:13:18+00:00"
     },
     {
-      "t": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보)",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE40NlJ4MnBkOFBFcjFHYTlYeHFRY2JkeHRCc0JNdXJ3UjdyVmhJcGNhb3cyZGcyNmhVZF9SNExXVVAzTHd3Nm4xTXMyd09TMVlqRnFwQ3NkSHdTT3IyckI2dXBsQ1VnR1BEdmNMRktDZ2FBQQ?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-14T16:29:39+00:00"
+      "t": "특징주, 인텍플러스-반도체 기판(FC-BGA/PCB/MLB 등) 테마 상승세에 5.88% ↑",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2MFVKVXpPdnpoalpQclE3UEltR19FSThmbUhOOGdnaDFncVRTUFdiTzA3a1MyMkJPQWh4YnA4bnk3bHJ5R2VTMy1fa3JOekVPdEE?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-16T03:13:09+00:00"
     },
     {
-      "t": "부자들만의 '그림자 증시' 팽창…전세계 유니콘 몸값 9천조원대",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nenIwZnkteW1Pa1k5ZkdnTlFOel9tcDRuYk9lVXROSU04cE9ZV1p3YmI2MWxaV3kzSHczU2hJSm84d3UzZlF5dTRtX0hIQ0daWXd3SlRpLWNTc2PSAWBBVV95cUxQdUlUcmtoQXM5X3NGT3A5R3gyZWZ4OGZsbXcyYXQyV3JVbEtlLTJVd1E5SldONnUtU0lJNnA3cVZSbEQxUENmMWVTZlBTOWZ4LVUyM0RiQTZuSFlnU0xaTWk?oc=5",
+      "t": "S&P500 선물, AI주 추가하락 우려 속 약세…美 국채금리↓",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3SHg3amhKWVR6MEU3Ylh2Zm5PU3hMNlprbW5CRHBwcnVxb3paZFNsTGhtck9MeFFHbXZVVnJ4am52clRwRGk0YkFnb2JROFhXZ0lRa0FsenJxTHMyNEs0QWhLUl9TWVlpdWFuSmJremo?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-16T03:09:17+00:00"
+    },
+    {
+      "t": "코스피, 장중 강보합 전환 5,000선 회복…코스닥 1%대↓(종합)",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WaHMzdTZNS2Rab2FlUDV1am1ZeHdVeE5nNjJzT041ZU1vU2RXTlJVczZlcENKWXdqWDZsQ3RmNEpvTHBkM0FJSmlnWkZhanRZcFE?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-16T03:04:48+00:00"
+    },
+    {
+      "t": "3분기 기업 경영실적 ‘평균’은 사상 최대…하지만 반도체 빼면 ‘풀썩’",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVTAybnRVY0VEOU9XdkxZbnRtNUxVLWFWdEZfRlAtSkEzWVZ5QVY3dUpPaU9vM0pwNGp0bUxQZUI3c2NGV0pja1p0bFBEejNpTmxnNlNlNHJfdzdDUDhSUXpJQUhPZGw1S3NLQkJvSUo1QjBZRC05WmFZbllpMWlxMl9ITndNU2xDTDIwVGlR?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-16T03:03:21+00:00"
+    },
+    {
+      "t": "반도체 호황에 기업 매출증가율·영업이익률 또 역대 최고",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RN3NYNUhpUnpTMVFBbnozalQtQmNCR2lxSXM1bTBUZ1RNZnM1aUt0Vlc0bmpXVVdoNVA0VW9uMnB1OXVDUnFKN1NBRHZNb25aWDdSUGtseEJFOE3SAWBBVV95cUxPWk5uN29NWmVRUzVnQUhiWVpVZTV0QWtaQ0FvdzlDZWVTNmhUZE9LYy1wUjdMZ2dGb2RnMVhuVmd4M20weGZ3S1AtYXJzdXBkQ0FYcDRqN3U1MVRqT2RseUs?oc=5",
       "s": "연합뉴스",
-      "d": "2026-12-14T16:09:50+00:00"
+      "d": "2026-12-16T03:00:05+00:00"
     },
     {
-      "t": "정부, ‘반도체 클러스터 지정계획’ 공고…경기도, 지자체 유치전 참전",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tMzl2amVVWHVQcXVJbFJpRThfWWVMVDNVbFIxTE5JbWFVSE53aXFYMWRVa3NCcnFnZE9Kc3lmX0pIVmRMZ3pMTEZ5QkJ1R2U5WEdrY3hFOGFtWERQZmpXODQ3b1REUXY0N3F2MzBXRQ?oc=5",
-      "s": "기호일보",
-      "d": "2026-12-14T16:06:37+00:00"
+      "t": "엔비디아 스캔들, 경쟁 반도체 제조사들에 기회일까?",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mV09FcmsyWEJOd0k0RE5rcjUzS3lTRHJRZzYtaDRGUHNnY1hpY1FQalhWeFNJaVJJZ1lxNzgyeXVyVGRJX1FSaHlJQnlYc1hYc2o5V1NBLXItUkxEZWfSAWNBVV95cUxNdnU3Y0taclNXa2Zfanlqal9VRFk5eDg0S2ZCSDI4OXNpRmUtRnZSSkFKamM2UUNOaVNlakRZTnhFRVpPTF9NczNWTFV0S1RJYW1aRVpIUFlIdHByUkZ1VHVDR1E?oc=5",
+      "s": "BBC",
+      "d": "2026-12-16T02:54:52+00:00"
+    },
+    {
+      "t": "국고채 금리, 증시 약세에 하락…3년물 최종금리 컨센 3.5% 하회",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wQnZ0UGhTSXpwakVYT3RqR0x0dUM4TTFhZVlOcVJyQlhsU3BXYk5TcFJkd2o1STFiMXZtbGh1RlgzQWlKNFE4cjlTaFF3SXJQWTZBaTBrbVZGRnc?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-16T02:49:45+00:00"
     }
   ],
   "asof": {},
