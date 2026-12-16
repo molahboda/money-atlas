@@ -1,29 +1,41 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-16T14:00:41+00:00",
-  "quotesAt": "2026-12-16T14:00:41+00:00",
-  "newsAt": "2026-12-16T14:00:41+00:00",
+  "fetchedAt": "2026-12-16T14:15:41+00:00",
+  "quotesAt": "2026-12-16T14:15:41+00:00",
+  "newsAt": "2026-12-16T14:15:41+00:00",
   "quotes": {
     "kospi": 5039.69,
     "spx": 6893.46,
     "nikkei": 58033.11,
-    "vix": 24.46,
-    "krw": 1352.82,
-    "gold": 3664.5,
-    "wti": 78.11,
-    "dxy": 106.26
+    "vix": 24.25,
+    "krw": 1353.38,
+    "gold": 3662.8,
+    "wti": 78,
+    "dxy": 106.34
   },
   "daily": {
     "spx": -2.44,
     "kospi": -1.78,
     "nikkei": -0.28,
-    "krw": 2.24,
-    "dxy": 0.51,
-    "gold": -1.97,
-    "wti": 2.67,
-    "vix": -3.7
+    "krw": 2.28,
+    "dxy": 0.58,
+    "gold": -2.01,
+    "wti": 2.52,
+    "vix": -4.53
   },
   "news": [
+    {
+      "t": "‘반도체 기술 유출’ 국정원에 제보 한국인 엔지니어···중국 구금 3년 만에 징역 8년형",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kTjllZmdGSWVVWFVCYWhkMFh4ZWEtWUhjcG1WMjJBamxkSGhPVUZFSVBNWFo0cnZiY1FmQlE5eHd2Ml9XZ0ZhZE1ic3hDTC1vYjBaOUoxdk5LUUlLYnc?oc=5",
+      "s": "주간경향",
+      "d": "2026-12-16T14:10:00+00:00"
+    },
+    {
+      "t": "미중 정상 네 번째 만남… 중국 “트럼프, 반도체 수출 확대 의향”",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFeHEzWExDWGstVGpUdFZLRS1rWXZKU0RCdjB6TlcwRm1ZTkZSTGF0akdMQ2ItNVZpZ2FKeGRqY25nQ0wtVUdRRVRUQWUxQS1YLWtlQ0wycDd1ekNmeUR6ektwQ0VSeHR0Q2c?oc=5",
+      "s": "천지일보",
+      "d": "2026-12-16T13:56:45+00:00"
+    },
     {
       "t": "코스피, 5,030선 사수…외국인 9거래일째 매도",
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sd2JGUmNtUHVVdU1fVzgxWEFvaWp3QkpQaWNqYjNhYU5YV1ctWjczMnpnVm41OVdId1BrRVVwSXVTTUo0WFpuYnBDS3FrVnJLVVVIT1NuODRVaElGRHZTaGVqWXVWT2c?oc=5",
@@ -31,7 +43,13 @@ window.LIVE_DATA = {
       "d": "2026-12-16T13:53:00+00:00"
     },
     {
-      "t": "중국 법원, 반도체 기술 유출 제보한 韓기술자에 징역 8년 선고",
+      "t": "달러-원, 뉴욕장서 1,350원 초반대 거래",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XR1Z5eUdaR3hZYXEzcFIwN2RITzJDdzdTUE5kMmtxX3o4WThzVlRPX1diWnRyVjljTmFJbEQ0dnBpMkdNMmR1akZDeW5UY09LSWVwZlNFMXhGMjJReFV4cGc2MzFldHJVRElzQ1pFV0xzQQ?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-16T13:44:02+00:00"
+    },
+    {
+      "t": "‘반도체 기술 유출 제보’ 구금 韓기술자에…中, 징역 8년 선고",
       "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3RGFiZnExU19BQWRBaGVKM1VzWmx2YnJBalQ3YTE5VXhFb0QwaE9ndmRYcmNiTXBtTjJ1ODF1aTdMXzJia1JxOFlnWm1XLTJsaTJERjhB?oc=5",
       "s": "중앙일보",
       "d": "2026-12-16T13:33:24+00:00"
@@ -43,46 +61,28 @@ window.LIVE_DATA = {
       "d": "2026-12-16T13:22:58+00:00"
     },
     {
+      "t": "오늘 밤 소매판매, 금리 뛴 발표일에 S&P500은 4번 중 3번 내렸습니다… 소비가 강하면 주식이 빠지는 시대",
+      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZXdtUTRoR2lxT2pqOGRJT193c1JQTU5uV0JXS2Z3YWI5Rk5pSUNIUTdJTzBlRllidFREWDREcXN2OEplcW5HRzdxTTJoeFpLLWVDVlM4MXg5S0phT0xQamNzY19xS0dDWGhMOUVOaXV5eVFycHhIZnNrekNaOG5JOXY4VE5VY2liOUxrUjlGQ2g5Umk5?oc=5",
+      "s": "네이버 프리미엄콘텐츠",
+      "d": "2026-12-16T13:21:00+00:00"
+    },
+    {
       "t": "뉴욕증시 프리뷰, 기술주 저가 매수에 나스닥 선물 1.4% 상승…소매판매·PMI 주목",
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xbDBkRlRwYTk4UUJMRzMzNldRZFo3Q0NpN0tJVEtqLXBlM0dWT0JVc0NMN1d3WDdHTDJYSnFNWGJFekd6RTh3aXhBbUUwZk5xTUFHeUpPekV1V1lm?oc=5",
       "s": "뉴스핌",
       "d": "2026-12-16T13:11:00+00:00"
     },
     {
+      "t": "트럼프, 시진핑에게 밝혀…미국, 중국에 반도체 수출 확대 방침",
+      "u": "https://news.google.com/rss/articles/CBMigANBVV95cUxOR003aUhvR0NIT3RBdzlGcDB0WTM3NkdGU0pad3BUYXBrNGx2bjNXSnA2ZXNiN3BnWlVvYW5EWDVyN3h4SlZMTHlqQld3U2FFTFJSMkVOTEdKSVZaaWpKd1k5Rng2YnFYOC12Y2VxOFNKWmx4UlN3OGRiZFJzR01yeEFGelRheTEtdF9RVmVtcHAtYi1rRHZabHFnSFdvSXluQkJiUjZ4bW1Vd18xMFJyQ3E1dEllZVlyMWpfUE1oRzJDa0dzWWpiTzJZTmlxdlQ5X3NUQXlsd2pKeU9UUzByekwyQnBtMXFKTlBXeFhJVXA1NnhQWEFEcFQ4eW5QU29DdkdXUlVPVE1veE5IaDE0eTl1Z2oySXZaLVF0UnEwWTk2bDRsSEtQZ2dSal9waEFZUkRxV1YtblQyNmFmMDBsd0NyaEMyRmh6cjhKbmNMbVpfbzQ5MUExakp3U0tMOVNUblM3UDUyWkpVcHI4UTNPN2FkM2JYbEpSZEVLVEFLS3U?oc=5",
+      "s": "IDNFinancials",
+      "d": "2026-12-16T13:00:00+00:00"
+    },
+    {
       "t": "전남광주, 반도체로 미래를 열다…시정부·의회·교육청 한뜻",
       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sV3FuMkNpYTBoYlVMQmNsMVZNaEsyV1BaUndrYW9jTXBoX2hEUzVuSW5aS3NKdUhsRkMyc0JvNWc2Njk2bElTR3pZOElkSzhiVHd3eTJMTXR2MmN3OVBhelRVdFc?oc=5",
       "s": "매일일보",
       "d": "2026-12-16T12:31:00+00:00"
-    },
-    {
-      "t": "관세 장벽 높이는 美…해법은 15% 상한 수호와 밀착 지원",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56NG81SVBKNE9pUkdGcVkxeTBXMVpqZTJTeHp0VzQ0LWFncHVvOGJISDVsMmU1M3F2djBpX2RRejNRMWNubl94M1o1UEJuQ0dmZjNLWHBOOHFCZklSQWlmWlhwM3QwZnc?oc=5",
-      "s": "M이코노미뉴스",
-      "d": "2026-12-16T12:17:55+00:00"
-    },
-    {
-      "t": "美 의회는 빗장 더 잠그자는데…트럼프 \"中에 반도체수출 늘릴 용의\"",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02UEpQdy1tWUw2TEtTYkQxNkNFNUJYbEtqSW9nTUN6eE9xZW54dnRFd0VJdWhteHlkNGNvc2xrQWxhWS15QnpYWk5samNRMEF1NVZXVE9tbGxsQQ?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-16T12:16:23+00:00"
-    },
-    {
-      "t": "이소영 중기부 장관 광주 방문...반도체 육성 등 논의",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MMC03MHY1ejczUW52SHFfSktVcmFlTnRKN1U5dnZGQ2VyY2VXcHhQMnJmVHBDWU1qZTV1Vm1wU3BDY3lOZVQ4bVV6YTVKNVI1U3h6aTFJS0xtZEx3OWVHUg?oc=5",
-      "s": "KBC광주방송",
-      "d": "2026-12-16T12:15:10+00:00"
-    },
-    {
-      "t": "[올댓차이나] 홍콩 증시, 美 기술주 약세에 속락 마감…H주 0.63%↓",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PR1dSaEN1eVZyU0NFQS1vV1NfcWh5QWg2TEp2UFpnMXVHX3JKRzZzSERBbU13bS12R25CNnRUdndnOXJVYjZYNnRRRmY0a2VMTW1vQ0tXMVY2aVI0TGxmTtIBeEFVX3lxTFAySEFmNVc4QllDRVZvdW1QYi1xTUpKOTVTNnpjdnZ3eG5jazE2dmg3d0NSemMyOTRlVFQzbzhXdmU2d1Ytc1pOWmZQSlhKQm9jMTBNOHhwaWJRQ2lwYU9PU1NsVkdHOXYydDBsYWR0WVphb196NzdEWg?oc=5",
-      "s": "뉴시스",
-      "d": "2026-12-16T11:46:18+00:00"
-    },
-    {
-      "t": "시진핑에 올인한 트럼프‥4번째 회담 후 中, \"반도체 더 판다고 해\"",
-      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0VEdaMnNzSktia2loNWpOTkhGTnBQZDJVZnFMMmdMN0lhY2tNcVJWZjBfYkxDWVhwNDhjU0lUaVBFWEZFcGF3NldKcUIxUHY5QzJ3ek5pbHpuVDMyU05DWU4xZWZpMkpKME9QMTMxWXNfSTFLeTNkVGpR?oc=5",
-      "s": "MBC 뉴스",
-      "d": "2026-12-16T11:04:35+00:00"
     }
   ],
   "asof": {},
