@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-17T16:30:42+00:00",
-  "quotesAt": "2026-12-17T16:30:42+00:00",
-  "newsAt": "2026-12-17T16:30:42+00:00",
+  "fetchedAt": "2026-12-17T16:45:43+00:00",
+  "quotesAt": "2026-12-17T16:45:43+00:00",
+  "newsAt": "2026-12-17T16:45:43+00:00",
   "quotes": {
     "kospi": 5153.66,
-    "spx": 7156.22,
+    "spx": 7165.84,
     "nikkei": 59765.96,
-    "vix": 20.98,
-    "krw": 1343.69,
-    "gold": 3696.4,
-    "wti": 80.84,
-    "dxy": 106.18
+    "vix": 20.9,
+    "krw": 1343.37,
+    "gold": 3695.4,
+    "wti": 81.15,
+    "dxy": 106.21
   },
   "daily": {
-    "spx": 3.81,
+    "spx": 3.95,
     "kospi": 2.87,
     "nikkei": 2.99,
-    "krw": 0.21,
-    "dxy": -0.41,
-    "gold": 1.58,
-    "wti": 3.19,
-    "vix": -11.74
+    "krw": 0.18,
+    "dxy": -0.39,
+    "gold": 1.56,
+    "wti": 3.59,
+    "vix": -12.07
   },
   "news": [
+    {
+      "t": "美연은 총재들 잇단 인플레 경고…\"내년 금리 몇차례 더 올려야\"",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50X01VYUtVYlVhdXFPSzIzUy1ZTHJTOTQ5anBfellLa2ktRFl2WktudUdweGFYNVdjZXdKcEsyV1dlRWh1ZFpzM0NhenI3U1kxRnNCN0NaTHU3ZWPSAWBBVV95cUxOSzdwa2dFamhYTkljQUY0TFZUZThwaHd2Mm5oV2dibGxUUDltaDhHS3B1V1ZUQV9YUnpYTERSemdTYVVGb2JfeW5JTUdwek1PVzJaZDZYeWJIa2NtNlBrLUM?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-17T16:30:22+00:00"
+    },
     {
       "t": "러트닉, 첨단 반도체 중국 수출통제 부실 비판 반박",
       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1McExRUzZIMHhibERUckViMHBPcXo2LW1ua18xZGpGdlRDVkIwdmNhX0Z1RXo3TFM0c2NFNHpLazBOYlVDNGhLbWRIQlo4REMtUS1RdEtfaWx2aFU?oc=5",
@@ -35,6 +41,12 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0dmk1SldyX20wSUhEOTlSYjhyLXEtUlJfcXU4SmRMb0NUVlFyLTV2bUhqc0NxT09QU09yNEgwUy1jYnk4SDBSN1ZtQngxV21JS0t3My1vbXlFTDI1bkVvQnV3MHkxYW1ETmxDV21FSkY?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-17T16:03:47+00:00"
+    },
+    {
+      "t": "[글로벌 증시] JP모간 \"연말 글로벌 증시에 1400억달러 매수세 전망\"",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FSjBzTXVsME9LNzhBUnQ0czRfQm1zeVEtWGFZbG42Tk5qeXVGS3lzSm4wZWxpWGRCWnJSbnFYb3ZHaGZHN3JGMGJ5Zm03Z3JSUF9zOC1yQTAwdFB6?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-17T15:48:00+00:00"
     },
     {
       "t": "美 11월 수입 물가 예상 밖 0.8%↑…AI 장비 상승 주도",
@@ -55,6 +67,12 @@ window.LIVE_DATA = {
       "d": "2026-12-17T15:41:00+00:00"
     },
     {
+      "t": "삼성·TSMC 투자 업은 美, AI 칩 설계 이어 생산까지 움켜쥔다",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSXFlVl9sQWxLOTlSTXlxWFFydnUtNGFOOTZoNnJrMnVya3I0NTJtYlEwM0pJYkc4cjdyRzFYdUJMcXdPcXBtM1RHZTd4anJGV282RkVVcXVDZ05NZFlyZnZiYmNETjZ3UlhLOVZieFY4Q1JTUDhBREItZ0psS2d5NFRDWQ?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-17T15:41:00+00:00"
+    },
+    {
       "t": "미 국채가 약세…위험선호 회복·유가 반등發 인플레 우려",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RT2dhZDZVdU9UaHlESFp3OW5tS2RJVEFHdFpxMWF3bHBtYTVZaFkybkQ2M0FlTDFrV1VKSUJIR1dTUFFGVEc1U0J4MnZTQXZhekhnMzF3YmlZMlJhMXZrWFU3bDdTQVdSYWMtSU1KT0k?oc=5",
       "s": "연합인포맥스",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sTXJudllnQWh3T2RGQTJ0NVVFS3FRUF85Z0xxcVFXYVF5N0FrSzdMaUJRajJBb29kLUNYTDBxakRFU3QzWUo0ek9Hc0FvX2F4SVY3dGZSYTlIc1JnLWNUT0J2RTFuMnByM0FQQ01UTU9HZw?oc=5",
       "s": "KB Think",
       "d": "2026-12-17T15:37:44+00:00"
-    },
-    {
-      "t": "개미는 오락가락, 외국인은 매도세… 연말 증시 ‘수급 공백’ 우려",
-      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMk9TX2ZQNHYxWVczUmQyT0lldXRXa2JwanVLVmRlSEhTZzFkT0htb3BMNlJTbTBtS1Q4bjlFdi1NNm1WNE5sckRFMjk4dlRtYXV6NWtOeXM5YVBXTzhVTWxsU2FxbjdRYUNDbWI1WFE2VndiYjYxY241WllPWnF2Rg?oc=5",
-      "s": "조선일보",
-      "d": "2026-12-17T15:35:00+00:00"
-    },
-    {
-      "t": "연준 Goolsbee “AI발 수요 확대, 인플레이션 장기화 위험 키워”",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FRmVJMEdlbkdlX1U5QzZEekdSMnRteU1zemFocENrZzF1M1g1MjVjc21Pd0F0X0VudTZBampObEVlTUJTMUxraTRXSzc4YmZUQXhmTDEyTm9wWUFaUlBtRk5ka2Y1WUtLNFE?oc=5",
-      "s": "Investing.com 한국어",
-      "d": "2026-12-17T15:35:00+00:00"
-    },
-    {
-      "t": "10년 고정금리 주담대, 이르면 내년 3월 출시",
-      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdnY4bHRYWG5waFB4MDB4dEQ0dHlXYWNXdzU0NkN0M2F3TXJsWmNZZWtQbER0WkZzcVBtSzg5VGFTWG9MbDh3am1sOVFlZU91em9XMERZY09BczlpWEJZR2locGFVd0RSZHVFSk1xRTNlZzUyMGNYbGJQcWU1OGdUc1hGTElrZ1NmNF82TWtn?oc=5",
-      "s": "조선일보",
-      "d": "2026-12-17T15:32:00+00:00"
     }
   ],
   "asof": {},
