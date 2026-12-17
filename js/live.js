@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-17T16:00:42+00:00",
-  "quotesAt": "2026-12-17T16:00:42+00:00",
-  "newsAt": "2026-12-17T16:00:42+00:00",
+  "fetchedAt": "2026-12-17T16:15:41+00:00",
+  "quotesAt": "2026-12-17T16:15:41+00:00",
+  "newsAt": "2026-12-17T16:15:41+00:00",
   "quotes": {
     "kospi": 5153.66,
-    "spx": 7130.68,
+    "spx": 7146.89,
     "nikkei": 59765.96,
-    "vix": 21.18,
-    "krw": 1344.34,
-    "gold": 3696.4,
-    "wti": 80.65,
-    "dxy": 106.27
+    "vix": 21.2,
+    "krw": 1344.03,
+    "gold": 3691,
+    "wti": 80.77,
+    "dxy": 106.25
   },
   "daily": {
-    "spx": 3.44,
+    "spx": 3.68,
     "kospi": 2.87,
     "nikkei": 2.99,
-    "krw": 0.26,
-    "dxy": -0.33,
-    "gold": 1.58,
-    "wti": 2.95,
-    "vix": -10.9
+    "krw": 0.23,
+    "dxy": -0.35,
+    "gold": 1.43,
+    "wti": 3.1,
+    "vix": -10.81
   },
   "news": [
+    {
+      "t": "美상무 \"美재무 발언 틀렸다\"…中 반도체 수출통제 책임 공방(종합)",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0dmk1SldyX20wSUhEOTlSYjhyLXEtUlJfcXU4SmRMb0NUVlFyLTV2bUhqc0NxT09QU09yNEgwUy1jYnk4SDBSN1ZtQngxV21JS0t3My1vbXlFTDI1bkVvQnV3MHkxYW1ETmxDV21FSkY?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-17T16:03:47+00:00"
+    },
     {
       "t": "美 11월 수입 물가 예상 밖 0.8%↑…AI 장비 상승 주도",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wTVJjRF9MUTVTRnI4T1dQbi1HN0djMDJnUHRpZTVYamRPU2RQU29JSFBkNG5zai1TT1JqWFRENkVWMzNhdEdJT0MyNWJJZmVieGY4MmV1LW5yeURibzBYSjY4bjlBeFFFcngyS0JvLWY?oc=5",
@@ -37,8 +43,8 @@ window.LIVE_DATA = {
       "d": "2026-12-17T15:45:00+00:00"
     },
     {
-      "t": "삼성·TSMC 투자 업은 美, AI 칩 설계 이어 생산까지 움켜쥔다",
-      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSXFlVl9sQWxLOTlSTXlxWFFydnUtNGFOOTZoNnJrMnVya3I0NTJtYlEwM0pJYkc4cjdyRzFYdUJMcXdPcXBtM1RHZTd4anJGV282RkVVcXVDZ05NZFlyZnZiYmNETjZ3UlhLOVZieFY4Q1JTUDhBREItZ0psS2d5NFRDWQ?oc=5",
+      "t": "\"반도체 호황에도 기업 양극화, 中企 혁신 도와야 진짜 경제성장\"",
+      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzVUc2ZJaGlUVkN1VHI3amg0bl9qa0lfS1NHdnhhSnlJeEFqb183MzlhcXZra3F4djFvVGtoWG5pQ3pDME5HaTJXd1poUGxhVGU1OG9rODBOQVFXRDNtZ25JY2ZRVTQwQjJOT0pROXVNYTJiOWptNlVPTV9seC1WU2lZV2E3aHJfTkE?oc=5",
       "s": "조선일보",
       "d": "2026-12-17T15:41:00+00:00"
     },
@@ -61,6 +67,12 @@ window.LIVE_DATA = {
       "d": "2026-12-17T15:35:00+00:00"
     },
     {
+      "t": "연준 Goolsbee “AI발 수요 확대, 인플레이션 장기화 위험 키워”",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FRmVJMEdlbkdlX1U5QzZEekdSMnRteU1zemFocENrZzF1M1g1MjVjc21Pd0F0X0VudTZBampObEVlTUJTMUxraTRXSzc4YmZUQXhmTDEyTm9wWUFaUlBtRk5ka2Y1WUtLNFE?oc=5",
+      "s": "Investing.com 한국어",
+      "d": "2026-12-17T15:35:00+00:00"
+    },
+    {
       "t": "10년 고정금리 주담대, 이르면 내년 3월 출시",
       "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdnY4bHRYWG5waFB4MDB4dEQ0dHlXYWNXdzU0NkN0M2F3TXJsWmNZZWtQbER0WkZzcVBtSzg5VGFTWG9MbDh3am1sOVFlZU91em9XMERZY09BczlpWEJZR2locGFVd0RSZHVFSk1xRTNlZzUyMGNYbGJQcWU1OGdUc1hGTElrZ1NmNF82TWtn?oc=5",
       "s": "조선일보",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nV2ZPLVZMOTF6YzV6dGJMeUFCdEVfU1BoTU15Z3hjVUJ2SkdQcEZwTXZIbG00dHhheGd2WHdPLWItWm1NM0NmSU0xUnpjb0h2ekpQOFRDSkhBRkZjZzZZUFMybmctUGF4OVJOZUJFUkE?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-17T15:23:57+00:00"
-    },
-    {
-      "t": "뉴욕증시, 기술주 강세에 상승 출발",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VT2lPRXNtLWdoTUJmREYwWjE0NFdDd3UwdGJuUm9NMWNtcEwzX0ZfZnNpdV96dzJIRFhyMFppdGpNbElPN1IwNEpTclhWVElVSFE?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-17T15:08:17+00:00"
-    },
-    {
-      "t": "[춘추칼럼]냉정과 열정 사이 - 코스피 9,000이 남긴 교훈",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UTGpvU2hFMjg4X3piM29iQlJ6TllzZU9qTGt1QV9xOVZTVkJsVmVoVHJJc2dXY1JoYW5WaE9KNmlndzhiXzBTN3NGLVRiaVlwSHVNSGV4eUp0RFk?oc=5",
-      "s": "강원일보",
-      "d": "2026-12-17T15:05:00+00:00"
     }
   ],
   "asof": {},
