@@ -1,29 +1,53 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-17T15:45:44+00:00",
-  "quotesAt": "2026-12-17T15:45:44+00:00",
-  "newsAt": "2026-12-17T15:45:44+00:00",
+  "fetchedAt": "2026-12-17T16:00:42+00:00",
+  "quotesAt": "2026-12-17T16:00:42+00:00",
+  "newsAt": "2026-12-17T16:00:42+00:00",
   "quotes": {
     "kospi": 5153.66,
-    "spx": 7130.82,
+    "spx": 7130.68,
     "nikkei": 59765.96,
-    "vix": 21.23,
-    "krw": 1344.96,
-    "gold": 3688.5,
-    "wti": 80.49,
+    "vix": 21.18,
+    "krw": 1344.34,
+    "gold": 3696.4,
+    "wti": 80.65,
     "dxy": 106.27
   },
   "daily": {
     "spx": 3.44,
     "kospi": 2.87,
     "nikkei": 2.99,
-    "krw": 0.3,
+    "krw": 0.26,
     "dxy": -0.33,
-    "gold": 1.37,
-    "wti": 2.74,
-    "vix": -10.69
+    "gold": 1.58,
+    "wti": 2.95,
+    "vix": -10.9
   },
   "news": [
+    {
+      "t": "美 11월 수입 물가 예상 밖 0.8%↑…AI 장비 상승 주도",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wTVJjRF9MUTVTRnI4T1dQbi1HN0djMDJnUHRpZTVYamRPU2RQU29JSFBkNG5zai1TT1JqWFRENkVWMzNhdEdJT0MyNWJJZmVieGY4MmV1LW5yeURibzBYSjY4bjlBeFFFcngyS0JvLWY?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-17T15:47:03+00:00"
+    },
+    {
+      "t": "삼성, 美 반도체 투자 180조원으로 확대",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2pLODVKQnN5WkphRUZ6Y3AwcU5qNS1LUkhsa29oanNGWkJJQzVWME9UX3ZqZGpfeE8tTjkwNTBraU5HT0tNRDRKQWF4dFh0RnloRnkxdnJTV29yOU1vNzBxb0FMWVpfeXNzRzgtM3dsTDVrSmpQX0tqdi1iV2VpUFVrSQ?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-17T15:45:00+00:00"
+    },
+    {
+      "t": "삼성·TSMC 투자 업은 美, AI 칩 설계 이어 생산까지 움켜쥔다",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSXFlVl9sQWxLOTlSTXlxWFFydnUtNGFOOTZoNnJrMnVya3I0NTJtYlEwM0pJYkc4cjdyRzFYdUJMcXdPcXBtM1RHZTd4anJGV282RkVVcXVDZ05NZFlyZnZiYmNETjZ3UlhLOVZieFY4Q1JTUDhBREItZ0psS2d5NFRDWQ?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-17T15:41:00+00:00"
+    },
+    {
+      "t": "미 국채가 약세…위험선호 회복·유가 반등發 인플레 우려",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RT2dhZDZVdU9UaHlESFp3OW5tS2RJVEFHdFpxMWF3bHBtYTVZaFkybkQ2M0FlTDFrV1VKSUJIR1dTUFFGVEc1U0J4MnZTQXZhekhnMzF3YmlZMlJhMXZrWFU3bDdTQVdSYWMtSU1KT0k?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-17T15:40:54+00:00"
+    },
     {
       "t": "시카고 연은 총재 \"금리 경로, 인플레 2% 복귀 여부가 결정\"",
       "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sTXJudllnQWh3T2RGQTJ0NVVFS3FRUF85Z0xxcVFXYVF5N0FrSzdMaUJRajJBb29kLUNYTDBxakRFU3QzWUo0ek9Hc0FvX2F4SVY3dGZSYTlIc1JnLWNUT0J2RTFuMnByM0FQQ01UTU9HZw?oc=5",
@@ -59,30 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UTGpvU2hFMjg4X3piM29iQlJ6TllzZU9qTGt1QV9xOVZTVkJsVmVoVHJJc2dXY1JoYW5WaE9KNmlndzhiXzBTN3NGLVRiaVlwSHVNSGV4eUp0RFk?oc=5",
       "s": "강원일보",
       "d": "2026-12-17T15:05:00+00:00"
-    },
-    {
-      "t": "임기 막바지 ECB 총재, '절제된 매파' 색채…\"중립금리, 파악 힘든 개념\"(종합)",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE43bFV3UUFUZkZyRFQ5MHhGN1ZiSEEwRm1JQWs5c2p4d1BLXzFMVmN0WjhjY1ZLblFsRFFNNVpfeldQN2VWY3hrOU5hRUdWQUlvNU1keGtoSkd3VFJmd2R3QVVNaXg3VDR1UHVEblVfSE1yUQ?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-17T15:02:37+00:00"
-    },
-    {
-      "t": "\"반도체·AI 옥석 가리기 불가피…채권 40·턴어라운드 40·AI 20 전략 유효\"",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iNEV5QVNMNG1kUmhRLS1HQ2Nmc19GQWdLUWdkajQ2bEplamNjRG1wQnFERlZDZmE2LXhtQTFkZC1MRmsyX0VWNmVqWVIzNUlSZW9rWmZ2UEFyeGhrVkNlSdIBeEFVX3lxTE5aQ1JISmtlbndnMWxDQ0hlRFRWZ0JCa1JZRzVsOGNrb294ZU5ZY2ZRalhmMEY5WmZBcmhsTFd0MEUxUTZockZOeVZTUHBSSl85anZpbHlNRGRHbVpCMGNQNmc2YWJDLTdmNmNyYXFMelhsRHFNSGxTMw?oc=5",
-      "s": "뉴시스",
-      "d": "2026-12-17T15:00:00+00:00"
-    },
-    {
-      "t": "[속보] 美 상무, 반도체 中유출 의혹 앨리스 황에 \"곧 기소될 것\"",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1OTdud0Vsd2ZneGlSX1BtZUxXdjNQVmg0NFk2d2NGVUZYY2JLeXBlN1Q3MndZaWh0Zlc0LXhDVWRhN0Y3cFU4MDBPc3NKbVBCeDNOQm83cXZTZw?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-17T14:55:46+00:00"
-    },
-    {
-      "t": "“차세대 전력반도체 핵심·원천특허 선점한다”... 지식재산처, 산업현장 특허전략 지원 강화",
-      "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5UN2s0MHg4OVBMa2tWa2dnaktFMjNuMDdvU0lneFBvaG4tbDYzNXZzcXJUdTFBS2JFZXRGMTNFd3lqWUw3WmJEdQ?oc=5",
-      "s": "특허뉴스",
-      "d": "2026-12-17T14:54:00+00:00"
     }
   ],
   "asof": {},
