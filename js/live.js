@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-17T16:15:41+00:00",
-  "quotesAt": "2026-12-17T16:15:41+00:00",
-  "newsAt": "2026-12-17T16:15:41+00:00",
+  "fetchedAt": "2026-12-17T16:30:42+00:00",
+  "quotesAt": "2026-12-17T16:30:42+00:00",
+  "newsAt": "2026-12-17T16:30:42+00:00",
   "quotes": {
     "kospi": 5153.66,
-    "spx": 7146.89,
+    "spx": 7156.22,
     "nikkei": 59765.96,
-    "vix": 21.2,
-    "krw": 1344.03,
-    "gold": 3691,
-    "wti": 80.77,
-    "dxy": 106.25
+    "vix": 20.98,
+    "krw": 1343.69,
+    "gold": 3696.4,
+    "wti": 80.84,
+    "dxy": 106.18
   },
   "daily": {
-    "spx": 3.68,
+    "spx": 3.81,
     "kospi": 2.87,
     "nikkei": 2.99,
-    "krw": 0.23,
-    "dxy": -0.35,
-    "gold": 1.43,
-    "wti": 3.1,
-    "vix": -10.81
+    "krw": 0.21,
+    "dxy": -0.41,
+    "gold": 1.58,
+    "wti": 3.19,
+    "vix": -11.74
   },
   "news": [
+    {
+      "t": "러트닉, 첨단 반도체 중국 수출통제 부실 비판 반박",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1McExRUzZIMHhibERUckViMHBPcXo2LW1ua18xZGpGdlRDVkIwdmNhX0Z1RXo3TFM0c2NFNHpLazBOYlVDNGhLbWRIQlo4REMtUS1RdEtfaWx2aFU?oc=5",
+      "s": "KBS 뉴스",
+      "d": "2026-12-17T16:17:00+00:00"
+    },
     {
       "t": "美상무 \"美재무 발언 틀렸다\"…中 반도체 수출통제 책임 공방(종합)",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0dmk1SldyX20wSUhEOTlSYjhyLXEtUlJfcXU4SmRMb0NUVlFyLTV2bUhqc0NxT09QU09yNEgwUy1jYnk4SDBSN1ZtQngxV21JS0t3My1vbXlFTDI1bkVvQnV3MHkxYW1ETmxDV21FSkY?oc=5",
@@ -62,8 +68,8 @@ window.LIVE_DATA = {
     },
     {
       "t": "개미는 오락가락, 외국인은 매도세… 연말 증시 ‘수급 공백’ 우려",
-      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbjF4UmJWUVEyc0RtR3k1VHhNVllXSTZ6WW9yWkdFS0VWT3duZkluMThlNml3YjZKd2plZ3NDd0FxZTBJYVN0eHBCOVczQkZfMWljanRjeFpqNzdHbkhfdXA0OHdUNmVvOUlEX0FrTEZZbzJKaGJQMVI1XzdRLUdNQkZUZ3VuYjl20gGcAUFVX3lxTE1URWdlak9oUHYxMVY4Z0p5UC1yTFEyOW1HdXk1Qmc1WEFJLTdZRUo4X05DMV9IbUFCSURtWlFJRmVCcWJsbngyWHFDNndTcWpvWk16cm1iQUFzZ0NNMklrYnloM3dod3AwdGNveEFTd2J0VGpaUklveGJOck5GSldFTmFYaUJUdGZobTBFd29OSUFzNTRPb01JZGZHSQ?oc=5",
-      "s": "Chosunbiz",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMk9TX2ZQNHYxWVczUmQyT0lldXRXa2JwanVLVmRlSEhTZzFkT0htb3BMNlJTbTBtS1Q4bjlFdi1NNm1WNE5sckRFMjk4dlRtYXV6NWtOeXM5YVBXTzhVTWxsU2FxbjdRYUNDbWI1WFE2VndiYjYxY241WllPWnF2Rg?oc=5",
+      "s": "조선일보",
       "d": "2026-12-17T15:35:00+00:00"
     },
     {
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdnY4bHRYWG5waFB4MDB4dEQ0dHlXYWNXdzU0NkN0M2F3TXJsWmNZZWtQbER0WkZzcVBtSzg5VGFTWG9MbDh3am1sOVFlZU91em9XMERZY09BczlpWEJZR2locGFVd0RSZHVFSk1xRTNlZzUyMGNYbGJQcWU1OGdUc1hGTElrZ1NmNF82TWtn?oc=5",
       "s": "조선일보",
       "d": "2026-12-17T15:32:00+00:00"
-    },
-    {
-      "t": "ECB, 금리 25bp 인상…올해 세 번째 긴축(상보)",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nV2ZPLVZMOTF6YzV6dGJMeUFCdEVfU1BoTU15Z3hjVUJ2SkdQcEZwTXZIbG00dHhheGd2WHdPLWItWm1NM0NmSU0xUnpjb0h2ekpQOFRDSkhBRkZjZzZZUFMybmctUGF4OVJOZUJFUkE?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-17T15:23:57+00:00"
     }
   ],
   "asof": {},
