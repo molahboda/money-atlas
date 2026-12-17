@@ -1,27 +1,27 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-17T17:15:46+00:00",
-  "quotesAt": "2026-12-17T17:15:46+00:00",
-  "newsAt": "2026-12-17T17:15:46+00:00",
+  "fetchedAt": "2026-12-17T17:30:46+00:00",
+  "quotesAt": "2026-12-17T17:30:46+00:00",
+  "newsAt": "2026-12-17T17:30:46+00:00",
   "quotes": {
     "kospi": 5153.66,
-    "spx": 7160.87,
+    "spx": 7167.78,
     "nikkei": 59765.96,
-    "vix": 20.84,
-    "krw": 1343.28,
-    "gold": 3706.9,
-    "wti": 81.08,
-    "dxy": 106.13
+    "vix": 20.91,
+    "krw": 1342.59,
+    "gold": 3711,
+    "wti": 81.01,
+    "dxy": 106.18
   },
   "daily": {
-    "spx": 3.88,
+    "spx": 3.98,
     "kospi": 2.87,
     "nikkei": 2.99,
-    "krw": 0.18,
-    "dxy": -0.46,
-    "gold": 1.87,
-    "wti": 3.5,
-    "vix": -12.33
+    "krw": 0.13,
+    "dxy": -0.41,
+    "gold": 1.98,
+    "wti": 3.41,
+    "vix": -12.03
   },
   "news": [
     {
@@ -31,15 +31,9 @@ window.LIVE_DATA = {
       "d": "2026-12-17T17:02:38+00:00"
     },
     {
-      "t": "[단독] ECB, 올해 세 번째 금리 인상에도…“내년 추가 인상 가능성”｜Global Money Club",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQXzNwcnVvd1EyTU82Vk9nMTVCMjhQaHpYQlphWmRSRjN1d25KNElzaWlleE9NRWRteFhhMnR0a1N4VFRlaDFFa0FnZzJxS0hkSmwtMTdRcXk2ZFk?oc=5",
-      "s": "중앙일보",
-      "d": "2026-12-17T16:41:49+00:00"
-    },
-    {
       "t": "美연은 총재들 잇단 인플레 경고…\"내년 금리 몇차례 더 올려야\"",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SZEIwcTJvWm9KbmhjbHpwMFVqMWE4RjMxdG8zOXo0clIzRzFNeTdFZHZkX2hVWWpTd0NzZXlmNEMxVGJ5dXFhZW4wcElaUlBTdWc?oc=5",
-      "s": "매일경제 마켓",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50X01VYUtVYlVhdXFPSzIzUy1ZTHJTOTQ5anBfellLa2ktRFl2WktudUdweGFYNVdjZXdKcEsyV1dlRWh1ZFpzM0NhenI3U1kxRnNCN0NaTHU3ZWPSAWBBVV95cUxOSzdwa2dFamhYTkljQUY0TFZUZThwaHd2Mm5oV2dibGxUUDltaDhHS3B1V1ZUQV9YUnpYTERSemdTYVVGb2JfeW5JTUdwek1PVzJaZDZYeWJIa2NtNlBrLUM?oc=5",
+      "s": "연합뉴스",
       "d": "2026-12-17T16:30:22+00:00"
     },
     {
@@ -67,12 +61,6 @@ window.LIVE_DATA = {
       "d": "2026-12-17T16:03:47+00:00"
     },
     {
-      "t": "[글로벌 증시] JP모간 \"연말 글로벌 증시에 1400억달러 매수세 전망\"",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FSjBzTXVsME9LNzhBUnQ0czRfQm1zeVEtWGFZbG42Tk5qeXVGS3lzSm4wZWxpWGRCWnJSbnFYb3ZHaGZHN3JGMGJ5Zm03Z3JSUF9zOC1yQTAwdFB6?oc=5",
-      "s": "뉴스핌",
-      "d": "2026-12-17T15:48:00+00:00"
-    },
-    {
       "t": "美 11월 수입 물가 예상 밖 0.8%↑…AI 장비 상승 주도",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wTVJjRF9MUTVTRnI4T1dQbi1HN0djMDJnUHRpZTVYamRPU2RQU29JSFBkNG5zai1TT1JqWFRENkVWMzNhdEdJT0MyNWJJZmVieGY4MmV1LW5yeURibzBYSjY4bjlBeFFFcngyS0JvLWY?oc=5",
       "s": "연합인포맥스",
@@ -83,6 +71,18 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2pLODVKQnN5WkphRUZ6Y3AwcU5qNS1LUkhsa29oanNGWkJJQzVWME9UX3ZqZGpfeE8tTjkwNTBraU5HT0tNRDRKQWF4dFh0RnloRnkxdnJTV29yOU1vNzBxb0FMWVpfeXNzRzgtM3dsTDVrSmpQX0tqdi1iV2VpUFVrSQ?oc=5",
       "s": "조선일보",
       "d": "2026-12-17T15:45:00+00:00"
+    },
+    {
+      "t": "\"반도체 호황에도 기업 양극화, 中企 혁신 도와야 진짜 경제성장\"",
+      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzVUc2ZJaGlUVkN1VHI3amg0bl9qa0lfS1NHdnhhSnlJeEFqb183MzlhcXZra3F4djFvVGtoWG5pQ3pDME5HaTJXd1poUGxhVGU1OG9rODBOQVFXRDNtZ25JY2ZRVTQwQjJOT0pROXVNYTJiOWptNlVPTV9seC1WU2lZV2E3aHJfTkE?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-17T15:41:00+00:00"
+    },
+    {
+      "t": "미 국채가 약세…위험선호 회복·유가 반등發 인플레 우려",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RT2dhZDZVdU9UaHlESFp3OW5tS2RJVEFHdFpxMWF3bHBtYTVZaFkybkQ2M0FlTDFrV1VKSUJIR1dTUFFGVEc1U0J4MnZTQXZhekhnMzF3YmlZMlJhMXZrWFU3bDdTQVdSYWMtSU1KT0k?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-17T15:40:54+00:00"
     }
   ],
   "asof": {},
