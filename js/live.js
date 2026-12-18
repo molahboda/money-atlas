@@ -1,26 +1,26 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T21:30:34+00:00",
-  "quotesAt": "2026-12-18T21:30:34+00:00",
-  "newsAt": "2026-12-18T21:30:34+00:00",
+  "fetchedAt": "2026-12-18T21:45:34+00:00",
+  "quotesAt": "2026-12-18T21:45:34+00:00",
+  "newsAt": "2026-12-18T21:45:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
     "nikkei": 60482.35,
     "vix": 17.39,
-    "krw": 1341.69,
-    "gold": 3668.9,
-    "wti": 80.96,
-    "dxy": 106.43
+    "krw": 1342.09,
+    "gold": 3671.7,
+    "wti": 80.94,
+    "dxy": 106.45
   },
   "daily": {
     "spx": 4.69,
     "kospi": 2.2,
     "nikkei": 1.2,
-    "krw": -0.85,
-    "dxy": 0.35,
-    "gold": -1.76,
-    "wti": -0.67,
+    "krw": -0.82,
+    "dxy": 0.38,
+    "gold": -1.68,
+    "wti": -0.7,
     "vix": -14.67
   },
   "news": [
@@ -43,9 +43,21 @@ window.LIVE_DATA = {
       "d": "2026-12-18T21:18:07+00:00"
     },
     {
+      "t": "[속보] 뉴욕증시 상승⋯나스닥 1.92%↑",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50dkFOUm1aMlp1U2paQ0o2MWxEeVljb1ZZNkVmRmJ0ODI0eWk5V0xEZ1o0VVlqcFdXbzFUZHI5cFpFOEZqTGpXZUVDcGJtc1RQcnhYRg?oc=5",
+      "s": "이투데이",
+      "d": "2026-12-18T21:18:00+00:00"
+    },
+    {
+      "t": "국제유가, 중동 불안 속 차익실현에 혼조 ⋯WTI 0.32%↓[상보]",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOUDFsWnRlZmViZExfQmNTQTdBUGR1N1NDcWMycC10RTVhSEVQVjQ3aVdWNEF5QlZpSnNZYUNoZzFCM2ZZNDQ3MXE1Wk5oa2tTS1o2Wg?oc=5",
+      "s": "이투데이",
+      "d": "2026-12-18T21:15:00+00:00"
+    },
+    {
       "t": "뉴욕증시, 기술주 강세에 사흘째 상승…나스닥 1.9%↑",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZMkpULTRvWGp4c0pxbUJJTWlCWUVMQUdjeWdaZFRyMjAwWC1wLXNHUFItcC1TNHpXUUs1YzA4VFN3eldYZ2VQUFFfUEhFRGgwX2phOFQzem1LUHPSAWBBVV95cUxOVWFSZ25IWllKel9qMXF3TVhINDhGX0NzOElsRXQ5NHlrTHhEMjdiQTBCTGt2ZERSQmFvZ0I4c1NYYW92OW81WjljM1U2bGY0dFFETTJHX3VqbzRlS1BQbEM?oc=5",
-      "s": "연합뉴스",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NeDYxbkVCTzF3TzJBN29MTGptZTFEblU2MHh4eVdKNUljU1hjcDVfSVpmVVlxRWdGZXFSeDdGWkM1Ny00a0hnZFYzZzdfMEFzd2c?oc=5",
+      "s": "매일경제 마켓",
       "d": "2026-12-18T21:14:37+00:00"
     },
     {
@@ -61,28 +73,16 @@ window.LIVE_DATA = {
       "d": "2026-12-18T21:06:57+00:00"
     },
     {
+      "t": "[속보] 국제유가 혼조⋯WTI 0.32%↓",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKUGZ6Z2NhZ1MzLXNvTjlBRTFKTXBIN0s3RnVrT2d0RDl1VEE0WGVRRkxGNVdoSVpGLUw1SE5iUVU1RWNCNlRvOENJZmhoNVEzVHVISg?oc=5",
+      "s": "이투데이",
+      "d": "2026-12-18T21:06:00+00:00"
+    },
+    {
       "t": "美, 中 반도체 우회 공급 차단…47곳 수출통제 명단 추가",
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvWC1oZlZqV2c0R0xpOEJmeFZsUDJtOV9KTnpKcUZlWm9yclMzakVXTUpxcUNUOG40T1d2d3VaSzJsUmRjeWl0STlRUklLS3h3M1UxY1dhbjRXQQ?oc=5",
       "s": "파이낸셜뉴스",
       "d": "2026-12-18T21:05:29+00:00"
-    },
-    {
-      "t": "[뉴욕채권] 증시 사흘째 상승에 베어 플랫…변동은 제한적",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wQ3RXYUw5R2NJUVBJTU9sZFBJUkx4eERHN2hwdktSMXBHTENzOWxEcHhwT19EVkJKc2w5TkRHaVFCTzlpOS1Qa3Z3UHk1WXBNbHMyaVpVUkYtRElmcW1sVHgyQW5PQUZ6ZzRhdXo5X29zdw?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-18T21:05:27+00:00"
-    },
-    {
-      "t": "코스피 빠질 때 혼자 527% 폭등…안랩에 무슨 일이",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RdEJreVVSaXotNmM5ejl4alZIMWE2M2dsd2pRMEFFRG5PdUlZcEhrUU1rTWFBTTRiMElOUG9mdTlMY05kb1ozckh4M25lNXVHZmZoYlF3?oc=5",
-      "s": "중앙일보",
-      "d": "2026-12-18T21:00:01+00:00"
-    },
-    {
-      "t": "삼성·TSMC '210조' 쏟아붓는 美 텍사스…반도체 거점 부상한 배경은?",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50dDJaNmVDZ1BBdXA0YnA0OXhWREhnUm44bmE4dUdRLTlVbUtkaDVackFla08tOVFUNHZ5Q2F5YUpMS0dlMjIyTmdmcFE4Vlk4bXZleFBHQU5LZEVqYXp6Uw?oc=5",
-      "s": "뉴시스",
-      "d": "2026-12-18T21:00:00+00:00"
     }
   ],
   "asof": {},
