@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T19:15:34+00:00",
-  "quotesAt": "2026-12-18T19:15:34+00:00",
-  "newsAt": "2026-12-18T19:15:34+00:00",
+  "fetchedAt": "2026-12-18T19:30:34+00:00",
+  "quotesAt": "2026-12-18T19:30:34+00:00",
+  "newsAt": "2026-12-18T19:30:34+00:00",
   "quotes": {
     "kospi": 5150.48,
-    "spx": 7294.61,
+    "spx": 7293.37,
     "nikkei": 60482.35,
-    "vix": 17.83,
-    "krw": 1342.15,
-    "gold": 3674.3,
-    "wti": 80.87,
-    "dxy": 106.29
+    "vix": 17.79,
+    "krw": 1342.27,
+    "gold": 3669,
+    "wti": 80.81,
+    "dxy": 106.3
   },
   "daily": {
-    "spx": 4.6,
+    "spx": 4.58,
     "kospi": 2.2,
     "nikkei": 1.2,
-    "krw": -0.82,
-    "dxy": 0.22,
-    "gold": -1.61,
-    "wti": -0.79,
-    "vix": -12.51
+    "krw": -0.81,
+    "dxy": 0.23,
+    "gold": -1.76,
+    "wti": -0.86,
+    "vix": -12.71
   },
   "news": [
+    {
+      "t": "외국인, 반도체 투톱 5.3조 팔았다…개인·기관은 삼성전자 매수",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTaWp1eHhweWgzbWxHWTE5UHlMMlRfdGN1bG9ORExQVjYxcmN3VlptYnpLQ1diaVp0ODNLekR0OVZJdC16NDIyejB1NkhfM2RpTU1kc2JKQm95ZVEzUkE?oc=5",
+      "s": "뉴스투데이",
+      "d": "2026-12-18T19:09:49+00:00"
+    },
     {
       "t": "유럽증시, 이틀 연속 1% 이상 오름세 선보이며 일제히 상승… 테크 1.9%↑, 에너지 1.7%↑",
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvbWFsQmplbmJ3SUhHd0lFTER5SmZoRWEzMmF3SWhseVhSOGxNOUpsYkpvSy1ocmZNVk1KeUdZU3NwVWY5eHgyMzRGUlo1ZEdLU1hsdzZsVXhxamhE?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ZGdya3ZpOGk0RWJJRlNnNTRPZjg3eEt2cy1sNy1JNzhqNEhjbktBVU1QdkZxb3YyVi1yd3NyRll2aEdwUy1CNkpXbGdwQ29FTWpIZW5YWmN3X3RvSDZmeVpaWHdoVnZUdVIwOFg4ZFE?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-18T16:21:41+00:00"
-    },
-    {
-      "t": "연준 윌리엄스 “AI 열풍, 금리 추가 인상 압력 될 것”",
-      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qYlZTNV9aYmI2RlJ3VnFHOHpuVGZlMDlRWlRMRld1Rm14c0pmS3pOUWg2am9XLUVBbExsWjVkenRLcExIZWJBV292R2d4RFpUZ3JIOXpISXJUc0dSaU1MSkFTR2pqN2Q5NThsUEs1eDZtdFE?oc=5",
-      "s": "Investing.com 한국어",
-      "d": "2026-12-18T16:05:00+00:00"
     }
   ],
   "asof": {},
