@@ -1,34 +1,58 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T21:45:34+00:00",
-  "quotesAt": "2026-12-18T21:45:34+00:00",
-  "newsAt": "2026-12-18T21:45:34+00:00",
+  "fetchedAt": "2026-12-18T22:00:34+00:00",
+  "quotesAt": "2026-12-18T22:00:34+00:00",
+  "newsAt": "2026-12-18T22:00:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
     "nikkei": 60482.35,
     "vix": 17.39,
-    "krw": 1342.09,
-    "gold": 3671.7,
-    "wti": 80.94,
+    "krw": 1342.98,
+    "gold": 3675,
+    "wti": 81.01,
     "dxy": 106.45
   },
   "daily": {
     "spx": 4.69,
     "kospi": 2.2,
     "nikkei": 1.2,
-    "krw": -0.82,
+    "krw": -0.76,
     "dxy": 0.38,
-    "gold": -1.68,
-    "wti": -0.7,
+    "gold": -1.6,
+    "wti": -0.61,
     "vix": -14.67
   },
   "news": [
+    {
+      "t": "뉴욕증시, 마이크론 급락에도 사흘째 랠리…나스닥 1.92%↑",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3enl0ZU9MUXd5dzFUXzduMldHQ1BCRjRGX3k1WHhWYzI3U2tkcVRSa1B4MnMteUJGZDBZYnVYQk02anB2Rk1yVEhNM29taE1Td093NW9sSU9XNFJILWc?oc=5",
+      "s": "뉴스투데이",
+      "d": "2026-12-18T21:44:00+00:00"
+    },
+    {
+      "t": "여주시·시민대책위, SK용인 반도체 2차 용수 공급 반발…육·수상 궐기·TF 압박",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zWF9TMkhLd0RjQ084NUNNY2tEcGZGX0hTbThmZ3VFbzhQeG55dGcxWE9KaWR4a3RNXzltOVdtN0RTSUNfTkhtbHloNjRlR3M4LWxtVWtYT0g1UWc?oc=5",
+      "s": "경기일보",
+      "d": "2026-12-18T21:41:40+00:00"
+    },
+    {
+      "t": "[뉴욕마켓워치] 산타랠리로 기우는 월가…주식·달러↑채권↓",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wckdSZkZveGdsenNhWTlXTU9IdnpHRWpUVEJDUUZjXzI5Q1NSV3VNckVORTh0czRaN2wxT216V09lNGh3UHUyRWNMdmUxemw1c2ZPUjRFYlBqZ0NFR2lfeTBqVU4wRkp3bnhZYVNua0w2Zw?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-18T21:32:28+00:00"
+    },
     {
       "t": "뉴욕증시, 사흘 연속 상승 마감…나스닥 주간 5.5%↑",
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5reGlYa05aT2t5NjZlWVVkM0hxWjBwcG9rbjlKLVVVZGQtQzFNemczVzlwbUxmaUl5a29NZ3FGU0lWTnhxbUpZX3RoVnRoZUEtR0l0YTBrdG9qYldV?oc=5",
       "s": "뉴스핌",
       "d": "2026-12-18T21:25:00+00:00"
+    },
+    {
+      "t": "[뉴욕환시] 달러, '연준이 가장 매파' 인식에 강세…기술주 랠리 가세",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0eEVodlRIN1RackdxNlR5QWh0RWlBZ3pIYTBXYTh5eEtHUzA0S0hJYlkzT3hSb0pRbmk2d2s5RGJCNzIwNjVKRlZ6dkJ1T0sxc3RZZnZiOURMSjR2aFQteENDQXFaSzJuQlpDZDFYb2xmdw?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-18T21:24:20+00:00"
     },
     {
       "t": "[뉴욕증시] 반도체 주춤해도 랠리는 계속…3대 지수 사흘째 동반↑",
@@ -59,30 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NeDYxbkVCTzF3TzJBN29MTGptZTFEblU2MHh4eVdKNUljU1hjcDVfSVpmVVlxRWdGZXFSeDdGWkM1Ny00a0hnZFYzZzdfMEFzd2c?oc=5",
       "s": "매일경제 마켓",
       "d": "2026-12-18T21:14:37+00:00"
-    },
-    {
-      "t": "힐 전 주한대사 “미한 정상, 대북정책 조율·관세 불확실성 해소 여부 주목”",
-      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UbDRIMHdfQU1aV3BkX3BPS19VelFoNThJdE1oRzN5MEdMdzVsdlVMU196WDRWbHBKSDJVc1hwVHU2NGVWVEdaa0dEV3NZMUsx0gFTQVVfeXFMTWdHYk05NWhiMnR1cmlpMmJxMml5N1BVSDlRVXRKR1FFM1VKM1BOek1BdVFIZ3huclQydVgzS2JjUjJBSkRETjFoME5IYlQwLVp5RVE?oc=5",
-      "s": "VOA 한국어 홈페이지",
-      "d": "2026-12-18T21:10:51+00:00"
-    },
-    {
-      "t": "[뉴욕증시-1보] 반도체 주춤해도 랠리는 계속…3대 지수 사흘째 동반↑",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBITmNhaE1mcy04TmE5Zm80UzFEelR1amNJTkR0Z3F3Y1o2RzdfcURZSVY2VWEtSzlVWExWS3UzR1R0Vi02cGVOdm91NXhHN2ZDU0xmbEx3ZGp4TkdSVXEzcENzdHh2S1h2aldzT2M4QVE?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-18T21:06:57+00:00"
-    },
-    {
-      "t": "[속보] 국제유가 혼조⋯WTI 0.32%↓",
-      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKUGZ6Z2NhZ1MzLXNvTjlBRTFKTXBIN0s3RnVrT2d0RDl1VEE0WGVRRkxGNVdoSVpGLUw1SE5iUVU1RWNCNlRvOENJZmhoNVEzVHVISg?oc=5",
-      "s": "이투데이",
-      "d": "2026-12-18T21:06:00+00:00"
-    },
-    {
-      "t": "美, 中 반도체 우회 공급 차단…47곳 수출통제 명단 추가",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvWC1oZlZqV2c0R0xpOEJmeFZsUDJtOV9KTnpKcUZlWm9yclMzakVXTUpxcUNUOG40T1d2d3VaSzJsUmRjeWl0STlRUklLS3h3M1UxY1dhbjRXQQ?oc=5",
-      "s": "파이낸셜뉴스",
-      "d": "2026-12-18T21:05:29+00:00"
     }
   ],
   "asof": {},
