@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T17:15:34+00:00",
-  "quotesAt": "2026-12-18T17:15:34+00:00",
-  "newsAt": "2026-12-18T17:15:34+00:00",
+  "fetchedAt": "2026-12-18T17:30:34+00:00",
+  "quotesAt": "2026-12-18T17:30:34+00:00",
+  "newsAt": "2026-12-18T17:30:34+00:00",
   "quotes": {
     "kospi": 5150.48,
-    "spx": 7310.15,
+    "spx": 7312.71,
     "nikkei": 60482.35,
-    "vix": 18.05,
-    "krw": 1340.89,
-    "gold": 3667,
-    "wti": 80.87,
-    "dxy": 106.26
+    "vix": 17.91,
+    "krw": 1341.74,
+    "gold": 3664,
+    "wti": 80.9,
+    "dxy": 106.28
   },
   "daily": {
-    "spx": 4.82,
+    "spx": 4.86,
     "kospi": 2.2,
     "nikkei": 1.2,
-    "krw": -0.91,
-    "dxy": 0.2,
-    "gold": -1.81,
-    "wti": -0.79,
-    "vix": -11.43
+    "krw": -0.85,
+    "dxy": 0.22,
+    "gold": -1.89,
+    "wti": -0.75,
+    "vix": -12.12
   },
   "news": [
+    {
+      "t": "뉴욕 연은 총재 \"물가 압력, 공급서 수요로…금리 더 높여야\"",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhN1JLU2RlZEl1N1VVWkdMbzFWMjZYR0R6Ty1TTm5FaWtDS3B5bV9heXBfa1lYVGRfUEpyZW92RTFNQ0pudG9RTDlNZVJJcDR6aE5iSC10c0JCVTdP?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-18T17:23:00+00:00"
+    },
     {
       "t": "퀄컴, 반도체株 투자심리 위축 속 글로벌 인력 감축 발표…주가 약세",
       "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16RmZjYTVGdHBPclZjcjUyTDNRRlgyR3JLUDdLdFhoZ28xUzZfbzVyMTdnWjJHT19JMm0xVGNMQkZMSzJJbTRISTV4cWphNWNkV01QTjkwYmxyRTV5dkl2UUtST2ctZXEteEQtVVdjbTIwOEE?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RN2lGRnJqcWNmc1lleUhQelpfT09XVWtvRlhBZ3hKUjhnTEZaczB4aUx1bUplR1lxcG9jU2pqMUFaQ3h2MDVOUHFKaE9la3FScU9mS3Z3?oc=5",
       "s": "중앙일보",
       "d": "2026-12-18T15:23:00+00:00"
-    },
-    {
-      "t": "식지 않는 AI 투자가 물가 자극…뉴욕 연은 총재, 추가 금리 인상 시사｜Global Money Club",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpSlpoa09DZmdBVUV2RDV3Q1hycF9LdXNhaUMxOTFJUUFDODEwRjJ2Q1doRmdPbGptYmFaZHRzWlZaU3BleWZYZklZREZoVTZ2YVJqVGtFblU5cFU?oc=5",
-      "s": "중앙일보",
-      "d": "2026-12-18T15:11:57+00:00"
     }
   ],
   "asof": {},
