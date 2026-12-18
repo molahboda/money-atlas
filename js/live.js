@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T17:00:35+00:00",
-  "quotesAt": "2026-12-18T17:00:35+00:00",
-  "newsAt": "2026-12-18T17:00:35+00:00",
+  "fetchedAt": "2026-12-18T17:15:34+00:00",
+  "quotesAt": "2026-12-18T17:15:34+00:00",
+  "newsAt": "2026-12-18T17:15:34+00:00",
   "quotes": {
     "kospi": 5150.48,
-    "spx": 7305.69,
+    "spx": 7310.15,
     "nikkei": 60482.35,
-    "vix": 18.03,
-    "krw": 1341.18,
-    "gold": 3666.3,
-    "wti": 80.84,
-    "dxy": 106.27
+    "vix": 18.05,
+    "krw": 1340.89,
+    "gold": 3667,
+    "wti": 80.87,
+    "dxy": 106.26
   },
   "daily": {
-    "spx": 4.75,
+    "spx": 4.82,
     "kospi": 2.2,
     "nikkei": 1.2,
-    "krw": -0.89,
-    "dxy": 0.21,
-    "gold": -1.83,
-    "wti": -0.82,
-    "vix": -11.53
+    "krw": -0.91,
+    "dxy": 0.2,
+    "gold": -1.81,
+    "wti": -0.79,
+    "vix": -11.43
   },
   "news": [
+    {
+      "t": "퀄컴, 반도체株 투자심리 위축 속 글로벌 인력 감축 발표…주가 약세",
+      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16RmZjYTVGdHBPclZjcjUyTDNRRlgyR3JLUDdLdFhoZ28xUzZfbzVyMTdnWjJHT19JMm0xVGNMQkZMSzJJbTRISTV4cWphNWNkV01QTjkwYmxyRTV5dkl2UUtST2ctZXEteEQtVVdjbTIwOEE?oc=5",
+      "s": "마켓인",
+      "d": "2026-12-18T16:48:02+00:00"
+    },
     {
       "t": "국제 유가 하루만에 4% 넘게 치솟아… 이란의 유조선 8척 공격에 공급 우려",
       "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqcnY3X1FMUW1TVlZfXzNtTEtDelVPVWJQYTVRRDRFVlRRZVNrTkZDRlEtakhUS3g5cUNQTWMwem54OFFuRUxGa01uV1lZLWNzUlBJR05IVzBLSjJNbDFoaUNPSjI1TkdPVWg0WDZ6Y1gtNjNPUWfSAWZBVV95cUxQTkZHQkEwTEdWaktBdjdtSVgwdHAzY3BfTlBWeVo0T0dFWXlzQmMyTjZtZ2lCUDBCLUxablNtYWZyMk1OLWlXTkxRZExCTjVMT2VaTFItWlRmMnZuQUU1eEYzdnpOUHc?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpSlpoa09DZmdBVUV2RDV3Q1hycF9LdXNhaUMxOTFJUUFDODEwRjJ2Q1doRmdPbGptYmFaZHRzWlZaU3BleWZYZklZREZoVTZ2YVJqVGtFblU5cFU?oc=5",
       "s": "중앙일보",
       "d": "2026-12-18T15:11:57+00:00"
-    },
-    {
-      "t": "뉴욕증시, 마이크론 가이던스 실망감에도 상승 출발",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqenFDZk5DeFZ4SGt1TURsX0o4Z1MwV01tcFJTNkZqOVg3WWN1X2ZvYlBoV2k0TU95N3dhNHZ4a2s1VjhtT200VDEyRDBLUFdVaXc?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-18T15:01:39+00:00"
     }
   ],
   "asof": {},
