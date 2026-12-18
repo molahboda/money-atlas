@@ -1,34 +1,46 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T05:15:34+00:00",
-  "quotesAt": "2026-12-18T05:15:34+00:00",
-  "newsAt": "2026-12-18T05:15:34+00:00",
+  "fetchedAt": "2026-12-18T05:30:34+00:00",
+  "quotesAt": "2026-12-18T05:30:34+00:00",
+  "newsAt": "2026-12-18T05:30:34+00:00",
   "quotes": {
-    "kospi": 5162.54,
+    "kospi": 5155.57,
     "spx": 7196.6,
-    "nikkei": 60444.94,
+    "nikkei": 60564.29,
     "vix": 20.38,
-    "krw": 1342.28,
-    "gold": 3690,
-    "wti": 80.58,
-    "dxy": 105.97
+    "krw": 1342.86,
+    "gold": 3696.4,
+    "wti": 80.43,
+    "dxy": 105.95
   },
   "daily": {
     "spx": 4.4,
-    "kospi": 2.44,
-    "nikkei": 1.14,
-    "krw": -0.81,
-    "dxy": -0.08,
-    "gold": -1.19,
-    "wti": -1.14,
+    "kospi": 2.3,
+    "nikkei": 1.34,
+    "krw": -0.76,
+    "dxy": -0.1,
+    "gold": -1.02,
+    "wti": -1.32,
     "vix": -14.26
   },
   "news": [
     {
-      "t": "BOJ, 기준금리 1.5%로 인상...엔화 160엔대·장기금리 2.7% 육박",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUR292bEVaVmktSFh4MjVKYTZMb3BOdWZGQ3VuVmMzRWpJQXVCSF9EOEN2MURRT3NGelBfWGhqeVFwWmE2YkxpSU9WTXd0Q29DMFl0Q0NrR3J6eE5r?oc=5",
-      "s": "뉴스핌",
-      "d": "2026-12-18T05:06:00+00:00"
+      "t": "타임X AI, 반도체 리퍼비시 첫 장비 납품 완료",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xRFdKa3diZkRuT3M4anhqaDR1RnZDd0JvNjYtOE4tVURsMDVEeG9aaGZjbTFBdUxHR0hXUVpkeVdxSDFMQU5yalhlZGRtbTZSb2c?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-18T05:19:20+00:00"
+    },
+    {
+      "t": "일본은행, 기준금리 1.5%로 인상…1995년 이후 최고치",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTYnFzd3dpaHJ4SVk1R0FuR2cySXdVdFdzOFl3OTI4d3lWTmVvN1pmQlBZX0p5TzI1cTAxcm1zQ2R0WjlkSTlDWTg1MEx1UXpFLVllenVhRW1mekstbG15ZHM2eDllNWluc0dlcTVWUdIBc0FVX3lxTFBnX2dYd25GTGppYXgtc0JYaC1kSV9oWmtqLV9TdGtyUkJmaGRIaXNOaXVST0RlWFg0SVVTaEpFbjAtVWRPSTU3OFNSSVdhTkh4Z255Y1h3dHFkUXFmdEthSzI1dUlQWnFOSHlKajRUUlcwcEU?oc=5",
+      "s": "시사저널",
+      "d": "2026-12-18T05:11:18+00:00"
+    },
+    {
+      "t": "삼성·SK 반도체 안전 강화했나? … 위반 338건 개선 '미지수'",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16VDZ6NW85YnNpU0hMbG5nYWFoWkkzQnVieTVjSzhGRWprREc2YTNVQ0Y5X21FVUpiMWt2aHdueVE1cDRxZHBoblRqR2FoTTJIU0d2bGlqTmIwdDM2R2YwRExfUmdobzZRbE8ycF9QZ9IBc0FVX3lxTE03RksteWlubXBpOWx0cnZZVktPc2YzWEFKN2tMbFNTVUowcGFJZFBRVG42eUZaWG9iOEhZSG95U29SVWJoYTRrT3AxeXVSYmZvNk9mOU1acU9vZm40UmgzcnZCdE42b0lteWR1U3RBOFh2d3c?oc=5",
+      "s": "세이프타임즈",
+      "d": "2026-12-18T05:08:29+00:00"
     },
     {
       "t": "일본, 기준금리 1.25%→1.5%로 인상…추가 인상 시사",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xczlnVWVDRUJ0d3l5eTlnZldYY08wX3RHOVR0QUdYamMxV1pBUHRqWWlER2E3ajBJenhjWjZjWERLanBvcG5femJPT19udnVnZ1E?oc=5",
       "s": "매일경제 마켓",
       "d": "2026-12-18T04:30:01+00:00"
-    },
-    {
-      "t": "8년째 이어진 연말 나눔…한미반도체, 국내외 12개 단체 후원",
-      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wd1JmcGJESExTTDZyOEU1Y2x0ZXJ6MW5zNVI2Z0RXbnpCUENkaW5hY2Q1ai0yT3FTYjJIMDJTNmVxNGNkZXgwYm5KTXJld3VuSVd6cEdOOHl4cFJRYjFicVV2RXE1ZXUxRlQ0UUdpdENUYW8?oc=5",
-      "s": "대한경제",
-      "d": "2026-12-18T04:29:36+00:00"
-    },
-    {
-      "t": "日 금리 인상에 엔화 반등…달러당 160엔대 복귀",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aSXJPUHlYclpiZnRZUy0xVEd3MEtES25GcTBzajF0c18tQy13MVJkckNNNE1XWVBpeDh1dXZGa21pbkxWNDVMNXpkQ29MYjQ1aWdFQUlZY1htUQ?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-18T04:29:02+00:00"
     }
   ],
   "asof": {},
