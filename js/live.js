@@ -1,29 +1,41 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T18:30:34+00:00",
-  "quotesAt": "2026-12-18T18:30:34+00:00",
-  "newsAt": "2026-12-18T18:30:34+00:00",
+  "fetchedAt": "2026-12-18T18:45:34+00:00",
+  "quotesAt": "2026-12-18T18:45:34+00:00",
+  "newsAt": "2026-12-18T18:45:34+00:00",
   "quotes": {
     "kospi": 5150.48,
-    "spx": 7296.15,
+    "spx": 7295.47,
     "nikkei": 60482.35,
-    "vix": 18.15,
-    "krw": 1341.01,
-    "gold": 3676.4,
-    "wti": 81.1,
-    "dxy": 106.28
+    "vix": 18.09,
+    "krw": 1341.21,
+    "gold": 3673.6,
+    "wti": 81.23,
+    "dxy": 106.27
   },
   "daily": {
-    "spx": 4.62,
+    "spx": 4.61,
     "kospi": 2.2,
     "nikkei": 1.2,
-    "krw": -0.9,
+    "krw": -0.89,
     "dxy": 0.21,
-    "gold": -1.56,
-    "wti": -0.5,
-    "vix": -10.94
+    "gold": -1.63,
+    "wti": -0.34,
+    "vix": -11.24
   },
   "news": [
+    {
+      "t": "유럽증시, 이틀 연속 1% 이상 오름세 선보이며 일제히 상승… 테크 1.9%↑, 에너지 1.7%↑",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvbWFsQmplbmJ3SUhHd0lFTER5SmZoRWEzMmF3SWhseVhSOGxNOUpsYkpvSy1ocmZNVk1KeUdZU3NwVWY5eHgyMzRGUlo1ZEdLU1hsdzZsVXhxamhE?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-18T18:36:00+00:00"
+    },
+    {
+      "t": "글로벌 미래전략산업 현황분석: 반도체",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10S0ttQjhSbDIzQWxrYXFfSUNTQy05WG9hSjRUT3FjRjZLNnJwemVUSUlsbm9CTUEyT24zSU8zSjZObDlqcDZzY3JCVjh5a2lZaFlLbks1RDZibDlqTjRlSFNzcFNJR1lva2VN?oc=5",
+      "s": "KDI 경제교육정보센터",
+      "d": "2026-12-18T18:15:35+00:00"
+    },
     {
       "t": "‘수퍼 엘니뇨’가 몰고 온 물가 쇼크… 세계 식량값 10% 뛸 수도",
       "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXdtRGloQUlGNVI0YXJRVU90RlRaUDN1cHdfQnhGc3Nib3kyX1h1LXZnc0FLUlVWNTJjRXNPbl9Tc21GeF9qRC01TUFrNlExVlVDcVJnZjF0cjhXTkZxaGdaNGpvSHIzYUpXaExTcjRCQTFKRVpndTduZzdHUFp6QnQ1UVJSZw?oc=5",
@@ -49,12 +61,6 @@ window.LIVE_DATA = {
       "d": "2026-12-18T17:17:00+00:00"
     },
     {
-      "t": "퀄컴, 반도체株 투자심리 위축 속 글로벌 인력 감축 발표…주가 약세",
-      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16RmZjYTVGdHBPclZjcjUyTDNRRlgyR3JLUDdLdFhoZ28xUzZfbzVyMTdnWjJHT19JMm0xVGNMQkZMSzJJbTRISTV4cWphNWNkV01QTjkwYmxyRTV5dkl2UUtST2ctZXEteEQtVVdjbTIwOEE?oc=5",
-      "s": "마켓인",
-      "d": "2026-12-18T16:48:02+00:00"
-    },
-    {
       "t": "국제 유가 하루만에 4% 넘게 치솟아… 이란의 유조선 8척 공격에 공급 우려",
       "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqcnY3X1FMUW1TVlZfXzNtTEtDelVPVWJQYTVRRDRFVlRRZVNrTkZDRlEtakhUS3g5cUNQTWMwem54OFFuRUxGa01uV1lZLWNzUlBJR05IVzBLSjJNbDFoaUNPSjI1TkdPVWg0WDZ6Y1gtNjNPUWfSAWZBVV95cUxQTkZHQkEwTEdWaktBdjdtSVgwdHAzY3BfTlBWeVo0T0dFWXlzQmMyTjZtZ2lCUDBCLUxablNtYWZyMk1OLWlXTkxRZExCTjVMT2VaTFItWlRmMnZuQUU1eEYzdnpOUHc?oc=5",
       "s": "동아일보",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qYlZTNV9aYmI2RlJ3VnFHOHpuVGZlMDlRWlRMRld1Rm14c0pmS3pOUWg2am9XLUVBbExsWjVkenRLcExIZWJBV292R2d4RFpUZ3JIOXpISXJUc0dSaU1MSkFTR2pqN2Q5NThsUEs1eDZtdFE?oc=5",
       "s": "Investing.com 한국어",
       "d": "2026-12-18T16:05:00+00:00"
-    },
-    {
-      "t": "물가지수에 마라탕 들어가고 도라지 빠져",
-      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NV1d0aWNFMVdmQ3pnTmhuSUFuQWo5c1E5MXFBWVZ4dWR5a3ludHpJVWQxdFVDQkd6Y0JFeEZyUHlNQWJjT1NlOGszUmpCMFJFV3hYazJ6bUdlbzd3N1g0aW9KTQ?oc=5",
-      "s": "에너지경제신문",
-      "d": "2026-12-18T16:00:00+00:00"
     }
   ],
   "asof": {},
