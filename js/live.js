@@ -1,29 +1,41 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T20:15:34+00:00",
-  "quotesAt": "2026-12-18T20:15:34+00:00",
-  "newsAt": "2026-12-18T20:15:34+00:00",
+  "fetchedAt": "2026-12-18T20:30:34+00:00",
+  "quotesAt": "2026-12-18T20:30:34+00:00",
+  "newsAt": "2026-12-18T20:30:34+00:00",
   "quotes": {
     "kospi": 5150.48,
-    "spx": 7299.48,
+    "spx": 7296.83,
     "nikkei": 60482.35,
-    "vix": 17.29,
-    "krw": 1341.17,
-    "gold": 3670,
-    "wti": 80.71,
+    "vix": 17.45,
+    "krw": 1341.97,
+    "gold": 3672.4,
+    "wti": 80.78,
     "dxy": 106.3
   },
   "daily": {
-    "spx": 4.67,
+    "spx": 4.63,
     "kospi": 2.2,
     "nikkei": 1.2,
-    "krw": -0.89,
-    "dxy": 0.23,
-    "gold": -1.73,
-    "wti": -0.98,
-    "vix": -15.16
+    "krw": -0.83,
+    "dxy": 0.24,
+    "gold": -1.67,
+    "wti": -0.9,
+    "vix": -14.38
   },
   "news": [
+    {
+      "t": "[월가 레이더] 다우 713포인트·나스닥 1.72% 상승…美 증시 사흘째 반등",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WRVhHSjd4X1dIMnJhZ0R2eWVyX1pFNC1FcVlVcGt3Rm44VmZPOEVkeS1PRVJpMWNXUHVaRzBORWZ3NkVqaTQ4QnA3NGRjQ1JGcW5JN1o2QlBPUlZIZXFv?oc=5",
+      "s": "포커스온경제",
+      "d": "2026-12-18T20:22:32+00:00"
+    },
+    {
+      "t": "[뉴욕유가] 이틀째 급등 뒤 숨고르기 속 혼조…WTI 0.32%↓",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sNWFQMlF1Q0NLZW4wRHByMWVfWFhOb3Nic2N3TWdKNklGcnZPU055ZXpzOGVtYXB5YTRxckp0M0ZtT003czNSWUxGazhYVE4wcUwtZEV1TWhjV3JVcGtvUFI3UDJaa0dCNTRUbnpGR0I5UQ?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-18T20:14:44+00:00"
+    },
     {
       "t": "연준 해맥 \"내년 추가 금리 인상 필요\"…트럼프 \"연준에 실망\"",
       "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rTkQ1Mzc3YWd3OUg2cU5HcjdIaHNuQVVGVXI3aFc0TzJ3d3cxbDZURnFrXzQ5Mkt5TDlNUHhkV05PVDhnTG5FUzJsZlVUZmVU?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNUVjNUZyMHBZWEYtRzIwWUh5ZWhSVGlvel9ndjFEdHBUS1l3Z3JuMkg5MFFWbHoxMGY5bnFxTVUydHc5QTdvRFdEdmtXcUx6Rko5aGp3QmRHMlp6eHB4RtIBeEFVX3lxTE1ZQ3JERzBrcWFKZjV5SkIxZVhQdjUxVzNkTlplTjI5d0RsWW5LYkM3c1o2azRJUzhtSlJkV0N3M2llSkVtb3V3NXdIVUcxcU1wVUFtSE1GX1pUbllydzV0SWc0S0RNMDNvNHFjczZSQkpJWnZmVWJBMg?oc=5",
       "s": "뉴시스",
       "d": "2026-12-18T17:17:00+00:00"
-    },
-    {
-      "t": "국제 유가 하루만에 4% 넘게 치솟아… 이란의 유조선 8척 공격에 공급 우려",
-      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqcnY3X1FMUW1TVlZfXzNtTEtDelVPVWJQYTVRRDRFVlRRZVNrTkZDRlEtakhUS3g5cUNQTWMwem54OFFuRUxGa01uV1lZLWNzUlBJR05IVzBLSjJNbDFoaUNPSjI1TkdPVWg0WDZ6Y1gtNjNPUWfSAWZBVV95cUxQTkZHQkEwTEdWaktBdjdtSVgwdHAzY3BfTlBWeVo0T0dFWXlzQmMyTjZtZ2lCUDBCLUxablNtYWZyMk1OLWlXTkxRZExCTjVMT2VaTFItWlRmMnZuQUU1eEYzdnpOUHc?oc=5",
-      "s": "동아일보",
-      "d": "2026-12-18T16:40:00+00:00"
-    },
-    {
-      "t": "일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEdGZJVUFLVGJPUGRwSUNTN0FlZU9SUkU2MDkxWG44akdxMlM0WGdTSy1fVTRQVnp5dDNIMFZ1MUFqOXRZQkRJNENtcHV4ZGVqS0xyYlpYOEt1Wmt2UEE?oc=5",
-      "s": "YTN",
-      "d": "2026-12-18T16:38:00+00:00"
     }
   ],
   "asof": {},
