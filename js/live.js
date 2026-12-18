@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T16:45:34+00:00",
-  "quotesAt": "2026-12-18T16:45:34+00:00",
-  "newsAt": "2026-12-18T16:45:34+00:00",
+  "fetchedAt": "2026-12-18T17:00:35+00:00",
+  "quotesAt": "2026-12-18T17:00:35+00:00",
+  "newsAt": "2026-12-18T17:00:35+00:00",
   "quotes": {
     "kospi": 5150.48,
-    "spx": 7306.11,
+    "spx": 7305.69,
     "nikkei": 60482.35,
-    "vix": 18.07,
-    "krw": 1341.28,
-    "gold": 3666.4,
-    "wti": 80.79,
-    "dxy": 106.3
+    "vix": 18.03,
+    "krw": 1341.18,
+    "gold": 3666.3,
+    "wti": 80.84,
+    "dxy": 106.27
   },
   "daily": {
-    "spx": 4.76,
+    "spx": 4.75,
     "kospi": 2.2,
     "nikkei": 1.2,
-    "krw": -0.88,
-    "dxy": 0.24,
+    "krw": -0.89,
+    "dxy": 0.21,
     "gold": -1.83,
-    "wti": -0.88,
-    "vix": -11.33
+    "wti": -0.82,
+    "vix": -11.53
   },
   "news": [
+    {
+      "t": "국제 유가 하루만에 4% 넘게 치솟아… 이란의 유조선 8척 공격에 공급 우려",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqcnY3X1FMUW1TVlZfXzNtTEtDelVPVWJQYTVRRDRFVlRRZVNrTkZDRlEtakhUS3g5cUNQTWMwem54OFFuRUxGa01uV1lZLWNzUlBJR05IVzBLSjJNbDFoaUNPSjI1TkdPVWg0WDZ6Y1gtNjNPUWfSAWZBVV95cUxQTkZHQkEwTEdWaktBdjdtSVgwdHAzY3BfTlBWeVo0T0dFWXlzQmMyTjZtZ2lCUDBCLUxablNtYWZyMk1OLWlXTkxRZExCTjVMT2VaTFItWlRmMnZuQUU1eEYzdnpOUHc?oc=5",
+      "s": "동아일보",
+      "d": "2026-12-18T16:40:00+00:00"
+    },
     {
       "t": "일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준",
       "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvWUhsUlBGclh6QmJnVjBiNFZQZkRiUHRtemVGWUhUWV9qZjctMV94VVRkT1B1UjRRaGpKbHp3TTZ4ZjZNUEJ2VDBYMVBwUXIyZEl0ZlNadXhqNzJRdnV2dWlDbERPWWhNOWlrU1lqVnZCZmdqeUE?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqenFDZk5DeFZ4SGt1TURsX0o4Z1MwV01tcFJTNkZqOVg3WWN1X2ZvYlBoV2k0TU95N3dhNHZ4a2s1VjhtT200VDEyRDBLUFdVaXc?oc=5",
       "s": "매일경제 마켓",
       "d": "2026-12-18T15:01:39+00:00"
-    },
-    {
-      "t": "佛중앙은행 총재 \"ECB 정책금리, 금리인상에도 여전히 매우 완만한 수준\"",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxZ3QwOE96M0sxWDFtZW9WZVNJa2VpZnRWQnRibmNZRDRkb0ZuTnEzaDV0amlSTEVyWnVfd05oaTVvNTktSU1SQ19NTlZxamx0dUZJT1ZUQ1R0ZUZmeFl5UDUycldRLWdEOHp6dXdQQjQ?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-18T15:00:26+00:00"
     }
   ],
   "asof": {},
