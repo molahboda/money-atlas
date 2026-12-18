@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T05:00:43+00:00",
-  "quotesAt": "2026-12-18T05:00:43+00:00",
-  "newsAt": "2026-12-17T19:15:48+00:00",
+  "fetchedAt": "2026-12-18T05:15:34+00:00",
+  "quotesAt": "2026-12-18T05:15:34+00:00",
+  "newsAt": "2026-12-18T05:15:34+00:00",
   "quotes": {
-    "kospi": 5163.39,
+    "kospi": 5162.54,
     "spx": 7196.6,
-    "nikkei": 60455.85,
+    "nikkei": 60444.94,
     "vix": 20.38,
-    "krw": 1343.57,
-    "gold": 3688.8,
-    "wti": 80.52,
-    "dxy": 105.98
+    "krw": 1342.28,
+    "gold": 3690,
+    "wti": 80.58,
+    "dxy": 105.97
   },
   "daily": {
     "spx": 4.4,
-    "kospi": 2.45,
-    "nikkei": 1.15,
-    "krw": -0.71,
-    "dxy": -0.07,
-    "gold": -1.23,
-    "wti": -1.21,
+    "kospi": 2.44,
+    "nikkei": 1.14,
+    "krw": -0.81,
+    "dxy": -0.08,
+    "gold": -1.19,
+    "wti": -1.14,
     "vix": -14.26
   },
   "news": [
     {
-      "t": "임기 막바지 ECB 총재, '절제된 매파' 색채…\"중립금리, 파악 힘든 개념\"(종합)",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTOS1KeEVaX2pMRVZvTnlKa3Bvc1IwZFdQY05Menl6Uk45TWtuZHJYVmpjckJ2ckdMMmNiNFNWaDMxN1NBOWtIQXlJV2tiXzFjd3g3QjZpMG5Qcjd2RWw0MDdaM3FnSHhyVE1hSm55bDQ?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-17T17:02:38+00:00"
+      "t": "BOJ, 기준금리 1.5%로 인상...엔화 160엔대·장기금리 2.7% 육박",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUR292bEVaVmktSFh4MjVKYTZMb3BOdWZGQ3VuVmMzRWpJQXVCSF9EOEN2MURRT3NGelBfWGhqeVFwWmE2YkxpSU9WTXd0Q29DMFl0Q0NrR3J6eE5r?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-18T05:06:00+00:00"
     },
     {
-      "t": "美연은 총재들 잇단 인플레 경고…\"내년 금리 몇차례 더 올려야\"",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50X01VYUtVYlVhdXFPSzIzUy1ZTHJTOTQ5anBfellLa2ktRFl2WktudUdweGFYNVdjZXdKcEsyV1dlRWh1ZFpzM0NhenI3U1kxRnNCN0NaTHU3ZWPSAWBBVV95cUxOSzdwa2dFamhYTkljQUY0TFZUZThwaHd2Mm5oV2dibGxUUDltaDhHS3B1V1ZUQV9YUnpYTERSemdTYVVGb2JfeW5JTUdwek1PVzJaZDZYeWJIa2NtNlBrLUM?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-17T16:30:22+00:00"
+      "t": "일본, 기준금리 1.25%→1.5%로 인상…추가 인상 시사",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RYmlEMjZNTVNzTHhGWk1BOE1wWkdIRlpudjBaZTJacjFnMVdsNG5SRThTclcxZU5adXR3aVFvWkxEWUtBN2dHV2ZMYTRjVFRuZjdUQ2xnNmNvZHM0YmEtekk5WmJtSUVj0gFuQVVfeXFMUEFBNzQ0bVRPZ3ZsMkV1R0dKbjJEekQ4OFA3X2QzUXZIc1FEQmlmYllJTGRZS1BOVDl0SThPOHYzeXU0T3djTGxvRlJLYVg4X18tNzRBSjRNbkY1TjJiUldnVXJnbkhIZzVtVHU5aXc?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-18T05:01:29+00:00"
     },
     {
-      "t": "미국 연준(Fed), 1월 금리 인상 가능성 80.4%…10년물 국채금리 4.91%까지 상승",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NV05PdXRrSUpfYVNmbmUycmpCZWhfWXBBM25KdHdTR0k0ay1OekpPRHdIZjliakhLT1Zzb0VhSEVzSENFZHNsM1lsTXl5b1FoM05nY2dwZ0dFTEM2NGZUeUdQZjRUSEE?oc=5",
-      "s": "제민일보",
-      "d": "2026-12-17T16:20:19+00:00"
+      "t": "반도체·AI에 베팅한 대기업…조 단위 빅딜 잇따라",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE02MVRNT3o1RlBKcHVUVWlMTkZ3MmljWEVSMXZIdTVKUDBuOVBINXVGcWlRUG1aV3FaZU1jcklvWTRfdmU1SGNHZnlwUmxkdC1ucTIxcTRJbU0xS2RNOTlWdUdwRTBmam5nbjJteUY0QzR0Zw?oc=5",
+      "s": "마켓인",
+      "d": "2026-12-18T04:42:04+00:00"
     },
     {
-      "t": "러트닉, 첨단 반도체 중국 수출통제 부실 비판 반박",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1McExRUzZIMHhibERUckViMHBPcXo2LW1ua18xZGpGdlRDVkIwdmNhX0Z1RXo3TFM0c2NFNHpLazBOYlVDNGhLbWRIQlo4REMtUS1RdEtfaWx2aFU?oc=5",
-      "s": "KBS 뉴스",
-      "d": "2026-12-17T16:17:00+00:00"
+      "t": "美반도체 호조에도 코스피, 혼조…코스닥 1%대 상승",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbmVuM0dSblh5c3dWb09qM3phQ0RzTUdYZklwVDFDYTFUMUNsU3lVa21CZklHQXRSb2tuTWdsSERwTUE0aXBPWE5hWTcwSzlVYVI0OUxoakRkUWt2TFlDQ01PZnNXbjBMWVhSVlExc0RHRWtnTXdJNXJxNWFjSTdZRQ?oc=5",
+      "s": "이데일리",
+      "d": "2026-12-18T04:41:48+00:00"
     },
     {
-      "t": "일본은행, 금리 1.5% 시대 눈앞…엔화 약세 속 31년 만의 최고 수준 전망",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuUWxJVm1sTk5CNDlRRVRtazdNUlQ0ZThZbnZGdDZDNVN4VTNtY3pMdHA2b1VSa0x0aVVSVE0zUkFhRXktYUdiNTNacHhIdGdaZ2dlRlhaOTFESFNKVFZHWVppODFpWTg?oc=5",
-      "s": "제민일보",
-      "d": "2026-12-17T16:15:41+00:00"
+      "t": "반도체 호조로 사고 위험 증가…정부, 안전관리 강화 주문",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGSVdkQ3lNRThxTTllTmpxc3hPRU9XNHI3OGk5eVZ5LXBuUF9aNldYek5JbnBORDdiLTZxX01PTDh4Z3VTcFhYTmRDZVJ3UXRFNU45ekIyOUl5a21ZMGFMSjVQYnpkNmM?oc=5",
+      "s": "안전저널",
+      "d": "2026-12-18T04:40:59+00:00"
     },
     {
-      "t": "美상무 \"美재무 발언 틀렸다\"…中 반도체 수출통제 책임 공방(종합)",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0dmk1SldyX20wSUhEOTlSYjhyLXEtUlJfcXU4SmRMb0NUVlFyLTV2bUhqc0NxT09QU09yNEgwUy1jYnk4SDBSN1ZtQngxV21JS0t3My1vbXlFTDI1bkVvQnV3MHkxYW1ETmxDV21FSkY?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-17T16:03:47+00:00"
+      "t": "코트라, 램리서치와 반도체 소부장 기업 글로벌 공급망 진입 지원",
+      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00WEZfVzB3VWZzcnZYM3Focm02YzY4dmJsLThxYm1oWTUzTGpBNUFHaThJcEpWNkxQRlZTWW5IeEZ4ZERJTDRmSWZGelhhUQ?oc=5",
+      "s": "전자신문",
+      "d": "2026-12-18T04:36:23+00:00"
     },
     {
-      "t": "美 11월 수입 물가 예상 밖 0.8%↑…AI 장비 상승 주도",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wTVJjRF9MUTVTRnI4T1dQbi1HN0djMDJnUHRpZTVYamRPU2RQU29JSFBkNG5zai1TT1JqWFRENkVWMzNhdEdJT0MyNWJJZmVieGY4MmV1LW5yeURibzBYSjY4bjlBeFFFcngyS0JvLWY?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-17T15:47:03+00:00"
+      "t": "충북, 반도체 클러스터 지정 총력전…민관 협력체계 가동",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WX281eEpZOV9kQmFnNXJlZjJ4ZVk2WlpHVTRhbmVYeTNIX0tXTjB4X1BXdTd4RHJScVVfcDJEMzN6S0owWkdNNzZCUE52UWU4cXBsVVlLY2F3N2hY?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-18T04:34:00+00:00"
     },
     {
-      "t": "삼성, 美 반도체 투자 180조원으로 확대",
-      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2pLODVKQnN5WkphRUZ6Y3AwcU5qNS1LUkhsa29oanNGWkJJQzVWME9UX3ZqZGpfeE8tTjkwNTBraU5HT0tNRDRKQWF4dFh0RnloRnkxdnJTV29yOU1vNzBxb0FMWVpfeXNzRzgtM3dsTDVrSmpQX0tqdi1iV2VpUFVrSQ?oc=5",
-      "s": "조선일보",
-      "d": "2026-12-17T15:45:00+00:00"
+      "t": "용인 반도체 방류수, 고삼저수지 우회…농작물 피해보상체계 마련",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xczlnVWVDRUJ0d3l5eTlnZldYY08wX3RHOVR0QUdYamMxV1pBUHRqWWlER2E3ajBJenhjWjZjWERLanBvcG5femJPT19udnVnZ1E?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-18T04:30:01+00:00"
     },
     {
-      "t": "\"반도체 호황에도 기업 양극화, 中企 혁신 도와야 진짜 경제성장\"",
-      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzVUc2ZJaGlUVkN1VHI3amg0bl9qa0lfS1NHdnhhSnlJeEFqb183MzlhcXZra3F4djFvVGtoWG5pQ3pDME5HaTJXd1poUGxhVGU1OG9rODBOQVFXRDNtZ25JY2ZRVTQwQjJOT0pROXVNYTJiOWptNlVPTV9seC1WU2lZV2E3aHJfTkE?oc=5",
-      "s": "조선일보",
-      "d": "2026-12-17T15:41:00+00:00"
+      "t": "8년째 이어진 연말 나눔…한미반도체, 국내외 12개 단체 후원",
+      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wd1JmcGJESExTTDZyOEU1Y2x0ZXJ6MW5zNVI2Z0RXbnpCUENkaW5hY2Q1ai0yT3FTYjJIMDJTNmVxNGNkZXgwYm5KTXJld3VuSVd6cEdOOHl4cFJRYjFicVV2RXE1ZXUxRlQ0UUdpdENUYW8?oc=5",
+      "s": "대한경제",
+      "d": "2026-12-18T04:29:36+00:00"
     },
     {
-      "t": "미 국채가 약세…위험선호 회복·유가 반등發 인플레 우려",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RT2dhZDZVdU9UaHlESFp3OW5tS2RJVEFHdFpxMWF3bHBtYTVZaFkybkQ2M0FlTDFrV1VKSUJIR1dTUFFGVEc1U0J4MnZTQXZhekhnMzF3YmlZMlJhMXZrWFU3bDdTQVdSYWMtSU1KT0k?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-17T15:40:54+00:00"
+      "t": "日 금리 인상에 엔화 반등…달러당 160엔대 복귀",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aSXJPUHlYclpiZnRZUy0xVEd3MEtES25GcTBzajF0c18tQy13MVJkckNNNE1XWVBpeDh1dXZGa21pbkxWNDVMNXpkQ29MYjQ1aWdFQUlZY1htUQ?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-18T04:29:02+00:00"
     }
   ],
   "asof": {},
