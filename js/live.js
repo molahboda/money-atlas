@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T16:00:40+00:00",
-  "quotesAt": "2026-12-18T16:00:40+00:00",
-  "newsAt": "2026-12-18T16:00:40+00:00",
+  "fetchedAt": "2026-12-18T16:15:34+00:00",
+  "quotesAt": "2026-12-18T16:15:34+00:00",
+  "newsAt": "2026-12-18T16:15:34+00:00",
   "quotes": {
     "kospi": 5150.48,
-    "spx": 7279.52,
+    "spx": 7288.06,
     "nikkei": 60482.35,
-    "vix": 18.7,
-    "krw": 1342.75,
-    "gold": 3651.6,
-    "wti": 81.38,
-    "dxy": 106.4
+    "vix": 18.44,
+    "krw": 1342.65,
+    "gold": 3656,
+    "wti": 81.23,
+    "dxy": 106.35
   },
   "daily": {
-    "spx": 4.38,
+    "spx": 4.5,
     "kospi": 2.2,
     "nikkei": 1.2,
-    "krw": -0.77,
-    "dxy": 0.33,
-    "gold": -2.22,
-    "wti": -0.16,
-    "vix": -8.24
+    "krw": -0.78,
+    "dxy": 0.28,
+    "gold": -2.1,
+    "wti": -0.34,
+    "vix": -9.52
   },
   "news": [
     {
-      "t": "AI 구독료도 '소비자물가지수'에 반영…국가데이터처, 5년 만에 개편",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FRXlfMk1oZ1VaWDE5cnFZeFRMcVd0WXhCOWhfUVhWb0xscF9OaWdwUlFwY1Q0U0JkV2lkOGRJb2ctT1BmUV9fU01jbmdUb0NVZFFXVVNOVE5FTF9rcGZSTGJRVzdubmhqQ1E?oc=5",
-      "s": "AI타임스",
-      "d": "2026-12-18T05:47:30+00:00"
+      "t": "연준 윌리엄스 “AI 열풍, 금리 추가 인상 압력 될 것”",
+      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qYlZTNV9aYmI2RlJ3VnFHOHpuVGZlMDlRWlRMRld1Rm14c0pmS3pOUWg2am9XLUVBbExsWjVkenRLcExIZWJBV292R2d4RFpUZ3JIOXpISXJUc0dSaU1MSkFTR2pqN2Q5NThsUEs1eDZtdFE?oc=5",
+      "s": "Investing.com 한국어",
+      "d": "2026-12-18T16:05:00+00:00"
     },
     {
-      "t": "日 기준금리 31년 만에 1.5%… 일본은행 “더 올리겠다”",
-      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQVc3ZmlEX2xzMXdVZ2hoSWJRcEVJNFRWdEJrM1FyT3c2akd1UHBOZUpGYjZLWEFyYk1xNENJdTZiUllyWkpXNTdkbi1UYkZ5MWRrblR2QVh1R0JURWJnQjktRmZwMUZtUjNXTWIydnRLaUV3XzVKVUo5SWNfbFdYRVZyck1SbWViYW1XZ1pNVF9lUTZ5eFRKTEk3ODdMUdIBsgFBVV95cUxNbkx5OFQ0bVc3LTFONGdDaDBiYUxENzNfdWotYlU1MzZwQWI1R3QzeTc3aWZScE5wM3Q1VHNUWjRCdElESmxSYW0xRG9wQmdVU25UbVFWOE5aVkh3anlyV2NHYlFabTlBMkJCSktUM3ltQ1BhWklPMzgxUUNPbDgxS1p3SXk3VjZuZW5HRU1rRjB3N2NET3IyRFNMd1N4c0VJTS1xNlEwbzVJQ25EazBUeGZR?oc=5",
-      "s": "Chosunbiz",
-      "d": "2026-12-18T05:47:00+00:00"
+      "t": "물가지수에 마라탕 들어가고 도라지 빠져",
+      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NV1d0aWNFMVdmQ3pnTmhuSUFuQWo5c1E5MXFBWVZ4dWR5a3ludHpJVWQxdFVDQkd6Y0JFeEZyUHlNQWJjT1NlOGszUmpCMFJFV3hYazJ6bUdlbzd3N1g0aW9KTQ?oc=5",
+      "s": "에너지경제신문",
+      "d": "2026-12-18T16:00:00+00:00"
     },
     {
-      "t": "美 반도체 랠리 못 따라가는 코스피…오늘밤 역대 최대 옵션만기 [오후시황]",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83YWN5MHJxc3BZYzRRX2d6ZTFLZkUweFB5ZFZpcVh3Wjl6b2lnYTgxcTZqcHFOaFpPa29kZ0ZOYmVoUDBNQ1lGbjI0eXBhTFZOal9sUW5lSWJFZw?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-18T05:44:34+00:00"
-    },
-    {
-      "t": "LS일렉트릭, AIDC용 '반도체 변압기' 미국 특허…북미 직류 시장 정조준",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fUzhBdE94UVZ2aWtRSHU5alk0dHdxVDBSMXFRSm9lME5LenhON3BLOG9rWm9oZkh0cndzRnhxVEpFVk05dTRBeWxkU3NibVJTQnZGb29qQjJ3bEtDR09tb29ES2haS2M5NWc?oc=5",
-      "s": "AI타임스",
-      "d": "2026-12-18T05:43:38+00:00"
-    },
-    {
-      "t": "반도체지수 새 강세장 진입…11월 저점 대비 21% 상승",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUYlVwQnJKTFZiZDBfN1J2Tk1NY1pKMWNUOTZRdWhsWHNkYk1pZFdXa3BBVk1kdmNCSDU5NDdqcTZ6dnZ1M1JBaHBLdzcxR2JwemxnZ3N1NEpJdFHSAWBBVV95cUxPOTJDcVJKZnk4MDdyS01BcktIX3BfMUluMG1IUzZVbEZUdFFnRzluSjNnZ3ViVTJSRFA2MnE0b0VsMXY0U3ZiNnlyNGEzU2puRFdiS1VMcVlpd3I1MTU4T0I?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-18T05:42:55+00:00"
-    },
-    {
-      "t": "경기도, 용인 반도체 방류수 수질기준 대폭 강화…세계 최고 수준 관리체계 마련",
-      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcFlYM01oaWRsdEpmU2RBTEpUUi1ZV01GcEJYTTBYUUtkdzdHYVFzX1VycWViRHV6VWc5Nk45c3RZNVJsMjB1T3lXcFdIek9hdXRiQjJ4R2w3b0FYbm91aVFQU1Fnd0JfSzhYWkppS1B3VWhLV2JPZDVQbkZDUWpzM3d0NW4?oc=5",
-      "s": "경기도뉴스포털",
-      "d": "2026-12-18T05:40:51+00:00"
-    },
-    {
-      "t": "BOJ 기준금리 1.50%로…연 3회 인상 37년 만(상보)",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtTzlXU2lVMERNSllmbG8teWlaZGM3dUxBRXQzdmxhcHFLcWtPOTJkNW1pV2dTdXpJRVI4WDI1WVI4YnNyNldMLUhxMmptYjhYOWpGQkI1Q0hMYks3ZkRvQ09SdVdqdnFRd1lkSEdHMng?oc=5",
+      "t": "미 국채가 약보합권 등락…AI 우려 재부각 증시 살피기",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wTVpMLU5LOHpfNUpody0zZXc3QTBoR0txb215UnVhMlVqZHpIZXdvNlZ0eG1WMlpMNm1LVWRDQnp0RVRJZkRTUEhFU2MycjN6S2xRa0tLVS1WemRnNXhhVXI5TGZTZFNhSzVMS1lkWkc?oc=5",
       "s": "연합인포맥스",
-      "d": "2026-12-18T05:35:16+00:00"
+      "d": "2026-12-18T15:59:24+00:00"
     },
     {
-      "t": "싸다고 산다고?…중국 증시 반등 가를 신호 4가지 [하나證]",
-      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PRm5MWjRMMDBKNzZ1NzVGV3RHUXZjdFMzVmJGRVZUN2JDcnVaa2V6RHdoQk0tc19TUEdEd1lhMDFDYjVGQUo4YWIxNGd5WWlyZGVNckxDSVlIa0RFRkZURVJRV25Md1ZoZjRBWDVoLUp4VWVS?oc=5",
-      "s": "조세일보",
-      "d": "2026-12-18T05:32:35+00:00"
+      "t": "뉴욕증시, 반도체주 위축에도 상승 출발",
+      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbUhKUnJLSHF1TThWWmE5OWhYM0x1aFlRSHhabHJ0TVBsenFSYmhUU3REUk4wWGc3M09zSHQ4UUFTQUk3bkl5am9kb0FTNDJ0QVRyc2lWYXVJOWtoaXZ3bFlDTU03WG82T0pfOFhJeGRIQUV2TlI3U09JbHVHNUxpTk9kMVpEQVA4N0dZZm50QlV3WV80T19zYWV2ZkRBd9IBsgFBVV95cUxNUXZSX2JqU2JCRzVtTS0yaklmU1NMUDF4cWotemtqUmFreVE3TF9FZGpsbUxYeFBkaFN1d1owOGFLOV9hWkR4SWpndUNjTEFGdE1BbkYyTmdyZEd5RFFkVXMxLU8xSkR3VFhsLVY0UFR6TXpKSHd3ZmNRTXpXd1FkdHZSY0NXdkczS2pMM25wRUl2My05bVJiZS1yWHpRVV94VWJBSlBLcEQ1aUVJclg3eWN3?oc=5",
+      "s": "Chosunbiz",
+      "d": "2026-12-18T15:28:00+00:00"
     },
     {
-      "t": "[그래픽] 일본 기준금리 추이",
-      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15SThWS0RWb0VJemRDQVFCQ0lxN2VJUUhneV81MUJGZVZ0enZzakFPaTdtQ3JjZjZ2cXZ5OU41TmllcFd4UTQ1MUg1VURscHNaRGV1T3NfcTBmenJyYjNRamhxX3dZTWEwZTBIc1EyVW15ZmtK?oc=5",
-      "s": "연합뉴스 한민족센터",
-      "d": "2026-12-18T05:32:14+00:00"
+      "t": "식지 않는 AI 투자가 물가 자극…뉴욕 연은 총재, 추가 금리 인상 시사｜Global Money Club",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpSlpoa09DZmdBVUV2RDV3Q1hycF9LdXNhaUMxOTFJUUFDODEwRjJ2Q1doRmdPbGptYmFaZHRzWlZaU3BleWZYZklZREZoVTZ2YVJqVGtFblU5cFU?oc=5",
+      "s": "중앙일보",
+      "d": "2026-12-18T15:11:57+00:00"
     },
     {
-      "t": "핌코 \"AI 성장세 고점…韓 반도체부터 큰 타격\"",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nRFV5N2JNVkNaNFNsXzI0eF9yQldaNUdmd0FfaWNnMldwRy1wN3V1OVZPWkM0VDRKS2NPMVNpdGRGb29oX3dkWE5tOGRlX0hEVHBmWTd5RzgyNGJoQkRlM3dsWG40T0xRRF9neXFFZWE5UQ?oc=5",
+      "t": "뉴욕증시, 마이크론 가이던스 실망감에도 상승 출발",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqenFDZk5DeFZ4SGt1TURsX0o4Z1MwV01tcFJTNkZqOVg3WWN1X2ZvYlBoV2k0TU95N3dhNHZ4a2s1VjhtT200VDEyRDBLUFdVaXc?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-18T15:01:39+00:00"
+    },
+    {
+      "t": "佛중앙은행 총재 \"ECB 정책금리, 금리인상에도 여전히 매우 완만한 수준\"",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxZ3QwOE96M0sxWDFtZW9WZVNJa2VpZnRWQnRibmNZRDRkb0ZuTnEzaDV0amlSTEVyWnVfd05oaTVvNTktSU1SQ19NTlZxamx0dUZJT1ZUQ1R0ZUZmeFl5UDUycldRLWdEOHp6dXdQQjQ?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-18T15:00:26+00:00"
+    },
+    {
+      "t": "[김대호 진단] CPI 물가지수 5년만의 개편...마라탕 충격?",
+      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYlhUdk92bWZnUnBTNTV2bFltR1hDMmVoYnJKRWJ1UFJuLXZkQW9ENWVOdnAtTl91VE1STUdJYVJDODJpTDJTcWhha1czYTBsSXlYYTZPbmM1Q2xidHJTUDdSR3NLLXNRZEhrWVJSbEFvYTZqdEExclFubHhMTDhuLWtBZGg?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-18T15:00:00+00:00"
+    },
+    {
+      "t": "해싯 백악관 위원장 \"트럼프 대통령, 곧 연준 쿡 이사 거취 보고서 검토\"",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBheWhnbU5rOXBjdy1pMVNVMmZxSkltcmVtR01KT05NaktGVU5ZZmtlcU1EZU44UVl6RVFWTjUzM3ZTM0tHdUJzYXY5VTNTR0pYNlp2SjZKTEtzZVd0aWQ4WlVCRUk5d0JSRGJKNTdUS05SZw?oc=5",
       "s": "KB Think",
-      "d": "2026-12-18T05:32:00+00:00"
+      "d": "2026-12-18T14:21:41+00:00"
+    },
+    {
+      "t": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...마이크론, 사상 최대 실적에도 6% 급락·반도체 랠리 제동",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2YXk2SmhZWXZiSHN3eXFPMm8xWlFWekVLc0R1S2JwbkZpdXQzaVJyeHE4ZXhvYUI2eUNmc3BhU2ZZN2h2X05ON1Z2NFU2RTdQb1FsZDdZazhVY1Et?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-18T14:09:00+00:00"
     }
   ],
   "asof": {},
