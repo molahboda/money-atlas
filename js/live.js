@@ -1,27 +1,27 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T20:45:34+00:00",
-  "quotesAt": "2026-12-18T20:45:34+00:00",
-  "newsAt": "2026-12-18T20:45:34+00:00",
+  "fetchedAt": "2026-12-18T21:00:34+00:00",
+  "quotesAt": "2026-12-18T21:00:34+00:00",
+  "newsAt": "2026-12-18T21:00:34+00:00",
   "quotes": {
     "kospi": 5150.48,
-    "spx": 7300.22,
+    "spx": 7301.7,
     "nikkei": 60482.35,
-    "vix": 17.56,
-    "krw": 1341.95,
-    "gold": 3670.9,
-    "wti": 80.94,
-    "dxy": 106.33
+    "vix": 17.51,
+    "krw": 1341.6,
+    "gold": 3668.5,
+    "wti": 80.95,
+    "dxy": 106.39
   },
   "daily": {
-    "spx": 4.68,
+    "spx": 4.7,
     "kospi": 2.2,
     "nikkei": 1.2,
-    "krw": -0.83,
-    "dxy": 0.26,
-    "gold": -1.71,
-    "wti": -0.7,
-    "vix": -13.84
+    "krw": -0.86,
+    "dxy": 0.32,
+    "gold": -1.77,
+    "wti": -0.69,
+    "vix": -14.08
   },
   "news": [
     {
@@ -44,7 +44,7 @@ window.LIVE_DATA = {
     },
     {
       "t": "[월가 레이더] 다우 713포인트·나스닥 1.72% 상승…美 증시 사흘째 반등",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WRVhHSjd4X1dIMnJhZ0R2eWVyX1pFNC1FcVlVcGt3Rm44VmZPOEVkeS1PRVJpMWNXUHVaRzBORWZ3NkVqaTQ4QnA3NGRjQ1JGcW5JN1o2QlBPUlZIZXFv?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QMEQ5RzNyZTZoS0lPTERYWEpDSzE1SlUzOXdoa0pNUHczcm42RUtIUVpMRFF3S3FpQW5vZjVfUWI3elBMcnppdDJnYWhCMUhERkZDZnRGRGx0T2pxNGE4dg?oc=5",
       "s": "포커스온경제",
       "d": "2026-12-18T20:22:01+00:00"
     },
@@ -59,12 +59,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rTkQ1Mzc3YWd3OUg2cU5HcjdIaHNuQVVGVXI3aFc0TzJ3d3cxbDZURnFrXzQ5Mkt5TDlNUHhkV05PVDhnTG5FUzJsZlVUZmVU?oc=5",
       "s": "블루밍비트",
       "d": "2026-12-18T19:43:43+00:00"
-    },
-    {
-      "t": "기술주 반등에 환호한 亞 증시…日 0.98% 상승 [Asia오전]",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuQ3VrSEZCYklCbDktSmdLN0g4UVNnMklnY1V4TGIwZG0xSFpOZ3RuRDVjWHI5R1l4T0NnMk1qeGFxdjJTUm8zNU5OOGJIWjNUckY4VjgwQ3hFQzh1bldYUGpSTmY2VEE30gFuQVVfeXFMTjNSd0swY1dPQWJza0xhd3ZGOGItUEx2V2RzcHhQMVBPdFhqUklQTGxCUWd4Rm9zSUtteERoZkdLTExlSmlrNmVSSkU4TEpnbFJkbWlXY2ExMl9RTk12NHJHWm1LYm9BNTYwVlVONXc?oc=5",
-      "s": "머니투데이",
-      "d": "2026-12-18T19:32:19+00:00"
     },
     {
       "t": "외국인, 반도체 투톱 5.3조 팔았다…개인·기관은 삼성전자 매수",
@@ -83,6 +77,12 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10S0ttQjhSbDIzQWxrYXFfSUNTQy05WG9hSjRUT3FjRjZLNnJwemVUSUlsbm9CTUEyT24zSU8zSjZObDlqcDZzY3JCVjh5a2lZaFlLbks1RDZibDlqTjRlSFNzcFNJR1lva2VN?oc=5",
       "s": "KDI 경제교육정보센터",
       "d": "2026-12-18T18:15:35+00:00"
+    },
+    {
+      "t": "‘수퍼 엘니뇨’가 몰고 온 물가 쇼크… 세계 식량값 10% 뛸 수도",
+      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXdtRGloQUlGNVI0YXJRVU90RlRaUDN1cHdfQnhGc3Nib3kyX1h1LXZnc0FLUlVWNTJjRXNPbl9Tc21GeF9qRC01TUFrNlExVlVDcVJnZjF0cjhXTkZxaGdaNGpvSHIzYUpXaExTcjRCQTFKRVpndTduZzdHUFp6QnQ1UVJSZw?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-18T18:00:00+00:00"
     }
   ],
   "asof": {},
