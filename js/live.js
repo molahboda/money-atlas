@@ -1,29 +1,41 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T18:00:34+00:00",
-  "quotesAt": "2026-12-18T18:00:34+00:00",
-  "newsAt": "2026-12-18T18:00:34+00:00",
+  "fetchedAt": "2026-12-18T18:15:34+00:00",
+  "quotesAt": "2026-12-18T18:15:34+00:00",
+  "newsAt": "2026-12-18T18:15:34+00:00",
   "quotes": {
     "kospi": 5150.48,
-    "spx": 7294.36,
+    "spx": 7288.62,
     "nikkei": 60482.35,
-    "vix": 18.17,
-    "krw": 1341.33,
-    "gold": 3673.8,
-    "wti": 81.14,
-    "dxy": 106.3
+    "vix": 18.22,
+    "krw": 1341.31,
+    "gold": 3679.5,
+    "wti": 81.19,
+    "dxy": 106.26
   },
   "daily": {
-    "spx": 4.59,
+    "spx": 4.51,
     "kospi": 2.2,
     "nikkei": 1.2,
     "krw": -0.88,
-    "dxy": 0.24,
-    "gold": -1.63,
-    "wti": -0.45,
-    "vix": -10.84
+    "dxy": 0.2,
+    "gold": -1.48,
+    "wti": -0.39,
+    "vix": -10.6
   },
   "news": [
+    {
+      "t": "‘수퍼 엘니뇨’가 몰고 온 물가 쇼크… 세계 식량값 10% 뛸 수도",
+      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXdtRGloQUlGNVI0YXJRVU90RlRaUDN1cHdfQnhGc3Nib3kyX1h1LXZnc0FLUlVWNTJjRXNPbl9Tc21GeF9qRC01TUFrNlExVlVDcVJnZjF0cjhXTkZxaGdaNGpvSHIzYUpXaExTcjRCQTFKRVpndTduZzdHUFp6QnQ1UVJSZw?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-18T18:00:00+00:00"
+    },
+    {
+      "t": "예적금 금리 0.15%p 인상 속 10만 원으로 13만~15만 원 챙기는 세테크 BEST 4｜환급률 비교·마감일 팁",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jVnREV0c5WmNwTXluTHJZbTRXWVJ2dmc4YlVjQTVya0tRbVc2clFNZGpQOTBmRzdJeFlBLTFPRTUwY0NFbXQ2N0Rva1NRazNRdnhOeXNn?oc=5",
+      "s": "고향사랑기부제 위기브",
+      "d": "2026-12-18T17:45:02+00:00"
+    },
     {
       "t": "뉴욕 연은 총재 \"물가 압력, 공급서 수요로…금리 더 높여야\"",
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhN1JLU2RlZEl1N1VVWkdMbzFWMjZYR0R6Ty1TTm5FaWtDS3B5bV9heXBfa1lYVGRfUEpyZW92RTFNQ0pudG9RTDlNZVJJcDR6aE5iSC10c0JCVTdP?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NV1d0aWNFMVdmQ3pnTmhuSUFuQWo5c1E5MXFBWVZ4dWR5a3ludHpJVWQxdFVDQkd6Y0JFeEZyUHlNQWJjT1NlOGszUmpCMFJFV3hYazJ6bUdlbzd3N1g0aW9KTQ?oc=5",
       "s": "에너지경제신문",
       "d": "2026-12-18T16:00:00+00:00"
-    },
-    {
-      "t": "미 국채가 약보합권 등락…AI 우려 재부각 증시 살피기",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wTVpMLU5LOHpfNUpody0zZXc3QTBoR0txb215UnVhMlVqZHpIZXdvNlZ0eG1WMlpMNm1LVWRDQnp0RVRJZkRTUEhFU2MycjN6S2xRa0tLVS1WemRnNXhhVXI5TGZTZFNhSzVMS1lkWkc?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-18T15:59:24+00:00"
-    },
-    {
-      "t": "뉴욕증시, 반도체주 위축에도 상승 출발",
-      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbUhKUnJLSHF1TThWWmE5OWhYM0x1aFlRSHhabHJ0TVBsenFSYmhUU3REUk4wWGc3M09zSHQ4UUFTQUk3bkl5am9kb0FTNDJ0QVRyc2lWYXVJOWtoaXZ3bFlDTU03WG82T0pfOFhJeGRIQUV2TlI3U09JbHVHNUxpTk9kMVpEQVA4N0dZZm50QlV3WV80T19zYWV2ZkRBd9IBsgFBVV95cUxNUXZSX2JqU2JCRzVtTS0yaklmU1NMUDF4cWotemtqUmFreVE3TF9FZGpsbUxYeFBkaFN1d1owOGFLOV9hWkR4SWpndUNjTEFGdE1BbkYyTmdyZEd5RFFkVXMxLU8xSkR3VFhsLVY0UFR6TXpKSHd3ZmNRTXpXd1FkdHZSY0NXdkczS2pMM25wRUl2My05bVJiZS1yWHpRVV94VWJBSlBLcEQ1aUVJclg3eWN3?oc=5",
-      "s": "Chosunbiz",
-      "d": "2026-12-18T15:28:00+00:00"
     }
   ],
   "asof": {},
