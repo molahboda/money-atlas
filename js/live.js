@@ -1,26 +1,26 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T17:30:34+00:00",
-  "quotesAt": "2026-12-18T17:30:34+00:00",
-  "newsAt": "2026-12-18T17:30:34+00:00",
+  "fetchedAt": "2026-12-18T17:45:34+00:00",
+  "quotesAt": "2026-12-18T17:45:34+00:00",
+  "newsAt": "2026-12-18T17:45:34+00:00",
   "quotes": {
     "kospi": 5150.48,
-    "spx": 7312.71,
+    "spx": 7299.11,
     "nikkei": 60482.35,
     "vix": 17.91,
-    "krw": 1341.74,
-    "gold": 3664,
-    "wti": 80.9,
-    "dxy": 106.28
+    "krw": 1341.43,
+    "gold": 3665.4,
+    "wti": 81.09,
+    "dxy": 106.33
   },
   "daily": {
-    "spx": 4.86,
+    "spx": 4.66,
     "kospi": 2.2,
     "nikkei": 1.2,
-    "krw": -0.85,
-    "dxy": 0.22,
-    "gold": -1.89,
-    "wti": -0.75,
+    "krw": -0.87,
+    "dxy": 0.26,
+    "gold": -1.85,
+    "wti": -0.52,
     "vix": -12.12
   },
   "news": [
@@ -29,6 +29,12 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhN1JLU2RlZEl1N1VVWkdMbzFWMjZYR0R6Ty1TTm5FaWtDS3B5bV9heXBfa1lYVGRfUEpyZW92RTFNQ0pudG9RTDlNZVJJcDR6aE5iSC10c0JCVTdP?oc=5",
       "s": "뉴스핌",
       "d": "2026-12-18T17:23:00+00:00"
+    },
+    {
+      "t": "러 중앙은행, 기준금리 14% 동결…물가 불안에 인상 가능성 시사",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNUVjNUZyMHBZWEYtRzIwWUh5ZWhSVGlvel9ndjFEdHBUS1l3Z3JuMkg5MFFWbHoxMGY5bnFxTVUydHc5QTdvRFdEdmtXcUx6Rko5aGp3QmRHMlp6eHB4RtIBeEFVX3lxTE1ZQ3JERzBrcWFKZjV5SkIxZVhQdjUxVzNkTlplTjI5d0RsWW5LYkM3c1o2azRJUzhtSlJkV0N3M2llSkVtb3V3NXdIVUcxcU1wVUFtSE1GX1pUbllydzV0SWc0S0RNMDNvNHFjczZSQkpJWnZmVWJBMg?oc=5",
+      "s": "뉴시스",
+      "d": "2026-12-18T17:17:00+00:00"
     },
     {
       "t": "퀄컴, 반도체株 투자심리 위축 속 글로벌 인력 감축 발표…주가 약세",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbUhKUnJLSHF1TThWWmE5OWhYM0x1aFlRSHhabHJ0TVBsenFSYmhUU3REUk4wWGc3M09zSHQ4UUFTQUk3bkl5am9kb0FTNDJ0QVRyc2lWYXVJOWtoaXZ3bFlDTU03WG82T0pfOFhJeGRIQUV2TlI3U09JbHVHNUxpTk9kMVpEQVA4N0dZZm50QlV3WV80T19zYWV2ZkRBd9IBsgFBVV95cUxNUXZSX2JqU2JCRzVtTS0yaklmU1NMUDF4cWotemtqUmFreVE3TF9FZGpsbUxYeFBkaFN1d1owOGFLOV9hWkR4SWpndUNjTEFGdE1BbkYyTmdyZEd5RFFkVXMxLU8xSkR3VFhsLVY0UFR6TXpKSHd3ZmNRTXpXd1FkdHZSY0NXdkczS2pMM25wRUl2My05bVJiZS1yWHpRVV94VWJBSlBLcEQ1aUVJclg3eWN3?oc=5",
       "s": "Chosunbiz",
       "d": "2026-12-18T15:28:00+00:00"
-    },
-    {
-      "t": "[금주의 키워드] 그림자 증시",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RN2lGRnJqcWNmc1lleUhQelpfT09XVWtvRlhBZ3hKUjhnTEZaczB4aUx1bUplR1lxcG9jU2pqMUFaQ3h2MDVOUHFKaE9la3FScU9mS3Z3?oc=5",
-      "s": "중앙일보",
-      "d": "2026-12-18T15:23:00+00:00"
     }
   ],
   "asof": {},
