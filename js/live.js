@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T16:30:34+00:00",
-  "quotesAt": "2026-12-18T16:30:34+00:00",
-  "newsAt": "2026-12-18T16:30:34+00:00",
+  "fetchedAt": "2026-12-18T16:45:34+00:00",
+  "quotesAt": "2026-12-18T16:45:34+00:00",
+  "newsAt": "2026-12-18T16:45:34+00:00",
   "quotes": {
     "kospi": 5150.48,
-    "spx": 7296.78,
+    "spx": 7306.11,
     "nikkei": 60482.35,
-    "vix": 18.25,
-    "krw": 1341.64,
-    "gold": 3664,
-    "wti": 81.07,
-    "dxy": 106.33
+    "vix": 18.07,
+    "krw": 1341.28,
+    "gold": 3666.4,
+    "wti": 80.79,
+    "dxy": 106.3
   },
   "daily": {
-    "spx": 4.63,
+    "spx": 4.76,
     "kospi": 2.2,
     "nikkei": 1.2,
-    "krw": -0.85,
-    "dxy": 0.27,
-    "gold": -1.89,
-    "wti": -0.54,
-    "vix": -10.45
+    "krw": -0.88,
+    "dxy": 0.24,
+    "gold": -1.83,
+    "wti": -0.88,
+    "vix": -11.33
   },
   "news": [
+    {
+      "t": "일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvWUhsUlBGclh6QmJnVjBiNFZQZkRiUHRtemVGWUhUWV9qZjctMV94VVRkT1B1UjRRaGpKbHp3TTZ4ZjZNUEJ2VDBYMVBwUXIyZEl0ZlNadXhqNzJRdnV2dWlDbERPWWhNOWlrU1lqVnZCZmdqeUE?oc=5",
+      "s": "YTN",
+      "d": "2026-12-18T16:38:00+00:00"
+    },
     {
       "t": "해싯 백악관 위원장 \"트럼프 대통령, 곧 연준 쿡 이사 거취 보고서 검토\"",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ZGdya3ZpOGk0RWJJRlNnNTRPZjg3eEt2cy1sNy1JNzhqNEhjbktBVU1QdkZxb3YyVi1yd3NyRll2aEdwUy1CNkpXbGdwQ29FTWpIZW5YWmN3X3RvSDZmeVpaWHdoVnZUdVIwOFg4ZFE?oc=5",
@@ -55,6 +61,12 @@ window.LIVE_DATA = {
       "d": "2026-12-18T15:28:00+00:00"
     },
     {
+      "t": "[금주의 키워드] 그림자 증시",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RN2lGRnJqcWNmc1lleUhQelpfT09XVWtvRlhBZ3hKUjhnTEZaczB4aUx1bUplR1lxcG9jU2pqMUFaQ3h2MDVOUHFKaE9la3FScU9mS3Z3?oc=5",
+      "s": "중앙일보",
+      "d": "2026-12-18T15:23:00+00:00"
+    },
+    {
       "t": "식지 않는 AI 투자가 물가 자극…뉴욕 연은 총재, 추가 금리 인상 시사｜Global Money Club",
       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpSlpoa09DZmdBVUV2RDV3Q1hycF9LdXNhaUMxOTFJUUFDODEwRjJ2Q1doRmdPbGptYmFaZHRzWlZaU3BleWZYZklZREZoVTZ2YVJqVGtFblU5cFU?oc=5",
       "s": "중앙일보",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxZ3QwOE96M0sxWDFtZW9WZVNJa2VpZnRWQnRibmNZRDRkb0ZuTnEzaDV0amlSTEVyWnVfd05oaTVvNTktSU1SQ19NTlZxamx0dUZJT1ZUQ1R0ZUZmeFl5UDUycldRLWdEOHp6dXdQQjQ?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-18T15:00:26+00:00"
-    },
-    {
-      "t": "[김대호 진단] CPI 물가지수 5년만의 개편...마라탕 충격?",
-      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYlhUdk92bWZnUnBTNTV2bFltR1hDMmVoYnJKRWJ1UFJuLXZkQW9ENWVOdnAtTl91VE1STUdJYVJDODJpTDJTcWhha1czYTBsSXlYYTZPbmM1Q2xidHJTUDdSR3NLLXNRZEhrWVJSbEFvYTZqdEExclFubHhMTDhuLWtBZGg?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-18T15:00:00+00:00"
-    },
-    {
-      "t": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...마이크론, 사상 최대 실적에도 6% 급락·반도체 랠리 제동",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2YXk2SmhZWXZiSHN3eXFPMm8xWlFWekVLc0R1S2JwbkZpdXQzaVJyeHE4ZXhvYUI2eUNmc3BhU2ZZN2h2X05ON1Z2NFU2RTdQb1FsZDdZazhVY1Et?oc=5",
-      "s": "뉴스핌",
-      "d": "2026-12-18T14:09:00+00:00"
     }
   ],
   "asof": {},
