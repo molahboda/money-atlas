@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T19:45:34+00:00",
-  "quotesAt": "2026-12-18T19:45:34+00:00",
-  "newsAt": "2026-12-18T19:45:34+00:00",
+  "fetchedAt": "2026-12-18T20:00:34+00:00",
+  "quotesAt": "2026-12-18T20:00:34+00:00",
+  "newsAt": "2026-12-18T20:00:34+00:00",
   "quotes": {
     "kospi": 5150.48,
-    "spx": 7298.26,
+    "spx": 7305.48,
     "nikkei": 60482.35,
-    "vix": 17.76,
-    "krw": 1342.53,
-    "gold": 3670.4,
-    "wti": 80.63,
-    "dxy": 106.29
+    "vix": 17.56,
+    "krw": 1341.52,
+    "gold": 3671.1,
+    "wti": 80.78,
+    "dxy": 106.3
   },
   "daily": {
-    "spx": 4.65,
+    "spx": 4.75,
     "kospi": 2.2,
     "nikkei": 1.2,
-    "krw": -0.79,
-    "dxy": 0.22,
-    "gold": -1.72,
-    "wti": -1.08,
-    "vix": -12.86
+    "krw": -0.86,
+    "dxy": 0.24,
+    "gold": -1.7,
+    "wti": -0.9,
+    "vix": -13.84
   },
   "news": [
+    {
+      "t": "연준 해맥 \"내년 추가 금리 인상 필요\"…트럼프 \"연준에 실망\"",
+      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rTkQ1Mzc3YWd3OUg2cU5HcjdIaHNuQVVGVXI3aFc0TzJ3d3cxbDZURnFrXzQ5Mkt5TDlNUHhkV05PVDhnTG5FUzJsZlVUZmVU?oc=5",
+      "s": "블루밍비트",
+      "d": "2026-12-18T19:43:43+00:00"
+    },
     {
       "t": "외국인, 반도체 투톱 5.3조 팔았다…개인·기관은 삼성전자 매수",
       "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTaWp1eHhweWgzbWxHWTE5UHlMMlRfdGN1bG9ORExQVjYxcmN3VlptYnpLQ1diaVp0ODNLekR0OVZJdC16NDIyejB1NkhfM2RpTU1kc2JKQm95ZVEzUkE?oc=5",
@@ -74,15 +80,9 @@ window.LIVE_DATA = {
     },
     {
       "t": "일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준",
-      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvWUhsUlBGclh6QmJnVjBiNFZQZkRiUHRtemVGWUhUWV9qZjctMV94VVRkT1B1UjRRaGpKbHp3TTZ4ZjZNUEJ2VDBYMVBwUXIyZEl0ZlNadXhqNzJRdnV2dWlDbERPWWhNOWlrU1lqVnZCZmdqeUE?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEdGZJVUFLVGJPUGRwSUNTN0FlZU9SUkU2MDkxWG44akdxMlM0WGdTSy1fVTRQVnp5dDNIMFZ1MUFqOXRZQkRJNENtcHV4ZGVqS0xyYlpYOEt1Wmt2UEE?oc=5",
       "s": "YTN",
       "d": "2026-12-18T16:38:00+00:00"
-    },
-    {
-      "t": "해싯 백악관 위원장 \"트럼프 대통령, 곧 연준 쿡 이사 거취 보고서 검토\"",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ZGdya3ZpOGk0RWJJRlNnNTRPZjg3eEt2cy1sNy1JNzhqNEhjbktBVU1QdkZxb3YyVi1yd3NyRll2aEdwUy1CNkpXbGdwQ29FTWpIZW5YWmN3X3RvSDZmeVpaWHdoVnZUdVIwOFg4ZFE?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-18T16:21:41+00:00"
     }
   ],
   "asof": {},
