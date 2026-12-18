@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-18T16:15:34+00:00",
-  "quotesAt": "2026-12-18T16:15:34+00:00",
-  "newsAt": "2026-12-18T16:15:34+00:00",
+  "fetchedAt": "2026-12-18T16:30:34+00:00",
+  "quotesAt": "2026-12-18T16:30:34+00:00",
+  "newsAt": "2026-12-18T16:30:34+00:00",
   "quotes": {
     "kospi": 5150.48,
-    "spx": 7288.06,
+    "spx": 7296.78,
     "nikkei": 60482.35,
-    "vix": 18.44,
-    "krw": 1342.65,
-    "gold": 3656,
-    "wti": 81.23,
-    "dxy": 106.35
+    "vix": 18.25,
+    "krw": 1341.64,
+    "gold": 3664,
+    "wti": 81.07,
+    "dxy": 106.33
   },
   "daily": {
-    "spx": 4.5,
+    "spx": 4.63,
     "kospi": 2.2,
     "nikkei": 1.2,
-    "krw": -0.78,
-    "dxy": 0.28,
-    "gold": -2.1,
-    "wti": -0.34,
-    "vix": -9.52
+    "krw": -0.85,
+    "dxy": 0.27,
+    "gold": -1.89,
+    "wti": -0.54,
+    "vix": -10.45
   },
   "news": [
+    {
+      "t": "해싯 백악관 위원장 \"트럼프 대통령, 곧 연준 쿡 이사 거취 보고서 검토\"",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ZGdya3ZpOGk0RWJJRlNnNTRPZjg3eEt2cy1sNy1JNzhqNEhjbktBVU1QdkZxb3YyVi1yd3NyRll2aEdwUy1CNkpXbGdwQ29FTWpIZW5YWmN3X3RvSDZmeVpaWHdoVnZUdVIwOFg4ZFE?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-18T16:21:41+00:00"
+    },
     {
       "t": "연준 윌리엄스 “AI 열풍, 금리 추가 인상 압력 될 것”",
       "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qYlZTNV9aYmI2RlJ3VnFHOHpuVGZlMDlRWlRMRld1Rm14c0pmS3pOUWg2am9XLUVBbExsWjVkenRLcExIZWJBV292R2d4RFpUZ3JIOXpISXJUc0dSaU1MSkFTR2pqN2Q5NThsUEs1eDZtdFE?oc=5",
@@ -71,12 +77,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYlhUdk92bWZnUnBTNTV2bFltR1hDMmVoYnJKRWJ1UFJuLXZkQW9ENWVOdnAtTl91VE1STUdJYVJDODJpTDJTcWhha1czYTBsSXlYYTZPbmM1Q2xidHJTUDdSR3NLLXNRZEhrWVJSbEFvYTZqdEExclFubHhMTDhuLWtBZGg?oc=5",
       "s": "글로벌이코노믹",
       "d": "2026-12-18T15:00:00+00:00"
-    },
-    {
-      "t": "해싯 백악관 위원장 \"트럼프 대통령, 곧 연준 쿡 이사 거취 보고서 검토\"",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBheWhnbU5rOXBjdy1pMVNVMmZxSkltcmVtR01KT05NaktGVU5ZZmtlcU1EZU44UVl6RVFWTjUzM3ZTM0tHdUJzYXY5VTNTR0pYNlp2SjZKTEtzZVd0aWQ4WlVCRUk5d0JSRGJKNTdUS05SZw?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-18T14:21:41+00:00"
     },
     {
       "t": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...마이크론, 사상 최대 실적에도 6% 급락·반도체 랠리 제동",
