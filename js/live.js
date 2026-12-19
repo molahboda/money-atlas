@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-19T23:30:34+00:00",
-  "quotesAt": "2026-12-19T23:30:34+00:00",
-  "newsAt": "2026-12-19T23:30:34+00:00",
+  "fetchedAt": "2026-12-19T23:45:34+00:00",
+  "quotesAt": "2026-12-19T23:45:34+00:00",
+  "newsAt": "2026-12-19T23:45:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -24,6 +24,24 @@ window.LIVE_DATA = {
     "vix": -14.67
   },
   "news": [
+    {
+      "t": "“삼전·하이닉스 싸긴 한데”…맥쿼리가 내년 AI 투자에 던진 경고",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tc1hWZC1fV2xLazk2VUR6TVpHbk5yNjVHQl9QWXg4Z0VzNHI1aDlXd3QybWppd2ZNeHZDZ3p1RHloOFZSMjdhbXlrQ3d0MjY3RUE?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-19T23:33:39+00:00"
+    },
+    {
+      "t": "경북도, 글로컬대학 350억 원 반도체·피지컬 AI 인재 양성에 투입…구미 첨단산업 연계 주목",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ScmxIS1V0OTBZZS01RVJpUlk3cmZ0UG5mb3NOR3dvU0x0U2JPdm1mbUI0V2p2R0VZRlRyYTd5NUVkeHlQdXJyQndhcXhBMjNPOGx3dERjMGxvOVpnV2ZpMlVFZmtiYjc3RUl3?oc=5",
+      "s": "미디어디펜스",
+      "d": "2026-12-19T23:29:33+00:00"
+    },
+    {
+      "t": "[굿모닝! 이 법안] 인공지능반도체 발전·진흥법 대기 중⋯“체계적 육성·경쟁력 강화”",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VN0hMWGt2VzlTak9wM2daa0pEYXV2UWxvTXFHdEt0LW9NLXRPdGhobmZUN2dYUkNiV0dTSVBIWVVUQndjak5JMXNwYU11SXRXLXRfdFlEdkJIVDN5cXRRSWFUOHA5YXk3dFNPZw?oc=5",
+      "s": "굿모닝경제",
+      "d": "2026-12-19T23:22:44+00:00"
+    },
     {
       "t": "경상북도, 반도체·이차전지·로봇 국비사업 직접 기획해 내년 본격 건의",
       "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUQ3UyVnBXdHJFQXZhR2IzclYzT2hWYVN5X19iLUhxQmJqbF9GNTdacXhoaU1rRUN2OE5jaUZ0NTRZLVE4MndsaGdMa3psSy1JYVBJ?oc=5",
@@ -56,7 +74,7 @@ window.LIVE_DATA = {
     },
     {
       "t": "[청년 가격표] 직구 가격 정하는 세 숫자...환율·운송비·면세 한도",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aVnpYS3FSMldncHJnOE1uWnhnSkZQZ1JxMFBYLVdvV3JRRDhYWnhVSzdRaEVDWmlTOC1uclVJb25ZTkdvMVhPemhNX0pHZW1TSDB0dWFLbFRhZGNLaGotdjBCRDgwWjd6cFE?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wUnNvaF9EYkk3WHNsUHBoMTlTRU9TNjFHSmp5MXJUR01aaXVkTGxwLS02ZkhpWkkwdUJSUFpsNUM0YURDZVozd0RQdlRaTS04VlJ6Tjl0a2wyNjUxN1A3ODRJMUhncW8?oc=5",
       "s": "청년일보",
       "d": "2026-12-19T23:00:01+00:00"
     },
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RVTd2UWgzRVlmdURmcC03Vy13dGpYbzUyakhLUExwcXZzQ3NUNEhzRDlmaXRrYU9hcElZWDZmSFVjN2ZTZmFmUElOcWdwc28wOEluTnRFN0FWdVg3UnBYc9IBeEFVX3lxTE8xLXYwMGdkd0RFMW5oQ3hHLWctQ3RyZkh6bXR4S3h0dE44SEFnckpBamdqTkFmMmtzeDRJLVlZY1d0bHpJMjdHcFFuQjUwYThad1RpeDlYTV9pTlB3ODdlUlBnUmlodlZBX21UNVpDS0JWRHBjcUQ5bA?oc=5",
       "s": "뉴시스",
       "d": "2026-12-19T23:00:00+00:00"
-    },
-    {
-      "t": "[글로벌 주간 브리핑] 중동은 다시 불안, 미국은 빗장…반도체 호황에도 드리운 먹구름",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jaXZ2YkRmUUNJUjRDNmx6Y3hCcnk1bTVGaWp6Q1o3T1duYXgteEtMQnFZemppN0NWRVNFalh5bkpRcnNjNVdRREJnMng4Q1hTNzV5OEFJTEZiNVBGOW9Tbi16U3RjNjBMdHc?oc=5",
-      "s": "월요신문",
-      "d": "2026-12-19T22:52:25+00:00"
-    },
-    {
-      "t": "코스피 5000선 위협, ‘마이크론 쇼크’보다 먼저 왔다… 진짜 방아쇠는 통화정책",
-      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb0hEMnJlel9BUkpuZUFVZTV5T3o2MXBYa1VhT3dLNkNiSzJ2cEZEbC1raktIWFVYUFBFUF9Xcm1IWjZTQXVtaS1NUmQyZUc4TzJnMDJqemRzTU5wcVp2Q09FVERXMmsxYi1rcS1yWVJMRmhJME5mcDJvdDRiRld5aFVn?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-19T22:41:05+00:00"
-    },
-    {
-      "t": "\"개미들 더이상 물타기할 돈도 없다\"…외국인 11일째 '팔자' [분석+]",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14bXhTOWhwVlhJM1NnQ2JqYmVFVTN0RTVIc1ZjNTh4TUJ4ZlFwdHlCT0ZIMzFTVFpGWjZXVW9WX0Fmam5QZUx3RWphaUlpZUtOT1E2Y1ZBX2lUZw?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-19T22:39:31+00:00"
     }
   ],
   "asof": {},
