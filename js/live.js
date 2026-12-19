@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-19T23:15:34+00:00",
-  "quotesAt": "2026-12-19T23:15:34+00:00",
-  "newsAt": "2026-12-19T23:15:34+00:00",
+  "fetchedAt": "2026-12-19T23:30:34+00:00",
+  "quotesAt": "2026-12-19T23:30:34+00:00",
+  "newsAt": "2026-12-19T23:30:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -24,6 +24,30 @@ window.LIVE_DATA = {
     "vix": -14.67
   },
   "news": [
+    {
+      "t": "경상북도, 반도체·이차전지·로봇 국비사업 직접 기획해 내년 본격 건의",
+      "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUQ3UyVnBXdHJFQXZhR2IzclYzT2hWYVN5X19iLUhxQmJqbF9GNTdacXhoaU1rRUN2OE5jaUZ0NTRZLVE4MndsaGdMa3psSy1JYVBJ?oc=5",
+      "s": "CBN뉴스",
+      "d": "2026-12-19T23:21:30+00:00"
+    },
+    {
+      "t": "경상북도, 글로컬대학 4곳! 350억 원 재투자해 반도체·피지컬 AI 인재 양성체제로 재편",
+      "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fRUFITTFVaDZkd2VnRUx6b2FRR2UyUEQxT2NlYnV5dEd3QUlyYk45WUxjN1BOR0J1M1liWlhOSEduWGF0a0hVUW1hZWlzajIxeXBV?oc=5",
+      "s": "CBN뉴스",
+      "d": "2026-12-19T23:16:01+00:00"
+    },
+    {
+      "t": "[2026 증시 실록] 4월호 국내편 | 코스피 한 달 30% 반등…휴전 기대 위에 '57조 삼성전자'",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ibkd6NThrZDhWRjNoV3dDZS1rc0FFc05CdFQ1eVZKVk9XOXZpQlkwNTBhTWlWb21zS1JJTjNlUERYSHpSWGVqc2ViUEdQZjA5SGdsYUpodzUxRmVyYTdIMg?oc=5",
+      "s": "https://www.theconnectmoney.com/",
+      "d": "2026-12-19T23:15:00+00:00"
+    },
+    {
+      "t": "경북 글로컬대학 4곳, 350억원 재투자해 반도체·피지컬 AI 인재 양성체제로 재편",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KZGpkZmpNWFYzZnVjY3ZQYTYtNlJJcThrZlNXbFJfdi1mSlhZV2xTOExtcFA0YVNMZWNDTWRtRXMwbDVjeXJlNEpidUFjV3JXNC1EV2plbEhRc1IzUlc5WHFvN0RfbDEwa2t5VlVn?oc=5",
+      "s": "서프라이즈뉴스",
+      "d": "2026-12-19T23:09:11+00:00"
+    },
     {
       "t": "수출기업 '고환율 수혜' 옛말…\"원가부담이 매출증가 상회\"",
       "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE15RFVqaFZtbXdfUXpadGxlMHRtb1R2RTVMR1Y1LVo3djZ0NmVpTGV2U3Z3LTZ5UnhFYjNRcnc5dFNvYmFBSllMejV4dGREQmFQSkoyc2xCMXc4aG5GZGdvSlkzVFBVUmFvMGx4SEQ4b0l6QQ?oc=5",
@@ -59,30 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14bXhTOWhwVlhJM1NnQ2JqYmVFVTN0RTVIc1ZjNTh4TUJ4ZlFwdHlCT0ZIMzFTVFpGWjZXVW9WX0Fmam5QZUx3RWphaUlpZUtOT1E2Y1ZBX2lUZw?oc=5",
       "s": "한국경제",
       "d": "2026-12-19T22:39:31+00:00"
-    },
-    {
-      "t": "금리 인상 충격 9개월 뒤 최대…내년 봄이 두렵다[고금리 경고등]③",
-      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FNzVrTHJNNFZaaldQZFhFZ3NBSUlybk4tVVc3bHZkb2ZiWGxNdkZEeGN0MlBlNUphM21yNkYxTHRiaG5xNEJkOENHT1FGQ2tTVDkxcnk4S0hNM0hHNUJkaWZ3?oc=5",
-      "s": "뉴스1",
-      "d": "2026-12-19T22:33:17+00:00"
-    },
-    {
-      "t": "150조 빅딜까지 등장…삼성전자도 뛰어든 ‘빛의 반도체’, 수주·M&A 경쟁 본격화 [칩칩팹팹]",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBocEdmYUdvS2Fqb1hoeU11NDU5QTZLZDJPZDRLRS14YnBhRG5oa0t6bERLNlQ1R3BJbFpaQkdBR3M1c1Jia2pFZDNHRFJKaHJnZ0VtWVNn?oc=5",
-      "s": "헤럴드경제",
-      "d": "2026-12-19T22:30:04+00:00"
-    },
-    {
-      "t": "'산타랠리' 시동 거는 코스피…증권가 \"5800선 간다\" [주간전망]",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wMmN1a0owUEJLX1o2Rm9jSEw1RG1rdnoxanBYOTRVWXIyU2V3a3ZXVFZOLWttazNoZ1doX0lLZWJFaTRBMlBvTXIyeFVlbnR3cVh2T1R0RHM1QQ?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-19T22:26:07+00:00"
-    },
-    {
-      "t": "AMD·마벨테크놀로지, AI 반도체 판도 흔든다…2027년 성장 경쟁 본격화",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGUU9zZmRWQTMyVXdRVXAwR1c4UmY4TlRuVUpweXlEZ204NGViS1BQeUkzYWNrWHA0WTVBUUhqNGhIYmwxeUJKa01DNTNDalJJQU5yVVFRNFhocUJRR3BUQjdrYVVfbDA?oc=5",
-      "s": "제민일보",
-      "d": "2026-12-19T22:19:49+00:00"
     }
   ],
   "asof": {},
