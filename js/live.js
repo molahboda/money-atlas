@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T02:30:34+00:00",
-  "quotesAt": "2026-12-20T02:30:34+00:00",
-  "newsAt": "2026-12-20T02:30:34+00:00",
+  "fetchedAt": "2026-12-20T02:45:34+00:00",
+  "quotesAt": "2026-12-20T02:45:34+00:00",
+  "newsAt": "2026-12-20T02:45:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -24,6 +24,12 @@ window.LIVE_DATA = {
     "vix": -14.67
   },
   "news": [
+    {
+      "t": "美 10년물 국채금리 5% 육박…ECB 금리 인상에 유럽 국채금리도 급등[디브리핑]",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EcmpkMi1oeFlwMXRkYnUzbDExejVneFJSZmIwRGEyRldHbVVCVWRZOGtoUW1PbmNpbGZydE16cVlVSGZwWk1MRVZwcUJUN2xtUHBaMzRR?oc=5",
+      "s": "헤럴드경제",
+      "d": "2026-12-20T02:35:00+00:00"
+    },
     {
       "t": "영남이공대, 직업계고 학생 24명 반도체 직무교육 전원 수료",
       "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GSGFSX0E3RjlYNnd5dlNWTjZOY2NUOWpTb1Z1YzIxVjQ4MnBoV2VSZFY3bVFkVjJpdkt1ZWNmbnVjenZQUmc5Tks2d1JySkVINXFKbG03b2M?oc=5",
@@ -55,6 +61,12 @@ window.LIVE_DATA = {
       "d": "2026-12-20T02:00:00+00:00"
     },
     {
+      "t": "사활걸린 AI반도체 대전…삼성전자, 테일러 팹에 ‘승부수’",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01OFNkRkVwbFNYcmNYRkY0OGh4N0V1MWNhTUJ2SG1JdGNrZWNMMzRWWFNOVGZ3WV94SVBaY3RWR1JkQl9iakI3a3VBSkRwREZsQ3pzb21FRVlUU1VQWm81QQ?oc=5",
+      "s": "메트로신문",
+      "d": "2026-12-20T01:59:10+00:00"
+    },
+    {
       "t": "반도체가 벌어온 576조 원, 국민의 지갑은 왜 여전히 가벼운가",
       "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mU3R5RFBPTEJ2c0U2RFZla1NIRlVRZmdYQnVyXzNIbk9JM3c2anppVmNPallOVTB2SGJ3ZHVvOS1xMHpZUjJ2azlpT0M3bUNJUkdPLWRVMUNKdnFvWFVlTzJ3?oc=5",
       "s": "시사매거진",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rV1Z4SnJUME9IckhibDdLMnB1OG9sMGNzZ2g5LUd0ZzZkeGg5NjlyN0VWVTY5Ym1nOFFOdndLbzlTMDFQdTdaRm1QemhtT2hMdDZUd2U5RFZKWW5XTWZKWHZ1d1Q?oc=5",
       "s": "매일일보",
       "d": "2026-12-20T01:44:04+00:00"
-    },
-    {
-      "t": "외국인 11거래일째 ’팔자’…내년 증시도 최대 변수",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qMFhIOXBuSEpkdEFkUjB0TU81bFh6eUhsMzc4X1h4WU1ZaE90Z1NXUjlZaW0tVmhxMVZvYXN3QWxsdGJkQmw3UWZZOFFOQzhGTGhIdk4xREM4SExtMjJ1bDEwOXRwT1U?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-20T01:35:00+00:00"
-    },
-    {
-      "t": "반도체 쏠림 줄어든 ETF 시장…하반기 해외·혼합형 확대",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tWDd2SktJSUoxNWh4WVFwa1RTQnhMazcwNkpLZjRGU3d0TVNFM2MwbS1RaFBjSnc2dTh6RHVvMl9kbkhsNmQxTFgybXZTWUpLelptaGZhRWFWdFZRWkZSTE50ZTM?oc=5",
-      "s": "서울경제TV",
-      "d": "2026-12-20T01:27:21+00:00"
     }
   ],
   "asof": {},
