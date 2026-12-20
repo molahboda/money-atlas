@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T06:45:35+00:00",
-  "quotesAt": "2026-12-20T06:45:35+00:00",
-  "newsAt": "2026-12-20T06:45:35+00:00",
+  "fetchedAt": "2026-12-20T07:00:34+00:00",
+  "quotesAt": "2026-12-20T07:00:34+00:00",
+  "newsAt": "2026-12-20T07:00:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": -14.67
   },
   "news": [
+    {
+      "t": "코스피 대형주 약세 속 중소형주 강세…순환매 확산",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uSkI1YXVlV0RsZ19Wdy02YnJTSXY2ZjFoVDVYRnRHTXJ2ZDhyOVZ2aXhxYndYaEFBclo1dERFNXp5SGdDLVk3eDBKRWxkMHBOVlh6bDczT2NUTnpuaW5Ma0Vlb0VZRXpWZGVOWl9aaVHSAXRBVV95cUxPY0Z6aVV4QW1qdzZERTl3emw5MTdvbTgwYTJOUjZJd1RjQkVROVNDVTM5c3JzUFFiaXBjNEtTclRGeW1VZzB6RGJFVmY3Vnd1Qk9VMDktOTFmTU1YRV81UmlzM0JpdmM5blFvTVIxejcyOHlIYQ?oc=5",
+      "s": "산경투데이",
+      "d": "2026-12-20T06:47:56+00:00"
+    },
+    {
+      "t": "코스피 드디어 반등하나 했는데...심상치 않은 월가의 경고 [자막뉴스]",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVWTdBWXBPcVZ5bC0wWjNLNGw5bkMxVkdTZUFEbXVCRy1aRW5LZ2kyMDJOUHR4UWpzcW1LTWFGWUxqZVc2Zkp5SEkxSzB4SklUWTc1V0UxQ1pQTXQ2UVE?oc=5",
+      "s": "YTN",
+      "d": "2026-12-20T06:40:00+00:00"
+    },
     {
       "t": "경북, 반도체·이차전지·로봇 국비사업 직접 기획해 내년 본격 건의",
       "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBncEhpQW9WSkk0RWd5ckI3enN0TndzTzA5aHdIb3VudTd2VmNBSkx5XzNjWHdNai0zbFBoUlVEeHRmOFMxRnZidzA2VkplNzBac3lpYW42V1psME9RN29YTV9pS0l4Zw?oc=5",
@@ -55,6 +67,12 @@ window.LIVE_DATA = {
       "d": "2026-12-20T06:08:00+00:00"
     },
     {
+      "t": "아베노믹스 잇겠다던 다카이치, BOJ 금리 4번 올려도 침묵…왜?",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZDVhUFU3STRDNWFmU09idWp1djJrNkM2WjBnT0otOGNSeG1KYlVod0Y0YnNTWDV0UUZxZTZETG1Ha085YmNYc0FBSW9mWjRmdWR0NzNScGxaSWdrRGR4cm9mS21iUWZyaUlCMXFIZWRIZi1YVkRUM003V1FyX3MycQ?oc=5",
+      "s": "이데일리",
+      "d": "2026-12-20T06:02:17+00:00"
+    },
+    {
       "t": "[2026 증시 결산·上] 치솟고 무너진 ‘롤러코스피’…기록적인 격동의 한 해",
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PbzJtM1d2ZjlLcHpreWs2Q1A4QV9ocjRRcDdTUmxnNTNtTDB0c194U1NuSG5OM0VnYlJ4V0ppVWV5WlNmV21QZGs3c1hpWFdvX0VEakNQekZ5b2lGR2p3Tw?oc=5",
       "s": "메트로신문",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRaURpNXc5VU5oeUZJMnZFVGRQWjFzSWVYTXNGc1NoX2w5WGRuaDhYSjRZSnB3aHppV0ZIbU8weGRpX25iX29NRDAwZmtvZWNFdHdvbFZ6R05HdFlpbEhrZjJ6M3U4aWRX?oc=5",
       "s": "www.ebn.co.kr",
       "d": "2026-12-20T05:53:51+00:00"
-    },
-    {
-      "t": "[뉴욕환시-주간] 연준만 뚜렷한 매파 성향…日 연말 틈탄 개입 경계",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Bb3pGdzZWWHY3SWh6LUhTUW5hQUxoWGg0V2p6ZzFvYkhNc2pEbVVnZENGX0YtS0pOZDN1Tlg2T0dYMmhHV2NPQXBKTExQd3BzODJxMkJCZmpyeEVjc3JwaWRaVnRFV2Jkdm1IYVRpbVdOZw?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-20T05:51:05+00:00"
-    },
-    {
-      "t": "IT, 물가 안정 요인에서 압박 요인으로…한은 “칩플레이션 여파”",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE44a0RrdjNMbVhhNC11MVdDRzBKV1k2VmxhSlBnSGdTRTdaOFN0Y1piMThmWWpmbDlsVkk4cEprV2lDYTA0QXM4UnhhbEo5VWhBUDRXYlgySVRQQ0tPQjQtOEFidkhZOGppYk1lX2tOV0lsQQ?oc=5",
-      "s": "한겨레",
-      "d": "2026-12-20T05:48:00+00:00"
-    },
-    {
-      "t": "긴축 지속해도 2028년에야 물가 2% … 한은, 반도체發 인플레 경고",
-      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93bEJ2ZWp1WlhXakotTjJITUZPZFo2b0ZWT1pWSGVpU3FNdnQxUmYxbFFKWUlqS1phY2w5NmJGZlBHZDlLeG9MU2g5QmQ4TGZudGt5eVpPU1hyZzdaN1JOclZfemNBUHZvTVhWOTgxaDRQU3RPTXRWU0w2a9IBgAFBVV95cUxNWmhfaWZ1QWVDbU5hLUlKalIxU0JkcDFiTTdZdGl2VFlPbVFoeE9mX2NZdjIzWmhzWlNZQnNKcjBpcGt2UFNxSUZhS1JBa1oxRGFHOVVtMG56ZmI1UFhPRjhKTWN5VmZOYXE3Z0VWUnhfaU9YNkFDUXZzZ3kwczJMXw?oc=5",
-      "s": "뉴데일리 경제",
-      "d": "2026-12-20T05:47:52+00:00"
     }
   ],
   "asof": {},
