@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T03:45:34+00:00",
-  "quotesAt": "2026-12-20T03:45:34+00:00",
-  "newsAt": "2026-12-20T03:45:34+00:00",
+  "fetchedAt": "2026-12-20T04:00:35+00:00",
+  "quotesAt": "2026-12-20T04:00:35+00:00",
+  "newsAt": "2026-12-20T04:00:35+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -24,6 +24,24 @@ window.LIVE_DATA = {
     "vix": -14.67
   },
   "news": [
+    {
+      "t": "[해외토픽] AISI, 2027년 철강 관세 유지·강화 요구",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lX0ZWcWlvV0h2MUpMQ3NVcEFWeG5tbExsSUw2Z0gtVmNka2dCY0FaSzYxVDNPZVY5amxpTVczUnhjdFIxM21yTk5SMklIVDNBVjZqeGZyd3NjZnhTbjdPMHR6RDJjbFBhc2d3RA?oc=5",
+      "s": "페로타임즈",
+      "d": "2026-12-20T03:53:58+00:00"
+    },
+    {
+      "t": "한은 \"2028년 하반기 물가 2%대 복귀\"···반도체 호황이 변수",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3cjg3aXNSNGNJREtBakd6MlNOU1lMNk9MdVUxcEpldGt6NG1sX3k2aFdIZ0FrTmRGbXhGUFpNQ09QMlBXdkRiNnJDcGJPS2poWmpjUU1YTHpvT0xMTE55Z1FuN0VrV2o2WEE?oc=5",
+      "s": "서울파이낸스",
+      "d": "2026-12-20T03:53:30+00:00"
+    },
+    {
+      "t": "“전주시, 기준금리 못받는 공공예금…자금관리 혁신해야”",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5VGFnVmhhOHN6cko1bWhWRkdXQ3ptck1rODg2UDAzQnZIUjJmMUZGQ2t3a3ZMYnBLN2JnVnNMam01TTVYX0xncGNfSVZyRG1mZHl6S182QVI2Z0laTk83Q3o0R0F5YkNkakNocQ?oc=5",
+      "s": "시사전북닷컴",
+      "d": "2026-12-20T03:47:00+00:00"
+    },
     {
       "t": "전남광주시, 반도체 시대 도시공간 재편 방향 모색",
       "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95dmpFUGFzXzlCRkdvQUNLQ19HQ084T1YtOXB1WTdEVGVPWFZ2TTM1TnZRNFlHNFcxQkUydDBwbENObnRrMmR3RTZibVdrVWxOeDlHNEUtUlFjb3BTQmpQN09wcDBvajM0OFlCOEpQaw?oc=5",
@@ -55,34 +73,16 @@ window.LIVE_DATA = {
       "d": "2026-12-20T03:14:00+00:00"
     },
     {
+      "t": "금리 결정 독립성 보장에도…한은이 지방이전 반대 이유",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxYnA4bHNWeWROdXhZOUpBVUp2NWl3dk1lNGp1cWwxcEE3dEh2X3V1WlFOV3dXRXhwb1ZOdGtjSTYwMkxFWUljZmVvZlVsQWwxOS1zdlE0dUNXc21FNjZzNQ?oc=5",
+      "s": "메트로신문",
+      "d": "2026-12-20T03:11:01+00:00"
+    },
+    {
       "t": "[한미 정상회담]“무역적자 900억달러” 청구서…韓, 반도체 신규 투자·美 에너지 구매 제시",
       "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ya0dzTS1jLXBFV2FiUFp1WFd3cldCLVVYd1hiVXczVFRaUWtwcml5SWlUTzdTaDFkRHNfaWdCa3lsc2NwSUM0Sk5QSjJsUQ?oc=5",
       "s": "전자신문",
       "d": "2026-12-20T03:04:23+00:00"
-    },
-    {
-      "t": "전남광주통합특별시-의회-교육청, “반도체 성공” 한뜻 > 뉴스",
-      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1panR1UEhQLXFQb2JuQ0NvUk9TU0NXSDFmNk1vWHUzTXphc2g0cFAwcVktQkVDU0pnTnl0dHlhY3lvUHk0ZHJ5c0Jzdw?oc=5",
-      "s": "더코리아",
-      "d": "2026-12-20T03:03:30+00:00"
-    },
-    {
-      "t": "한은 “2028년 물가안정 전망…비용·수요 압력이 변수”",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VNk5qX0QtV3BrRVk4b0ZBcHhQRjBoNmRYcVg0SnhlcF9DT0MxT001SWV1Q0MtUWt6UnA4a2NLVDVZMGZrNWFQX0diNzNMYWhMeXBJeWplTmJNdjQ?oc=5",
-      "s": "KBS 뉴스",
-      "d": "2026-12-20T03:03:00+00:00"
-    },
-    {
-      "t": "한은 \"물가안정·고물가 국면 경계…반도체發 여유자금은 복병\"",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JZ25lT24yaHN5MjU0cUh4aUlIWm5lNS1ZNGNxRjQwM1FsS0I2M2hlQUNBWFlicEZJZU5GZ1cxaXEwZWdMZ3pYTmxfMzVERDhjY2hOeUd1Rm5XTkg4SngyZDhfQnpFTFlUdHkwbm1wbWo?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-20T03:00:25+00:00"
-    },
-    {
-      "t": "반도체 호황의 역설…금리 더 올려도 물가 안정 늦어질 수도",
-      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdHpiMWl2aW5mZzRVem1JV0hxRXpNVUlIQzRtOTVnZ2prRGdkUFFSSzREeFJoMG1ZcUpnOVhQRFBuUjU4Z2YyY3VXVzJncnI4SjNmQ3NlcmdOemJKb1UwSS00ZXV0Nm13OVo0VWh5RDNTeFkxOUQwcS1wbngwT2kyTA?oc=5",
-      "s": "이데일리",
-      "d": "2026-12-20T03:00:05+00:00"
     }
   ],
   "asof": {},
