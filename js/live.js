@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T07:30:34+00:00",
-  "quotesAt": "2026-12-20T07:30:34+00:00",
-  "newsAt": "2026-12-20T07:30:34+00:00",
+  "fetchedAt": "2026-12-20T07:45:34+00:00",
+  "quotesAt": "2026-12-20T07:45:34+00:00",
+  "newsAt": "2026-12-20T07:45:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -25,10 +25,28 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "금리 오르자 집값부터 꺾였다…日·호주·美 주택시장 '이상 신호'",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcVdQS0M4UXFObUtaUXZfSklCem9KMXg4UUgzOGFEWVgzY3k5bVViTmhvVFFuZzRHa2M4dUdER2ctcjd2a0ozcUJENXN4TXJQQktrR25ZZW9yZXk0bmUwdmZwTmFVck1WMTVVMGdPQmkyc0tLVGV1bFJ3VnRlWU9aQQ?oc=5",
+      "s": "이데일리",
+      "d": "2026-12-20T07:33:09+00:00"
+    },
+    {
+      "t": "트럼프 대만 반도체 ’중국산’ 발언…대만 공개 반발",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11b0h0d1lTZXVncmxnZFktbjZha3dsWnRwZ0J4bXhuZmRIS0JLQUVOVjJMRlhORXVYWTNYci0yelNMVjNwQVZDSUNNU0ZBbFBfRzlTdXRhOU84dGJSdnpsblZTNnd1Rmc?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-20T07:26:00+00:00"
+    },
+    {
       "t": "삼전·하닉 자사주 매입에 코스피 큰손 된 기타법인…올해 89조 순매수",
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xdFpOMHNsZEJOcHJCQ2xTUVJDejY1SzBDLVZLOG4ycU5CVHZ6RkFObjlwWndRMnRTUHpsQldDc3lzRVVDM3FxWDNvNF8tdC1yTW1lOFlCM1ZzZlRCMGY3YtIBeEFVX3lxTFB3bkdsS2tLcTFubDV6NVM2QV93ZXdZcWtlMTlxSnBRbjN4VzNGVGlvSzRiUG9yUFJtemRLXzJVRFptamVocHZ3MVd0QzllcENLUXRtMEl3TGhjZnk5ZWlYZm9ONnZwQkxKd3hDa1NGYW1Pek94RGdSeQ?oc=5",
       "s": "뉴시스",
       "d": "2026-12-20T07:25:45+00:00"
+    },
+    {
+      "t": "대만, 트럼프 '반도체 생산지 대만·중국 혼용' 발언에 공개 반발",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUOE5sS2pPaFdJTGtLNmtEMzFBdW5KNUc3UmhNZ0Qxd0JGWVBHSjM0REM2VlZ3ZWUzWmgtQ2tlOGJVS2R5UVdEQ1RmRGdrREMxVWxpSFV4ME52TllTU3MtckVuV1NfTmVOSWdRblRYWEl6MTdVcFHSAXZBVV95cUxPTWF0d1ItT0pKOTlqYVFyUXRBR1lQQldKcFdfUkpSd1RjY3NJcENIMkdxVjhtNzJVOTlSS2JuV012Q0JLMld2OGx4Ni04el9tcU04cnRLVGZNVWFNS2FjeWI0ZWdHYzNZRUhRV2h2bGtuRkNPa25n?oc=5",
+      "s": "MBC 뉴스",
+      "d": "2026-12-20T07:23:51+00:00"
     },
     {
       "t": "경기도, 시스템반도체 기업들 글로벌 시장 진출 가시적 성과 확인",
@@ -49,12 +67,6 @@ window.LIVE_DATA = {
       "d": "2026-12-20T07:08:10+00:00"
     },
     {
-      "t": "대만, 트럼프 '반도체 생산지 대만·중국 혼용' 발언에 반발",
-      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkYkpBMFFvMHdKZWsycGZreTNEWGkxYkppeHlfUWFCZC0zaU5fWXFkOWdlZ1ZLay1uLWdkOFFuTlR3Q2tJODF1OHA2QUg1OWtsVWdFNjBabU5jNmJJdWoyaGF4aXVRU0ltQ3lLYXlPWG9OWWZR?oc=5",
-      "s": "연합뉴스 한민족센터",
-      "d": "2026-12-20T07:06:08+00:00"
-    },
-    {
       "t": "[주간증시전망] 반도체 악재 선반영, '5천피' 수성···산타랠리 가능할까",
       "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFSHNFY2dTSlJJLWVJRlJTLTRKYWVjNTRsVGJNdlYtVkZNTWRtWmNONURnN1BOVzVGZlE0TVVXRWlBN1JnREhlQkdiOWZ6MG9SMjlRMG9mNEw1a0pBYXQwbVZFQjF1VHo5NEE?oc=5",
       "s": "서울파이낸스",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVWTdBWXBPcVZ5bC0wWjNLNGw5bkMxVkdTZUFEbXVCRy1aRW5LZ2kyMDJOUHR4UWpzcW1LTWFGWUxqZVc2Zkp5SEkxSzB4SklUWTc1V0UxQ1pQTXQ2UVE?oc=5",
       "s": "YTN",
       "d": "2026-12-20T06:40:00+00:00"
-    },
-    {
-      "t": "경북, 반도체·이차전지·로봇 국비사업 직접 기획해 내년 본격 건의",
-      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBncEhpQW9WSkk0RWd5ckI3enN0TndzTzA5aHdIb3VudTd2VmNBSkx5XzNjWHdNai0zbFBoUlVEeHRmOFMxRnZidzA2VkplNzBac3lpYW42V1psME9RN29YTV9pS0l4Zw?oc=5",
-      "s": "데일리대구경북뉴스",
-      "d": "2026-12-20T06:30:33+00:00"
-    },
-    {
-      "t": "한미 '핵잠수함·마스가' 속도 내나..반도체·車 대미 투자는 부담",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SdEZwcDA2OEFmak1MRXFWNjBjc3I4alV0aE14UE5EM2doQ09vQmdHWEt3N3NYQlR1YzFyQmJjcjZfdXB4ajlKLXlfSjNyVzNhWjNQQUljUkZMcUxZZ0tFbGJIdEZsd284Vk1fRdIBckFVX3lxTE1yNjdDSnBRV2l6RGQtT3hLYi1iOFNRajYxdVpBaU5rVDRyQUJBdWRZY3VuLXVpSjB5aXdXM0dEcUdLZFBQelVGckJVY3U4R0c0aGY3Mk9DOHQ3UVZYeThaOUdBS1JFcDNTeUdCMUx1V2phZw?oc=5",
-      "s": "머니투데이",
-      "d": "2026-12-20T06:30:06+00:00"
     }
   ],
   "asof": {},
