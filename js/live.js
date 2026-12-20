@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T00:00:34+00:00",
-  "quotesAt": "2026-12-20T00:00:34+00:00",
-  "newsAt": "2026-12-20T00:00:34+00:00",
+  "fetchedAt": "2026-12-20T00:15:34+00:00",
+  "quotesAt": "2026-12-20T00:15:34+00:00",
+  "newsAt": "2026-12-20T00:15:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -25,64 +25,64 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "건설연, 반도체 공장 내 벽 사이 화재 확산 막는 기술 개발...150분 이상 불길 차단",
+      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCLUNURUYyVTRYWXNyUWFOYnFxMlA0MTVCbGJORFh5ZlNMQmRKdkFrbkhmYUNBTWM5dUF0eVdxalY2RzdJLXZ2ZE1fcnZoQQ?oc=5",
+      "s": "전자신문",
+      "d": "2026-12-20T00:03:53+00:00"
+    },
+    {
+      "t": "일본보다 저렴해진 면세점…환율 하락에 내국인 발길 돌아온다",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LNXQ3ZTZYQUdVRFNCbjA4czRzN080X0ZMVGhMeDVQc1BJaUFEYVhhd0RWdGpVQ2p4eEVYUmh0ZnNfZ1RsTWtoSGV5cklRa213cmZUM1lqdjN0cEtNVWVZblotOWc?oc=5",
+      "s": "서울경제TV",
+      "d": "2026-12-20T00:01:13+00:00"
+    },
+    {
+      "t": "(주간증시전망)'산타랠리' 올까…관건은 반도체 반등",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LT0tjOUhWM1pZUTUtdm92dEc3X00wOGtPaUF0OEQ3dVQ0YVVyVU42NWFQSUpIQTUwYlhiY09lUnhOOHZoYlZxQkJaSFB5Vi1RQ1NSZ2dKVm9BT3VtZG5MVw?oc=5",
+      "s": "뉴스토마토",
+      "d": "2026-12-20T00:00:00+00:00"
+    },
+    {
+      "t": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더]",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aalNETTJqSmIyX2N4OVp5bzlGSDFwdFNtVlo5Y0RjWjFTOGloTWdSVm9OWUI5bUloeVlURVh1eUZqTFF6S0ctdDYtMVhmUGlsd0RrcWkyaWNONXp1MlR3Y3Y3X1M?oc=5",
+      "s": "디지털데일리",
+      "d": "2026-12-20T00:00:00+00:00"
+    },
+    {
+      "t": "[이번주 환율] 1350원 찍고 1330원대로…외국인 매도 진정 여부 주목",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3N1dNQmI3blF3R0RxemFNS0h6NFByZURLUzNBaDkwUGZCbFBRa2pLVEZGbk41SzFVNTR3RHVoSTAybU5ZQlRPb01jWVJnY0ZoSWs2Rkx6dm9URWdRdVl5UUNtc1VoRE5EZmpRN1V6NW5PQQ?oc=5",
+      "s": "오피니언뉴스",
+      "d": "2026-12-20T00:00:00+00:00"
+    },
+    {
+      "t": "[이번주 증시] 연말 앞두고 수급 민감도 높아질 듯",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tZ2NnTnhRdnBodlplSjJqVDZma19IcGJlMXkwdkZ5Qi1POXlIUEpYQ3RmYWtTVDFSa2tSZlVvREQtOEF5cTNSTE5EaG1tRi1wdk9xODdrS0tKdE9QSzRiVmRPMFdOamZDaHF3czk3THl3UQ?oc=5",
+      "s": "오피니언뉴스",
+      "d": "2026-12-20T00:00:00+00:00"
+    },
+    {
+      "t": "[연말기획 / 반도체 호황의 몫①] 파업 문턱 넘긴 삼성, 왜 다시 성과급 갈등인가",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aVmQtRDFkODhxWmJaMk9MS0Zwa296WjdHYlQwdW9VdktLSE9WVTdzMlhNWHdmc1V4eDY4WVlmdTJaV0tZSVZVWlZuU2pCMFdYZUo2dlpTeU5yOXdpQmVmT2NtRmpGVEVXalE?oc=5",
+      "s": "서울파이낸스",
+      "d": "2026-12-20T00:00:00+00:00"
+    },
+    {
+      "t": "[위클리 재테크 레터] 주식은 반등, 집값은 하락, 금리는 인상…내 돈은 어디에 있나요?",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sRktWRXZ0OUpKVEl5R09JVl9MUEJKdlRvMjRlM1dDQVp1UHBCQkpuUTc3OFVEQ09jTThUSzlqWWRWTTFTOGJrYlJJbmplVDRmeUhHanRzcmhlUlhOWTFJeA?oc=5",
+      "s": "https://www.theconnectmoney.com/",
+      "d": "2026-12-19T23:57:00+00:00"
+    },
+    {
       "t": "호남 438만평 산단 확정·삼성 美 130조 추가 투자… AI 공급망 쟁탈전 격화 [위클리반도체]",
       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PV1pVTFlOd29PcFNHcU9SRDRpZXZ1Zl9XS0RINVVNZDdaX3dkbTR2S05aMlJJQjlPTGNCbmhjVUtSeTBNUHQ4eWtJOGo5a0lhYTlxTjhwLVQ4NXpYOUZiMVg0WnI?oc=5",
       "s": "디지털데일리",
       "d": "2026-12-19T23:54:06+00:00"
     },
     {
-      "t": "[다음 주 증시 전망] 마러라고에서 받은 '900억 달러 청구서'…정상회담 뒤 첫 거래일이 시험대",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80eW1xT0kwVFhDb1hnLWtiWVh0MVFxcy1RdTl1ekJYVzk1ZWt0eUZ0Z25NTTF0ME9RV294TVJTWnRLbWFVSGVKYlI4V1dYTXBUT3RfOE5SMlZtYWIyYjJoR0djUTQzcDNiYmVJM21ySQ?oc=5",
-      "s": "톱뉴스",
-      "d": "2026-12-19T23:49:55+00:00"
-    },
-    {
-      "t": "“삼전·하이닉스 싸긴 한데”…맥쿼리가 내년 AI 투자에 던진 경고",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tc1hWZC1fV2xLazk2VUR6TVpHbk5yNjVHQl9QWXg4Z0VzNHI1aDlXd3QybWppd2ZNeHZDZ3p1RHloOFZSMjdhbXlrQ3d0MjY3RUE?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-19T23:33:39+00:00"
-    },
-    {
-      "t": "유호준 경기도의원, 반도체산단 균형발전·왕숙산단 지원 활동… ‘올해의 의원상’ 수상",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvMGlCLS1icUlIbzN1YzU5ajhRTkNFSkt1cWptV1NHZ2M4OG5SYnFETW04MkUxQUVvTUZLLVV3eDhreW1lbHlKVVFwS2hjYndWaG9PR3J1WnlIb3AzZFA3OHR5RmhDSHN0U3c?oc=5",
-      "s": "천지일보",
-      "d": "2026-12-19T23:31:57+00:00"
-    },
-    {
-      "t": "경북도, 글로컬대학 350억 원 반도체·피지컬 AI 인재 양성에 투입…구미 첨단산업 연계 주목",
-      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ScmxIS1V0OTBZZS01RVJpUlk3cmZ0UG5mb3NOR3dvU0x0U2JPdm1mbUI0V2p2R0VZRlRyYTd5NUVkeHlQdXJyQndhcXhBMjNPOGx3dERjMGxvOVpnV2ZpMlVFZmtiYjc3RUl3?oc=5",
-      "s": "미디어디펜스",
-      "d": "2026-12-19T23:29:33+00:00"
-    },
-    {
-      "t": "[굿모닝! 이 법안] 인공지능반도체 발전·진흥법 대기 중⋯“체계적 육성·경쟁력 강화”",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VN0hMWGt2VzlTak9wM2daa0pEYXV2UWxvTXFHdEt0LW9NLXRPdGhobmZUN2dYUkNiV0dTSVBIWVVUQndjak5JMXNwYU11SXRXLXRfdFlEdkJIVDN5cXRRSWFUOHA5YXk3dFNPZw?oc=5",
-      "s": "굿모닝경제",
-      "d": "2026-12-19T23:22:44+00:00"
-    },
-    {
-      "t": "경상북도, 반도체·이차전지·로봇 국비사업 직접 기획해 내년 본격 건의",
-      "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUQ3UyVnBXdHJFQXZhR2IzclYzT2hWYVN5X19iLUhxQmJqbF9GNTdacXhoaU1rRUN2OE5jaUZ0NTRZLVE4MndsaGdMa3psSy1JYVBJ?oc=5",
-      "s": "CBN뉴스",
-      "d": "2026-12-19T23:21:30+00:00"
-    },
-    {
-      "t": "경상북도, 글로컬대학 4곳! 350억 원 재투자해 반도체·피지컬 AI 인재 양성체제로 재편",
-      "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fRUFITTFVaDZkd2VnRUx6b2FRR2UyUEQxT2NlYnV5dEd3QUlyYk45WUxjN1BOR0J1M1liWlhOSEduWGF0a0hVUW1hZWlzajIxeXBV?oc=5",
-      "s": "CBN뉴스",
-      "d": "2026-12-19T23:16:01+00:00"
-    },
-    {
-      "t": "[2026 증시 실록] 4월호 국내편 | 코스피 한 달 30% 반등…휴전 기대 위에 '57조 삼성전자'",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ibkd6NThrZDhWRjNoV3dDZS1rc0FFc05CdFQ1eVZKVk9XOXZpQlkwNTBhTWlWb21zS1JJTjNlUERYSHpSWGVqc2ViUEdQZjA5SGdsYUpodzUxRmVyYTdIMg?oc=5",
-      "s": "https://www.theconnectmoney.com/",
-      "d": "2026-12-19T23:15:00+00:00"
-    },
-    {
-      "t": "경북 글로컬대학 4곳, 350억원 재투자해 반도체·피지컬 AI 인재 양성체제로 재편",
-      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KZGpkZmpNWFYzZnVjY3ZQYTYtNlJJcThrZlNXbFJfdi1mSlhZV2xTOExtcFA0YVNMZWNDTWRtRXMwbDVjeXJlNEpidUFjV3JXNC1EV2plbEhRc1IzUlc5WHFvN0RfbDEwa2t5VlVn?oc=5",
-      "s": "서프라이즈뉴스",
-      "d": "2026-12-19T23:09:11+00:00"
+      "t": "[증시전망] 5000선 지켜낸 코스피...뒤늦은 '산타랠리' 찾아올까",
+      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iRFVfVU4zcE03andIcGxJbDIwdWlpbEU0UWdkbDJXUWdYd0ptUU1lSEhfdlJiV2NqY2otUzdpTWoxMWRQMlhPbl9NQlVxd3Vaalp1WDVwaHc5dFdCVTVzaGVYMDkxalpMZlNsRXp0YkNTblk?oc=5",
+      "s": "디지털투데이",
+      "d": "2026-12-19T23:52:07+00:00"
     }
   ],
   "asof": {},
