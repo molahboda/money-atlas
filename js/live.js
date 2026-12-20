@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T03:15:34+00:00",
-  "quotesAt": "2026-12-20T03:15:34+00:00",
-  "newsAt": "2026-12-20T03:15:34+00:00",
+  "fetchedAt": "2026-12-20T03:30:34+00:00",
+  "quotesAt": "2026-12-20T03:30:34+00:00",
+  "newsAt": "2026-12-20T03:30:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -25,10 +25,10 @@ window.LIVE_DATA = {
   },
   "news": [
     {
-      "t": "한은 “2028년쯤 물가 안정…유가·반도체 가격 변수”",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hZjNMNE96c1NzSHpOdEZiY1dkZnVuUWdrNEZlTE10YWlpcF8zQVAzUTFjUXo4NnBaUGtIa21OX0JtOEdTdkJyMHVVMm1feFRQUXJJbV9nYWhwSHc?oc=5",
-      "s": "KBS 뉴스",
-      "d": "2026-12-20T03:05:00+00:00"
+      "t": "[주간증시전망] 성탄절 앞둔 코스피…美 물가·외국인 반도체주 매매 주목",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yYlk2b2ZlQnd0TnVsUGtBMmRUNzFkQjU3Z2g4ejM4WFlkQ2JTZjhQb0dBZEI4MXA1cEh3cVZLNEEzZ0ZUbEVWYXhMQ1RrcHg2b0tnVHlTVlM2dw?oc=5",
+      "s": "브릿지경제",
+      "d": "2026-12-20T03:14:00+00:00"
     },
     {
       "t": "[한미 정상회담]“무역적자 900억달러” 청구서…韓, 반도체 신규 투자·美 에너지 구매 제시",
@@ -79,8 +79,8 @@ window.LIVE_DATA = {
       "d": "2026-12-20T03:00:00+00:00"
     },
     {
-      "t": "[기획]독일의 정체냐 중국의 재도약이냐…비반도체 산업 키워야",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IemwzWUxWakQwYlZNWThoY3lYQ0pQbnhHYk9xS016OHB4dkNrUXJKSUFhWWxibWJILVRjV1IwQnQzaFl6TW1HMnNNZHlWVC1UaEVOTTNWZ2h5ODJZMjBiOUhvdUc?oc=5",
+      "t": "[기획] 수출 절반이 반도체…‘한쪽 엔진’에 의존하는 한국경제",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NTEZQQTVCdHpaQTdkZ0drWGNuZml5RWRxVkJ4dWFBbm1FLVZILVpuUlBWdmJZVm1fTGVpT3lhdlEwSy1hTGEwVnNRemZvLU9QWEZXc1JjQ0Q4SUhnU0hiYlJtVVA?oc=5",
       "s": "매일일보",
       "d": "2026-12-20T03:00:00+00:00"
     }
