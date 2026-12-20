@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T00:45:34+00:00",
-  "quotesAt": "2026-12-20T00:45:34+00:00",
-  "newsAt": "2026-12-20T00:45:34+00:00",
+  "fetchedAt": "2026-12-20T01:00:34+00:00",
+  "quotesAt": "2026-12-20T01:00:34+00:00",
+  "newsAt": "2026-12-20T01:00:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -25,10 +25,28 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "안도걸 의원 \"코스피 자사주 매입 102조원, 소각 94조원...주주환원 대폭 확대\"",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11YTVZakFDQ2N0bXNlcWZmbWJIV3p6TlQ5UWpsU1NIMmdEanVXQmtZZkRCRWc1RGl6YWhJLVRMMjNsYXpDTUlxb0N4ckVqSHRjOWFZenRkWk9kOUtGQUJQamN3ZkQxTGU0Y2VORFpiV1k?oc=5",
+      "s": "산경일보",
+      "d": "2026-12-20T00:46:30+00:00"
+    },
+    {
+      "t": "경기도 지원 시스템반도체 기업들, 매출 성장·해외 진출 성과",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41U3FWbTJyY3NHM2RrTkFhOTVuTXpCQlhCcUNLY2ppRUp0MW1yb1lyRGNzR0RDTExuaEpnMm9CbWRaODJORjZSY2hnUWpKajNrZkJqeG12NjVMdzhFMHU4Vg?oc=5",
+      "s": "뉴시스",
+      "d": "2026-12-20T00:39:56+00:00"
+    },
+    {
       "t": "'코스피' 산타 랠리 오나…23일 美 PCE가 운명 가른다",
       "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DZU8yQUhReTN1TVQxWkUxMEJTVDlCSjdGZWcxbjZyaUZUd3I4Q1A2djVBN0xwY2ItVXRIQUJjRXA0NklBUUIta0xYWFRhTFluWmtkbDMzRFR4dTFYMHRleWhB?oc=5",
       "s": "이코노미스트",
       "d": "2026-12-20T00:39:00+00:00"
+    },
+    {
+      "t": "美·유럽·日 잇따른 금리 인상…글로벌 재긴축에 연말 증시 향방은",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFSUxTQmJjR193M3NHMHpvUTNyREl0U28zQzZ5ajNTWGt2b0NYd25VemtWRDFxTW1EMG5lV1Q3MXN4dzluYWp1cGs1ZXlsSVU1OHRmWNIBWEFVX3lxTE9YQ09hUGtyemxIbXFLZUVEN3Bfa2w0dTFRMkczQTd1QnNnMHdlOGpGNVRCRmJvdlRnVXl3bDZBaEFmQk92Unc1UDJWMG4xR0pqWlpUVUc4bWQ?oc=5",
+      "s": "미디어펜",
+      "d": "2026-12-20T00:38:58+00:00"
     },
     {
       "t": "환율하락에 가격 경쟁력 되찾은 면세점…내국인 '수요 회복'",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXOUo2TERFeC12T1dicFE1dzRsVzgyX19uQ2RqTHpZMnQ2ZG4wNHhwcDhFaFJKbEhnVzVXQ1NMcENLX0FyU0l2dVlZbGhaa1V0ajRuaA?oc=5",
       "s": "JTBC",
       "d": "2026-12-20T00:08:12+00:00"
-    },
-    {
-      "t": "‘은둔의 로봇 강자’ 화낙도 달라졌다…日 증시 밸류업 확산",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIZmVKZ285aDBIQjJRVmNTakN3aWYwSFNuOHZTY3BJU2xoNDVMWXR6TVVoLVh4Tmc5QmFMdk1kalBsc2JFcHFyUXZzM1pSVk9EODRHeXlTc1hlZw?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-20T00:04:15+00:00"
-    },
-    {
-      "t": "건설연, 반도체 공장 내 벽 사이 화재 확산 막는 기술 개발...150분 이상 불길 차단",
-      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCLUNURUYyVTRYWXNyUWFOYnFxMlA0MTVCbGJORFh5ZlNMQmRKdkFrbkhmYUNBTWM5dUF0eVdxalY2RzdJLXZ2ZE1fcnZoQQ?oc=5",
-      "s": "전자신문",
-      "d": "2026-12-20T00:03:53+00:00"
-    },
-    {
-      "t": "일본보다 저렴해진 면세점…환율 하락에 내국인 발길 돌아온다",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LNXQ3ZTZYQUdVRFNCbjA4czRzN080X0ZMVGhMeDVQc1BJaUFEYVhhd0RWdGpVQ2p4eEVYUmh0ZnNfZ1RsTWtoSGV5cklRa213cmZUM1lqdjN0cEtNVWVZblotOWc?oc=5",
-      "s": "서울경제TV",
-      "d": "2026-12-20T00:01:13+00:00"
     }
   ],
   "asof": {},
