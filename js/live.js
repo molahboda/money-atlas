@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T00:15:34+00:00",
-  "quotesAt": "2026-12-20T00:15:34+00:00",
-  "newsAt": "2026-12-20T00:15:34+00:00",
+  "fetchedAt": "2026-12-20T00:30:34+00:00",
+  "quotesAt": "2026-12-20T00:30:34+00:00",
+  "newsAt": "2026-12-20T00:30:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": -14.67
   },
   "news": [
+    {
+      "t": "산타도 못 피한 관세와의 전쟁…50년 만의 ‘토이플레이션’",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXOUo2TERFeC12T1dicFE1dzRsVzgyX19uQ2RqTHpZMnQ2ZG4wNHhwcDhFaFJKbEhnVzVXQ1NMcENLX0FyU0l2dVlZbGhaa1V0ajRuaA?oc=5",
+      "s": "JTBC",
+      "d": "2026-12-20T00:08:12+00:00"
+    },
+    {
+      "t": "‘은둔의 로봇 강자’ 화낙도 달라졌다…日 증시 밸류업 확산",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIZmVKZ285aDBIQjJRVmNTakN3aWYwSFNuOHZTY3BJU2xoNDVMWXR6TVVoLVh4Tmc5QmFMdk1kalBsc2JFcHFyUXZzM1pSVk9EODRHeXlTc1hlZw?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-20T00:04:15+00:00"
+    },
     {
       "t": "건설연, 반도체 공장 내 벽 사이 화재 확산 막는 기술 개발...150분 이상 불길 차단",
       "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCLUNURUYyVTRYWXNyUWFOYnFxMlA0MTVCbGJORFh5ZlNMQmRKdkFrbkhmYUNBTWM5dUF0eVdxalY2RzdJLXZ2ZE1fcnZoQQ?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sRktWRXZ0OUpKVEl5R09JVl9MUEJKdlRvMjRlM1dDQVp1UHBCQkpuUTc3OFVEQ09jTThUSzlqWWRWTTFTOGJrYlJJbmplVDRmeUhHanRzcmhlUlhOWTFJeA?oc=5",
       "s": "https://www.theconnectmoney.com/",
       "d": "2026-12-19T23:57:00+00:00"
-    },
-    {
-      "t": "호남 438만평 산단 확정·삼성 美 130조 추가 투자… AI 공급망 쟁탈전 격화 [위클리반도체]",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PV1pVTFlOd29PcFNHcU9SRDRpZXZ1Zl9XS0RINVVNZDdaX3dkbTR2S05aMlJJQjlPTGNCbmhjVUtSeTBNUHQ4eWtJOGo5a0lhYTlxTjhwLVQ4NXpYOUZiMVg0WnI?oc=5",
-      "s": "디지털데일리",
-      "d": "2026-12-19T23:54:06+00:00"
-    },
-    {
-      "t": "[증시전망] 5000선 지켜낸 코스피...뒤늦은 '산타랠리' 찾아올까",
-      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iRFVfVU4zcE03andIcGxJbDIwdWlpbEU0UWdkbDJXUWdYd0ptUU1lSEhfdlJiV2NqY2otUzdpTWoxMWRQMlhPbl9NQlVxd3Vaalp1WDVwaHc5dFdCVTVzaGVYMDkxalpMZlNsRXp0YkNTblk?oc=5",
-      "s": "디지털투데이",
-      "d": "2026-12-19T23:52:07+00:00"
     }
   ],
   "asof": {},
