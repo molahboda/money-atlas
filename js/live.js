@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T06:30:34+00:00",
-  "quotesAt": "2026-12-20T06:30:34+00:00",
-  "newsAt": "2026-12-20T06:30:34+00:00",
+  "fetchedAt": "2026-12-20T06:45:35+00:00",
+  "quotesAt": "2026-12-20T06:45:35+00:00",
+  "newsAt": "2026-12-20T06:45:35+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -25,6 +25,18 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "경북, 반도체·이차전지·로봇 국비사업 직접 기획해 내년 본격 건의",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBncEhpQW9WSkk0RWd5ckI3enN0TndzTzA5aHdIb3VudTd2VmNBSkx5XzNjWHdNai0zbFBoUlVEeHRmOFMxRnZidzA2VkplNzBac3lpYW42V1psME9RN29YTV9pS0l4Zw?oc=5",
+      "s": "데일리대구경북뉴스",
+      "d": "2026-12-20T06:30:33+00:00"
+    },
+    {
+      "t": "한미 '핵잠수함·마스가' 속도 내나..반도체·車 대미 투자는 부담",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SdEZwcDA2OEFmak1MRXFWNjBjc3I4alV0aE14UE5EM2doQ09vQmdHWEt3N3NYQlR1YzFyQmJjcjZfdXB4ajlKLXlfSjNyVzNhWjNQQUljUkZMcUxZZ0tFbGJIdEZsd284Vk1fRdIBckFVX3lxTE1yNjdDSnBRV2l6RGQtT3hLYi1iOFNRajYxdVpBaU5rVDRyQUJBdWRZY3VuLXVpSjB5aXdXM0dEcUdLZFBQelVGckJVY3U4R0c0aGY3Mk9DOHQ3UVZYeThaOUdBS1JFcDNTeUdCMUx1V2phZw?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-20T06:30:06+00:00"
+    },
+    {
       "t": "경북 글로컬대학 4곳, 350억 원 재투자해 반도체·피지컬 AI 인재 양성체제로 재편",
       "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02V1V4S1UzbGk3UGo3dGZFY3daSjl6cUtrZDM4SVdIbl8ycW50bGdyaEJ3YllMaXZQcnN6eGxCZDdNVFlHaGhfUXBINENqRzZmRElwVVJxcVY2RWJDelMyZ1p5WjVXQQ?oc=5",
       "s": "데일리대구경북뉴스",
@@ -35,6 +47,18 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94aFM1ZUY5RjdyRkQzdGh4RWlQVEVpcm12QTZ0bW1VcDJlT2lQSEMwVGExb19ET2U0ODBPSWlrdVhpRktKaHY3RUhUR0c3QldsbEhBdTRfa25YQkdNeEhhWDBTWWpYUDVURFVIRlhtSQ?oc=5",
       "s": "전남일보|진일보",
       "d": "2026-12-20T06:08:53+00:00"
+    },
+    {
+      "t": "뉴욕증시 사흘째 상승…23일 밤 美 물가가 연말 랠리 가른다[다음주 주요 변수 미리보기]",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bUxrNGIxRXVBMkdqUHk4bHJTVXdPb2s5QlR0dzFoNG9sdldGQ042WjBES1dscTg1ZUZEVEx5WXliblRfUlYwc0ppeVRvMV9BMnFLbF9lQU5lZw?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-20T06:08:00+00:00"
+    },
+    {
+      "t": "[2026 증시 결산·上] 치솟고 무너진 ‘롤러코스피’…기록적인 격동의 한 해",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PbzJtM1d2ZjlLcHpreWs2Q1A4QV9ocjRRcDdTUmxnNTNtTDB0c194U1NuSG5OM0VnYlJ4V0ppVWV5WlNmV21QZGs3c1hpWFdvX0VEakNQekZ5b2lGR2p3Tw?oc=5",
+      "s": "메트로신문",
+      "d": "2026-12-20T05:59:01+00:00"
     },
     {
       "t": "반도체 호황에 물가 불안 장기화 우려…한은 '긴축 유지' 필요",
@@ -55,34 +79,10 @@ window.LIVE_DATA = {
       "d": "2026-12-20T05:48:00+00:00"
     },
     {
-      "t": "[뉴욕채권-주간] '수요 과열' 우려하는 연준…근원 물가 꿈틀댈까",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrRldXV1FHd0NvVGk4ZFY5SWtDOXdtVXlwTmhPd2pIdTJETndKdEZIS2NrbFVhUEdodDcyWGhwOE12Sl8yZ2VaRG8zXzFadWVuZzlrVDdicTFFWE1CT0o3NEZjczNxbGhOR2k3alJrUm1VZw?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-20T05:47:05+00:00"
-    },
-    {
-      "t": "(종합) 반도체 속도전 내건 추미애…5개월간 방류수 갈등 조율 끝에 상생 해법 마련",
-      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SU1BOT1MwTXE1SEgyUm95NWFBb0phb21jV2JtOVFPdjkxZUQweWNpMkxTa1c2OFhrN0J2ZWZScUttMkxha3AydDBPcnJWdHdkbzR0SllIdjJBb19BdjByRlR3?oc=5",
-      "s": "경기신문",
-      "d": "2026-12-20T05:40:43+00:00"
-    },
-    {
-      "t": "31년 만의 최고 금리에도 닛케이는 올랐다…‘엔캐리 발작’은 왜 없었나 [강원석의 시금석]",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VbGFlcTNCY0poY1VuMmhsWGxWWGwwbG9fSEVTUnNPenFqd3ZuaHd2ZUZSb0NBTm9JQVpsM3pyVjQ3a3pDOGQzbXpKajFJd3A5bkEyQWhjNnd3cGNWX0dKYw?oc=5",
-      "s": "https://www.theconnectmoney.com/",
-      "d": "2026-12-20T05:36:00+00:00"
-    },
-    {
-      "t": "연말 반등 모색하는 코스피…한국 수출·미국 물가 촉각",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zUzRLLVdJWEdRYW5UMDhJQVFHV1V0Z0NyZnoxaFVNQVBUTjh6NmxBeEktVXdLbWZYRlNLT0tDWEF2aUJsQzNSc0N3aVFMU3NLMzFYMGtzMVdWekNNTHNFb1BqN1JaWXND0gFuQVVfeXFMTWwxeno2SE5fRmQtV0cwbXIySkxrbzg3RndiM0thbHVodFcteHpqWDc4MXVTRjlOckxrMUVaZU1Dejd6TFJONGwzM3BxaHdJSmNpVDBFMnZiMl9aQ3ItNWNaeXpNcTBtSFN2RTkzOEE?oc=5",
-      "s": "머니투데이",
-      "d": "2026-12-20T05:29:47+00:00"
-    },
-    {
-      "t": "美 기술주 반등에도 코스피 제자리걸음…산타랠리 불투명",
-      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43VFdLWlZsNk9NNVBTZWlrSVJ0NEszUmJSWUR3YktUb0haQ0tnaXI5WlBJaE1BTlFXOVJxb3hGeVl4aFFJUjg5Tm1PSHA2SG42dVUtckJoc2lfZjdHOXFqdTNIdmYxYWZ5dUZZ?oc=5",
-      "s": "애드뉴스인천",
-      "d": "2026-12-20T05:25:00+00:00"
+      "t": "긴축 지속해도 2028년에야 물가 2% … 한은, 반도체發 인플레 경고",
+      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93bEJ2ZWp1WlhXakotTjJITUZPZFo2b0ZWT1pWSGVpU3FNdnQxUmYxbFFKWUlqS1phY2w5NmJGZlBHZDlLeG9MU2g5QmQ4TGZudGt5eVpPU1hyZzdaN1JOclZfemNBUHZvTVhWOTgxaDRQU3RPTXRWU0w2a9IBgAFBVV95cUxNWmhfaWZ1QWVDbU5hLUlKalIxU0JkcDFiTTdZdGl2VFlPbVFoeE9mX2NZdjIzWmhzWlNZQnNKcjBpcGt2UFNxSUZhS1JBa1oxRGFHOVVtMG56ZmI1UFhPRjhKTWN5VmZOYXE3Z0VWUnhfaU9YNkFDUXZzZ3kwczJMXw?oc=5",
+      "s": "뉴데일리 경제",
+      "d": "2026-12-20T05:47:52+00:00"
     }
   ],
   "asof": {},
