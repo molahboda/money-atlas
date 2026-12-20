@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T05:30:34+00:00",
-  "quotesAt": "2026-12-20T05:30:34+00:00",
-  "newsAt": "2026-12-20T05:30:34+00:00",
+  "fetchedAt": "2026-12-20T05:45:34+00:00",
+  "quotesAt": "2026-12-20T05:45:34+00:00",
+  "newsAt": "2026-12-20T05:45:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -25,6 +25,30 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "(종합) 반도체 속도전 내건 추미애…5개월간 방류수 갈등 조율 끝에 상생 해법 마련",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SU1BOT1MwTXE1SEgyUm95NWFBb0phb21jV2JtOVFPdjkxZUQweWNpMkxTa1c2OFhrN0J2ZWZScUttMkxha3AydDBPcnJWdHdkbzR0SllIdjJBb19BdjByRlR3?oc=5",
+      "s": "경기신문",
+      "d": "2026-12-20T05:40:43+00:00"
+    },
+    {
+      "t": "31년 만의 최고 금리에도 닛케이는 올랐다…‘엔캐리 발작’은 왜 없었나 [강원석의 시금석]",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VbGFlcTNCY0poY1VuMmhsWGxWWGwwbG9fSEVTUnNPenFqd3ZuaHd2ZUZSb0NBTm9JQVpsM3pyVjQ3a3pDOGQzbXpKajFJd3A5bkEyQWhjNnd3cGNWX0dKYw?oc=5",
+      "s": "https://www.theconnectmoney.com/",
+      "d": "2026-12-20T05:36:00+00:00"
+    },
+    {
+      "t": "연말 반등 모색하는 코스피…한국 수출·미국 물가 촉각",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zUzRLLVdJWEdRYW5UMDhJQVFHV1V0Z0NyZnoxaFVNQVBUTjh6NmxBeEktVXdLbWZYRlNLT0tDWEF2aUJsQzNSc0N3aVFMU3NLMzFYMGtzMVdWekNNTHNFb1BqN1JaWXND0gFuQVVfeXFMTWwxeno2SE5fRmQtV0cwbXIySkxrbzg3RndiM0thbHVodFcteHpqWDc4MXVTRjlOckxrMUVaZU1Dejd6TFJONGwzM3BxaHdJSmNpVDBFMnZiMl9aQ3ItNWNaeXpNcTBtSFN2RTkzOEE?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-20T05:29:47+00:00"
+    },
+    {
+      "t": "美 기술주 반등에도 코스피 제자리걸음…산타랠리 불투명",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43VFdLWlZsNk9NNVBTZWlrSVJ0NEszUmJSWUR3YktUb0haQ0tnaXI5WlBJaE1BTlFXOVJxb3hGeVl4aFFJUjg5Tm1PSHA2SG42dVUtckJoc2lfZjdHOXFqdTNIdmYxYWZ5dUZZ?oc=5",
+      "s": "애드뉴스인천",
+      "d": "2026-12-20T05:25:00+00:00"
+    },
+    {
       "t": "[2026 증시 실록] 4월호 해외편 | 나스닥 13거래일 연속 상승…월가, 전쟁 충격 딛고 신고가",
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xUy1DRnQwdWtGTDhYZDBXTS02Z2J6bzUwTUZ4MzRORElhd3g3NGtaRUFNNHZ2bXRjck02Nmp1YjFEbUxleTlEZHpCVTJ3Vkl4TzMwVkxjaU1sbE5MeERMag?oc=5",
       "s": "www.theconnectmoney.com",
@@ -37,52 +61,28 @@ window.LIVE_DATA = {
       "d": "2026-12-20T05:14:28+00:00"
     },
     {
+      "t": "물가 잡히려면 2년 더 기다려야⋯한은, 긴축 장기화 예고",
+      "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ma1RPcS1oVWNwVjdMNUNQU21kVHVIQ29CWmcyZmY5clJ3ZEhaSm40Yms3TXplMDhUZUxaMjVEOVlWLUJxcnktX3FNcUMyNktDSVk3Y3I3Mmw?oc=5",
+      "s": "국민일보",
+      "d": "2026-12-20T05:07:29+00:00"
+    },
+    {
+      "t": "경북 글로컬대학 4곳, 350억 재투자…반도체·피지컬 AI 인재 키운다",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxYnh4QVZZRHpFZm1SYTYxT0JaNWw4Yk9TY1RYREVFN3NINTFnUjVUREFvemNUSWNVMkpxeFJlRXQxSXJIbTUyTFZqUE5OMm9DQ3I3NFVKTDFfdC1QYldtZzl6MVl1VGx4MHc?oc=5",
+      "s": "www.hidomin.com",
+      "d": "2026-12-20T05:02:00+00:00"
+    },
+    {
       "t": "ETF, 순자산 400조 간신히 턱걸이…반도체에 웃고 울었다",
       "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyMzJaQm9tUWE0LUhaV1NzMDRCcUw0UWhJc0hpZzhnc0ZKNHNzSTc3YXZCMTJOeXlqRS1MNWJFeXhVdDVWLW54N3BIU0otNXczdm1jYg?oc=5",
       "s": "이투데이",
       "d": "2026-12-20T05:01:00+00:00"
     },
     {
-      "t": "'광천터미널 복합화' 시 결단이 반도체 정주여건 시간표 좌우할까",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MRDhqNXpZekN3WmllcjdadTB0SWMtS2gwUkZRZ1N2ZlBZTnp0cWUzYnczbWxCMFNOUGo2T0ZERFRmMUZqVDN4RXlncGl0Um5yRmE5U1IyWVppcS1uWUlUZjcySjJJdUtHeER4RlJOUQ?oc=5",
-      "s": "전남일보|진일보",
+      "t": "[주간 증시 전망] 美 물가·韓반도체 수출 주목…연말 산타랠리 이어질까",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VbEMyd2NSYmE5dnBfZ29tekU1eW10YzAxZUJGSGpmdnBHUkp1NDZvVVRYb2p6QkhlQmN3Z3RPWXlUZktWeGl4Z21Pd3lmelFwSzQydFBNT05ibDM0M2RVanIzWE9OS2d6REVRS2VTY9IBc0FVX3lxTE54UDVKZWl0MVE2azFDVkVtYktneXUzUTI2U3pxWmJlTUp5TnA1djQ4SGNJOVBtTHhkRG01UHZIU0NjYnEtWG1JaUw5bVJ5WUhTRmNNRi00ck5tS1R2TzZrQV9GUHoxYlhobXZzWE96S1lqczA?oc=5",
+      "s": "뉴스웍스",
       "d": "2026-12-20T05:00:00+00:00"
-    },
-    {
-      "t": "[주간환율전망] 네고 물량에 눌린 강달러···1330원선 하향 전망",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HUUY2Yk1CNXpNTW5fcU5UdTgwNFVfcFplUEItaUQyb2IxMVpodWlwWVpIRWpHLWtjVTlvWlJ6WlNFQ0hqRC1BM3JaS0ZMa19hYldmaV9tVUdYNllMZExNcDBXOEdDdmVIR1E?oc=5",
-      "s": "서울파이낸스",
-      "d": "2026-12-20T05:00:00+00:00"
-    },
-    {
-      "t": "한은 “물가 안정·고물가 경계에 놓여...긴축 기조 유지 필요”",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01M2t5NjJuNVp2ZHRheVFuS0tHZUJ1OF9MM3Q3dkpaWmJBeVp5cm9Eb0p0eHRRNjdKNGJmV24xZkxxdlFseVJOekpEZGFGWU9PMndTQlJ3c3p1SVZtRUVQMVctTW5NZDQ?oc=5",
-      "s": "M이코노미뉴스",
-      "d": "2026-12-20T04:50:34+00:00"
-    },
-    {
-      "t": "한은 \"물가 2% 복귀 2028년 하반기\"…반도체 여유자금 복병",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNTDVGVHVsbEJWbTFEYXhaRmpSZ0gxZS12VWtKMlFwN2VGQUZ3NDI0QmlnSHd5NDB6cUh0OGZ0VkVoU0tuUkVyVXpMNTZyTzZaQjRaM01MZHZxbUhGSW5JMzA0a3ZOaEdEN3c?oc=5",
-      "s": "OBC 뉴스",
-      "d": "2026-12-20T04:41:49+00:00"
-    },
-    {
-      "t": "여수시, 여수국가산단 반도체 화학소재 공급 거점 도약 시동",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzWFNPbnpuTExRbkdVR2RpejJMT2toaXl0SVg0VkpJbkVHZ2tPM21kbFY3bTB2cHVfV3J2Y1RTRlNhazBpSVVRMTFHc1BWeHpQVU5aV043eWtPNWNkS1VoSkR0SHhlZC1waUxsd05QaW4?oc=5",
-      "s": "산경일보",
-      "d": "2026-12-20T04:41:12+00:00"
-    },
-    {
-      "t": "AI가 협력하니 더 똑똑해졌다…차세대 반도체 소재 후보 찾아내",
-      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR3VXSFdPblVmMC1aWVN6WUNfQUh2czR1WVFpT3VPTGVFLUsxUFJUbVNPcUduUkdOc0UwT2lKcG1Kb0tPdUcwWC0yZmUyVjlFeVkwd2tTaFgxYnhJNDJqeDhYUUhsRjZkb1o4SEFublNjR1dzUUt4QVVqUnp5dVVfYWhmZw?oc=5",
-      "s": "조선일보",
-      "d": "2026-12-20T04:35:00+00:00"
-    },
-    {
-      "t": "외환 전망｜1340원대 환율, 美 연속 금리인상 시험대",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMY0FpSVJNbDFTVWx6cEpuS2ppLVBvanFUQUZHNTlidFM2Vjk4ZkJHaXp5cWwyMlhuMVlZZ051OWtyUDYzSDlGSjl4TXU0bkRKSVdEVVR4S2lqYXVNbkFRbmRJX1B1MVBsZmc?oc=5",
-      "s": "OBC 뉴스",
-      "d": "2026-12-20T04:30:50+00:00"
     }
   ],
   "asof": {},
