@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-19T23:45:34+00:00",
-  "quotesAt": "2026-12-19T23:45:34+00:00",
-  "newsAt": "2026-12-19T23:45:34+00:00",
+  "fetchedAt": "2026-12-20T00:00:34+00:00",
+  "quotesAt": "2026-12-20T00:00:34+00:00",
+  "newsAt": "2026-12-20T00:00:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -25,10 +25,28 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "호남 438만평 산단 확정·삼성 美 130조 추가 투자… AI 공급망 쟁탈전 격화 [위클리반도체]",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PV1pVTFlOd29PcFNHcU9SRDRpZXZ1Zl9XS0RINVVNZDdaX3dkbTR2S05aMlJJQjlPTGNCbmhjVUtSeTBNUHQ4eWtJOGo5a0lhYTlxTjhwLVQ4NXpYOUZiMVg0WnI?oc=5",
+      "s": "디지털데일리",
+      "d": "2026-12-19T23:54:06+00:00"
+    },
+    {
+      "t": "[다음 주 증시 전망] 마러라고에서 받은 '900억 달러 청구서'…정상회담 뒤 첫 거래일이 시험대",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80eW1xT0kwVFhDb1hnLWtiWVh0MVFxcy1RdTl1ekJYVzk1ZWt0eUZ0Z25NTTF0ME9RV294TVJTWnRLbWFVSGVKYlI4V1dYTXBUT3RfOE5SMlZtYWIyYjJoR0djUTQzcDNiYmVJM21ySQ?oc=5",
+      "s": "톱뉴스",
+      "d": "2026-12-19T23:49:55+00:00"
+    },
+    {
       "t": "“삼전·하이닉스 싸긴 한데”…맥쿼리가 내년 AI 투자에 던진 경고",
       "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tc1hWZC1fV2xLazk2VUR6TVpHbk5yNjVHQl9QWXg4Z0VzNHI1aDlXd3QybWppd2ZNeHZDZ3p1RHloOFZSMjdhbXlrQ3d0MjY3RUE?oc=5",
       "s": "매일경제 마켓",
       "d": "2026-12-19T23:33:39+00:00"
+    },
+    {
+      "t": "유호준 경기도의원, 반도체산단 균형발전·왕숙산단 지원 활동… ‘올해의 의원상’ 수상",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvMGlCLS1icUlIbzN1YzU5ajhRTkNFSkt1cWptV1NHZ2M4OG5SYnFETW04MkUxQUVvTUZLLVV3eDhreW1lbHlKVVFwS2hjYndWaG9PR3J1WnlIb3AzZFA3OHR5RmhDSHN0U3c?oc=5",
+      "s": "천지일보",
+      "d": "2026-12-19T23:31:57+00:00"
     },
     {
       "t": "경북도, 글로컬대학 350억 원 반도체·피지컬 AI 인재 양성에 투입…구미 첨단산업 연계 주목",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KZGpkZmpNWFYzZnVjY3ZQYTYtNlJJcThrZlNXbFJfdi1mSlhZV2xTOExtcFA0YVNMZWNDTWRtRXMwbDVjeXJlNEpidUFjV3JXNC1EV2plbEhRc1IzUlc5WHFvN0RfbDEwa2t5VlVn?oc=5",
       "s": "서프라이즈뉴스",
       "d": "2026-12-19T23:09:11+00:00"
-    },
-    {
-      "t": "수출기업 '고환율 수혜' 옛말…\"원가부담이 매출증가 상회\"",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE15RFVqaFZtbXdfUXpadGxlMHRtb1R2RTVMR1Y1LVo3djZ0NmVpTGV2U3Z3LTZ5UnhFYjNRcnc5dFNvYmFBSllMejV4dGREQmFQSkoyc2xCMXc4aG5GZGdvSlkzVFBVUmFvMGx4SEQ4b0l6QQ?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-19T23:02:01+00:00"
-    },
-    {
-      "t": "[청년 가격표] 직구 가격 정하는 세 숫자...환율·운송비·면세 한도",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wUnNvaF9EYkk3WHNsUHBoMTlTRU9TNjFHSmp5MXJUR01aaXVkTGxwLS02ZkhpWkkwdUJSUFpsNUM0YURDZVozd0RQdlRaTS04VlJ6Tjl0a2wyNjUxN1A3ODRJMUhncW8?oc=5",
-      "s": "청년일보",
-      "d": "2026-12-19T23:00:01+00:00"
-    },
-    {
-      "t": "호남 관문에 반도체 경제 거점…NOVA 신도시 '밑그림'",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RVTd2UWgzRVlmdURmcC03Vy13dGpYbzUyakhLUExwcXZzQ3NUNEhzRDlmaXRrYU9hcElZWDZmSFVjN2ZTZmFmUElOcWdwc28wOEluTnRFN0FWdVg3UnBYc9IBeEFVX3lxTE8xLXYwMGdkd0RFMW5oQ3hHLWctQ3RyZkh6bXR4S3h0dE44SEFnckpBamdqTkFmMmtzeDRJLVlZY1d0bHpJMjdHcFFuQjUwYThad1RpeDlYTV9pTlB3ODdlUlBnUmlodlZBX21UNVpDS0JWRHBjcUQ5bA?oc=5",
-      "s": "뉴시스",
-      "d": "2026-12-19T23:00:00+00:00"
     }
   ],
   "asof": {},
