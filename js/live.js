@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T02:45:34+00:00",
-  "quotesAt": "2026-12-20T02:45:34+00:00",
-  "newsAt": "2026-12-20T02:45:34+00:00",
+  "fetchedAt": "2026-12-20T03:00:34+00:00",
+  "quotesAt": "2026-12-20T03:00:34+00:00",
+  "newsAt": "2026-12-20T03:00:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -25,10 +25,34 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "5,150선 되찾은 코스피...美 물가지표·AI 규제 변수 주목",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mUHV1N0NwMlRjTk12aHd6ckFjeVJ2bHpLbTV5U2taU3FVNGZsMHdzQ3FMcEZOblNYbFFiNmsxdk03WGdGQXlpbWVORFpWSmw0ejAtb3A4a0hHa3ZjUUE?oc=5",
+      "s": "뉴스투데이",
+      "d": "2026-12-20T02:59:00+00:00"
+    },
+    {
+      "t": "고환율 수혜는 반도체·조선 등만…82개 업종 중 65개 ‘원가 부담’↑",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3VWpZYVdTS0JLQjNZUGlOWDRVdVNIX1FvN0h0TWlQVkRPRWFJYmVONkllYkZxV0NVQ2JXUW0wLWNwa0p1TG9mdFJLUzRBa01oNDFaZUJQaHNtdw?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-20T02:51:42+00:00"
+    },
+    {
+      "t": "[주간증시전망] 산타랠리 기로에 선 코스피…외국인 복귀가 관건",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XNjRVR1ozQkc1dWRrUlFiaVpBOTFNOWNpNkJFbG1YbzU4YmNwZkZRZVMxY05GT3gzUXVpcG1JcGJpanRIMEV2ck9QQ2hfTWZiT2FucWVmTXJpMVRqUHNSTTFkWDRiLUl1?oc=5",
+      "s": "www.ebn.co.kr",
+      "d": "2026-12-20T02:38:48+00:00"
+    },
+    {
       "t": "美 10년물 국채금리 5% 육박…ECB 금리 인상에 유럽 국채금리도 급등[디브리핑]",
       "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EcmpkMi1oeFlwMXRkYnUzbDExejVneFJSZmIwRGEyRldHbVVCVWRZOGtoUW1PbmNpbGZydE16cVlVSGZwWk1MRVZwcUJUN2xtUHBaMzRR?oc=5",
       "s": "헤럴드경제",
       "d": "2026-12-20T02:35:00+00:00"
+    },
+    {
+      "t": "美 사흘째 상승인데 산타랠리 요원한 韓 증시…25일 휴장 앞두고 반등할까",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PdFNJUFpLR1cxVVhGXzd3TUYyM0YtNXFaTW40NWRvSUlXT1RYLTZLbURwdE5ZRE9Hd0oxeHIzd1g4ZTg2ZWd5Ti1BMDBZNHNjc0RrdUtKNVN5d9IBWEFVX3lxTE5TV2IyLXdUZTR4eDlGOXJwMFNXUDJEcU5yLVFUMTNrM1kxaS1DeThpQWc2MWN6R3ZYMF80eWRSR2tvVmxWd19GQlRmWnhwRnNJWFlaN0M4VC0?oc=5",
+      "s": "아주경제",
+      "d": "2026-12-20T02:31:21+00:00"
     },
     {
       "t": "영남이공대, 직업계고 학생 24명 반도체 직무교육 전원 수료",
@@ -59,30 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDRXItOFpiTDRidzBWZDV1YlFjZlJfUHpQNm04SE9pQ0c2RUkxM2FyaEswQ0JfLWVNNXdTR2Nub1VSY1U1bDZWdXhZVmhfbGdscGU4eGRhaXZPZUE0cF9KMXBSbjA?oc=5",
       "s": "디지털데일리",
       "d": "2026-12-20T02:00:00+00:00"
-    },
-    {
-      "t": "사활걸린 AI반도체 대전…삼성전자, 테일러 팹에 ‘승부수’",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01OFNkRkVwbFNYcmNYRkY0OGh4N0V1MWNhTUJ2SG1JdGNrZWNMMzRWWFNOVGZ3WV94SVBaY3RWR1JkQl9iakI3a3VBSkRwREZsQ3pzb21FRVlUU1VQWm81QQ?oc=5",
-      "s": "메트로신문",
-      "d": "2026-12-20T01:59:10+00:00"
-    },
-    {
-      "t": "반도체가 벌어온 576조 원, 국민의 지갑은 왜 여전히 가벼운가",
-      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mU3R5RFBPTEJ2c0U2RFZla1NIRlVRZmdYQnVyXzNIbk9JM3c2anppVmNPallOVTB2SGJ3ZHVvOS1xMHpZUjJ2azlpT0M3bUNJUkdPLWRVMUNKdnFvWFVlTzJ3?oc=5",
-      "s": "시사매거진",
-      "d": "2026-12-20T01:54:09+00:00"
-    },
-    {
-      "t": "[미국 증시·주간 투자전략] 나스닥 5.5% 반등, AI 반도체 위기는 끝났을까? 금리와 기업 실적이 보내는 경고",
-      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHJmYklnejFzTEFSN3F0ZXJqNTREaEtzQkdMX3RONUt4WGJXd2kzNktEY3c1d2RUeEpIaGxMRXRyelNVQ2JaNnZFLVhiNjBPb1hoV1pSUndoQTZscWVXeG8zeS05UkFvUmlDeXVfZTJaTmVmOHZYSDdPYllZRGIzSS1jLVRacGJPbEZEdjdyTUFCQQ?oc=5",
-      "s": "네이버 프리미엄콘텐츠",
-      "d": "2026-12-20T01:53:00+00:00"
-    },
-    {
-      "t": "인천시, 앰코 송도공장 테스트동 준공…반도체 후공정 강화",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rV1Z4SnJUME9IckhibDdLMnB1OG9sMGNzZ2g5LUd0ZzZkeGg5NjlyN0VWVTY5Ym1nOFFOdndLbzlTMDFQdTdaRm1QemhtT2hMdDZUd2U5RFZKWW5XTWZKWHZ1d1Q?oc=5",
-      "s": "매일일보",
-      "d": "2026-12-20T01:44:04+00:00"
     }
   ],
   "asof": {},
