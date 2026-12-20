@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T02:00:34+00:00",
-  "quotesAt": "2026-12-20T02:00:34+00:00",
-  "newsAt": "2026-12-20T02:00:34+00:00",
+  "fetchedAt": "2026-12-20T02:15:34+00:00",
+  "quotesAt": "2026-12-20T02:15:34+00:00",
+  "newsAt": "2026-12-20T02:15:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -25,16 +25,22 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "유럽 관세에 흔들리는 中 직구… 알리·테무·쉬인 유럽 일부 국가서 소비액 반토막",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YX2gzMWpGUlFEVjBvYmh3N2ZKeThKSUs3dHZyaUdnVklaQTk3SmVIVVo2SzQtREVoMEtSX0N0NzNUa202UDk2ZWpRSkpQTUpPZWFRcDJsRjQ5cDQxSW9OMjdaOVE5NkVPNXYyTU96YVLSAXRBVV95cUxNNDRTNFRSSXJ3UFBuOVFQYTRyU3AwU2o4Uk96UGxJb3BmeTQ4aXBjX3hXSXhaSGFCMjJnRWpNeDRMa3dDamVHakd0VUdDR1Z3MHNCZ0NTVURjM3hMYlJYQmtCV0l6QThNN2RWc21XMVlSbXl0TQ?oc=5",
+      "s": "IT조선",
+      "d": "2026-12-20T02:01:38+00:00"
+    },
+    {
       "t": "반도체가 벌어온 576조 원, 국민의 지갑은 왜 여전히 가벼운가",
       "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mU3R5RFBPTEJ2c0U2RFZla1NIRlVRZmdYQnVyXzNIbk9JM3c2anppVmNPallOVTB2SGJ3ZHVvOS1xMHpZUjJ2azlpT0M3bUNJUkdPLWRVMUNKdnFvWFVlTzJ3?oc=5",
       "s": "시사매거진",
       "d": "2026-12-20T01:54:09+00:00"
     },
     {
-      "t": "송도 앰코 반도체 테스트동 준공…글로벌 후공정 시장서 ‘인천’ 우뚝",
-      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QaXgzSEdVVldPa2g2bEdBb0F1eHNwcTNCZmVYM2JMRDRvYUY5dno0Wi00MTZXWkJfSDZwaU9rMGswMDlOeHhfXzJwTkw0dDlINEh4T1ZsMzV0Um1QMzBqZS1RNDNMMWtIMDJPVEV3?oc=5",
-      "s": "아시아투데이",
-      "d": "2026-12-20T01:49:04+00:00"
+      "t": "[미국 증시·주간 투자전략] 나스닥 5.5% 반등, AI 반도체 위기는 끝났을까? 금리와 기업 실적이 보내는 경고",
+      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHJmYklnejFzTEFSN3F0ZXJqNTREaEtzQkdMX3RONUt4WGJXd2kzNktEY3c1d2RUeEpIaGxMRXRyelNVQ2JaNnZFLVhiNjBPb1hoV1pSUndoQTZscWVXeG8zeS05UkFvUmlDeXVfZTJaTmVmOHZYSDdPYllZRGIzSS1jLVRacGJPbEZEdjdyTUFCQQ?oc=5",
+      "s": "네이버 프리미엄콘텐츠",
+      "d": "2026-12-20T01:53:00+00:00"
     },
     {
       "t": "인천시, 앰코 송도공장 테스트동 준공…반도체 후공정 강화",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tUkdYem9IdnkxeUF6MDhlZ3hKTXZNdkRVVmo5RkJFR1h3Tm0tMF9aaEl2Mkx0bGFWUDVyVG5IWF9ldktFTXZDaXF2VThBaEFYWmNrZzZhenlwQnRiYV9HNi1oODN2NURhamx6dXFVNmRvYkhTdTd0V0NFVdIBgAFBVV95cUxOWWR0Y2hoSno2U1hEcTdiRk16UXlOMFA1X1hzMjE0QjU5QUZhUWJ5UnBVTjF6NkZRYWRDNi1hLURySkU2anJFcnVDTnV1cW1CdDY1NG02TzdzY2dLRTlORXUxeEctNVZwejdBUW9KSE1pSEU1M2NULVBrZlZ5eEp2Qw?oc=5",
       "s": "뉴데일리 경제",
       "d": "2026-12-20T01:05:38+00:00"
-    },
-    {
-      "t": "美 펀드 환전에 원화만 유독 약세...상반기 반도체 차익이 연말 청구서로",
-      "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbUFmR2JucjVIN09VVUNiSHFCdndkczQ3ZU5YWVMyYUhvdWZDazR4dm5zczNES2NnY0VBb1M5WG5FLTVmNjMwWmo2Rk1rWWI0TDJEanRBbkx3NUNKeG80Wng2cXkyQkFzeV8xcHJVOG1YSGF0ZDR2NmxZeU5pRXFmM0xiVEhSZTBSMDF3?oc=5",
-      "s": "조선일보",
-      "d": "2026-12-20T01:05:25+00:00"
     }
   ],
   "asof": {},
