@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T05:00:34+00:00",
-  "quotesAt": "2026-12-20T05:00:34+00:00",
-  "newsAt": "2026-12-20T05:00:34+00:00",
+  "fetchedAt": "2026-12-20T05:15:34+00:00",
+  "quotesAt": "2026-12-20T05:15:34+00:00",
+  "newsAt": "2026-12-20T05:15:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -25,10 +25,22 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "[주간환율전망] 네고 물량에 눌린 강달러···1330원선 하향 전망",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HUUY2Yk1CNXpNTW5fcU5UdTgwNFVfcFplUEItaUQyb2IxMVpodWlwWVpIRWpHLWtjVTlvWlJ6WlNFQ0hqRC1BM3JaS0ZMa19hYldmaV9tVUdYNllMZExNcDBXOEdDdmVIR1E?oc=5",
+      "s": "서울파이낸스",
+      "d": "2026-12-20T05:00:00+00:00"
+    },
+    {
       "t": "한은 “물가 안정·고물가 경계에 놓여...긴축 기조 유지 필요”",
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01M2t5NjJuNVp2ZHRheVFuS0tHZUJ1OF9MM3Q3dkpaWmJBeVp5cm9Eb0p0eHRRNjdKNGJmV24xZkxxdlFseVJOekpEZGFGWU9PMndTQlJ3c3p1SVZtRUVQMVctTW5NZDQ?oc=5",
       "s": "M이코노미뉴스",
       "d": "2026-12-20T04:50:34+00:00"
+    },
+    {
+      "t": "한은 \"물가 2% 복귀 2028년 하반기\"…반도체 여유자금 복병",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNTDVGVHVsbEJWbTFEYXhaRmpSZ0gxZS12VWtKMlFwN2VGQUZ3NDI0QmlnSHd5NDB6cUh0OGZ0VkVoU0tuUkVyVXpMNTZyTzZaQjRaM01MZHZxbUhGSW5JMzA0a3ZOaEdEN3c?oc=5",
+      "s": "OBC 뉴스",
+      "d": "2026-12-20T04:41:49+00:00"
     },
     {
       "t": "여수시, 여수국가산단 반도체 화학소재 공급 거점 도약 시동",
@@ -38,8 +50,8 @@ window.LIVE_DATA = {
     },
     {
       "t": "AI가 협력하니 더 똑똑해졌다…차세대 반도체 소재 후보 찾아내",
-      "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmtxU3NkMkVpcUdzN1FyeUpOQUFXTm5UTWNVSWFWUXY2YnFYTUlaZ1ZPWlhnWGZiSEdXVUxCcWNvOWNPTnowTC1pNlBYaW55TVd4Sk5KZ1ExQ2hzOWYzeXV5OVcxQ3BLNWdDQ1hGa0ZSRWVFZU9HdUJhbHRJLTlONFNqTXQyblhVUTgxWdIBoAFBVV95cUxPWlFKUHVfQmxtMWNRVDM0dFN0Wm4yX1RWQmJydkxKbWt0RlJONFlpRS1oOWFQcXRrZ0xmdGdfUVFHMXViSHIxR2lJQU4xQnhPNDcyeXJrcjk1MlN5VW9maUI1NzFfamFURTZ3VGI0VktNRFhxNUxRTVhtVFFocVkxOUNER1lhOGNmb2ZUZkc0ZFhwTm9obXBXTEx3czFiakxm?oc=5",
-      "s": "Chosunbiz",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR3VXSFdPblVmMC1aWVN6WUNfQUh2czR1WVFpT3VPTGVFLUsxUFJUbVNPcUduUkdOc0UwT2lKcG1Kb0tPdUcwWC0yZmUyVjlFeVkwd2tTaFgxYnhJNDJqeDhYUUhsRjZkb1o4SEFublNjR1dzUUt4QVVqUnp5dVVfYWhmZw?oc=5",
+      "s": "조선일보",
       "d": "2026-12-20T04:35:00+00:00"
     },
     {
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sTk5Ndm0xSzkxUmstRXY3TE5JMVl0OEdwUlB0Z3ptdFdQTE9uc2l5c3R4Q1A4WjVEUjF0WTI0MXZRbnBxc3lPanFpODEtVHpPMlHSAVNBVV95cUxOQktudlhWT2JYUWtYRU52REVScFB4aERpaUNWRmRMOWRIcEVwS3NVeDNHZ213NjNxbkphc1JfSFFvTVR6VjJzUEhvbWpNNE5hMTQ0aw?oc=5",
       "s": "서울경제",
       "d": "2026-12-20T04:21:32+00:00"
-    },
-    {
-      "t": "5100선 되찾은 코스피, '산타랠리' 올까…韓 수출·美 물가 주목 [주간 증시 전망]",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54MmJKMDIwY2JYTElNSTQ2MllReFZLbGFCeXE0NWxtMG5DcUNfcUpfMHNDQVdHUkxzV2dWQWRhQW9TSUgyQzNyWVVHRnlReDBTMWRRTTNhVjY2QQ?oc=5",
-      "s": "파이낸셜뉴스",
-      "d": "2026-12-20T04:20:12+00:00"
-    },
-    {
-      "t": "외인 매도세 주춤한데…코스피, 반등 넘어 '산타랠리' 탈까",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xcEI4bk1uandWdVpoN2pHM1VoOFVIVUFsck8wZzJQMmtnVVljSzNNRE5GMVFMb3VPbWI5Sk4tQ1lwWlROYWVsc0EybDNTTHdENG00NHVVQWo5SEZQdHB3NVktWV80Y2E4Ulo1LThTVUY?oc=5",
-      "s": "신아일보",
-      "d": "2026-12-20T04:18:52+00:00"
     }
   ],
   "asof": {},
