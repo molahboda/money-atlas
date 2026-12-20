@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T00:30:34+00:00",
-  "quotesAt": "2026-12-20T00:30:34+00:00",
-  "newsAt": "2026-12-20T00:30:34+00:00",
+  "fetchedAt": "2026-12-20T00:45:34+00:00",
+  "quotesAt": "2026-12-20T00:45:34+00:00",
+  "newsAt": "2026-12-20T00:45:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -24,6 +24,42 @@ window.LIVE_DATA = {
     "vix": -14.67
   },
   "news": [
+    {
+      "t": "'코스피' 산타 랠리 오나…23일 美 PCE가 운명 가른다",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DZU8yQUhReTN1TVQxWkUxMEJTVDlCSjdGZWcxbjZyaUZUd3I4Q1A2djVBN0xwY2ItVXRIQUJjRXA0NklBUUIta0xYWFRhTFluWmtkbDMzRFR4dTFYMHRleWhB?oc=5",
+      "s": "이코노미스트",
+      "d": "2026-12-20T00:39:00+00:00"
+    },
+    {
+      "t": "환율하락에 가격 경쟁력 되찾은 면세점…내국인 '수요 회복'",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04M0hDVFB6RWhFb2kxcnQ1b2FHeFpiMURoT191N0RESm9BcVRaYmowMzlSdllxc0NiNWFNVnlJWl96ZjBnZG82ZWFULTFrWEFibmtObk5PTG9saWJNeXVObQ?oc=5",
+      "s": "뉴스토마토",
+      "d": "2026-12-20T00:38:16+00:00"
+    },
+    {
+      "t": "코스피 외국인 11거래일 매도…산타랠리 기대는 뉴욕증시만",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoOHpFaW56WG9fMWptRDZtbE5QbU1KMjZHVDlNQ25lakRzcGtpVTFucmp4TktkY1ZSaFpHZkIyVUFxVXcyY0MxM3ZNVnFFNS1scWN3SW9iT2hQalRkZ3JqYWZ5REtFZXMx?oc=5",
+      "s": "자본시장뉴스",
+      "d": "2026-12-20T00:35:00+00:00"
+    },
+    {
+      "t": "외국인 올해 230조 던질 때…코스피, 자사주로 버텼다",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUXA3dWVqaXNMY2JoME0yMjVTbTRnU1N0ZUJPUU9sS0k0ZFg1MXVyR2RyempGajNCTjlzVmo0bld4TzRFNG5CcnBRTG14YjFQT3lkUmVqSEgtR3JSTDRDYWpzWkVRMFZCOElFenJwWExOVG9QUEtFRzBWOE9ReW1zag?oc=5",
+      "s": "이데일리",
+      "d": "2026-12-20T00:34:42+00:00"
+    },
+    {
+      "t": "야간선물 1.16%↑ ‘산타 랠리’ 시동 거나…트럼프 청구서·美 물가가 관건",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tSlY4UlhLbl9RaGhRYkp3d2NhNURsV2pqa0xmcFdNN3haRUlFNWFsLXZtU0ZlOGlUUlZ3MlFEQ21IMnF3bVZPT2FTWnZCYXNPVE54NXA1dDNhTjNPMnhoT3dCb2c2OWtx?oc=5",
+      "s": "한국NGO신문",
+      "d": "2026-12-20T00:22:10+00:00"
+    },
+    {
+      "t": "증시 변동성에 달라진 ETF 트렌드…‘삼전·닉스’ 독주 식고 다변화",
+      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xTGRLUm1uLWR5cmxwRE51QXRzSF9sRWViV2RPREUtTVJDNW1zR0gwOE8ycVlDRGcxbXplMW5mNWhocVFoMU93UkpScTZTNjg0RTk5SEYweEgwanlDcEsydGxtR2h3UWIwWVZPWmp6ZnhxUDg?oc=5",
+      "s": "마켓인",
+      "d": "2026-12-20T00:15:10+00:00"
+    },
     {
       "t": "산타도 못 피한 관세와의 전쟁…50년 만의 ‘토이플레이션’",
       "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXOUo2TERFeC12T1dicFE1dzRsVzgyX19uQ2RqTHpZMnQ2ZG4wNHhwcDhFaFJKbEhnVzVXQ1NMcENLX0FyU0l2dVlZbGhaa1V0ajRuaA?oc=5",
@@ -47,42 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LNXQ3ZTZYQUdVRFNCbjA4czRzN080X0ZMVGhMeDVQc1BJaUFEYVhhd0RWdGpVQ2p4eEVYUmh0ZnNfZ1RsTWtoSGV5cklRa213cmZUM1lqdjN0cEtNVWVZblotOWc?oc=5",
       "s": "서울경제TV",
       "d": "2026-12-20T00:01:13+00:00"
-    },
-    {
-      "t": "(주간증시전망)'산타랠리' 올까…관건은 반도체 반등",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LT0tjOUhWM1pZUTUtdm92dEc3X00wOGtPaUF0OEQ3dVQ0YVVyVU42NWFQSUpIQTUwYlhiY09lUnhOOHZoYlZxQkJaSFB5Vi1RQ1NSZ2dKVm9BT3VtZG5MVw?oc=5",
-      "s": "뉴스토마토",
-      "d": "2026-12-20T00:00:00+00:00"
-    },
-    {
-      "t": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더]",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aalNETTJqSmIyX2N4OVp5bzlGSDFwdFNtVlo5Y0RjWjFTOGloTWdSVm9OWUI5bUloeVlURVh1eUZqTFF6S0ctdDYtMVhmUGlsd0RrcWkyaWNONXp1MlR3Y3Y3X1M?oc=5",
-      "s": "디지털데일리",
-      "d": "2026-12-20T00:00:00+00:00"
-    },
-    {
-      "t": "[이번주 환율] 1350원 찍고 1330원대로…외국인 매도 진정 여부 주목",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3N1dNQmI3blF3R0RxemFNS0h6NFByZURLUzNBaDkwUGZCbFBRa2pLVEZGbk41SzFVNTR3RHVoSTAybU5ZQlRPb01jWVJnY0ZoSWs2Rkx6dm9URWdRdVl5UUNtc1VoRE5EZmpRN1V6NW5PQQ?oc=5",
-      "s": "오피니언뉴스",
-      "d": "2026-12-20T00:00:00+00:00"
-    },
-    {
-      "t": "[이번주 증시] 연말 앞두고 수급 민감도 높아질 듯",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tZ2NnTnhRdnBodlplSjJqVDZma19IcGJlMXkwdkZ5Qi1POXlIUEpYQ3RmYWtTVDFSa2tSZlVvREQtOEF5cTNSTE5EaG1tRi1wdk9xODdrS0tKdE9QSzRiVmRPMFdOamZDaHF3czk3THl3UQ?oc=5",
-      "s": "오피니언뉴스",
-      "d": "2026-12-20T00:00:00+00:00"
-    },
-    {
-      "t": "[연말기획 / 반도체 호황의 몫①] 파업 문턱 넘긴 삼성, 왜 다시 성과급 갈등인가",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aVmQtRDFkODhxWmJaMk9MS0Zwa296WjdHYlQwdW9VdktLSE9WVTdzMlhNWHdmc1V4eDY4WVlmdTJaV0tZSVZVWlZuU2pCMFdYZUo2dlpTeU5yOXdpQmVmT2NtRmpGVEVXalE?oc=5",
-      "s": "서울파이낸스",
-      "d": "2026-12-20T00:00:00+00:00"
-    },
-    {
-      "t": "[위클리 재테크 레터] 주식은 반등, 집값은 하락, 금리는 인상…내 돈은 어디에 있나요?",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sRktWRXZ0OUpKVEl5R09JVl9MUEJKdlRvMjRlM1dDQVp1UHBCQkpuUTc3OFVEQ09jTThUSzlqWWRWTTFTOGJrYlJJbmplVDRmeUhHanRzcmhlUlhOWTFJeA?oc=5",
-      "s": "https://www.theconnectmoney.com/",
-      "d": "2026-12-19T23:57:00+00:00"
     }
   ],
   "asof": {},
