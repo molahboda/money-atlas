@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T04:30:34+00:00",
-  "quotesAt": "2026-12-20T04:30:34+00:00",
-  "newsAt": "2026-12-20T04:30:34+00:00",
+  "fetchedAt": "2026-12-20T04:45:34+00:00",
+  "quotesAt": "2026-12-20T04:45:34+00:00",
+  "newsAt": "2026-12-20T04:45:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -24,6 +24,30 @@ window.LIVE_DATA = {
     "vix": -14.67
   },
   "news": [
+    {
+      "t": "외환 전망｜1340원대 환율, 美 연속 금리인상 시험대",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMY0FpSVJNbDFTVWx6cEpuS2ppLVBvanFUQUZHNTlidFM2Vjk4ZkJHaXp5cWwyMlhuMVlZZ051OWtyUDYzSDlGSjl4TXU0bkRKSVdEVVR4S2lqYXVNbkFRbmRJX1B1MVBsZmc?oc=5",
+      "s": "OBC 뉴스",
+      "d": "2026-12-20T04:30:50+00:00"
+    },
+    {
+      "t": "美 반도체 수출 통제, 용산 전자상가까지",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcEI1emhxNFJnUzVjc1VxT19mTWdsOF9LOENpZlV1ZFN5SEpPZkpTNGtzeWhzNHh1RGQ0WHpIN1FjZHEyd2psNGVNbEJyc29XRnJDU0wyUzhfcDB3T0hIY0V6cVVnZ2VvcUJxMXRnM3kxQUNuNElCUGtFb0IwajlaOGhZWQ?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-20T04:27:00+00:00"
+    },
+    {
+      "t": "마러라고, 관세전쟁 제2 라운드는 ‘무역수지’",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sOWlLWUctNDd1TU5yODFEeVlPUmdLdERqYkppaFNOTDE3X0V3ZDJ3M2FuaHdMalpscG1Gb2JIdmdpOXlEdjM2bmhPNWN3NXNQcjlDNmtnUDRac0d0UF9TNHdlWXZfOGFjY0E?oc=5",
+      "s": "OBC 뉴스",
+      "d": "2026-12-20T04:22:12+00:00"
+    },
+    {
+      "t": "하락장에 ETF서도 반도체 존재감 뚝…해외비중 26%→53% [마켓시그널]",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sTk5Ndm0xSzkxUmstRXY3TE5JMVl0OEdwUlB0Z3ptdFdQTE9uc2l5c3R4Q1A4WjVEUjF0WTI0MXZRbnBxc3lPanFpODEtVHpPMlHSAVNBVV95cUxOQktudlhWT2JYUWtYRU52REVScFB4aERpaUNWRmRMOWRIcEVwS3NVeDNHZ213NjNxbkphc1JfSFFvTVR6VjJzUEhvbWpNNE5hMTQ0aw?oc=5",
+      "s": "서울경제",
+      "d": "2026-12-20T04:21:32+00:00"
+    },
     {
       "t": "5100선 되찾은 코스피, '산타랠리' 올까…韓 수출·美 물가 주목 [주간 증시 전망]",
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54MmJKMDIwY2JYTElNSTQ2MllReFZLbGFCeXE0NWxtMG5DcUNfcUpfMHNDQVdHUkxzV2dWQWRhQW9TSUgyQzNyWVVHRnlReDBTMWRRTTNhVjY2QQ?oc=5",
@@ -59,30 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZNHM3ZjhqTVI1WG1kZGMyVjh5VUtQLUpjVlFWLTAycFlMek5TZGc0dnp0aHZyb2JCMnBmQzJ5QkJDMzFvX2pjc2lwRkx1dmFELTlGTW5mYlFSekNROUt4azFGOVFfZm1GdEJ4czlqT3p3S2c?oc=5",
       "s": "대한경제",
       "d": "2026-12-20T04:11:27+00:00"
-    },
-    {
-      "t": "\"달러 약세에도 원화는 2027년 추가 약세 유력…반도체·신용이 변수\"",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3TElsSWZ4Z09BQnVZbmNGdl9NZDVrenNTTm9TSDhmT0kxTm1raXNMMU5ha0FLMWxOdGdrd2x3bHJGX2FhaDdsSWJZVXBtaVNtblpvSU1ZUVkyRHhVRUFBWtIBeEFVX3lxTE5LOC01LTZUMC01YlJqR3dEZUJwRUY5UVlhaGpkQnBkUUM3dXZPRzhSQ1lSOFpYMWl0cmNVdG1wWi1IeHpGbl92d0lIUThHbFd1dExkZXFUTTBDdURWeWxLZVgyM1hHa1FRdW55bV8zOXhTQ3ZaM3locA?oc=5",
-      "s": "뉴시스",
-      "d": "2026-12-20T04:11:00+00:00"
-    },
-    {
-      "t": "마러라고, 삼각함수…흑자와 환율의 엇박자",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sLUlWUm05c2VucU1nLWloaEpLUkVmRmg5RXZTSk5idXJGcmxzNmRLcVRwZmZYQ00wekU1R3pybDQzXzhhbW5MR0p5N3FKMExEOEpldEdOZFRlQWpjWHB5dE4tMXF3N3Y0UEE?oc=5",
-      "s": "OBC 뉴스",
-      "d": "2026-12-20T04:08:36+00:00"
-    },
-    {
-      "t": "코스피 기타법인 순매수 90조원 전망…자사주 매입 역대급",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXbmtIZjJqbGNibkg0b0tkVnhFNjJXV1ppR3VoWjZsMU9vTmpIWGNvbWRDaXJNcEN2UXNHRWZOSC1ydUtOZDBub0R5Zm5ZclUzUTVfbGRqNGtOTElBa0tzeUVUcE9qSlN5dWhPRnB3ajPSAXRBVV95cUxNdW9FUHdVVnVxN3FOZjM5TDFXX25fcVFRUHZOOEg0YkNMVVdvQUNnUDhXRE90SnVNRHFKYmUtYlZ2MmFaSERLbEpybXloM1RXeFIwblN0LTZMWWtCQ1ZpalBjVnRLMXVLT1BZdS0tcXJoRXNwbw?oc=5",
-      "s": "산경투데이",
-      "d": "2026-12-20T04:04:56+00:00"
-    },
-    {
-      "t": "한은, 과거 3.5% 최종금리 효과 강조…긴축 길어지나",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RRWFtS1JrS2Z2MTRkS0g1M1VBNWk4STl4eWM5YXRzOFJPUS1HX1B4b2dMM2Fld0t1RDFUMk9OWEVsQUR6aWxsZklVV1ZaLW1JNHfSAVNBVV95cUxQYXMxajI5TTVSQUtFak9JUzU4WGwzcjZsY0ZNd1MwVVZmYWNDZkFvOGFkMm91Z1g2SEFkRFlURExTV1FPSmZ0WElmVGpUQlR5RmcyRQ?oc=5",
-      "s": "서울경제",
-      "d": "2026-12-20T04:01:45+00:00"
     }
   ],
   "asof": {},
