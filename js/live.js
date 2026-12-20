@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T06:15:34+00:00",
-  "quotesAt": "2026-12-20T06:15:34+00:00",
-  "newsAt": "2026-12-20T06:15:34+00:00",
+  "fetchedAt": "2026-12-20T06:30:34+00:00",
+  "quotesAt": "2026-12-20T06:30:34+00:00",
+  "newsAt": "2026-12-20T06:30:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": -14.67
   },
   "news": [
+    {
+      "t": "경북 글로컬대학 4곳, 350억 원 재투자해 반도체·피지컬 AI 인재 양성체제로 재편",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02V1V4S1UzbGk3UGo3dGZFY3daSjl6cUtrZDM4SVdIbl8ycW50bGdyaEJ3YllMaXZQcnN6eGxCZDdNVFlHaGhfUXBINENqRzZmRElwVVJxcVY2RWJDelMyZ1p5WjVXQQ?oc=5",
+      "s": "데일리대구경북뉴스",
+      "d": "2026-12-20T06:25:50+00:00"
+    },
+    {
+      "t": "전남광주시, 군공항·반도체 등 5대 현안 정부 재정지원 건의",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94aFM1ZUY5RjdyRkQzdGh4RWlQVEVpcm12QTZ0bW1VcDJlT2lQSEMwVGExb19ET2U0ODBPSWlrdVhpRktKaHY3RUhUR0c3QldsbEhBdTRfa25YQkdNeEhhWDBTWWpYUDVURFVIRlhtSQ?oc=5",
+      "s": "전남일보|진일보",
+      "d": "2026-12-20T06:08:53+00:00"
+    },
     {
       "t": "반도체 호황에 물가 불안 장기화 우려…한은 '긴축 유지' 필요",
       "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRaURpNXc5VU5oeUZJMnZFVGRQWjFzSWVYTXNGc1NoX2w5WGRuaDhYSjRZSnB3aHppV0ZIbU8weGRpX25iX29NRDAwZmtvZWNFdHdvbFZ6R05HdFlpbEhrZjJ6M3U4aWRX?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43VFdLWlZsNk9NNVBTZWlrSVJ0NEszUmJSWUR3YktUb0haQ0tnaXI5WlBJaE1BTlFXOVJxb3hGeVl4aFFJUjg5Tm1PSHA2SG42dVUtckJoc2lfZjdHOXFqdTNIdmYxYWZ5dUZZ?oc=5",
       "s": "애드뉴스인천",
       "d": "2026-12-20T05:25:00+00:00"
-    },
-    {
-      "t": "[2026 증시 실록] 4월호 해외편 | 나스닥 13거래일 연속 상승…월가, 전쟁 충격 딛고 신고가",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xUy1DRnQwdWtGTDhYZDBXTS02Z2J6bzUwTUZ4MzRORElhd3g3NGtaRUFNNHZ2bXRjck02Nmp1YjFEbUxleTlEZHpCVTJ3Vkl4TzMwVkxjaU1sbE5MeERMag?oc=5",
-      "s": "https://www.theconnectmoney.com/",
-      "d": "2026-12-20T05:15:00+00:00"
-    },
-    {
-      "t": "국고채 금리 반등 경계감…단기채·인버스 ETF에 자금 유입",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40YjREY2RMektTUEFzM09lSXlXb1dDVTBoQlE0bDZ1dVM3OFJ4cTRXSC1KUGljU1FRV1NCQjBRY01jN1ZhRjZjVHBuM3RFVFpVQ29nZTFfendkWDEtSGNjaEc3UXEtTXlzbG9mdHVxdUfSAXRBVV95cUxQbGswS25RaWVTbXhTMUtzYTN3cDFfOVlTOFJmQ1Q4aUd1R0JlQmlJSVM0c1g3R2ZVbl9OSnBhN2QwT0ZYS1d3WEN4dUU4YldyN0RwdVF5d1hiNnlhbE9JNnlDLVhMcV82RDhUSDNTMEZORXpFUg?oc=5",
-      "s": "산경투데이",
-      "d": "2026-12-20T05:14:28+00:00"
     }
   ],
   "asof": {},
