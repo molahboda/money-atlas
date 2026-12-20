@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T05:15:34+00:00",
-  "quotesAt": "2026-12-20T05:15:34+00:00",
-  "newsAt": "2026-12-20T05:15:34+00:00",
+  "fetchedAt": "2026-12-20T05:30:34+00:00",
+  "quotesAt": "2026-12-20T05:30:34+00:00",
+  "newsAt": "2026-12-20T05:30:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -24,6 +24,30 @@ window.LIVE_DATA = {
     "vix": -14.67
   },
   "news": [
+    {
+      "t": "[2026 증시 실록] 4월호 해외편 | 나스닥 13거래일 연속 상승…월가, 전쟁 충격 딛고 신고가",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xUy1DRnQwdWtGTDhYZDBXTS02Z2J6bzUwTUZ4MzRORElhd3g3NGtaRUFNNHZ2bXRjck02Nmp1YjFEbUxleTlEZHpCVTJ3Vkl4TzMwVkxjaU1sbE5MeERMag?oc=5",
+      "s": "www.theconnectmoney.com",
+      "d": "2026-12-20T05:15:00+00:00"
+    },
+    {
+      "t": "국고채 금리 반등 경계감…단기채·인버스 ETF에 자금 유입",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40YjREY2RMektTUEFzM09lSXlXb1dDVTBoQlE0bDZ1dVM3OFJ4cTRXSC1KUGljU1FRV1NCQjBRY01jN1ZhRjZjVHBuM3RFVFpVQ29nZTFfendkWDEtSGNjaEc3UXEtTXlzbG9mdHVxdUfSAXRBVV95cUxQbGswS25RaWVTbXhTMUtzYTN3cDFfOVlTOFJmQ1Q4aUd1R0JlQmlJSVM0c1g3R2ZVbl9OSnBhN2QwT0ZYS1d3WEN4dUU4YldyN0RwdVF5d1hiNnlhbE9JNnlDLVhMcV82RDhUSDNTMEZORXpFUg?oc=5",
+      "s": "산경투데이",
+      "d": "2026-12-20T05:14:28+00:00"
+    },
+    {
+      "t": "ETF, 순자산 400조 간신히 턱걸이…반도체에 웃고 울었다",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyMzJaQm9tUWE0LUhaV1NzMDRCcUw0UWhJc0hpZzhnc0ZKNHNzSTc3YXZCMTJOeXlqRS1MNWJFeXhVdDVWLW54N3BIU0otNXczdm1jYg?oc=5",
+      "s": "이투데이",
+      "d": "2026-12-20T05:01:00+00:00"
+    },
+    {
+      "t": "'광천터미널 복합화' 시 결단이 반도체 정주여건 시간표 좌우할까",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MRDhqNXpZekN3WmllcjdadTB0SWMtS2gwUkZRZ1N2ZlBZTnp0cWUzYnczbWxCMFNOUGo2T0ZERFRmMUZqVDN4RXlncGl0Um5yRmE5U1IyWVppcS1uWUlUZjcySjJJdUtHeER4RlJOUQ?oc=5",
+      "s": "전남일보|진일보",
+      "d": "2026-12-20T05:00:00+00:00"
+    },
     {
       "t": "[주간환율전망] 네고 물량에 눌린 강달러···1330원선 하향 전망",
       "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HUUY2Yk1CNXpNTW5fcU5UdTgwNFVfcFplUEItaUQyb2IxMVpodWlwWVpIRWpHLWtjVTlvWlJ6WlNFQ0hqRC1BM3JaS0ZMa19hYldmaV9tVUdYNllMZExNcDBXOEdDdmVIR1E?oc=5",
@@ -59,30 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMY0FpSVJNbDFTVWx6cEpuS2ppLVBvanFUQUZHNTlidFM2Vjk4ZkJHaXp5cWwyMlhuMVlZZ051OWtyUDYzSDlGSjl4TXU0bkRKSVdEVVR4S2lqYXVNbkFRbmRJX1B1MVBsZmc?oc=5",
       "s": "OBC 뉴스",
       "d": "2026-12-20T04:30:50+00:00"
-    },
-    {
-      "t": "외국인이 던질 때 코스피 지킨 기타법인…‘산타랠리’ 시험대",
-      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xa2VBYkxzaHBoOGtmOExuLXdYWFhCMVdyNlJ0OEZlV0NTOGJXX3pUTzBxaEhaNklLaThSYmVXT2tBSGdaX3NsbWQwQnN5TjdOVzVFZVdwSk5nSmVMTHFBMUs4WUI3czdSTHNVbGRMV000Mm8?oc=5",
-      "s": "마켓인",
-      "d": "2026-12-20T04:28:40+00:00"
-    },
-    {
-      "t": "美 반도체 수출 통제, 용산 전자상가까지",
-      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcEI1emhxNFJnUzVjc1VxT19mTWdsOF9LOENpZlV1ZFN5SEpPZkpTNGtzeWhzNHh1RGQ0WHpIN1FjZHEyd2psNGVNbEJyc29XRnJDU0wyUzhfcDB3T0hIY0V6cVVnZ2VvcUJxMXRnM3kxQUNuNElCUGtFb0IwajlaOGhZWQ?oc=5",
-      "s": "조선일보",
-      "d": "2026-12-20T04:27:00+00:00"
-    },
-    {
-      "t": "마러라고, 관세전쟁 제2 라운드는 ‘무역수지’",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sOWlLWUctNDd1TU5yODFEeVlPUmdLdERqYkppaFNOTDE3X0V3ZDJ3M2FuaHdMalpscG1Gb2JIdmdpOXlEdjM2bmhPNWN3NXNQcjlDNmtnUDRac0d0UF9TNHdlWXZfOGFjY0E?oc=5",
-      "s": "OBC 뉴스",
-      "d": "2026-12-20T04:22:12+00:00"
-    },
-    {
-      "t": "하락장에 ETF서도 반도체 존재감 뚝…해외비중 26%→53% [마켓시그널]",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sTk5Ndm0xSzkxUmstRXY3TE5JMVl0OEdwUlB0Z3ptdFdQTE9uc2l5c3R4Q1A4WjVEUjF0WTI0MXZRbnBxc3lPanFpODEtVHpPMlHSAVNBVV95cUxOQktudlhWT2JYUWtYRU52REVScFB4aERpaUNWRmRMOWRIcEVwS3NVeDNHZ213NjNxbkphc1JfSFFvTVR6VjJzUEhvbWpNNE5hMTQ0aw?oc=5",
-      "s": "서울경제",
-      "d": "2026-12-20T04:21:32+00:00"
     }
   ],
   "asof": {},
