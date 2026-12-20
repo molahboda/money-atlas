@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T01:00:34+00:00",
-  "quotesAt": "2026-12-20T01:00:34+00:00",
-  "newsAt": "2026-12-20T01:00:34+00:00",
+  "fetchedAt": "2026-12-20T01:30:34+00:00",
+  "quotesAt": "2026-12-20T01:30:34+00:00",
+  "newsAt": "2026-12-20T01:30:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -25,6 +25,54 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "반도체 쏠림 줄어든 ETF 시장…하반기 해외·혼합형 확대",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tWDd2SktJSUoxNWh4WVFwa1RTQnhMazcwNkpLZjRGU3d0TVNFM2MwbS1RaFBjSnc2dTh6RHVvMl9kbkhsNmQxTFgybXZTWUpLelptaGZhRWFWdFZRWkZSTE50ZTM?oc=5",
+      "s": "서울경제TV",
+      "d": "2026-12-20T01:27:21+00:00"
+    },
+    {
+      "t": "산타랠리 기다리는 코스피…美 11월 PCE가 최대 분수령",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yWnROeXJOeGZYWm0zX2I2WmhHN3R1eWRZT2VJMnZSWkRrUkE4N25NZVYtSXZCeUNhSXV2dS0xdVozdWlkZGwxbzJMTHNrSjNNVXJObVFaSXNUQdIBVEFVX3lxTE1pdnN5NV9pQWFiWC1UVTRCVDVrbTdjTlRnY0NHUnN4NGs5NHo4YkJQbklvZkdqLUJCNXVPU2NkbWtZVjF1aENnN0E3aVEtRm1TV24xTA?oc=5",
+      "s": "더팩트",
+      "d": "2026-12-20T01:16:16+00:00"
+    },
+    {
+      "t": "코스피 죽쑤는데 금융·전력·조선 내달리는 이유",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15VnR6YWFYNEtZbzZEYmx2cmxhaEFLR0tIWnlGUlBWclh4S09CODVKd0p1Q2p6NHlsaHpsU29mSDZNOFlkeUUyN2ZFaFJySzZIMFBpVg?oc=5",
+      "s": "매일경제",
+      "d": "2026-12-20T01:12:30+00:00"
+    },
+    {
+      "t": "한은 내년 기준금리 가늠자 공개…'긴축'으로 시작할까?",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkQm9lWjZSbTZsQld4SFhhTXRQTXhsejBYMThVZEc3Qk5YWkdUUE00ajlJeVFQRnhJeGlmNHYxcE0wV0hlWFAtNWtyT0JvSVZLallPNFZrdEdoN1B2UFREUGdSR0s2bGFyN0tr?oc=5",
+      "s": "비즈워치",
+      "d": "2026-12-20T01:00:03+00:00"
+    },
+    {
+      "t": "금리 꼭대기 바라보는 시장…내 돈 어디에 넣을까[피난처 찾은 개미들③]",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yeVhjRW9Jc1N3WXZnUkszNlFoU1BjbHppWnE3dVBvWkt4V1NXNm5wME1GV1hOcnBWc1YxbjJYMXRYU1BmWjZFOXFIbndTNmFFMVJvcGFtTnJyX0lZWEE0ZdIBeEFVX3lxTE4xYmRVZEFYV0w5OEhRY3BMamlGQjJvbE5TMzBJZkNqdkpQbUpTX0YtZUtVWjdzOGpnNmJCRlM2eGxjNGhlc19rZDBETF94d0pNcjItUElZVEFzbUNlblhZZVloUkxGaUswVFBnUEVVTms1YWhrd2ZhOA?oc=5",
+      "s": "뉴시스",
+      "d": "2026-12-20T01:00:00+00:00"
+    },
+    {
+      "t": "경북 글로컬대 4곳, 반도체·피지컬AI 인재양성에 350억 투입",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SeFRYMlBfd0c1NXZGWlZId2UzUTFmd0J2SXo1NE5kUC1PZDh3dUpiMm9MRVFmWGUwVDVubXE4NmFjdUxaaUxGUjBQVHVzQnJkMi1Ga0FoSmNaUk4xVlhkddIBeEFVX3lxTE02RlZ5OHZ2OElVZnRfM1ZXSThmbHJLX0QtZS1yLWRfWXdMRDVBM3paLWRDbENmcG8xRnBTcDlycm9ZMFFNRmdjY1dGWW0talVaX1pjQjFCc2NNZmMzUjc5eG5kQmJVLTZNSzE1dlBDT1Rya2Z5eVlWeg?oc=5",
+      "s": "뉴시스",
+      "d": "2026-12-20T00:58:47+00:00"
+    },
+    {
+      "t": "경기도, 반도체 기술개발 지원 결실…매출·수출 성장 견인",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sM2VIbTVLRjhwWUF2OVlYUEpkUkNlYzM4U0FmQk9xMXg3VngxdDJpdnBPa2FncmpoZjFQOVlCeWdJY3JXNGZVc2pmNmlnN0t2ZGRiWU5yVTNhQkhSN2FwUw?oc=5",
+      "s": "메트로신문",
+      "d": "2026-12-20T00:52:46+00:00"
+    },
+    {
+      "t": "트럼프, ‘무역적자’ 제기에…이 대통령 ‘에너지 구매·반도체 투자’",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xcFFNaVlSZW9SNEhXZGJIT2F4Z3Z4cEM2ZG90c2JUcHZtTWwtQ1lkN0VOWEN4OTRENFlrcXRmTy1NU1VkWWJTdzNqWW9FVExmT0VpVkJrXy1Zd000bTRIcHZKRm5tMWN4c0Z3?oc=5",
+      "s": "한겨레",
+      "d": "2026-12-20T00:52:00+00:00"
+    },
+    {
       "t": "안도걸 의원 \"코스피 자사주 매입 102조원, 소각 94조원...주주환원 대폭 확대\"",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11YTVZakFDQ2N0bXNlcWZmbWJIV3p6TlQ5UWpsU1NIMmdEanVXQmtZZkRCRWc1RGl6YWhJLVRMMjNsYXpDTUlxb0N4ckVqSHRjOWFZenRkWk9kOUtGQUJQamN3ZkQxTGU0Y2VORFpiV1k?oc=5",
       "s": "산경일보",
@@ -32,57 +80,9 @@ window.LIVE_DATA = {
     },
     {
       "t": "경기도 지원 시스템반도체 기업들, 매출 성장·해외 진출 성과",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41U3FWbTJyY3NHM2RrTkFhOTVuTXpCQlhCcUNLY2ppRUp0MW1yb1lyRGNzR0RDTExuaEpnMm9CbWRaODJORjZSY2hnUWpKajNrZkJqeG12NjVMdzhFMHU4Vg?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiYkdUSXNNRHRYVER1NWkzSnhJczZtUDh5VjVXeTZFejJNSE1WaW52WFZXTEQzRFFmeTVOcXB1STIyNUdSUnF1MFVQZk9mTUxlYnY3a0NrSFBoZTdHYTJoQnNWWUk2S3BnMU1mekhfQVFmMHFKV3lRQdIBeEFVX3lxTFBiYkdUSXNNRHRYVER1NWkzSnhJczZtUDh5VjVXeTZFejJNSE1WaW52WFZXTEQzRFFmeTVOcXB1STIyNUdSUnF1MFVQZk9mTUxlYnY3a0NrSFBoZTdHYTJoQnNWWUk2S3BnMU1mekhfQVFmMHFKV3lRQQ?oc=5",
       "s": "뉴시스",
       "d": "2026-12-20T00:39:56+00:00"
-    },
-    {
-      "t": "'코스피' 산타 랠리 오나…23일 美 PCE가 운명 가른다",
-      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DZU8yQUhReTN1TVQxWkUxMEJTVDlCSjdGZWcxbjZyaUZUd3I4Q1A2djVBN0xwY2ItVXRIQUJjRXA0NklBUUIta0xYWFRhTFluWmtkbDMzRFR4dTFYMHRleWhB?oc=5",
-      "s": "이코노미스트",
-      "d": "2026-12-20T00:39:00+00:00"
-    },
-    {
-      "t": "美·유럽·日 잇따른 금리 인상…글로벌 재긴축에 연말 증시 향방은",
-      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFSUxTQmJjR193M3NHMHpvUTNyREl0U28zQzZ5ajNTWGt2b0NYd25VemtWRDFxTW1EMG5lV1Q3MXN4dzluYWp1cGs1ZXlsSVU1OHRmWNIBWEFVX3lxTE9YQ09hUGtyemxIbXFLZUVEN3Bfa2w0dTFRMkczQTd1QnNnMHdlOGpGNVRCRmJvdlRnVXl3bDZBaEFmQk92Unc1UDJWMG4xR0pqWlpUVUc4bWQ?oc=5",
-      "s": "미디어펜",
-      "d": "2026-12-20T00:38:58+00:00"
-    },
-    {
-      "t": "환율하락에 가격 경쟁력 되찾은 면세점…내국인 '수요 회복'",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04M0hDVFB6RWhFb2kxcnQ1b2FHeFpiMURoT191N0RESm9BcVRaYmowMzlSdllxc0NiNWFNVnlJWl96ZjBnZG82ZWFULTFrWEFibmtObk5PTG9saWJNeXVObQ?oc=5",
-      "s": "뉴스토마토",
-      "d": "2026-12-20T00:38:16+00:00"
-    },
-    {
-      "t": "코스피 외국인 11거래일 매도…산타랠리 기대는 뉴욕증시만",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoOHpFaW56WG9fMWptRDZtbE5QbU1KMjZHVDlNQ25lakRzcGtpVTFucmp4TktkY1ZSaFpHZkIyVUFxVXcyY0MxM3ZNVnFFNS1scWN3SW9iT2hQalRkZ3JqYWZ5REtFZXMx?oc=5",
-      "s": "자본시장뉴스",
-      "d": "2026-12-20T00:35:00+00:00"
-    },
-    {
-      "t": "외국인 올해 230조 던질 때…코스피, 자사주로 버텼다",
-      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUXA3dWVqaXNMY2JoME0yMjVTbTRnU1N0ZUJPUU9sS0k0ZFg1MXVyR2RyempGajNCTjlzVmo0bld4TzRFNG5CcnBRTG14YjFQT3lkUmVqSEgtR3JSTDRDYWpzWkVRMFZCOElFenJwWExOVG9QUEtFRzBWOE9ReW1zag?oc=5",
-      "s": "이데일리",
-      "d": "2026-12-20T00:34:42+00:00"
-    },
-    {
-      "t": "야간선물 1.16%↑ ‘산타 랠리’ 시동 거나…트럼프 청구서·美 물가가 관건",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tSlY4UlhLbl9RaGhRYkp3d2NhNURsV2pqa0xmcFdNN3haRUlFNWFsLXZtU0ZlOGlUUlZ3MlFEQ21IMnF3bVZPT2FTWnZCYXNPVE54NXA1dDNhTjNPMnhoT3dCb2c2OWtx?oc=5",
-      "s": "한국NGO신문",
-      "d": "2026-12-20T00:22:10+00:00"
-    },
-    {
-      "t": "증시 변동성에 달라진 ETF 트렌드…‘삼전·닉스’ 독주 식고 다변화",
-      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xTGRLUm1uLWR5cmxwRE51QXRzSF9sRWViV2RPREUtTVJDNW1zR0gwOE8ycVlDRGcxbXplMW5mNWhocVFoMU93UkpScTZTNjg0RTk5SEYweEgwanlDcEsydGxtR2h3UWIwWVZPWmp6ZnhxUDg?oc=5",
-      "s": "마켓인",
-      "d": "2026-12-20T00:15:10+00:00"
-    },
-    {
-      "t": "산타도 못 피한 관세와의 전쟁…50년 만의 ‘토이플레이션’",
-      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXOUo2TERFeC12T1dicFE1dzRsVzgyX19uQ2RqTHpZMnQ2ZG4wNHhwcDhFaFJKbEhnVzVXQ1NMcENLX0FyU0l2dVlZbGhaa1V0ajRuaA?oc=5",
-      "s": "JTBC",
-      "d": "2026-12-20T00:08:12+00:00"
     }
   ],
   "asof": {},
