@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T03:30:34+00:00",
-  "quotesAt": "2026-12-20T03:30:34+00:00",
-  "newsAt": "2026-12-20T03:30:34+00:00",
+  "fetchedAt": "2026-12-20T03:45:34+00:00",
+  "quotesAt": "2026-12-20T03:45:34+00:00",
+  "newsAt": "2026-12-20T03:45:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -24,6 +24,30 @@ window.LIVE_DATA = {
     "vix": -14.67
   },
   "news": [
+    {
+      "t": "전남광주시, 반도체 시대 도시공간 재편 방향 모색",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95dmpFUGFzXzlCRkdvQUNLQ19HQ084T1YtOXB1WTdEVGVPWFZ2TTM1TnZRNFlHNFcxQkUydDBwbENObnRrMmR3RTZibVdrVWxOeDlHNEUtUlFjb3BTQmpQN09wcDBvajM0OFlCOEpQaw?oc=5",
+      "s": "전남일보|진일보",
+      "d": "2026-12-20T03:39:36+00:00"
+    },
+    {
+      "t": "음성군, 감곡 전력반도체 특화단지 육성 ‘시동’",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSFZfUGlMR3lSYjUtQUJHb1ctZjRIdWQ1NVdPUGVkOXdYaGRMRlpPVTA3emNOMk96bGZKTTBLTzZ6Tm1xRUtOOThUTGJSTEVncDJlanJqVml6Yjg5cUt1TkZWUTJac2RH?oc=5",
+      "s": "충청타임즈",
+      "d": "2026-12-20T03:31:00+00:00"
+    },
+    {
+      "t": "외국인 12조원 매도 공세…내년 코스피 반등 최대 변수",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQb0oyZkZIYndJNURqWG9JdklCNmhLT2xoSDYtYzlUcjVOUm51OWk0YzZmUUlTWU51RHZjMjFhWnYtbjZpWUpoR0JGQWNid2c4VUtqTlo3Ry1zUmZBNlUyTzdSZmx3UHpDLVAyZGxLbGjSAXRBVV95cUxOTFhKbzN1RGhOVlpKYUJlaXpzYWxyY0t4NUZESFUxS1MyTUNMdU00QlpGbEpQWkpDWmZwQWlhV3piRGthTjJKeWhBZjdYelZ4djdRSGFFdXFNVXRTUVRIdUhlZHhLQ0ZpemxIVjlIbzdMWTJYMg?oc=5",
+      "s": "산경투데이",
+      "d": "2026-12-20T03:29:43+00:00"
+    },
+    {
+      "t": "머스크 테라팹 투자비 167% 급증…테슬라 반도체 연구시설에 80억 달러 투입",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TTmdPU1NBU21FV1QzaC1xUUYzTlJqMmh3SDNzaDVhSHRYOGpjd0o5alJZeTd2Zm9DZHZjMTRGa3ZyOGFsanBtR1AzN1o2dDQ5cHNld0RzZDdVcGpuSnUyT3owTzlVblE?oc=5",
+      "s": "제민일보",
+      "d": "2026-12-20T03:27:39+00:00"
+    },
     {
       "t": "[주간증시전망] 성탄절 앞둔 코스피…美 물가·외국인 반도체주 매매 주목",
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yYlk2b2ZlQnd0TnVsUGtBMmRUNzFkQjU3Z2g4ejM4WFlkQ2JTZjhQb0dBZEI4MXA1cEh3cVZLNEEzZ0ZUbEVWYXhMQ1RrcHg2b0tnVHlTVlM2dw?oc=5",
@@ -59,30 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdHpiMWl2aW5mZzRVem1JV0hxRXpNVUlIQzRtOTVnZ2prRGdkUFFSSzREeFJoMG1ZcUpnOVhQRFBuUjU4Z2YyY3VXVzJncnI4SjNmQ3NlcmdOemJKb1UwSS00ZXV0Nm13OVo0VWh5RDNTeFkxOUQwcS1wbngwT2kyTA?oc=5",
       "s": "이데일리",
       "d": "2026-12-20T03:00:05+00:00"
-    },
-    {
-      "t": "한은 \"고물가 국면 진입 기로…긴축기조 유지해야\"",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Qc0l4dlAyMXhTUmZDRHIybjNod29CUkNQRnFNU19sZHBKNjI3X3BZN2FPZk1fUGhkMFNIbEMyMkc2Z3JkN1JpY2NvdlJsYnctQWc?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-20T03:00:04+00:00"
-    },
-    {
-      "t": "IT, 물가 안정 요인에서 압박 요인으로",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE44a0RrdjNMbVhhNC11MVdDRzBKV1k2VmxhSlBnSGdTRTdaOFN0Y1piMThmWWpmbDlsVkk4cEprV2lDYTA0QXM4UnhhbEo5VWhBUDRXYlgySVRQQ0tPQjQtOEFidkhZOGppYk1lX2tOV0lsQQ?oc=5",
-      "s": "한겨레",
-      "d": "2026-12-20T03:00:00+00:00"
-    },
-    {
-      "t": "긴축 대가 치르고도…2028년 물가안정은 ‘조건부’",
-      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qcnFzOTJtdHRUU0hxcXc3VHNIbWRwZ1RLRFZIelgydXhMYUdFMlRRaGpScnRXWDJKQ0k4Ry1Ba1JhdUtKOWstLXBZUUtkbk54WkM0UFNlRVJLYnl6dHpRVXZWQ2laZDhVRFJlbGVXdzM5WENx?oc=5",
-      "s": "조세일보",
-      "d": "2026-12-20T03:00:00+00:00"
-    },
-    {
-      "t": "[기획] 수출 절반이 반도체…‘한쪽 엔진’에 의존하는 한국경제",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NTEZQQTVCdHpaQTdkZ0drWGNuZml5RWRxVkJ4dWFBbm1FLVZILVpuUlBWdmJZVm1fTGVpT3lhdlEwSy1hTGEwVnNRemZvLU9QWEZXc1JjQ0Q4SUhnU0hiYlJtVVA?oc=5",
-      "s": "매일일보",
-      "d": "2026-12-20T03:00:00+00:00"
     }
   ],
   "asof": {},
