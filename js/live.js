@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T01:30:34+00:00",
-  "quotesAt": "2026-12-20T01:30:34+00:00",
-  "newsAt": "2026-12-20T01:30:34+00:00",
+  "fetchedAt": "2026-12-20T01:45:34+00:00",
+  "quotesAt": "2026-12-20T01:45:34+00:00",
+  "newsAt": "2026-12-20T01:45:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -25,10 +25,28 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "외국인 11거래일째 ’팔자’…내년 증시도 최대 변수",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qMFhIOXBuSEpkdEFkUjB0TU81bFh6eUhsMzc4X1h4WU1ZaE90Z1NXUjlZaW0tVmhxMVZvYXN3QWxsdGJkQmw3UWZZOFFOQzhGTGhIdk4xREM4SExtMjJ1bDEwOXRwT1U?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-20T01:35:00+00:00"
+    },
+    {
+      "t": "경기도 시스템반도체 후공정 기술 지원…매출 4.4배·해외 진출 ‘효과 뚜렷’",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmOHhfemhMdTVUWXRWcE5DTmNOMmFjbWp1djlXZ25LWTRuYnFsYUk5Y0JrYWtteTdtM3Q3Q3luNWpWSFg2a2xrVmNjbWxnRWdBWm1vZnA4OHRMMTRpUGxoT3JpNFBaMWNBYlc5bHRB?oc=5",
+      "s": "아시아투데이",
+      "d": "2026-12-20T01:31:33+00:00"
+    },
+    {
       "t": "반도체 쏠림 줄어든 ETF 시장…하반기 해외·혼합형 확대",
       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tWDd2SktJSUoxNWh4WVFwa1RTQnhMazcwNkpLZjRGU3d0TVNFM2MwbS1RaFBjSnc2dTh6RHVvMl9kbkhsNmQxTFgybXZTWUpLelptaGZhRWFWdFZRWkZSTE50ZTM?oc=5",
       "s": "서울경제TV",
       "d": "2026-12-20T01:27:21+00:00"
+    },
+    {
+      "t": "증시 살리려 자사주 매입 한도 풀었지만…활용한 상장사 5곳뿐",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XaEtSNVNWTWoyYlNheGFGbG5Vcm9wRXdTaE9QNlhvZDhQZ1VTc2tiOGhKRXB6bGF1U21tYXdBMnk1N3FQdDNCVlhqM21sbml5WDlkYUlDM0FaeTVFUE5DetIBeEFVX3lxTFAtU2JPWUFhQ1NyQWlwejZkbzFqdUppMVc1OUVlNTJ4N3pFNXUyNTB5di1XOVFhS0xaYW1NVE56X2VoR1FrVlZFbGI5WF91R1ZEcVI0ZlM5SWYxV2JZODhBdFZ1Smt4c1lqYXFnaVVETTB3LXZsV3NJMg?oc=5",
+      "s": "뉴시스",
+      "d": "2026-12-20T01:20:19+00:00"
     },
     {
       "t": "산타랠리 기다리는 코스피…美 11월 PCE가 최대 분수령",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sM2VIbTVLRjhwWUF2OVlYUEpkUkNlYzM4U0FmQk9xMXg3VngxdDJpdnBPa2FncmpoZjFQOVlCeWdJY3JXNGZVc2pmNmlnN0t2ZGRiWU5yVTNhQkhSN2FwUw?oc=5",
       "s": "메트로신문",
       "d": "2026-12-20T00:52:46+00:00"
-    },
-    {
-      "t": "트럼프, ‘무역적자’ 제기에…이 대통령 ‘에너지 구매·반도체 투자’",
-      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xcFFNaVlSZW9SNEhXZGJIT2F4Z3Z4cEM2ZG90c2JUcHZtTWwtQ1lkN0VOWEN4OTRENFlrcXRmTy1NU1VkWWJTdzNqWW9FVExmT0VpVkJrXy1Zd000bTRIcHZKRm5tMWN4c0Z3?oc=5",
-      "s": "한겨레",
-      "d": "2026-12-20T00:52:00+00:00"
-    },
-    {
-      "t": "안도걸 의원 \"코스피 자사주 매입 102조원, 소각 94조원...주주환원 대폭 확대\"",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11YTVZakFDQ2N0bXNlcWZmbWJIV3p6TlQ5UWpsU1NIMmdEanVXQmtZZkRCRWc1RGl6YWhJLVRMMjNsYXpDTUlxb0N4ckVqSHRjOWFZenRkWk9kOUtGQUJQamN3ZkQxTGU0Y2VORFpiV1k?oc=5",
-      "s": "산경일보",
-      "d": "2026-12-20T00:46:30+00:00"
-    },
-    {
-      "t": "경기도 지원 시스템반도체 기업들, 매출 성장·해외 진출 성과",
-      "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiYkdUSXNNRHRYVER1NWkzSnhJczZtUDh5VjVXeTZFejJNSE1WaW52WFZXTEQzRFFmeTVOcXB1STIyNUdSUnF1MFVQZk9mTUxlYnY3a0NrSFBoZTdHYTJoQnNWWUk2S3BnMU1mekhfQVFmMHFKV3lRQdIBeEFVX3lxTFBiYkdUSXNNRHRYVER1NWkzSnhJczZtUDh5VjVXeTZFejJNSE1WaW52WFZXTEQzRFFmeTVOcXB1STIyNUdSUnF1MFVQZk9mTUxlYnY3a0NrSFBoZTdHYTJoQnNWWUk2S3BnMU1mekhfQVFmMHFKV3lRQQ?oc=5",
-      "s": "뉴시스",
-      "d": "2026-12-20T00:39:56+00:00"
     }
   ],
   "asof": {},
