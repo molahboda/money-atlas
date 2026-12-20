@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T08:30:34+00:00",
-  "quotesAt": "2026-12-20T08:30:34+00:00",
-  "newsAt": "2026-12-20T08:30:34+00:00",
+  "fetchedAt": "2026-12-20T08:45:34+00:00",
+  "quotesAt": "2026-12-20T08:45:34+00:00",
+  "newsAt": "2026-12-20T08:45:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -25,6 +25,36 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "'반도체 생산 전국 2위' 충북, 클러스터 유치 승부수",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FRENrOVlCcFl2dEpZNlZLSHNkSXJBMXhHRGJibGVTb0Jqb3EzLTZ0bkNnR1FrWWNMcm1hcWJ6cnNVQmEzV0EyZ2JZX3BkcGRKQXBYU0l0WWNsdF94d0hCQXhtMVI4NENKNlE?oc=5",
+      "s": "충청매일",
+      "d": "2026-12-20T08:35:03+00:00"
+    },
+    {
+      "t": "[표] 외국환율고시표",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uSGVabldtN1BuY01OTmNvS0djSHZrSHRRTU9lNlVFVkF1U0xsY2dPVHpWNTg5VnFOWEZXQjA5czRiVkpiTWhiOWhxTERoTU5seGc?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-20T08:30:52+00:00"
+    },
+    {
+      "t": "용산전자상가까지 뒤진 미국…트럼프는 “대만 반도체는 중국산” 발언으로 논란",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlWUVCbUJqOFVRelZKY3FGVHRqdTJXUDgxSTlOSVh2ZWQyTnRBc0dhYnFDYTJaTXJJc0N1U01pQzROTV9Kd2xkcTlFVWdiZ0xuWFHSAVNBVV95cUxNZWFGczJQYk8xQjBwa2tpNVA3Qi16VGRVYjZ2RFJPTlBMYW1ZNW9Ndl9yaWdsaUFPQjZpZDgyaWN1MjlDNFFrS1dxQVhZY2hHMTkyRQ?oc=5",
+      "s": "서울경제",
+      "d": "2026-12-20T08:30:29+00:00"
+    },
+    {
+      "t": "\"반도체 성과, 몇몇 기업에만…\" 김민석, 국민소득 증대 주문",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oRGxrYW1mcUI1RUNiVm1mbEdDcTVZSGJIZ2cxLVdRZ3VqWThLdjFpTk5zQUZhNFRHdDFwaE1jTUN2TG1EbVFoRHhXVWJnYTR2NXdfRWFZRUdjdw?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-20T08:29:48+00:00"
+    },
+    {
+      "t": "김민석 “반도체 초과세수 활용, 소비·고용 이어질 특단 대책 필요”",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mbkM4ZVc3eVB3eVZadTJCeXZaUm1kQURxQ09FMUM3NF84NFh4aUhkdHRmc2I3YXFfUnc3OUZ4S3FSNFFOajJ6V21ZWVBUd0hicVpoUXJyYW1xZUc1bXfSAWNBVV95cUxQY1pqT2lFN3g1UGZlSjNOWF9Yc0trM3VMcjRZNnUyQmEwVU9MLTRPTjRiX20xa3NOV2lHb3VHM3djNmVlU180RlRPd3dyLWVlRklVMkk5clQ2QnNQV1d5TWJ2aVk?oc=5",
+      "s": "채널A",
+      "d": "2026-12-20T08:25:00+00:00"
+    },
+    {
       "t": "엔비디아 웃고 마이크론 울고…아직 환호도 실망도 이르다 [최재원의 마켓워치]",
       "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vTDgyWjRLT0JDS2FGMXFYT1ZRaUgtY3BXVll3Z3ZQdVlJMWhaQmVMVHh5a2JiWmM1SGJyOWh3WlZtYTBORndNRl9qaURSYUJ6VUE?oc=5",
       "s": "매일경제 마켓",
@@ -32,7 +62,7 @@ window.LIVE_DATA = {
     },
     {
       "t": "시스템반도체 기업 '날개'…경기도 개발 지원 빛났다",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RUUxvNHQ2TDVpWm54REFzWUMwaHp2Y1BIRW5zY0NzTmxCMkxIZ3FfZjFlcFpIaEZpcl9JSVRia1Z2a25ybHBELV90RGlhWHV2MDAtazJwMm9kbXhnSkhyYUNLa1gyZjRiRHc?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VMzN5WUxjVEJ5Sm1FdERwUWw2ZDcwaUZwOGtQU2ZOWnpBNTQyS2JHVUNoVmZUanBNWjNraEtzWXJFcVZvVlAyYzhxWVp6QkNqNDcwZnVGYllsSnR2VWU1b29fTFZjbTdocGN1SE9Wang?oc=5",
       "s": "인천일보",
       "d": "2026-12-20T08:18:00+00:00"
     },
@@ -53,36 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZzg2d0taRUpseTh1M3Z5OWZ3c1VUVlk5SzlrdU5iX29QNnQ1T09Kbl9VYkN1SEluVFVPTjZ3UHJOY05MLUdQMjBLemNyc2RsbENSZmh6MkRiMzJlRDZJWHFOT2wxZ005bmNJbC0xQVI1b1dqWVFDdGhnTVlHbW1FR3FiZm05Q2VU0gGcAUFVX3lxTE5hdDE3SXZuQmRHcThrZmtUZXp1cV85YzJSNUNxZm5Kck9tU3hsM1NhOWdUeGhFel9hMndYbnBCdmItX2NZN3R1T3VwRFJTRXV4ZkhrM2g2bTJIS0VtWVkxZDYzcENFYXJGVDdOd1ltUFpobW9OZy1WYTJCNlB3OWpuZkJzU3ZDRU9HQWQ1UTF2ekRiMS1rMG5xZWlpUg?oc=5",
       "s": "Chosunbiz",
       "d": "2026-12-20T08:11:00+00:00"
-    },
-    {
-      "t": "\"역대급 돈잔치 벌였는데…\" 반도체 기업들 '먹구름'",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83Mmo1NkpBNDZPYy13cUdEQmlWWGswUXR1SmJ2a3Zpa0gzM2VOLVV5bjI1VEhWNmpQVDVqNDVkZmxtQmJNRVFFejh6X0JvNHpfWlRSUW5pcldYQQ?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-20T08:07:17+00:00"
-    },
-    {
-      "t": "“호남의 새로운 100년, 반도체로 열자”… 호남 반도체 클러스터 조성 범시민 연대 나선다",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5laUxHbTd5RUlVYVgtaXpnRGIwOENNQzFIYzllVUdhcTlKSzJXM0sxNHkyWUQtbnlpQ0hBV2k4M243TDlCTWRySVhQajlPVE5VOGlERXcwQ0FqdW9UUllpa09YTWxZbUh1Q2c?oc=5",
-      "s": "뉴스깜",
-      "d": "2026-12-20T08:05:36+00:00"
-    },
-    {
-      "t": "中 추격 막으려… 美, AI 반도체 이어 알고리즘까지 빗장",
-      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeXVRUHdKSXlYN2hyZWcxTk5fVHVNSlBnakU3aHdDTjB1aXRrWlVHc1Y3MlFTRFVGZlBqWnZycWFTVUQwYmxmOGx3MVNlOXhrUHVjVG52R28ycTAyN2JyRHhqa040S09aLXdLZDU0SFRnUWpJZUNxM3hLaWFlZEEwQldmNA?oc=5",
-      "s": "조선일보",
-      "d": "2026-12-20T08:03:45+00:00"
-    },
-    {
-      "t": "김민석 \"반도체 초과 세수 활용해 국민 소득 증대…특단 대책 필요\"",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93eHE4RmlDbDBRTmZOUFc0alVRY3RkNmdmU2xzeXVOdXZnYVVxMkxOZm5lLXNqbWRJOS1jSERlbG9hQXhFNWVOMnB2TTM1NHVWdFJKaXZtVV9XME1P?oc=5",
-      "s": "뉴스핌",
-      "d": "2026-12-20T08:03:00+00:00"
-    },
-    {
-      "t": "中증시 반등 외친 월가 ‘머쓱’⋯올해 23% 급락에도 내년 낙관",
-      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaUHZYd1pzVnBWcE5hRkhLbGdna1ZxRS0yNjF6X1p4b1U3WlFISTFCN0xKb3JnNEczZXQ4V2tfMHY1blNVZ2tsRGE4NGJXV3d4ZTZyLQ?oc=5",
-      "s": "이투데이",
-      "d": "2026-12-20T08:01:00+00:00"
     }
   ],
   "asof": {},
