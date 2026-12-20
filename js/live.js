@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-20T01:45:34+00:00",
-  "quotesAt": "2026-12-20T01:45:34+00:00",
-  "newsAt": "2026-12-20T01:45:34+00:00",
+  "fetchedAt": "2026-12-20T02:00:34+00:00",
+  "quotesAt": "2026-12-20T02:00:34+00:00",
+  "newsAt": "2026-12-20T02:00:34+00:00",
   "quotes": {
     "kospi": 5150.48,
     "spx": 7301.33,
@@ -25,16 +25,28 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "반도체가 벌어온 576조 원, 국민의 지갑은 왜 여전히 가벼운가",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mU3R5RFBPTEJ2c0U2RFZla1NIRlVRZmdYQnVyXzNIbk9JM3c2anppVmNPallOVTB2SGJ3ZHVvOS1xMHpZUjJ2azlpT0M3bUNJUkdPLWRVMUNKdnFvWFVlTzJ3?oc=5",
+      "s": "시사매거진",
+      "d": "2026-12-20T01:54:09+00:00"
+    },
+    {
+      "t": "송도 앰코 반도체 테스트동 준공…글로벌 후공정 시장서 ‘인천’ 우뚝",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QaXgzSEdVVldPa2g2bEdBb0F1eHNwcTNCZmVYM2JMRDRvYUY5dno0Wi00MTZXWkJfSDZwaU9rMGswMDlOeHhfXzJwTkw0dDlINEh4T1ZsMzV0Um1QMzBqZS1RNDNMMWtIMDJPVEV3?oc=5",
+      "s": "아시아투데이",
+      "d": "2026-12-20T01:49:04+00:00"
+    },
+    {
+      "t": "인천시, 앰코 송도공장 테스트동 준공…반도체 후공정 강화",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rV1Z4SnJUME9IckhibDdLMnB1OG9sMGNzZ2g5LUd0ZzZkeGg5NjlyN0VWVTY5Ym1nOFFOdndLbzlTMDFQdTdaRm1QemhtT2hMdDZUd2U5RFZKWW5XTWZKWHZ1d1Q?oc=5",
+      "s": "매일일보",
+      "d": "2026-12-20T01:44:04+00:00"
+    },
+    {
       "t": "외국인 11거래일째 ’팔자’…내년 증시도 최대 변수",
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qMFhIOXBuSEpkdEFkUjB0TU81bFh6eUhsMzc4X1h4WU1ZaE90Z1NXUjlZaW0tVmhxMVZvYXN3QWxsdGJkQmw3UWZZOFFOQzhGTGhIdk4xREM4SExtMjJ1bDEwOXRwT1U?oc=5",
       "s": "연합뉴스TV",
       "d": "2026-12-20T01:35:00+00:00"
-    },
-    {
-      "t": "경기도 시스템반도체 후공정 기술 지원…매출 4.4배·해외 진출 ‘효과 뚜렷’",
-      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmOHhfemhMdTVUWXRWcE5DTmNOMmFjbWp1djlXZ25LWTRuYnFsYUk5Y0JrYWtteTdtM3Q3Q3luNWpWSFg2a2xrVmNjbWxnRWdBWm1vZnA4OHRMMTRpUGxoT3JpNFBaMWNBYlc5bHRB?oc=5",
-      "s": "아시아투데이",
-      "d": "2026-12-20T01:31:33+00:00"
     },
     {
       "t": "반도체 쏠림 줄어든 ETF 시장…하반기 해외·혼합형 확대",
@@ -61,28 +73,16 @@ window.LIVE_DATA = {
       "d": "2026-12-20T01:12:30+00:00"
     },
     {
-      "t": "한은 내년 기준금리 가늠자 공개…'긴축'으로 시작할까?",
-      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkQm9lWjZSbTZsQld4SFhhTXRQTXhsejBYMThVZEc3Qk5YWkdUUE00ajlJeVFQRnhJeGlmNHYxcE0wV0hlWFAtNWtyT0JvSVZLallPNFZrdEdoN1B2UFREUGdSR0s2bGFyN0tr?oc=5",
-      "s": "비즈워치",
-      "d": "2026-12-20T01:00:03+00:00"
+      "t": "'반도체 천수답 경제' 또 확인해 준 한미 증시 … 美 산타랠리에도 韓 주춤",
+      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tUkdYem9IdnkxeUF6MDhlZ3hKTXZNdkRVVmo5RkJFR1h3Tm0tMF9aaEl2Mkx0bGFWUDVyVG5IWF9ldktFTXZDaXF2VThBaEFYWmNrZzZhenlwQnRiYV9HNi1oODN2NURhamx6dXFVNmRvYkhTdTd0V0NFVdIBgAFBVV95cUxOWWR0Y2hoSno2U1hEcTdiRk16UXlOMFA1X1hzMjE0QjU5QUZhUWJ5UnBVTjF6NkZRYWRDNi1hLURySkU2anJFcnVDTnV1cW1CdDY1NG02TzdzY2dLRTlORXUxeEctNVZwejdBUW9KSE1pSEU1M2NULVBrZlZ5eEp2Qw?oc=5",
+      "s": "뉴데일리 경제",
+      "d": "2026-12-20T01:05:38+00:00"
     },
     {
-      "t": "금리 꼭대기 바라보는 시장…내 돈 어디에 넣을까[피난처 찾은 개미들③]",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yeVhjRW9Jc1N3WXZnUkszNlFoU1BjbHppWnE3dVBvWkt4V1NXNm5wME1GV1hOcnBWc1YxbjJYMXRYU1BmWjZFOXFIbndTNmFFMVJvcGFtTnJyX0lZWEE0ZdIBeEFVX3lxTE4xYmRVZEFYV0w5OEhRY3BMamlGQjJvbE5TMzBJZkNqdkpQbUpTX0YtZUtVWjdzOGpnNmJCRlM2eGxjNGhlc19rZDBETF94d0pNcjItUElZVEFzbUNlblhZZVloUkxGaUswVFBnUEVVTms1YWhrd2ZhOA?oc=5",
-      "s": "뉴시스",
-      "d": "2026-12-20T01:00:00+00:00"
-    },
-    {
-      "t": "경북 글로컬대 4곳, 반도체·피지컬AI 인재양성에 350억 투입",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SeFRYMlBfd0c1NXZGWlZId2UzUTFmd0J2SXo1NE5kUC1PZDh3dUpiMm9MRVFmWGUwVDVubXE4NmFjdUxaaUxGUjBQVHVzQnJkMi1Ga0FoSmNaUk4xVlhkddIBeEFVX3lxTE02RlZ5OHZ2OElVZnRfM1ZXSThmbHJLX0QtZS1yLWRfWXdMRDVBM3paLWRDbENmcG8xRnBTcDlycm9ZMFFNRmdjY1dGWW0talVaX1pjQjFCc2NNZmMzUjc5eG5kQmJVLTZNSzE1dlBDT1Rya2Z5eVlWeg?oc=5",
-      "s": "뉴시스",
-      "d": "2026-12-20T00:58:47+00:00"
-    },
-    {
-      "t": "경기도, 반도체 기술개발 지원 결실…매출·수출 성장 견인",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sM2VIbTVLRjhwWUF2OVlYUEpkUkNlYzM4U0FmQk9xMXg3VngxdDJpdnBPa2FncmpoZjFQOVlCeWdJY3JXNGZVc2pmNmlnN0t2ZGRiWU5yVTNhQkhSN2FwUw?oc=5",
-      "s": "메트로신문",
-      "d": "2026-12-20T00:52:46+00:00"
+      "t": "美 펀드 환전에 원화만 유독 약세...상반기 반도체 차익이 연말 청구서로",
+      "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbUFmR2JucjVIN09VVUNiSHFCdndkczQ3ZU5YWVMyYUhvdWZDazR4dm5zczNES2NnY0VBb1M5WG5FLTVmNjMwWmo2Rk1rWWI0TDJEanRBbkx3NUNKeG80Wng2cXkyQkFzeV8xcHJVOG1YSGF0ZDR2NmxZeU5pRXFmM0xiVEhSZTBSMDF3?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-20T01:05:25+00:00"
     }
   ],
   "asof": {},
