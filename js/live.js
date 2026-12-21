@@ -1,29 +1,41 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-21T10:30:34+00:00",
-  "quotesAt": "2026-12-21T10:30:34+00:00",
-  "newsAt": "2026-12-21T10:30:34+00:00",
+  "fetchedAt": "2026-12-21T10:45:34+00:00",
+  "quotesAt": "2026-12-21T10:45:34+00:00",
+  "newsAt": "2026-12-21T10:45:34+00:00",
   "quotes": {
     "kospi": 5290.34,
     "spx": 7301.33,
     "nikkei": 61438.76,
-    "vix": 17.75,
-    "krw": 1333.77,
-    "gold": 3662.9,
-    "wti": 80.59,
-    "dxy": 106.18
+    "vix": 17.71,
+    "krw": 1333.78,
+    "gold": 3663.6,
+    "wti": 80.65,
+    "dxy": 106.22
   },
   "daily": {
     "spx": 4.69,
     "kospi": 2.65,
     "nikkei": 1.58,
-    "krw": -0.38,
-    "dxy": -0.11,
-    "gold": -0.41,
-    "wti": -0.12,
-    "vix": 2.07
+    "krw": -0.37,
+    "dxy": -0.07,
+    "gold": -0.39,
+    "wti": -0.05,
+    "vix": 1.84
   },
   "news": [
+    {
+      "t": "[亞증시-종합] 일제히 상승…美 반도체 규제 우려에도 정책 기대",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jbUg3ZjQwMURMcHBwOWlkX2lQOV80VWU4MXpiNGRMdklFNXF4eWlrbVdPX245T2x4ekdFUkgxUEtBcDNQTG82eWZCcjE1TUhIaHExRTRxelRBUFZwWDlTN2FLaEpmNW16TXQtWFFlWVI?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-21T10:33:14+00:00"
+    },
+    {
+      "t": "코스피 2.7% 급등…기관 1.3조원 순매수",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCQVF4Z1EtQW5uZTZfVWNsa2hpY0x1akozTFVnMTk1X1dYLW93SElKdklISHNBb1Y0RGRVeVg4cVhpc3hyZXE3WjktaERkQ3NlT3RxWUxJVzBsblZoQ3J4V1lLNkFYWllFdVFFdjRmdFA?oc=5",
+      "s": "코리아리포트",
+      "d": "2026-12-21T10:27:47+00:00"
+    },
     {
       "t": "내년 ‘9천피’ 다시 볼 수 있나요?…반도체 잘나가도 주가 반영 미지수",
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02QmEwV2NpdGx1bi1zc3Bnd21hOUdSbVNPM2pNX3NlcENfTzFlYU1QZktnS0QxaHRzS0ZKOEtTcUdtaEVyS29zSVJ2b2xwaFQtR2Vsakd3V2dFTVNGaUVlYkF1Q2NfVkk?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ObW9saExoOFNpVXp2Skt2VzhMX2xKSDR0d2FzLWpiSUQyQ0ZKR0U2aktuZjdMTDRNQWVxSm1nakF1RU5fNVZzVFRzazNvQXhBbnlrbEc5bFNxMzIwSFNCWkRpLWdnbjBfUXFiZ1BseTfSAXRBVV95cUxQS2VCb3pocTQ2aTZMWG1wUFlGT1dZaW9PM2ppWHFGLW1aRjJQRlRjRGVBSXBTbWRURnp6aE01eUkxcVF3QS03aVEyMWZoRktfMm84ekZ3Q0d5eFBUY3MxRlV0cGw0NmJYWHVXQ0MtdTZMUHVzNw?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-21T09:13:35+00:00"
-    },
-    {
-      "t": "[중국증시-마감] 美 대중 반도체 규제 우려에도 상승…정책 기대",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZaHhvS2MxcnpUX0xDdVZpWFZ5UVdNYV9kMHBwbHpHaE9ldVhlQWZnQTgyNG1OZFVSeE1FeTQ1MGFqd0lMb2pTaE5xOWswV0phMVNsMzFxYmczWE16NG5rdGo4VDB1cXh1dkdOTkZXOEU?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-21T09:12:10+00:00"
-    },
-    {
-      "t": "美 “中반도체 봉쇄 동참하라”…삼전닉스 中공장까지 흔드나",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pdV9US2k5N1N4ODNTa0Vnd250cFB5VFFGQUtfWHExS2RoTmM3ZG1rOV9VMzZWS19MN1ZJSGh3YndyTTZlRDI5TUxJUnB3ZUtFQ2FWWnhLYzNUb3hGQlpSVTkxTkM0NF9vNVUwRVhMcw?oc=5",
-      "s": "서울신문",
-      "d": "2026-12-21T09:07:05+00:00"
     }
   ],
   "asof": {},
