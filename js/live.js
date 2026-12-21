@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-21T10:45:34+00:00",
-  "quotesAt": "2026-12-21T10:45:34+00:00",
-  "newsAt": "2026-12-21T10:45:34+00:00",
+  "fetchedAt": "2026-12-21T11:00:34+00:00",
+  "quotesAt": "2026-12-21T11:00:34+00:00",
+  "newsAt": "2026-12-21T11:00:34+00:00",
   "quotes": {
     "kospi": 5290.34,
     "spx": 7301.33,
     "nikkei": 61438.76,
-    "vix": 17.71,
-    "krw": 1333.78,
-    "gold": 3663.6,
-    "wti": 80.65,
-    "dxy": 106.22
+    "vix": 17.72,
+    "krw": 1333.64,
+    "gold": 3660.5,
+    "wti": 80.76,
+    "dxy": 106.17
   },
   "daily": {
     "spx": 4.69,
     "kospi": 2.65,
     "nikkei": 1.58,
-    "krw": -0.37,
-    "dxy": -0.07,
-    "gold": -0.39,
-    "wti": -0.05,
-    "vix": 1.84
+    "krw": -0.39,
+    "dxy": -0.11,
+    "gold": -0.47,
+    "wti": 0.09,
+    "vix": 1.9
   },
   "news": [
+    {
+      "t": "[인도증시] 유가·달러 강세에 투자심리 위축, 하락...'해킹 이슈' 국영은행 지수 급락",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TSkpZQzFOTGZESVoxSURSWXRaZ1NEUGE3N2RiZVBZbGN1UDA1MnRIZ2ljZnNfbGVrLVFiWXZEN0JydEN4Y3BBcHNCNU1qZWE1OFZyeC1hUXptdUt3?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-21T10:50:00+00:00"
+    },
     {
       "t": "[亞증시-종합] 일제히 상승…美 반도체 규제 우려에도 정책 기대",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jbUg3ZjQwMURMcHBwOWlkX2lQOV80VWU4MXpiNGRMdklFNXF4eWlrbVdPX245T2x4ekdFUkgxUEtBcDNQTG82eWZCcjE1TUhIaHExRTRxelRBUFZwWDlTN2FLaEpmNW16TXQtWFFlWVI?oc=5",
@@ -41,12 +47,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02QmEwV2NpdGx1bi1zc3Bnd21hOUdSbVNPM2pNX3NlcENfTzFlYU1QZktnS0QxaHRzS0ZKOEtTcUdtaEVyS29zSVJ2b2xwaFQtR2Vsakd3V2dFTVNGaUVlYkF1Q2NfVkk?oc=5",
       "s": "한겨레",
       "d": "2026-12-21T10:08:00+00:00"
-    },
-    {
-      "t": "이남오 함평군수, 민형배 시장에 110만 평 규모 반도체 배후 산단 조성 건의 > 뉴스",
-      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MdlY4Yks5enM2U1hTQjdlZ256WUVWQXZmbVRiOEJiTmIxZzAtaTlNMUd5MEhVS2hSV0VGTzYzX09xSm1idUxMNm9OQQ?oc=5",
-      "s": "더코리아",
-      "d": "2026-12-21T10:06:04+00:00"
     },
     {
       "t": "현대차 15% 급등에 코스피 5290 회복, AI 바이오 강세",
@@ -73,16 +73,16 @@ window.LIVE_DATA = {
       "d": "2026-12-21T09:21:00+00:00"
     },
     {
-      "t": "코스피, 반도체 매도세 진정에 5,290선 회복",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15eUhuTWRVUTlDNl9XNEtrOG84UWhSMzRya0VCVlpwa09EM0xnNGxjOEk0REhRakRMNHVwemVKZ3lsbzNydkpRYnVyMEp3Y01LZzJPaEtmSU15QnZ3U2E2QUJZUkg3cGRCYXdRctIBcEFVX3lxTFBjRlZlbnpsMk1EMU1rMTBYbW1VN1ZEWHZ5VUxpa1FNeGZZMVMwYnF5SFRERVFkbHlhYURaZ3plbGZnRDJGMXFqb3JFUFlMUnBtdjFhSHY1NXhmVHJZRGRQQUJldGlja2p2ZlpweWRheVY?oc=5",
-      "s": "데일리굿뉴스",
-      "d": "2026-12-21T09:17:03+00:00"
-    },
-    {
       "t": "[외환-마감] 코스피 상승·네고에 외인 선물 '팔자'…1,330원 초반대로",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ObW9saExoOFNpVXp2Skt2VzhMX2xKSDR0d2FzLWpiSUQyQ0ZKR0U2aktuZjdMTDRNQWVxSm1nakF1RU5fNVZzVFRzazNvQXhBbnlrbEc5bFNxMzIwSFNCWkRpLWdnbjBfUXFiZ1BseTfSAXRBVV95cUxQS2VCb3pocTQ2aTZMWG1wUFlGT1dZaW9PM2ppWHFGLW1aRjJQRlRjRGVBSXBTbWRURnp6aE01eUkxcVF3QS03aVEyMWZoRktfMm84ekZ3Q0d5eFBUY3MxRlV0cGw0NmJYWHVXQ0MtdTZMUHVzNw?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-21T09:13:35+00:00"
+    },
+    {
+      "t": "[중국증시-마감] 美 대중 반도체 규제 우려에도 상승…정책 기대",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZaHhvS2MxcnpUX0xDdVZpWFZ5UVdNYV9kMHBwbHpHaE9ldVhlQWZnQTgyNG1OZFVSeE1FeTQ1MGFqd0lMb2pTaE5xOWswV0phMVNsMzFxYmczWE16NG5rdGo4VDB1cXh1dkdOTkZXOEU?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-21T09:12:10+00:00"
     }
   ],
   "asof": {},
