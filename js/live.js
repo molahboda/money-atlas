@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-21T10:15:44+00:00",
-  "quotesAt": "2026-12-21T10:15:44+00:00",
-  "newsAt": "2026-12-21T10:15:44+00:00",
+  "fetchedAt": "2026-12-21T10:30:34+00:00",
+  "quotesAt": "2026-12-21T10:30:34+00:00",
+  "newsAt": "2026-12-21T10:30:34+00:00",
   "quotes": {
     "kospi": 5290.34,
     "spx": 7301.33,
     "nikkei": 61438.76,
-    "vix": 17.76,
-    "krw": 1333.29,
-    "gold": 3664.1,
-    "wti": 80.45,
-    "dxy": 106.26
+    "vix": 17.75,
+    "krw": 1333.77,
+    "gold": 3662.9,
+    "wti": 80.59,
+    "dxy": 106.18
   },
   "daily": {
     "spx": 4.69,
     "kospi": 2.65,
     "nikkei": 1.58,
-    "krw": -0.41,
-    "dxy": -0.03,
-    "gold": -0.38,
-    "wti": -0.3,
-    "vix": 2.13
+    "krw": -0.38,
+    "dxy": -0.11,
+    "gold": -0.41,
+    "wti": -0.12,
+    "vix": 2.07
   },
   "news": [
     {
-      "t": "장·단기 금리차로 증시 예측 한계…관건은 '정책 공조' [한상춘의 국제경제 읽기]",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95OWdNcTFQdjJHYzczNkFyM1cyb3V2YmpINFVtNlBIaEJJWjU0cDdoUGlaQkhuUXZVaV83Nm1qWnNFR1Zlc1JxLUE3RENYakZOd3UwX2t0VUxPdw?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-20T09:04:35+00:00"
+      "t": "내년 ‘9천피’ 다시 볼 수 있나요?…반도체 잘나가도 주가 반영 미지수",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02QmEwV2NpdGx1bi1zc3Bnd21hOUdSbVNPM2pNX3NlcENfTzFlYU1QZktnS0QxaHRzS0ZKOEtTcUdtaEVyS29zSVJ2b2xwaFQtR2Vsakd3V2dFTVNGaUVlYkF1Q2NfVkk?oc=5",
+      "s": "한겨레",
+      "d": "2026-12-21T10:08:00+00:00"
     },
     {
-      "t": "AI 광통신 ETF 강세…반도체·CPU도 '들썩'",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14TzZnZGlhaVYtRHJvYzY1OEw4ZkpBR3g4YU9OLXZwaVV0VFJOeXNzTWZCVUF3RUNHZi1iYjlETXZ5SGY3MjZLVkZxdk81VGlrakt4RUtETmlDZw?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-20T09:01:22+00:00"
+      "t": "이남오 함평군수, 민형배 시장에 110만 평 규모 반도체 배후 산단 조성 건의 > 뉴스",
+      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MdlY4Yks5enM2U1hTQjdlZ256WUVWQXZmbVRiOEJiTmIxZzAtaTlNMUd5MEhVS2hSV0VGTzYzX09xSm1idUxMNm9OQQ?oc=5",
+      "s": "더코리아",
+      "d": "2026-12-21T10:06:04+00:00"
     },
     {
-      "t": "추미애 경기도지사, 반도체 방류수 '상생 구상' 결실",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ia3lEd0kzUTVkdWc5LUNKSDcyejhkZFJXeGhHREhxZk9YTVhvcmRhbkQ2M1lqVG5GSUhfMVJ1Y2NzNGtPemlORVJTZVRWdmtVNERraGtKemFSc3ExRmJjUGtmNVJvaWpfMkRaV2RMUQ?oc=5",
-      "s": "인천일보",
-      "d": "2026-12-20T08:54:00+00:00"
+      "t": "현대차 15% 급등에 코스피 5290 회복, AI 바이오 강세",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zSFZrc2pHbHVUVHU0MnJwaUFMR0ZUYlJ3WDZMODI5Tlh1Vm12RVF3RTctRVZ1eVhLMDFTenNaQ2EtN2c0WEZweGJmUU5UbTI0OTZ4cTJwUnRfdw?oc=5",
+      "s": "네이버페이 머니스토리",
+      "d": "2026-12-21T09:51:34+00:00"
     },
     {
-      "t": "[단독] 메타도 인정한 가전 칩 경쟁력…LG, '맞춤형 반도체' 새 먹거리로",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FZDVLN09FLU0xLTNQc1NSZFR0U29MTXFIYzItZXRpUUw4X0dtWEY1OGplckZMVWg1akdqREc4d0VMVm1HZnNtck5ZS2p5d0xwVTJjT0pvRFNNdw?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-20T08:51:04+00:00"
+      "t": "美 대중 반도체 통제망 확대 … 韓 소부장 中 사업 '먹구름'",
+      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80UWdiQVhCZk5Ldm5sLVJmR2hzTXp1RVhqUlNRRUtJQkxvaUJ5ZnBVS3ZJOHMwME83RWVOdFFNOFV4bTEtakM2Y3lBOGpCa3ZiYkF2Q09ucnZaUGlPVnlQS3ZjZHFPWEF2cTVReHY1TkxVZU9zSnRvcGd2c9IBgAFBVV95cUxQeXBzcHV6dTA2QnVnSzU2ZDQ5NnRyNUozN0FqbkpyNDRPNXhlYWktTjRsLXBNdXBQVHBaUjF0X3cwc2Y3THNmZENMVTZEYVNYVFpZT1JFRVVybFZBZE1JXzN4MlhlNWw5X0M5LXl0bW5LQUhhYnJ1V2dqRGlaendMdg?oc=5",
+      "s": "뉴데일리 경제",
+      "d": "2026-12-21T09:34:35+00:00"
     },
     {
-      "t": "[사설] 반도체 방류수관리 상생협약 기대된다",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zYXNTVUFiU21aN083eHdtUWJZcloxTHdudjU3V29tT3BUTDdpVmlob0h5MWY5UDQyM0VGdXQtdUxadFpmR2sydEtIYjRfdkhKbVpOTjRzRlNVSWwxR0VOMGpHWEdlVkJNOWwxa2Ixbw?oc=5",
-      "s": "인천일보",
-      "d": "2026-12-20T08:47:00+00:00"
+      "t": "금리 뛰자...AA급은 은행으로, BBB급은 시장 밖으로",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Na1E1ZHg3bFpaNXE0ZUFGX1lVeExWdjB2eDVZOGJvRE9Jb1pqbVBYM1VEMnpCb21QSUN2ZTdfRVZYd0dSd0ZqSTdZSHJqcjBvNWRxREtRaWotVnEzSXdmRzIxX1JwM1kwVmFJanhiV0hQZw?oc=5",
+      "s": "마켓인",
+      "d": "2026-12-21T09:34:07+00:00"
     },
     {
-      "t": "경상국립대 황보순호 교수 연구팀, 반도체 초순수 AI 운영기술 개발 나선다",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxOGlCRGdvOVRNckp3dlRJWEFiZHZ1VEdOOUpjVi13Q1dfSXhyc3NGSTVkLTl3T1VSd2w2QUpLMmp2RklpbTBiQVF3TFVzQ0wwU0p5a2J4RmhRUURlQlMyYTdBNTdxYTcy?oc=5",
-      "s": "경남도민신문",
-      "d": "2026-12-20T08:47:00+00:00"
+      "t": "800조 반도체 투자에도 전남광주 기업 ´사각지대´ 우려 커진다",
+      "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tOERxTnVWU3Q4VjgwSFZqM2w0c0hHVjZhVmFzaTFOeXYzN1F3Z2FnajhkQXdNYVlyYWpRWlRtc1lWRnB1YmRiVzMtR3E?oc=5",
+      "s": "무등일보",
+      "d": "2026-12-21T09:21:00+00:00"
     },
     {
-      "t": "금리 올라도 은행주 팔고, 증시 흔들려도 증권주 샀다…외국인의 역발상",
-      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14N2pZYmEzSlZJMzQ1UWw0OGNZZ1JGcWxKUzI5a0dTRXFYMnlLRnJESktVLTZpa1VUS0lUVzRHa3RtRkswbm9pNkdXaHlISkZWZmhmR0EtOG9iOFRCZXhHemZUSDRJMG9Hb1Bxek5kbGN4bHoyN2hhQlJR?oc=5",
+      "t": "코스피, 반도체 매도세 진정에 5,290선 회복",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15eUhuTWRVUTlDNl9XNEtrOG84UWhSMzRya0VCVlpwa09EM0xnNGxjOEk0REhRakRMNHVwemVKZ3lsbzNydkpRYnVyMEp3Y01LZzJPaEtmSU15QnZ3U2E2QUJZUkg3cGRCYXdRctIBcEFVX3lxTFBjRlZlbnpsMk1EMU1rMTBYbW1VN1ZEWHZ5VUxpa1FNeGZZMVMwYnF5SFRERVFkbHlhYURaZ3plbGZnRDJGMXFqb3JFUFlMUnBtdjFhSHY1NXhmVHJZRGRQQUJldGlja2p2ZlpweWRheVY?oc=5",
+      "s": "데일리굿뉴스",
+      "d": "2026-12-21T09:17:03+00:00"
+    },
+    {
+      "t": "[외환-마감] 코스피 상승·네고에 외인 선물 '팔자'…1,330원 초반대로",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ObW9saExoOFNpVXp2Skt2VzhMX2xKSDR0d2FzLWpiSUQyQ0ZKR0U2aktuZjdMTDRNQWVxSm1nakF1RU5fNVZzVFRzazNvQXhBbnlrbEc5bFNxMzIwSFNCWkRpLWdnbjBfUXFiZ1BseTfSAXRBVV95cUxQS2VCb3pocTQ2aTZMWG1wUFlGT1dZaW9PM2ppWHFGLW1aRjJQRlRjRGVBSXBTbWRURnp6aE01eUkxcVF3QS03aVEyMWZoRktfMm84ekZ3Q0d5eFBUY3MxRlV0cGw0NmJYWHVXQ0MtdTZMUHVzNw?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-21T09:13:35+00:00"
+    },
+    {
+      "t": "[중국증시-마감] 美 대중 반도체 규제 우려에도 상승…정책 기대",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZaHhvS2MxcnpUX0xDdVZpWFZ5UVdNYV9kMHBwbHpHaE9ldVhlQWZnQTgyNG1OZFVSeE1FeTQ1MGFqd0lMb2pTaE5xOWswV0phMVNsMzFxYmczWE16NG5rdGo4VDB1cXh1dkdOTkZXOEU?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-21T09:12:10+00:00"
+    },
+    {
+      "t": "美 “中반도체 봉쇄 동참하라”…삼전닉스 中공장까지 흔드나",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pdV9US2k5N1N4ODNTa0Vnd250cFB5VFFGQUtfWHExS2RoTmM3ZG1rOV9VMzZWS19MN1ZJSGh3YndyTTZlRDI5TUxJUnB3ZUtFQ2FWWnhLYzNUb3hGQlpSVTkxTkM0NF9vNVUwRVhMcw?oc=5",
       "s": "서울신문",
-      "d": "2026-12-20T08:38:07+00:00"
-    },
-    {
-      "t": "김민석 “반도체 초과세수로 국민소득 높이는 특단 대책 필요”",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FYjJlalBvbGdyWnlaZGx4Z19TbDh0VXpkYlFvUTgxLXpLNWZjVzV3cDhFNGR0OVZta0tmaDBfMm9keXNVNzJYRnh5cXdac2M3OHIyYXI2bHpWamd4cmhRWjRmaGRDX0JC?oc=5",
-      "s": "강원도민일보",
-      "d": "2026-12-20T08:36:29+00:00"
-    },
-    {
-      "t": "'반도체 생산 전국 2위' 충북, 클러스터 유치 승부수",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FRENrOVlCcFl2dEpZNlZLSHNkSXJBMXhHRGJibGVTb0Jqb3EzLTZ0bkNnR1FrWWNMcm1hcWJ6cnNVQmEzV0EyZ2JZX3BkcGRKQXBYU0l0WWNsdF94d0hCQXhtMVI4NENKNlE?oc=5",
-      "s": "충청매일",
-      "d": "2026-12-20T08:35:03+00:00"
-    },
-    {
-      "t": "[표] 외국환율고시표",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uSGVabldtN1BuY01OTmNvS0djSHZrSHRRTU9lNlVFVkF1U0xsY2dPVHpWNTg5VnFOWEZXQjA5czRiVkpiTWhiOWhxTERoTU5seGc?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-20T08:30:52+00:00"
+      "d": "2026-12-21T09:07:05+00:00"
     }
   ],
   "asof": {},
