@@ -1,29 +1,41 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-22T12:45:34+00:00",
-  "quotesAt": "2026-12-22T12:45:34+00:00",
-  "newsAt": "2026-12-22T12:45:34+00:00",
+  "fetchedAt": "2026-12-22T13:00:35+00:00",
+  "quotesAt": "2026-12-22T13:00:35+00:00",
+  "newsAt": "2026-12-22T13:00:35+00:00",
   "quotes": {
     "kospi": 5173.41,
     "spx": 7349.16,
     "nikkei": 61013.6,
-    "vix": 17.7,
-    "krw": 1338.17,
-    "gold": 3602,
-    "wti": 82.97,
-    "dxy": 106.12
+    "vix": 17.68,
+    "krw": 1338.24,
+    "gold": 3596,
+    "wti": 83.31,
+    "dxy": 106.18
   },
   "daily": {
     "spx": 2.12,
     "kospi": 0.45,
     "nikkei": -0.69,
-    "krw": -0.32,
-    "dxy": -0.04,
-    "gold": -0.93,
-    "wti": 1.26,
-    "vix": 4.12
+    "krw": -0.31,
+    "dxy": 0.02,
+    "gold": -1.1,
+    "wti": 1.67,
+    "vix": 4
   },
   "news": [
+    {
+      "t": "美반도체 봉쇄에 미·중 무역휴전 흔들…中 반격카드는?",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fRDRLN2ZESFN6NzB3WkJlTGJVc2tmQjUwMXB6NWlYelhockgzbXY1emVtLWNPSmxVa3JKd0ViSGE4XzhoM3dFUzFVZU5jVU50YjNrbHVMY0I3QQ?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-22T12:47:19+00:00"
+    },
+    {
+      "t": "전남광주통합특별시의회 AI반도체환경위원회, 日 구마모토서 반도체 산업 성공 해법 찾는다 > 뉴스",
+      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ValctY1c1U3plUmx1Y0Vna3RKZktqMHJ1c0x3eUNONVBpNjhYNXhtaXlTWHBKWGdKWW5ldEhyMjdwM21CRmhOLXlOVQ?oc=5",
+      "s": "더코리아",
+      "d": "2026-12-22T12:42:47+00:00"
+    },
     {
       "t": "日도레이, 대만에 반도체용 폴리이미드 생산거점 구축",
       "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mYU1yYVRfWm9pNEE5T2FDbHAxVGw3cFNCVkJUT19MUWQ3elplSk80dG5uRm1KZTQ4RkVlQjg4N0lhb1JtbG1aUDJhYU4zSFVMX05aXzdWRlJlRklzeVNIT2dlZ0xGUQ?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UVEZKNjlsUWlhQ2ZLY2xNekJ2dVBPQnNPR0J4em1pNVpvNjNHaFJScHVXekdwXzhJX3F4UnN4ejJDYlFpVUdKZ0haMUE4N0tNeWNWVVRKcUN5UdIBX0FVX3lxTE5CeXNzN3NQU09tMmsxbFlYSV9TWmFEd3NWMHY4T3B4Ukg3ek9UWGtmeVZtanc3RDFfT0tJcjFfcFQ0dzRpWXdLWlZNRW1nQXVJOVdhVU1GT0ZDM01DaUlF?oc=5",
       "s": "경향신문",
       "d": "2026-12-22T11:33:00+00:00"
-    },
-    {
-      "t": "코스피, 2%대 하락 마감…반도체주 일제히 약세",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02VXFtWEpOc3FoZnFUUWRzb2RIdFJIdGxaSnhPOEJNd3ByY3VpTmJxX19OYVJWMmpGRmttcUo4YWdVWm1zeWpoNmdrSWVGbGE4VVBta1NvOUl0MGVKVERkQkNwVXBYLXM?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-22T11:24:00+00:00"
-    },
-    {
-      "t": "美 하원도 대중국 반도체 수출 통제‥삼전·닉스 3~5%대 하락",
-      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OZk1BSTFTaXhiTFZ1a3IzWVdLZmZxaXJjajY4MEI3SnpJb3NRaHFaR3docHhKdWI5QTlYYk9kNURHQjFsaGVhX2hIenQxU3ZGMm8zaW05VTgxZHNKX2xtMUVRR2plVnhVd2g1WkgzaGI2ek1BcUJPR0pR0gF6QVVfeXFMTjlCckw5enNneEZ3YzF5aVNRdmZ5c2loVUlWR3BQc1RsT3FKOW0yMEJjRG93bXlyVkpfeUpTRjVNaWZlWXl2ZllzeWRYUG5ZU3d4emQtZVd4QkswU1hJQkNrdkZDdmZINHdLcWNJZGR3dGhzNmg0bVNKSWc?oc=5",
-      "s": "MBC 뉴스",
-      "d": "2026-12-22T11:13:29+00:00"
     }
   ],
   "asof": {},
