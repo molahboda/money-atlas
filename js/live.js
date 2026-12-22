@@ -1,29 +1,53 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-22T12:15:34+00:00",
-  "quotesAt": "2026-12-22T12:15:34+00:00",
-  "newsAt": "2026-12-22T12:15:34+00:00",
+  "fetchedAt": "2026-12-22T12:30:34+00:00",
+  "quotesAt": "2026-12-22T12:30:34+00:00",
+  "newsAt": "2026-12-22T12:30:34+00:00",
   "quotes": {
     "kospi": 5173.41,
     "spx": 7349.16,
     "nikkei": 61013.6,
-    "vix": 17.76,
-    "krw": 1338.34,
-    "gold": 3609,
-    "wti": 82.76,
+    "vix": 17.75,
+    "krw": 1338.48,
+    "gold": 3606.9,
+    "wti": 82.98,
     "dxy": 106.12
   },
   "daily": {
     "spx": 2.12,
     "kospi": 0.45,
     "nikkei": -0.69,
-    "krw": -0.3,
+    "krw": -0.29,
     "dxy": -0.04,
-    "gold": -0.74,
-    "wti": 1,
-    "vix": 4.47
+    "gold": -0.8,
+    "wti": 1.27,
+    "vix": 4.41
   },
   "news": [
+    {
+      "t": "KAIST IDEC 개최 '제2회 시스템반도체설계 챌린지' 성료",
+      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlZm42ak40Y1BQSlN1Y0EzSldPOHJNajVuWmU3cUl5bXRQYjJNSERnOUtmX29mTjd3ZFYwS2hjR3BDcGg5N0N1TmtqZEJyQQ?oc=5",
+      "s": "전자신문",
+      "d": "2026-12-22T12:25:12+00:00"
+    },
+    {
+      "t": "통상교섭본부장, 美 USTR 대표 만나 15% 관세합의 준수 강조",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YZ1JqMXJmNkhLakU0WjEwWm9QT0JaSWpGLUEtUk01TGhUX1VKeVk0dFZNM0NLM2JqRkVnU3dlbjRnWFI1T05hbGNiRF9oUm9HcVFvc0d6Q251RzhReDBKZ04wUlE?oc=5",
+      "s": "매일일보",
+      "d": "2026-12-22T12:17:04+00:00"
+    },
+    {
+      "t": "전남광주통합특별시 반도체전략위원회, 5개 분과 활동 본격화 > 뉴스",
+      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iXy1HUVBzRVZaME8zU3ZIVkFwZTRoSXFjbVVGSjdoX3hNWHd2VkJQU3NxYXMxMlpucUpYMGF2b2xlRUtHNmFoVVRsQQ?oc=5",
+      "s": "더코리아",
+      "d": "2026-12-22T12:12:37+00:00"
+    },
+    {
+      "t": "반도체 일자리 창출 '기대'...공급망 참여 제한 '우려'",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FTFpJMGxOa1hsSGZzVlU0OEVyMVVJak8tTHY2b1J1eXUyRWgzNUpXMVVVUlhQQjVJMEUzclZ1OHBYWW5EX2U3RmNQeXJMQzFJeExLUEs5X0RzNWFLOFktNlNB?oc=5",
+      "s": "KBC광주방송",
+      "d": "2026-12-22T12:11:57+00:00"
+    },
     {
       "t": "美 국채 10년물 금리 이틀째 5% 상회…PCE 물가 발표 촉각",
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmM2ZGOS0yYTdOYkJ3SlJPX3ZjZkxXSDFIV1JWMVR1RWtIZTQwVXRPUDgzWVRCbEF0X0s1bXU3N2ZyWlluaFdrMl9KNWhVU1BZdmdXX2NYWE9VTmdP?oc=5",
@@ -59,30 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzdC1QdVo1UVVBS1o5bGNmMjV3ZzNrNG9zekNES1c5MjVNUGhwTzdJZkNqQWdBUndCY1J0Ml9DUmFCT01McnJTSi1GQ01wMV9RVWtwRS1abXFaZS1L?oc=5",
       "s": "뉴스핌",
       "d": "2026-12-22T10:49:00+00:00"
-    },
-    {
-      "t": "유로존 소비심리 -16.1, 물가가 내려도 금리를 올린 이유는 무엇일까요?",
-      "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdDR1UVktdkhPMlY1LWw1MjQtb3lpWTUxbXdsam5IdDNHeVFGSmhaNmRhRkNXN015VzJicVNUdE5CN0xiRTJGY2NtMDBIS1hDTm8yUTh3Z2FhQWt6MUNSQjFxcnBtWDJZTWNKRWlhaFpFTHA5Vlk5QUFrblRhUTVodmFMRVlLTks0SVh1amhYd1g?oc=5",
-      "s": "네이버 프리미엄콘텐츠",
-      "d": "2026-12-22T10:44:00+00:00"
-    },
-    {
-      "t": "이천·평택·용인 반도체 수출 '폭발'",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxWHlwRXdqd3c3dW95VmVFTnhsMjJ3RFlyc3Q2UUd1amQyZXBOdm5ldWZuYWdOQ0tTZ0FfVUR4YkpHUklDRVFiTjk3WXoyS3FyVzN1MFBvbE13SWRGOEhjMlpjY2h3Q1MweUVHMW91VGo?oc=5",
-      "s": "인천일보",
-      "d": "2026-12-22T10:33:00+00:00"
-    },
-    {
-      "t": "내년 3.9% 성장 전망…반도체 훈풍 이어간다",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94TTBnb24wY2VjOVBnTUhSRi0xckk4R2VGQVhtTlNyT3RRdjR4cXdlUndTUlhVNWFGVnFWS1h5dW5hVU9EaU9KUVZrTnFRel9VbWxBWEJKWUhzNV9URHNUNy1naHZ6TUU?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-22T09:51:00+00:00"
-    },
-    {
-      "t": "IRS 금리 전반적 하락…선물 연동한 단기 구간 위주 강세",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44WExoMFluRnowN1Qzd1c2bmh4Tk8ycU9nZjZzUFhJSW5fVFZhWmEtcmt0Z0tBcm5YaWRQSW1reGhKVTJ3RUo4cFpLdVdRcmtNNlU3T1JXYUhXOTdqejZyQlo4OVFZWnBpLV9IOW9vN1LSAXRBVV95cUxPQlhJNUlJSWs5WENfSkhfZGRmRWZ4TnBqZTVmVk9feTJqZXdYMkM3U3JJdzdYbXZPVnRBajRxRHlmbTdvNHFZYjJRTkwwM3JNWHZuZUU2VG9vOWE1YXZaWGNQWXNxOTVUVUtUUjkyWlJCNWxadw?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-22T09:43:20+00:00"
     }
   ],
   "asof": {},
