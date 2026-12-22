@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-22T13:15:34+00:00",
-  "quotesAt": "2026-12-22T13:15:34+00:00",
-  "newsAt": "2026-12-22T13:15:34+00:00",
+  "fetchedAt": "2026-12-22T13:30:34+00:00",
+  "quotesAt": "2026-12-22T13:30:34+00:00",
+  "newsAt": "2026-12-22T13:30:34+00:00",
   "quotes": {
     "kospi": 5173.41,
     "spx": 7349.16,
     "nikkei": 61013.6,
-    "vix": 17.93,
-    "krw": 1338.78,
-    "gold": 3589.2,
-    "wti": 84.4,
-    "dxy": 106.19
+    "vix": 18.14,
+    "krw": 1338.38,
+    "gold": 3593.1,
+    "wti": 84.29,
+    "dxy": 106.12
   },
   "daily": {
     "spx": 2.12,
     "kospi": 0.45,
     "nikkei": -0.69,
-    "krw": -0.27,
-    "dxy": 0.03,
-    "gold": -1.28,
-    "wti": 3,
-    "vix": 5.47
+    "krw": -0.3,
+    "dxy": -0.04,
+    "gold": -1.18,
+    "wti": 2.87,
+    "vix": 6.71
   },
   "news": [
+    {
+      "t": "미 국채가 약세…유가 상승에 인플레 경계",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE84M3lGNFdhaFRMeVhseEpMUHNHeVZFM1FYWUp2N2hkejFWUEM1UEhTV3U5ZkIzWFFaUkZyNFh4MExvZ3dwSEJXYlFaMWZzMTJMVk5FRDI0V3pvRVBEZjBPS1dmMFNtNWk1MWFSZDJoMWZVQQ?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-22T12:54:54+00:00"
+    },
     {
       "t": "美반도체 봉쇄에 미·중 무역휴전 흔들…中 반격카드는?",
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fRDRLN2ZESFN6NzB3WkJlTGJVc2tmQjUwMXB6NWlYelhockgzbXY1emVtLWNPSmxVa3JKd0ViSGE4XzhoM3dFUzFVZU5jVU50YjNrbHVMY0I3QQ?oc=5",
@@ -35,6 +41,12 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ValctY1c1U3plUmx1Y0Vna3RKZktqMHJ1c0x3eUNONVBpNjhYNXhtaXlTWHBKWGdKWW5ldEhyMjdwM21CRmhOLXlOVQ?oc=5",
       "s": "더코리아",
       "d": "2026-12-22T12:42:47+00:00"
+    },
+    {
+      "t": "반도체·증시·부동산, 내년 어떻게?…경제부총리에게 듣는다",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yT2NNdnBUUVB3dEhGSEk5YTZyOWdkME5hSmU5a1Q2Nnd5UmRUTVp2RDZXQ2N4aUtkMWVkTTl1aFQ5MHdSVzQ3WVRGdVVVbjlfemlnemlIejhiQ0FHY0IwMFVIU0VZQQ?oc=5",
+      "s": "KBS 뉴스",
+      "d": "2026-12-22T12:36:00+00:00"
     },
     {
       "t": "日도레이, 대만에 반도체용 폴리이미드 생산거점 구축",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FTFpJMGxOa1hsSGZzVlU0OEVyMVVJak8tTHY2b1J1eXUyRWgzNUpXMVVVUlhQQjVJMEUzclZ1OHBYWW5EX2U3RmNQeXJMQzFJeExLUEs5X0RzNWFLOFktNlNB?oc=5",
       "s": "KBC광주방송",
       "d": "2026-12-22T12:11:57+00:00"
-    },
-    {
-      "t": "美 국채 10년물 금리 이틀째 5% 상회…PCE 물가 발표 촉각",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmM2ZGOS0yYTdOYkJ3SlJPX3ZjZkxXSDFIV1JWMVR1RWtIZTQwVXRPUDgzWVRCbEF0X0s1bXU3N2ZyWlluaFdrMl9KNWhVU1BZdmdXX2NYWE9VTmdP?oc=5",
-      "s": "뉴스핌",
-      "d": "2026-12-22T11:58:00+00:00"
-    },
-    {
-      "t": "“반도체는 대한민국 미래 걸린 투자…정부, 뒷받침은 커녕 말로만 속도전”",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UVEZKNjlsUWlhQ2ZLY2xNekJ2dVBPQnNPR0J4em1pNVpvNjNHaFJScHVXekdwXzhJX3F4UnN4ejJDYlFpVUdKZ0haMUE4N0tNeWNWVVRKcUN5UdIBX0FVX3lxTE5CeXNzN3NQU09tMmsxbFlYSV9TWmFEd3NWMHY4T3B4Ukg3ek9UWGtmeVZtanc3RDFfT0tJcjFfcFQ0dzRpWXdLWlZNRW1nQXVJOVdhVU1GT0ZDM01DaUlF?oc=5",
-      "s": "경향신문",
-      "d": "2026-12-22T11:33:00+00:00"
     }
   ],
   "asof": {},
