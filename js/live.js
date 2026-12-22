@@ -1,34 +1,52 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-22T13:45:34+00:00",
-  "quotesAt": "2026-12-22T13:45:34+00:00",
-  "newsAt": "2026-12-22T13:45:34+00:00",
+  "fetchedAt": "2026-12-22T14:00:35+00:00",
+  "quotesAt": "2026-12-22T14:00:35+00:00",
+  "newsAt": "2026-12-22T14:00:35+00:00",
   "quotes": {
     "kospi": 5173.41,
     "spx": 7349.16,
     "nikkei": 61013.6,
-    "vix": 18.02,
-    "krw": 1337.97,
-    "gold": 3594.5,
-    "wti": 84.48,
-    "dxy": 106.11
+    "vix": 17.73,
+    "krw": 1338.78,
+    "gold": 3595,
+    "wti": 84.95,
+    "dxy": 106.1
   },
   "daily": {
     "spx": 2.12,
     "kospi": 0.45,
     "nikkei": -0.69,
-    "krw": -0.33,
-    "dxy": -0.04,
-    "gold": -1.14,
-    "wti": 3.1,
-    "vix": 6
+    "krw": -0.27,
+    "dxy": -0.05,
+    "gold": -1.12,
+    "wti": 3.67,
+    "vix": 4.29
   },
   "news": [
+    {
+      "t": "뉴욕증시 프리뷰, 美 대중 반도체 규제 강화에 나스닥 선물 1%대 급락…엔비디아·AMD 5%↓",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wMkpQdERORlhyWkNxQTR1QmRaaDVKZXhvT0Y5Nkk3LUZYRXNUb25RMWFRTTFUX0xySTd4Y1R3NC1kXy1tbnZndy1pYk15TmFvRlI2WlhRS1NndDVw?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-22T13:51:00+00:00"
+    },
+    {
+      "t": "[외환] 외국인 13거래일 매도…환율 1339.3원 반등",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NVkFHN0k2MEE4bWpNTFpBLXl2UVh4WXlBbzd4di1jck1VbzIyZU9FaXI1OUtyNFNFT1FwX2lrUXNyNUxVcU40MDRJYWQ1MUVUSTNkQkJNd2hKM2Zfb1ppcDhnUVJKaEhB?oc=5",
+      "s": "자본시장뉴스",
+      "d": "2026-12-22T13:49:30+00:00"
+    },
     {
       "t": "[2027 해외 유망주] 코히런트 ① 반도체 한파에도 월가 잇단 러브콜",
       "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iNDNOWng2djdoX203MFFYVW1Hdk9aMV96UDBxM05Udk14UVBabERiLVJsRkR0dFhsbFA3ZHJ0NDNkU1VSeU1xZTVuSS0zdXhDOUpsOEtYZ2FsTnVQTWhfeXFRZWtKdGtZRXYwMXZ0U1JDRVN6YXNlSEstTQ?oc=5",
       "s": "네이버 프리미엄콘텐츠",
       "d": "2026-12-22T13:16:00+00:00"
+    },
+    {
+      "t": "뉴욕증시 프리마켓, 반도체주 일제히 급락…엔비디아 5.2%·AMD 5.1% 하락",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oSkxmMWR2RFlaU1l1SUhGQjc1RjZxUXd3Ny1WWFhMU0stOWh2ckZ6aExVZUxHY3ExQVFwLWpKWno1RkhfbHNRS3pTekc1LTRkVFdPZ2x1TUFSdEtZVFlNUzRFOTlXWEE?oc=5",
+      "s": "제민일보",
+      "d": "2026-12-22T13:01:18+00:00"
     },
     {
       "t": "미 국채가 약세…유가 상승에 인플레 경계",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mYnlDcDNnaG43cnFXcE02QjdHZUVHSnB3dUtHbmNubjdIRVI5QTczUGVUVExXeWcyNDc2QlU1LTUzQ0tReGlxcXZjY183aUpSR21wWVF4MVFkeVlCZmhLY3pRQzc?oc=5",
       "s": "매일일보",
       "d": "2026-12-22T12:25:18+00:00"
-    },
-    {
-      "t": "KAIST IDEC 개최 '제2회 시스템반도체설계 챌린지' 성료",
-      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlZm42ak40Y1BQSlN1Y0EzSldPOHJNajVuWmU3cUl5bXRQYjJNSERnOUtmX29mTjd3ZFYwS2hjR3BDcGg5N0N1TmtqZEJyQQ?oc=5",
-      "s": "전자신문",
-      "d": "2026-12-22T12:25:12+00:00"
-    },
-    {
-      "t": "통상교섭본부장, 美 USTR 대표 만나 15% 관세합의 준수 강조",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YZ1JqMXJmNkhLakU0WjEwWm9QT0JaSWpGLUEtUk01TGhUX1VKeVk0dFZNM0NLM2JqRkVnU3dlbjRnWFI1T05hbGNiRF9oUm9HcVFvc0d6Q251RzhReDBKZ04wUlE?oc=5",
-      "s": "매일일보",
-      "d": "2026-12-22T12:17:04+00:00"
-    },
-    {
-      "t": "전남광주통합특별시 반도체전략위원회, 5개 분과 활동 본격화 > 뉴스",
-      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iXy1HUVBzRVZaME8zU3ZIVkFwZTRoSXFjbVVGSjdoX3hNWHd2VkJQU3NxYXMxMlpucUpYMGF2b2xlRUtHNmFoVVRsQQ?oc=5",
-      "s": "더코리아",
-      "d": "2026-12-22T12:12:37+00:00"
     }
   ],
   "asof": {},
