@@ -1,29 +1,41 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-22T12:30:34+00:00",
-  "quotesAt": "2026-12-22T12:30:34+00:00",
-  "newsAt": "2026-12-22T12:30:34+00:00",
+  "fetchedAt": "2026-12-22T12:45:34+00:00",
+  "quotesAt": "2026-12-22T12:45:34+00:00",
+  "newsAt": "2026-12-22T12:45:34+00:00",
   "quotes": {
     "kospi": 5173.41,
     "spx": 7349.16,
     "nikkei": 61013.6,
-    "vix": 17.75,
-    "krw": 1338.48,
-    "gold": 3606.9,
-    "wti": 82.98,
+    "vix": 17.7,
+    "krw": 1338.17,
+    "gold": 3602,
+    "wti": 82.97,
     "dxy": 106.12
   },
   "daily": {
     "spx": 2.12,
     "kospi": 0.45,
     "nikkei": -0.69,
-    "krw": -0.29,
+    "krw": -0.32,
     "dxy": -0.04,
-    "gold": -0.8,
-    "wti": 1.27,
-    "vix": 4.41
+    "gold": -0.93,
+    "wti": 1.26,
+    "vix": 4.12
   },
   "news": [
+    {
+      "t": "日도레이, 대만에 반도체용 폴리이미드 생산거점 구축",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mYU1yYVRfWm9pNEE5T2FDbHAxVGw3cFNCVkJUT19MUWQ3elplSk80dG5uRm1KZTQ4RkVlQjg4N0lhb1JtbG1aUDJhYU4zSFVMX05aXzdWRlJlRklzeVNIT2dlZ0xGUQ?oc=5",
+      "s": "디일렉",
+      "d": "2026-12-22T12:32:40+00:00"
+    },
+    {
+      "t": "산업부, 美 반도체 수출통제 강화에 업계와 대응방안 점검",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mYnlDcDNnaG43cnFXcE02QjdHZUVHSnB3dUtHbmNubjdIRVI5QTczUGVUVExXeWcyNDc2QlU1LTUzQ0tReGlxcXZjY183aUpSR21wWVF4MVFkeVlCZmhLY3pRQzc?oc=5",
+      "s": "매일일보",
+      "d": "2026-12-22T12:25:18+00:00"
+    },
     {
       "t": "KAIST IDEC 개최 '제2회 시스템반도체설계 챌린지' 성료",
       "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlZm42ak40Y1BQSlN1Y0EzSldPOHJNajVuWmU3cUl5bXRQYjJNSERnOUtmX29mTjd3ZFYwS2hjR3BDcGg5N0N1TmtqZEJyQQ?oc=5",
@@ -67,22 +79,10 @@ window.LIVE_DATA = {
       "d": "2026-12-22T11:24:00+00:00"
     },
     {
-      "t": "EU·영국, 전기차 관세 부과 2028년 말까지 연기",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NdG5XSzZJZ2lLelNzQkZFN1hMeURZUjBVLXotUDdvUUdYNjdjbk00MnNXYmJkbnl1RThjekRlQ2Z3eWw3Nl9peTExVVkzMHJoQzF0QlRmRXdyU1JEYU9mRl9uajJGZ2hY0gFuQVVfeXFMUEtlY2xFdFk3WF9jdG1qRnNDai1aQWZHZ3dJdlFHcUpQOFFHRXM2dmI1VF9TVVZUSlpmQ0toZXQ2Zm9mbHlNYTlJbkVQcUI3THJrY21sU1E4NGswRkZFRnhVZFBibVhxSU5BN3paSEE?oc=5",
-      "s": "머니투데이",
-      "d": "2026-12-22T11:20:26+00:00"
-    },
-    {
       "t": "美 하원도 대중국 반도체 수출 통제‥삼전·닉스 3~5%대 하락",
       "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OZk1BSTFTaXhiTFZ1a3IzWVdLZmZxaXJjajY4MEI3SnpJb3NRaHFaR3docHhKdWI5QTlYYk9kNURHQjFsaGVhX2hIenQxU3ZGMm8zaW05VTgxZHNKX2xtMUVRR2plVnhVd2g1WkgzaGI2ek1BcUJPR0pR0gF6QVVfeXFMTjlCckw5enNneEZ3YzF5aVNRdmZ5c2loVUlWR3BQc1RsT3FKOW0yMEJjRG93bXlyVkpfeUpTRjVNaWZlWXl2ZllzeWRYUG5ZU3d4emQtZVd4QkswU1hJQkNrdkZDdmZINHdLcWNJZGR3dGhzNmg0bVNKSWc?oc=5",
       "s": "MBC 뉴스",
       "d": "2026-12-22T11:13:29+00:00"
-    },
-    {
-      "t": "[인도증시] 국제 유가 90달러 돌파·차익실현 매물에 하락...1개월래 최저치",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzdC1QdVo1UVVBS1o5bGNmMjV3ZzNrNG9zekNES1c5MjVNUGhwTzdJZkNqQWdBUndCY1J0Ml9DUmFCT01McnJTSi1GQ01wMV9RVWtwRS1abXFaZS1L?oc=5",
-      "s": "뉴스핌",
-      "d": "2026-12-22T10:49:00+00:00"
     }
   ],
   "asof": {},
