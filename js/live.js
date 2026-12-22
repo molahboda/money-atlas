@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-22T13:30:34+00:00",
-  "quotesAt": "2026-12-22T13:30:34+00:00",
-  "newsAt": "2026-12-22T13:30:34+00:00",
+  "fetchedAt": "2026-12-22T13:45:34+00:00",
+  "quotesAt": "2026-12-22T13:45:34+00:00",
+  "newsAt": "2026-12-22T13:45:34+00:00",
   "quotes": {
     "kospi": 5173.41,
     "spx": 7349.16,
     "nikkei": 61013.6,
-    "vix": 18.14,
-    "krw": 1338.38,
-    "gold": 3593.1,
-    "wti": 84.29,
-    "dxy": 106.12
+    "vix": 18.02,
+    "krw": 1337.97,
+    "gold": 3594.5,
+    "wti": 84.48,
+    "dxy": 106.11
   },
   "daily": {
     "spx": 2.12,
     "kospi": 0.45,
     "nikkei": -0.69,
-    "krw": -0.3,
+    "krw": -0.33,
     "dxy": -0.04,
-    "gold": -1.18,
-    "wti": 2.87,
-    "vix": 6.71
+    "gold": -1.14,
+    "wti": 3.1,
+    "vix": 6
   },
   "news": [
+    {
+      "t": "[2027 해외 유망주] 코히런트 ① 반도체 한파에도 월가 잇단 러브콜",
+      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iNDNOWng2djdoX203MFFYVW1Hdk9aMV96UDBxM05Udk14UVBabERiLVJsRkR0dFhsbFA3ZHJ0NDNkU1VSeU1xZTVuSS0zdXhDOUpsOEtYZ2FsTnVQTWhfeXFRZWtKdGtZRXYwMXZ0U1JDRVN6YXNlSEstTQ?oc=5",
+      "s": "네이버 프리미엄콘텐츠",
+      "d": "2026-12-22T13:16:00+00:00"
+    },
     {
       "t": "미 국채가 약세…유가 상승에 인플레 경계",
       "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE84M3lGNFdhaFRMeVhseEpMUHNHeVZFM1FYWUp2N2hkejFWUEM1UEhTV3U5ZkIzWFFaUkZyNFh4MExvZ3dwSEJXYlFaMWZzMTJMVk5FRDI0V3pvRVBEZjBPS1dmMFNtNWk1MWFSZDJoMWZVQQ?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iXy1HUVBzRVZaME8zU3ZIVkFwZTRoSXFjbVVGSjdoX3hNWHd2VkJQU3NxYXMxMlpucUpYMGF2b2xlRUtHNmFoVVRsQQ?oc=5",
       "s": "더코리아",
       "d": "2026-12-22T12:12:37+00:00"
-    },
-    {
-      "t": "반도체 일자리 창출 '기대'...공급망 참여 제한 '우려'",
-      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FTFpJMGxOa1hsSGZzVlU0OEVyMVVJak8tTHY2b1J1eXUyRWgzNUpXMVVVUlhQQjVJMEUzclZ1OHBYWW5EX2U3RmNQeXJMQzFJeExLUEs5X0RzNWFLOFktNlNB?oc=5",
-      "s": "KBC광주방송",
-      "d": "2026-12-22T12:11:57+00:00"
     }
   ],
   "asof": {},
