@@ -1,29 +1,41 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-23T17:30:34+00:00",
-  "quotesAt": "2026-12-23T17:30:34+00:00",
-  "newsAt": "2026-12-23T17:30:34+00:00",
+  "fetchedAt": "2026-12-23T17:45:34+00:00",
+  "quotesAt": "2026-12-23T17:45:34+00:00",
+  "newsAt": "2026-12-23T17:45:34+00:00",
   "quotes": {
     "kospi": 5223.44,
-    "spx": 7337.68,
+    "spx": 7348.96,
     "nikkei": 60196.63,
-    "vix": 16.32,
-    "krw": 1337.66,
-    "gold": 3615.7,
-    "wti": 81.43,
-    "dxy": 106.38
+    "vix": 16.27,
+    "krw": 1337.27,
+    "gold": 3617.3,
+    "wti": 81.34,
+    "dxy": 106.34
   },
   "daily": {
-    "spx": -0.16,
+    "spx": 0,
     "kospi": -1.26,
     "nikkei": -1.34,
-    "krw": 0.46,
-    "dxy": 0.26,
-    "gold": 0.23,
-    "wti": -3.45,
-    "vix": -5.94
+    "krw": 0.43,
+    "dxy": 0.22,
+    "gold": 0.28,
+    "wti": -3.56,
+    "vix": -6.22
   },
   "news": [
+    {
+      "t": "밥상물가, 체감과 실제의 간극을 어떻게 줄일 것인가",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BNjJxMG9JU1dfdjZ1Q2JSVXZIT2g4Nmw3VlY2T2w5U1lSZFFBVU9ta3EwU2JYOFJzTmJpX3I5NUoyTmM0MnhKZGNIRUo4ZEs0UEV2UHp3cV9OU21zWVZjUTlnUVhjbzhra0xwTkh3?oc=5",
+      "s": "팜인사이트",
+      "d": "2026-12-23T17:42:04+00:00"
+    },
+    {
+      "t": "'14일 만의 외국인 귀환' 코스피, 미국 PCE 발표 주목",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lSS1HTzJHUnFjdjZxSjl4Y205NkRWbmwtRm92Ym1PRlVuSXJaeENYX2s3Q2NuS3U1TTFKWnVTOUUtUGRocWFhVWF1dUx2cmxkZTk1Q0ZDQlhjXzByR0hfTUVNUlV2WmU10gFuQVVfeXFMTUNWa0ZGYkp2d3dnc0ZrcVZGMGZ0aFhmM1VPRjJDZFNuUDJpZDQ3cVdSVWo3MXRHb05EcXRmTTFTa0FZOGxlbVJTLVpBZWo2S1VveEMzX1FpQ2RMYjdDeTltRXZEclpoOVhKck5ZaGc?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-23T17:40:09+00:00"
+    },
     {
       "t": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원",
       "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xZDJhUjlhYnpnNW1KTEFtdlc5NjNuV0VvNF9RYk1pZ3F2R0ZWQnhpTGliQmRFVDBNLXpYcVNpXzVBQWo3WTZyYXYyTkZndDlBQl9rUVg4UVlnRHU5UVV3?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0FfVHZuanU2MTkyZXhDYmY2M1VYbklXamJJTWp2MmhIdXJLWDI3ZjA0SUc5dmZMRUFsMzlScG9EQXpxMThJX09jdFFISW12bUhMMkFLXzRhcG5EZEp5SVNqQzVPaFhiS1Nla3BIU29fcUpjUEpoU2lob0NnS1gxZnFITUdNcWlL?oc=5",
       "s": "조선일보",
       "d": "2026-12-23T15:47:00+00:00"
-    },
-    {
-      "t": "“레이저를 25개로 나눴더니 극자외선 출력 36배”... 반도체 초미세 결함 검사 기술 혁신",
-      "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1waHdwa3lhaWZINU5KV01UOHFoVDRsUTE0SS1JZmJkUnRod3QzMDVvVU1TRDhxejhaMGFfRTFtQ19tb0ctc1psQQ?oc=5",
-      "s": "특허뉴스",
-      "d": "2026-12-23T15:46:00+00:00"
-    },
-    {
-      "t": "트럼프 \"대중 반도체 수출 통제법, 무역전쟁 촉발할 것\"",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2d3pMcmIxd01YN2RHN252UWdmVV9UZ2NIZEJuVnFXLWNpS1JrOUdHV3ZWMGNTMzJQdUV6bXJWUjJKVW40LXlWOVJ3VDlnTmttaG1VMzVQcDVURG5ITWRMZ3lDa19iZW8?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-23T15:42:00+00:00"
     }
   ],
   "asof": {},
