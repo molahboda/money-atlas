@@ -1,29 +1,41 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-23T17:00:35+00:00",
-  "quotesAt": "2026-12-23T17:00:35+00:00",
-  "newsAt": "2026-12-23T17:00:35+00:00",
+  "fetchedAt": "2026-12-23T17:15:34+00:00",
+  "quotesAt": "2026-12-23T17:15:34+00:00",
+  "newsAt": "2026-12-23T17:15:34+00:00",
   "quotes": {
     "kospi": 5223.44,
-    "spx": 7330.32,
+    "spx": 7335.19,
     "nikkei": 60196.63,
-    "vix": 16.33,
-    "krw": 1338.7,
-    "gold": 3602.7,
-    "wti": 81.39,
-    "dxy": 106.41
+    "vix": 16.41,
+    "krw": 1337.98,
+    "gold": 3610.4,
+    "wti": 81.63,
+    "dxy": 106.39
   },
   "daily": {
-    "spx": -0.26,
+    "spx": -0.19,
     "kospi": -1.26,
     "nikkei": -1.34,
-    "krw": 0.54,
-    "dxy": 0.28,
-    "gold": -0.13,
-    "wti": -3.5,
-    "vix": -5.88
+    "krw": 0.49,
+    "dxy": 0.27,
+    "gold": 0.09,
+    "wti": -3.21,
+    "vix": -5.42
   },
   "news": [
+    {
+      "t": "美 11월 PCE 근원 물가, 3년만에 최고…금리인상 전망 지속",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oVjdpd0toYWNvWDB0RWFMNXJjb05Qc1diYkpmX21aekthbnRCRE1aZlZSbXpwNXNjaVpVREFmTk5EVWk5ZXhWbk4xdzVvVkFfSHRNZTVtUFdsUE14Z05sTTlwcHZnT0910gFsQVVfeXFMT0hkM2dPV1g5SWlWOE9hNS04ZFdBVmk3R3RtNGl2WFZCN0dYOXZ0aWllVGRSVHhvMjhEMExEVzI1Y3FrNkl0TlFaYXBDZHFUbHItbi14VGZnZlN5SmthVHV0cjVrTjl3TXMxaWxD?oc=5",
+      "s": "블로터",
+      "d": "2026-12-23T17:07:40+00:00"
+    },
+    {
+      "t": "AI붐에 아시아 증시 출렁이자 월가 IB '역대급' 수익 챙겨",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96bnZoUGJ6MEFXM0UwRW81VDV0SzRXRzk4d21aVzkzWkpGS2dkVGJqNFptN1BqY1Q0RnBnQ1pjVmxkVlF3MFEyMXM2V0RxeU5rS0ZUM1pXOTFDTjjSAWBBVV95cUxNUjFBZnF4Sm96RjktdHo4TnRLMWJudE5CeFJkVjVXeThLeXh2cmt3allJcVNxVGZ0QzhlRTE4dWpFaThvSmtOMDRwdjZ0OGhMSjlacVZXLTBTWTlyWXRVWnI?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-23T17:05:26+00:00"
+    },
     {
       "t": "트럼프 대통령 \"이란 즉각 타격 계획 없어\" 발언에 국제 유가 약 3% 하락",
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vTHBBanprV3dESGFZTnVwbFozdzRqLWswdTdEdmlXZVlnVUJhYlZpejJPckNETkJ3WHRHYjRhVUhfbG1HbzZ4V3Y2VVNQdlhJSWNWczFTRzFESmM10gFfQVVfeXFMT1U5SnJFRW9hTTlxNkF2TkR1NGhwMmc4YTBiNXlDUVlzUEtyNkc3dy1ZT0hkMzl5RDlkdkVLNFRPZnlaV2JQSWs5WkpSVnFtdVI5Nm9nOEFBLVd2YXphRk0?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGduMUQtYzM0Ry1HWWpwVDJSS0NQdWFUakhic3doc3FNOWN0ekRCT3dxZ2lYbEQyUnBJeHE1Rm05RzZ5Znh4QWI4RF9vR01HNmsybVFHLUlua2czVGFfZkVmSGwtYXpmSWdoNVRrakhfeFpIakVSNUxkSTRSSVROT0JnUzdvRHZt0gGcAUFVX3lxTE40VTc0OFNsX09ydjdsU3Y5am9ydGNZZ21fcE42b0RPd3ItZ0lSMFV5NHF1Zy0zUGZCZHF3ZTNTT0U2Z2wtZmpxNXczVGtFTlJ2YVNHWmRqc00wSE1xZzRJYzJVVjZycW5ySHhpTkEwUndQWGdFaFM2a1VxUWlGWW5ZaTFwWDFjNHhkalZJZjQzVkJyOTR5eTZEbVNwVg?oc=5",
       "s": "Chosunbiz",
       "d": "2026-12-23T15:35:00+00:00"
-    },
-    {
-      "t": "관세 장벽 뚫은 ‘AI 특수’… 세계 교역 예상 밖 호조",
-      "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmZ0dTNOeGpqOTRWNUNIZHpzejBMWHpNcGY2ZVpWa3FCenduREhLN25JR3lYUDhZREpzM1RJRFpKOXh0TktpVjJ1RDBHbHFueWdUSmFDd0VhWmx5NkQ3Q3JuZk1qajlzek5XMG5KcnI3WVoydzdOTkRJbEtPME5CQU5PYVZKM0V3QVVBYTNMZw?oc=5",
-      "s": "조선일보",
-      "d": "2026-12-23T15:33:00+00:00"
-    },
-    {
-      "t": "美 반도체 수출통제 강화… 中은 보복 경고, EU·日도 반발",
-      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTGllVlBYblRHNnJKY21TUmhGQ3MxZ3ZlZENBU09tZjJ2VjFLQTdNQkdwSkVlS0EweFhHaEJtMmVpNEZ0MXB6Z2M5YmNoUmVYOXpCWE9NS2VpRWNKeUJ6QTYwSXNaRVBWU3pwWURXOU9sckdUV1V6VFJDa2ltYzBCcVM2QQ?oc=5",
-      "s": "조선일보",
-      "d": "2026-12-23T15:31:00+00:00"
     }
   ],
   "asof": {},
