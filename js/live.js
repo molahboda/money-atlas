@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-23T02:30:35+00:00",
-  "quotesAt": "2026-12-23T02:30:35+00:00",
-  "newsAt": "2026-12-23T02:30:35+00:00",
+  "fetchedAt": "2026-12-23T02:45:34+00:00",
+  "quotesAt": "2026-12-23T02:45:34+00:00",
+  "newsAt": "2026-12-23T02:45:34+00:00",
   "quotes": {
-    "kospi": 5203.55,
+    "kospi": 5184.83,
     "spx": 7318.07,
-    "nikkei": 60466.06,
+    "nikkei": 60341.97,
     "vix": 17.35,
-    "krw": 1338.35,
-    "gold": 3622.1,
-    "wti": 84.04,
-    "dxy": 106.17
+    "krw": 1337.04,
+    "gold": 3624.4,
+    "wti": 83.96,
+    "dxy": 106.18
   },
   "daily": {
     "spx": 0.23,
-    "kospi": -1.64,
-    "nikkei": -0.9,
-    "krw": 0.51,
-    "dxy": 0.01,
-    "gold": -0.38,
-    "wti": 2.56,
+    "kospi": -1.99,
+    "nikkei": -1.1,
+    "krw": 0.42,
+    "dxy": 0.02,
+    "gold": -0.32,
+    "wti": 2.47,
     "vix": 2.06
   },
   "news": [
+    {
+      "t": "KT인베스트먼트, ‘역대 최대’ 800억 펀드 조성…반도체·AI 투자 확대",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPRmRKRmtkYXh2a0FXekxSdll3WGluS0tRSHBfbWUyRTRfd1V3OHRKSDdXU1U1WG8tdGxnakpKbU5lV1AzUmJNMWZWVW9WQ0dDYkE?oc=5",
+      "s": "더나은미래",
+      "d": "2026-12-23T02:30:00+00:00"
+    },
     {
       "t": "BOJ, 중립금리 수준으로 조기 금리인상 필요성 제기...10월 회의록 공개",
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qWktQNHhPalc5YzNwZnNoSVJvQjlYZlFNX2k2TGN4Q2owQnM5VUl2RjVSYlhGTEdsV1U5alBlX2lyamQ5Y1pPVFdvd2dncDVtdHVsYTFtVWwtd2Q0?oc=5",
@@ -41,6 +47,12 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fNEVZQmQ2eXplZ3RsSkNZSFRSeXh6NUhSckk2Q2E3c25KdzdMMFotTjMyd0g5bUVzT2MtUkRzcjBRUXpSdTh2LTRvYlByM0RWbk4yVDhIYldQWFF6UHBPMzlCc3k2SlRjaVpuWldNWQ?oc=5",
       "s": "데일리e뉴스",
       "d": "2026-12-23T02:17:01+00:00"
+    },
+    {
+      "t": "유니콘 5곳 알아본 KT, 800억원 펀드 조성…반도체·AI 정조준",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DTEY1N0ZseGlYWVFNLVkxS0JSX2tIc1AtMHdGVnJkbWpqc2I4Q21saTdycnZJN21qVGZQemdOMGxzZ0Z0ZnFsZ1N5UVRuTllfNzF0WEZyaGhSbzJ2WENaTlhRamc?oc=5",
+      "s": "디지털데일리",
+      "d": "2026-12-23T02:16:33+00:00"
     },
     {
       "t": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50cm9IQWtsd0RwQTlCeW9kNEw5QXp4MXFsUi1ucUlaYmRxbVBSRU1VLU90UktFVWJvX0MxcHVqVEhhNE5nQ041azhfclVZNS1iYVUtdUN2RWFHbnNSZV9Z?oc=5",
       "s": "헬로티",
       "d": "2026-12-23T02:08:30+00:00"
-    },
-    {
-      "t": "한은 “글로벌 국채금리, 내년에도 높을 전망... 주가 급등락 가능성”",
-      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdWI1TzRoRmkyRDZPR0E1bW1oSmNYT2wzTE1mdmpvUGZ1eVIxRHlfQ0Z0NTF4bG1JVWVVSE1SNlBFN2htUnE0LUh0N0taZ0hQc1F1Y3VhNkhxNk1JcnRiX09iY1hmT3FCOXRwLTF2SmhMRmI3UlRzMktBY2szeTUxVTRkUEx1Z9IBmgFBVV95cUxNZ1ItRTJJRE5xVWJzckxIcEhKODM2ZVhqZUtwT1J0bFBFd1J1T1piVS1oUWstbnZrdlN3RGJBTjdZdU1RUUdrb1Q1b3UzUGxONkFFRFNHcWk0d29iTjlEOXpLV01ZR3BRNGhMSm1IMmd4OUYyRGJnR0NwdkFsSUUwSWozMHgwVlZxU29SanFqajFZRXFvQ25DamVB?oc=5",
-      "s": "Chosunbiz",
-      "d": "2026-12-23T02:03:13+00:00"
-    },
-    {
-      "t": "[한은 금안보고서] \"금리 100bp 오르면 생보사 킥스 14.7%p 하락\"",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZdDJUdUFUR0IzUFdNUGQ0blliTTUtSXRFZXdlMjRWeGhpTHc2QU9ZMF9DWUZydjNaTlhTREwwMDZLdGEwVWpFbnAyZG42clVxazZwQU1fZDBxQkRNNThZVk5nZXNxRlJrRzhrZEVjby0?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-23T02:00:46+00:00"
     }
   ],
   "asof": {},
