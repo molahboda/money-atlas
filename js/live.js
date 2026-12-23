@@ -1,29 +1,41 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-23T16:00:35+00:00",
-  "quotesAt": "2026-12-23T16:00:35+00:00",
-  "newsAt": "2026-12-23T16:00:35+00:00",
+  "fetchedAt": "2026-12-23T16:15:35+00:00",
+  "quotesAt": "2026-12-23T16:15:35+00:00",
+  "newsAt": "2026-12-23T16:15:35+00:00",
   "quotes": {
     "kospi": 5223.44,
-    "spx": 7320.64,
+    "spx": 7321.78,
     "nikkei": 60196.63,
-    "vix": 16.78,
-    "krw": 1339.55,
-    "gold": 3595.7,
-    "wti": 81.05,
-    "dxy": 106.43
+    "vix": 16.84,
+    "krw": 1338.97,
+    "gold": 3592.1,
+    "wti": 81.26,
+    "dxy": 106.42
   },
   "daily": {
-    "spx": -0.39,
+    "spx": -0.37,
     "kospi": -1.26,
     "nikkei": -1.34,
-    "krw": 0.6,
-    "dxy": 0.3,
-    "gold": -0.32,
-    "wti": -3.9,
-    "vix": -3.29
+    "krw": 0.56,
+    "dxy": 0.29,
+    "gold": -0.42,
+    "wti": -3.65,
+    "vix": -2.94
   },
   "news": [
+    {
+      "t": "“반도체 불량이 정보 저장의 열쇠로”... KAIST, 산화막 미세 결함 활용해 메모리 정보량 4배 확대",
+      "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RdFpXbEtXelVIcEZHU05VbEY1QUFOY0tQWmM3OThCeFRjcXdHemw1VXVfRzRaY3F0ejZvVzZYNXVhTjFxNjcxYw?oc=5",
+      "s": "특허뉴스",
+      "d": "2026-12-23T16:06:00+00:00"
+    },
+    {
+      "t": "트럼프, ’中 반도체 통제법’ 서명 딜레마…반도체주 ’뚝’",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aeHRCX0NmU1pKMHpjR0dHbFZWQnVCLUg0OE02aWl1WGlOM0hXVmNkR1dYalVaUUJhOTVIYjI1dHFsTHRYYzhCYjAxOEJqV3BlcFU1Um9fdGVsT3dkbl9HUnl3Z0pHakE?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-23T16:00:00+00:00"
+    },
     {
       "t": "트럼프 \"반도체 수출통제 법안, 대규모 무역전쟁 초래할 가능성 커\"",
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hREc4Y05hZXRXZERab2dBeWNDbTJ2akR6RkpHNEFuRTI5b1FqZnNvck5pLXRVa1FBZzA3eHZtTmhTMnRvZW1OSW1rRnFVU2RkUUlkSXotN243SmJj?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4waHlCWFBoWU9Yd1VwSUp4aS15ZUQ0SDFNWWpfaG1VMFlPTXlCT3A0WlRxa3dpaFYwNWw2Zi00aGdnellLTHB0c2ZmR3FVRGhWV0NxRF8wWDhYNllxUlk5bm9sVlVfajNXYWNWSUl1bk9kcnhsdmfSAWZBVV95cUxPTnRwZE55SUU0XzRzN1RxV0ZWeWZSMWF0N05tc3Z6cEMwUUNSLVhHb0hQR3N6d1dTZlpUTFJ5Q3Fud0VZNkZmNkJuMmlnUEZfZWxVc01BMExZYWxvdUlqZTQwbnpDb1E?oc=5",
       "s": "동아일보",
       "d": "2026-12-23T15:30:00+00:00"
-    },
-    {
-      "t": "뉴욕｜연준, 내년 1월 또 금리 올리나...美 물가 3.8% 상승에 달러 21개월 고점권",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpZEpMREx3TzM4cktjMGtMU180aDdLZlNVQ0MzcmxPZ1RJUHZrMzV4b3hxQTcxLXplTmhsdFc0M1FiTlZwVGhlX05xZmpIS3hUaFl3RTczWEJrcDVSeVBDTUtDM0FBRm1iUHc?oc=5",
-      "s": "OBC 뉴스",
-      "d": "2026-12-23T15:29:46+00:00"
-    },
-    {
-      "t": "통합 인센티브 없었다…‘지원기관 전무’ 반도체·AI도시 차질",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yXzljYXUzM3Fta3FraC00Qkx5bzh4alJRZ1ZrZzhGY3V2NWtQMklaY3hGUHNWNU11dHpNcmlHMHl2Tjl0UjAxQlpxeUtBMDR0cDRQY2xkY2RTX2thcDRacFk4TVZFU2hMbEE?oc=5",
-      "s": "광주드림",
-      "d": "2026-12-23T15:20:00+00:00"
     }
   ],
   "asof": {},
