@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-23T15:00:43+00:00",
-  "quotesAt": "2026-12-23T15:00:43+00:00",
-  "newsAt": "2026-12-23T15:00:43+00:00",
+  "fetchedAt": "2026-12-23T15:15:36+00:00",
+  "quotesAt": "2026-12-23T15:15:36+00:00",
+  "newsAt": "2026-12-23T15:15:36+00:00",
   "quotes": {
     "kospi": 5223.44,
-    "spx": 7344.29,
+    "spx": 7331.69,
     "nikkei": 60196.63,
-    "vix": 16.78,
-    "krw": 1339.25,
-    "gold": 3599.7,
-    "wti": 81.13,
+    "vix": 16.59,
+    "krw": 1339.61,
+    "gold": 3589.9,
+    "wti": 80.99,
     "dxy": 106.45
   },
   "daily": {
-    "spx": -0.07,
+    "spx": -0.24,
     "kospi": -1.26,
     "nikkei": -1.34,
-    "krw": 0.58,
+    "krw": 0.61,
     "dxy": 0.32,
-    "gold": -0.21,
-    "wti": -3.81,
-    "vix": -3.29
+    "gold": -0.48,
+    "wti": -3.97,
+    "vix": -4.38
   },
   "news": [
     {
-      "t": "국고채 금리 대체로 상승…3년물 장중 연 3.483%",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuYm9hMEVQZFhvY0tWVVhRam1jbWhZci1PZzh3Nm1jM3RPTVZtbElmUXhlcF9Vd24tSlZhLVJGWmdhLTczRmpxYndrT2lxd28xQzVHS200Zkl1LXc?oc=5",
+      "t": "뉴욕증시, PCE 소화하며 상승 출발",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uQ3p1U3otRlIySVdiUlN4UEY5U0JiWk52aFhyeGdjYXR6YldqT1BwMXJWTGVXd25HZ1A4X0RqRmZjRkEwNXV1Ulg5TlNwYUdxR2FmUVV4Z1lUVFnSAWBBVV95cUxQVnRKeFJLTlhiVmkzTUlwOVI2cVJ1OVhRYXFUNERsdVJpTFdKYmlhODNvcjd5YlBtbnlOYWpIMks2alliS0ZwNks1UGh2cG1lM0VEOHJTSzJudWk4SXUxbGI?oc=5",
       "s": "연합뉴스",
-      "d": "2026-12-23T02:48:48+00:00"
+      "d": "2026-12-23T15:01:34+00:00"
     },
     {
-      "t": "미래대응기금 투입? 코스피 1% 안팎 강세…상승탄력은 다소 둔화",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TT2gzVklHNllGRlRhQ0lTQ20xOE4xS3ZRNkFRcG4xY3ZpSkl3N0dPcUw1cG1VLVhiNUpEZzhyX2lQTVk1dG96bzhnbUlDNWQ5NExpeTh4a2hCZW_SAWBBVV95cUxPSG15d01EcFlJY0VaZGdLd095UmwtZ0IxSmtJWEQwQU5hUlU4TzE1T2pfc2ZvUl9PSTlVVk5oM1p3M1pZRl9uTWY2ZVk3QzJ4bjNEcXZfYklNaFdZeF9zTTc?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-23T02:48:14+00:00"
+      "t": "美뉴욕증시, 물가 부담에도 장 초반 강세… 엔비디아 반등",
+      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN2JDdC10djFWbzFONU1jQkpzNjQ3bjlzOWNpU1U1T01Mb3pOMGVmaFBjOUZQX1dRVjB0dW10dVg4V3dtZ2R1QmtuOEtNV0toaG1WTjd0TkprdzRLbFA0cVhDMDN6NEcwMDA1TjdaWDlvb0dha1ZCcF91a1FBYzZ2OVA3aW5mRVpZcmNWSkt3VGpLcWVDd2NYUFpaUUJ5d9IBsgFBVV95cUxNWnREdjVadjhXLU5QZVUySG5JSFlxbmZVT2U4VVJDWU5xYnR6UVNTcWFvMlpuVXVUX2RxOVJzX28wZEtlRHJ4bklkMDMwMzdCQ1A0QzR6VE1JNktnOHJ1NXlpZ3YwRHo3eHYzYnQ3ZXVJNEFCcUFlNlZpX3JNOEszSWVLQUY4RDNyUDZjS3hWVmJFeUZUOUhKbU1ReU9hekZRSzlDNW9zNjZsMTdybl9qaEdn?oc=5",
+      "s": "Chosunbiz",
+      "d": "2026-12-23T15:01:00+00:00"
     },
     {
-      "t": "中, AI·반도체 등 국가 중대사업에 민영기업 참여 확대",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HZklHUmQ3Z2l3S2tIeXdBVGh2ZTIyOWhXdkE4d1hGRlEtZmxGN2dMdDlZdHIzWTJ1SGoybWJLdmItb3hWTDhNU0ctS3pDUldBZV9QakRxczFVdVnSAWBBVV95cUxPYkhaQTNJY0xQSjI0eUpvZDR1eTFjcjlYeXVDb01NSlR4T0V2RWVaNXVDdC14SEpLYndvcER2eTNTSHc4d2lCb1ZiYi1UeFFvNEZPdmJpR1ZXT0l2U2dSdVk?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-23T02:47:34+00:00"
+      "t": "에너지 산업, 제2의 반도체 되려면…[아침을 열며]",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ZjhEbXFRSnZzYkdidVVobldmTzlQVlMyV3g0RkdYVW9qRGdzRWdnbVJGamI0NTZEN2dJcnBMeTBHY25fQzFRejdzV20tUXhFZzllX0lyRHZ6YWZyZzVaaTFrUGJPOHB3STZlVE1n0gFzQVVfeXFMTW92TVUwUFR6MnVRQTlFM0ZUSXUwMmdrUzZnZ2gySWdnbTJKVFVQZEc2ZWpKQ0JRbzBpaHh4TC04VldlZWRiNVFXWGdKMmFyQmVYOW80MG54UHBlS0VOLVZpWjRyaDRiaHUwbERlS2RHSmRkTQ?oc=5",
+      "s": "한국일보",
+      "d": "2026-12-23T15:00:00+00:00"
     },
     {
-      "t": "\"내년 반도체 수출 6천690억달러…하반기엔 증가세 1%대로 둔화\"",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GdzItNmZBSHlyMS1vLUo3YjRLWXB4My1xM0JXOE9Jc2RoNXo3Z0NHZWVFXzFrUEFCZEJDZGMtVHBQajVhTS1Lamg3UkVnQm1CZzBnal9HODhobVnSAWBBVV95cUxQbEdsNUNaVktwV0FwSTF3NTBMNXR2RXhIUDlOZHo1Y0JfRk4tWGNLVzFHSTBqZEVXTmlrWXhlRlI3VTMzX3RGNW91S213VXBsNFZJS0xnS1ZsOEc4NGlSTW0?oc=5",
+      "t": "美 11월 PCE 물가 3.8%↑…근원물가 3년만에 최고(종합)",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQ3hWZzdVOWpiVnVjMlcwLXNZbVoxQmtjdHozTXRSV2c5YVh0Q1BnbmdWUmJTOEdnODBjbDcwRjdPYWxqUktKc2cxdkMxd2h1emUtQktWbDVmemPSAWBBVV95cUxPeFBJY0pnRTZsMXRma1ZESlNpMTFXcnRydzRkeGJxb3laUEp0aDQ3NkhJUkd1bjUxU1RybU0xalBZS3oxLThuQlBNbXlDUTlhOW1paWlWM0VxTjlkblNaSHg?oc=5",
       "s": "연합뉴스",
-      "d": "2026-12-23T02:45:33+00:00"
+      "d": "2026-12-23T14:52:06+00:00"
     },
     {
-      "t": "\"금리 0.75%P 인상 시 서울 아파트값 2년 뒤 11.3% 하락\"",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Nei12TDFxNGNwM0pHTGljUGxnWXk0Y3RpM0o0U2JYWFEyZlZCVDdIM2RfQi1OTGN6cUxMZ01xeUlIUFpCZzlWSGNfanM5NXByLUpMSGdVUFZOWndTaDNjemNEcndvZ1E?oc=5",
+      "t": "11월 핵심 물가 3.4%…2023년 이후 최고, 연준 목표와 거리 더 벌어졌다",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mNTR6WUJRYXJpcXB2UEdBUzFLdUhtMHlUMC1QMUx3RnQyWGVOU2QyZ2t6RHdVU3hBRGowdEpJZkZ2dk5CZUVSZzhaSzI5cHR2OHhpSW1fR2tCSHdyOVc5aFFNSEo?oc=5",
+      "s": "라디오코리아",
+      "d": "2026-12-23T14:34:40+00:00"
+    },
+    {
+      "t": "미 국채가 약보합…근원 PCE 예상 상회에 추가 인상 경계감",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxanMwQmZBQTFSem45aTZHRktGR1pBanE1R3UyWHd5ZmZrY0p6M0l2OUk0VzM2OHc5S19od0l5VEs0SmxhWHdiYlVzOGRwdzMwSkNsR1RtcVlnS2VyTzdkYjhmLWxHRzFkaFcydG9Pb2trQQ?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-23T14:21:45+00:00"
+    },
+    {
+      "t": "기름값 떨어져도 안잡히는 美물가…AI발 인플레 경고 늘어",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMbnF5YlVZYzBjSHNVTzJOcUhpSHRKY21rdTdEU0J4bEFIQXpkakF0OEhoZkVIRV94NC1KeXNqWWY5VzNMeUIwMHh6QWhjbkFsbzkwYm00SDgwdw?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-23T14:20:18+00:00"
+    },
+    {
+      "t": "美 물가 3.8%·성장률 4.3%…내년 금리 인상 압박",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hemt4UHFaY3B5Uk16UDQ0cGx3Rm5VOVVFMzNUTnN3Y2U2OFgzUzJVaHFFd1lvd0R5UUVOYlZhM3ZlRjh0cW1yT0RyYnQwSi1vbm5YNHdRMVVvZw?oc=5",
+      "s": "파이낸셜뉴스",
+      "d": "2026-12-23T14:17:01+00:00"
+    },
+    {
+      "t": "미래기금 투자 개시…코스피 5,220선 안착",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCRXhXWXlaSWpRbXZGcnRVbURxVU9Lb2Vidjc4MnBPNkpXZ3lvMnpNeHh3M0h0LUhmbG15dFU1NlBzMGI1ck1FWE1IM25FWWxXTnE4MUY5QUlFZnNnM1dWc0haNmlyTmc?oc=5",
       "s": "연합뉴스TV",
-      "d": "2026-12-23T02:44:00+00:00"
+      "d": "2026-12-23T14:04:00+00:00"
     },
     {
-      "t": "내년 초 환율 어디로…은행 AI가 바라본 방향은",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SUlp4X3BiWDA5UHVIRkd4WnVVQUJNUUUtdE5ENmRNWUxoNUs2VU1wRUlmTzVicllLVzA3ZmY3Q0RYTGpiUkh5eVZHLTQyOEpZRFFnR0ZrVzYydWJtOFdib0hHV3o5WXZsVTlST0FjX3Q?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-23T02:43:17+00:00"
-    },
-    {
-      "t": "공공기관 지방 이전 확정과 코스피·비트코인 반등까지 이시각 주요뉴스",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpZTdTaHJsSERiVTZiTTNrTWRQVGRTc3BnWkVoQ1ZGTC1uVmRmQ3JrX3cwemRsUUpKVjJ0Sk1tQXo2RlV2bG94RlFNLVYyTXBHLS1YZmlKNWVuNC1TRDZVMC0tbFR6bjVSUjcxZU50OTPSAXRBVV95cUxQZmNEQUlYam4yY2J1SU0zazNMTGtScUdPaFVMVDBCQWdwTExjOVNRRlo2TmN5Wkdnb041OGdlQzdkVHRfcjVlZU1pMEg5TWpLVVNZcUI4cjJfMWNSM1U3blZ3X2VxSGdhSHoxQ3daS1FuRjdocw?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-23T02:42:55+00:00"
-    },
-    {
-      "t": "KT인베스트먼트, 800억 펀드로 반도체 등 AI 밸류체인 투자 나서",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1seXdLZXZQSGVBWkRCcTF4MTFKVnZkcDg3VFhnbGpuNzRoZmFVMGljc0s4V1Z5b3FKMTRlWXFkWDQ2clFOVW5DZGRPanJlRFVuQWJPT2pkMWQ0MGg3ZHlzU2ZKWmNOTXRGQlE?oc=5",
-      "s": "AI타임스",
-      "d": "2026-12-23T02:36:42+00:00"
-    },
-    {
-      "t": "KT인베스트먼트, ‘역대 최대’ 800억 펀드 조성…반도체·AI 투자 확대",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPRmRKRmtkYXh2a0FXekxSdll3WGluS0tRSHBfbWUyRTRfd1V3OHRKSDdXU1U1WG8tdGxnakpKbU5lV1AzUmJNMWZWVW9WQ0dDYkE?oc=5",
-      "s": "더나은미래",
-      "d": "2026-12-23T02:30:00+00:00"
-    },
-    {
-      "t": "BOJ, 중립금리 수준으로 조기 금리인상 필요성 제기...10월 회의록 공개",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qWktQNHhPalc5YzNwZnNoSVJvQjlYZlFNX2k2TGN4Q2owQnM5VUl2RjVSYlhGTEdsV1U5alBlX2lyamQ5Y1pPVFdvd2dncDVtdHVsYTFtVWwtd2Q0?oc=5",
-      "s": "뉴스핌",
-      "d": "2026-12-23T02:22:00+00:00"
+      "t": "美 성장 4.3%에 근원물가 3.4%…연준 1월 인상 '명분' 쌓였다(종합)",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb3g4SzltRjFtMWg1LTk4bWtJYkkzbk1wWEJyOXNRU05aaHJGcWxmRW1kRmk4blE4UzBuMU9JamhJaUdjNkhQR3NfVEV2czBuWjkwUWlBR1VGdXk4ZTItNFk2cG1oekdsWlRraTljWGZlWkdXQ3FTTWRCRWpwRXBIQw?oc=5",
+      "s": "이데일리",
+      "d": "2026-12-23T14:02:24+00:00"
     }
   ],
   "asof": {},
