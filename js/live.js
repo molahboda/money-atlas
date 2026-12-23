@@ -1,29 +1,59 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-23T02:15:34+00:00",
-  "quotesAt": "2026-12-23T02:15:34+00:00",
-  "newsAt": "2026-12-23T02:15:34+00:00",
+  "fetchedAt": "2026-12-23T02:30:35+00:00",
+  "quotesAt": "2026-12-23T02:30:35+00:00",
+  "newsAt": "2026-12-23T02:30:35+00:00",
   "quotes": {
-    "kospi": 5215.86,
+    "kospi": 5203.55,
     "spx": 7318.07,
-    "nikkei": 60518.26,
+    "nikkei": 60466.06,
     "vix": 17.35,
-    "krw": 1338.38,
-    "gold": 3612.8,
-    "wti": 84.15,
-    "dxy": 106.18
+    "krw": 1338.35,
+    "gold": 3622.1,
+    "wti": 84.04,
+    "dxy": 106.17
   },
   "daily": {
     "spx": 0.23,
-    "kospi": -1.41,
-    "nikkei": -0.81,
-    "krw": 0.52,
-    "dxy": 0.02,
-    "gold": -0.64,
-    "wti": 2.7,
+    "kospi": -1.64,
+    "nikkei": -0.9,
+    "krw": 0.51,
+    "dxy": 0.01,
+    "gold": -0.38,
+    "wti": 2.56,
     "vix": 2.06
   },
   "news": [
+    {
+      "t": "BOJ, 중립금리 수준으로 조기 금리인상 필요성 제기...10월 회의록 공개",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qWktQNHhPalc5YzNwZnNoSVJvQjlYZlFNX2k2TGN4Q2owQnM5VUl2RjVSYlhGTEdsV1U5alBlX2lyamQ5Y1pPVFdvd2dncDVtdHVsYTFtVWwtd2Q0?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-23T02:22:00+00:00"
+    },
+    {
+      "t": "美의회 반도체 수출통제 후폭풍... EU·日 반발, 中 보복 경고…트럼프 ‘고심’",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWjA3OFNUQU16NnZ3NUViTWwyWFZLMVN2V3dCVXNVOE5sSGhPV0M5Y3dOQm50SG9hdTdNdjNPd0M0MEFwWnZwSjlxT0dXa0MzeFBxVkFtU3hpR3cwZVZFemZ2d2VKQ2dYNTFtTlpCVVJWZllsRWpxeENxeTdob1lmUWtIOA?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-23T02:18:00+00:00"
+    },
+    {
+      "t": "“코스피 불장 다시 올까”…증권사들, 내년 코스피 상단 9000 제시",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fNEVZQmQ2eXplZ3RsSkNZSFRSeXh6NUhSckk2Q2E3c25KdzdMMFotTjMyd0g5bUVzT2MtUkRzcjBRUXpSdTh2LTRvYlByM0RWbk4yVDhIYldQWFF6UHBPMzlCc3k2SlRjaVpuWldNWQ?oc=5",
+      "s": "데일리e뉴스",
+      "d": "2026-12-23T02:17:01+00:00"
+    },
+    {
+      "t": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95ZW1XRmR3VC1PVU9lV1g3eDROMHJhMWliS0lHTHhFOUZLYnpKajU3SHpYLW40X1hhQjhmallOTC0xQS02R2dsdTZmazc5VW9jVEE?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-23T02:11:51+00:00"
+    },
+    {
+      "t": "BOJ 10월 의사록 \"금리 인상 지속 필요…조속히 중립금리 도달해야\"(상보)",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01dlZBQi03dEczVm1CWlNMVHgtMUFmeTVxYW9HNE8zdURCYk5qanFjSGc3ZlozLUlJNUI1bTZIQkZWS0R1QzdJZ21LMWI1TWJOUks1Y20tWWxNNlZac0cydFA0amJzanFSUjN1aWVxeXM?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-23T02:10:55+00:00"
+    },
     {
       "t": "[환율 전망] 약해진 투자심리, 환율 1,330원대 등락 지속",
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByV1ppenpUajVKN2lzdHFSQWdJTTVEd2hVSE1tNVhuVnBCQ0kxVDJDSmE2ekFfUkswd0poMEJHaEdmWHYtRXFtNUIyN3ppaGJ1ZXFiN2xORHoycjFGQTFJTg?oc=5",
@@ -53,36 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZdDJUdUFUR0IzUFdNUGQ0blliTTUtSXRFZXdlMjRWeGhpTHc2QU9ZMF9DWUZydjNaTlhTREwwMDZLdGEwVWpFbnAyZG42clVxazZwQU1fZDBxQkRNNThZVk5nZXNxRlJrRzhrZEVjby0?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-23T02:00:46+00:00"
-    },
-    {
-      "t": "[한은 금안보고서] \"금리 75bp 오르면 수도권 집값 11.3%↓\"",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iejJIcnFBelc0YlVRZzVwU1RYZGhWcmxUYm5WVzkweWpCeXZfTklmcFJPaUhra1phNnM2UGNjdm9yYWpiOG9ieTkzMVhPNGxLVE5BX0N1RDRaTFlKbkR1anloOTQxRmtkdG0zSGdiX1Q?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-23T02:00:42+00:00"
-    },
-    {
-      "t": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-23T02:00:05+00:00"
-    },
-    {
-      "t": "한은 \"금리 0.75%p 올리면 서울 아파트값 10.2% 하락 효과\"",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uZ3ZiUHk0ZlR0SGJxLVdzUU1NOUpNdXhBVENWd1lEbm5xMDk1c25qVTh1TUEwSEdNeWlfcW1zeFRRZDR6QkNyN3NZWDYyWWpwWmJOSnJjWlFlbnpx?oc=5",
-      "s": "뉴스핌",
-      "d": "2026-12-23T02:00:00+00:00"
-    },
-    {
-      "t": "증시도 정책자금도 반도체로… 바이오는 누가 키우나",
-      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4OGlHcm81dE5aTjVidzY1dENmbC1haWNJQ2xDWUM0aGpMTmRELTU4T1E1dndlaVlzS0FLdGEyZm9KM3I3ZmxRZUpralVySnlEUlYzX3lubGpoVndVWFI0SGt5d2FyNTJIWEtXZ3J5eUMxbGdhYTFiYzVB?oc=5",
-      "s": "비즈한국",
-      "d": "2026-12-23T01:59:59+00:00"
-    },
-    {
-      "t": "환율 22원 급등한 날, 블랙록 ETF 달러 매수 계약 2.4조원↑",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2NzBZNFkzTFBibGIta1lSeUJBbkZPZlFfMkZ2TVI4cHJMSlo1LTdOLWZycVFWYmw3dFhCQ3VvR1JnUDY1WDlhVXFlR2IzX2xzMUg3dXdaVnAtbDd4SEcyTGYxd3VkVVRZbjhGSGVPOE0?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-23T01:54:29+00:00"
     }
   ],
   "asof": {},
