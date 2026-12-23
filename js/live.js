@@ -1,29 +1,53 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-23T15:45:34+00:00",
-  "quotesAt": "2026-12-23T15:45:34+00:00",
-  "newsAt": "2026-12-23T15:45:34+00:00",
+  "fetchedAt": "2026-12-23T16:00:35+00:00",
+  "quotesAt": "2026-12-23T16:00:35+00:00",
+  "newsAt": "2026-12-23T16:00:35+00:00",
   "quotes": {
     "kospi": 5223.44,
-    "spx": 7327.18,
+    "spx": 7320.64,
     "nikkei": 60196.63,
-    "vix": 16.98,
-    "krw": 1339.47,
-    "gold": 3590.6,
-    "wti": 81.06,
-    "dxy": 106.44
+    "vix": 16.78,
+    "krw": 1339.55,
+    "gold": 3595.7,
+    "wti": 81.05,
+    "dxy": 106.43
   },
   "daily": {
-    "spx": -0.3,
+    "spx": -0.39,
     "kospi": -1.26,
     "nikkei": -1.34,
     "krw": 0.6,
-    "dxy": 0.31,
-    "gold": -0.46,
-    "wti": -3.89,
-    "vix": -2.13
+    "dxy": 0.3,
+    "gold": -0.32,
+    "wti": -3.9,
+    "vix": -3.29
   },
   "news": [
+    {
+      "t": "트럼프 \"반도체 수출통제 법안, 대규모 무역전쟁 초래할 가능성 커\"",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hREc4Y05hZXRXZERab2dBeWNDbTJ2akR6RkpHNEFuRTI5b1FqZnNvck5pLXRVa1FBZzA3eHZtTmhTMnRvZW1OSW1rRnFVU2RkUUlkSXotN243SmJj?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-23T15:54:00+00:00"
+    },
+    {
+      "t": "美 근원물가 상승률 3년 만에 최고… 연준, 내년 1월 또 금리 올리나",
+      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0FfVHZuanU2MTkyZXhDYmY2M1VYbklXamJJTWp2MmhIdXJLWDI3ZjA0SUc5dmZMRUFsMzlScG9EQXpxMThJX09jdFFISW12bUhMMkFLXzRhcG5EZEp5SVNqQzVPaFhiS1Nla3BIU29fcUpjUEpoU2lob0NnS1gxZnFITUdNcWlL?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-23T15:47:00+00:00"
+    },
+    {
+      "t": "“레이저를 25개로 나눴더니 극자외선 출력 36배”... 반도체 초미세 결함 검사 기술 혁신",
+      "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1waHdwa3lhaWZINU5KV01UOHFoVDRsUTE0SS1JZmJkUnRod3QzMDVvVU1TRDhxejhaMGFfRTFtQ19tb0ctc1psQQ?oc=5",
+      "s": "특허뉴스",
+      "d": "2026-12-23T15:46:00+00:00"
+    },
+    {
+      "t": "트럼프 \"대중 반도체 수출 통제법, 무역전쟁 촉발할 것\"",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2d3pMcmIxd01YN2RHN252UWdmVV9UZ2NIZEJuVnFXLWNpS1JrOUdHV3ZWMGNTMzJQdUV6bXJWUjJKVW40LXlWOVJ3VDlnTmttaG1VMzVQcDVURG5ITWRMZ3lDa19iZW8?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-23T15:42:00+00:00"
+    },
     {
       "t": "증시 약세에 美 지수 상품·‘파킹형 ETF’에 돈 몰려",
       "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGduMUQtYzM0Ry1HWWpwVDJSS0NQdWFUakhic3doc3FNOWN0ekRCT3dxZ2lYbEQyUnBJeHE1Rm05RzZ5Znh4QWI4RF9vR01HNmsybVFHLUlua2czVGFfZkVmSGwtYXpmSWdoNVRrakhfeFpIakVSNUxkSTRSSVROT0JnUzdvRHZt0gGcAUFVX3lxTE40VTc0OFNsX09ydjdsU3Y5am9ydGNZZ21fcE42b0RPd3ItZ0lSMFV5NHF1Zy0zUGZCZHF3ZTNTT0U2Z2wtZmpxNXczVGtFTlJ2YVNHWmRqc00wSE1xZzRJYzJVVjZycW5ySHhpTkEwUndQWGdFaFM2a1VxUWlGWW5ZaTFwWDFjNHhkalZJZjQzVkJyOTR5eTZEbVNwVg?oc=5",
@@ -31,10 +55,10 @@ window.LIVE_DATA = {
       "d": "2026-12-23T15:35:00+00:00"
     },
     {
-      "t": "젠슨황 \"AI 반도체 中 밀반입 막기 위해 사업모델 바꿀 것\"",
-      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPelJ2ajAwWnk4ajhLVk0xT2JKOXFlMlpHYy1ORWU0MFBNb2Y0N0dvZWw4cWRvbkpPOUgxZFZQcDlMSzE2YjhxbUtyY1NwejRZVDNyMXBVcVZneU9pWnFzWlMxd0ZLeC1GT21fX1JzMnVVVEE5UFl6QWkyUU1xNDFWNncwVQ?oc=5",
+      "t": "관세 장벽 뚫은 ‘AI 특수’… 세계 교역 예상 밖 호조",
+      "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmZ0dTNOeGpqOTRWNUNIZHpzejBMWHpNcGY2ZVpWa3FCenduREhLN25JR3lYUDhZREpzM1RJRFpKOXh0TktpVjJ1RDBHbHFueWdUSmFDd0VhWmx5NkQ3Q3JuZk1qajlzek5XMG5KcnI3WVoydzdOTkRJbEtPME5CQU5PYVZKM0V3QVVBYTNMZw?oc=5",
       "s": "조선일보",
-      "d": "2026-12-23T15:32:00+00:00"
+      "d": "2026-12-23T15:33:00+00:00"
     },
     {
       "t": "美 반도체 수출통제 강화… 中은 보복 경고, EU·日도 반발",
@@ -55,34 +79,10 @@ window.LIVE_DATA = {
       "d": "2026-12-23T15:29:46+00:00"
     },
     {
-      "t": "미 11월 PCE 물가 3.8%↑ 3년 만에 최고치‥금리 인상 전망 커져",
-      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxU1lkWU5rbThjSmFzRUFIRk9GRHpBM1QzQ1NlTk9UYmJrUnA4eElhcFNjeUNIcWJBVU9TTXpKVFlfd2hkN0V1VVBwaXRWekxiSi1fbUkzNGxpMVZMMHp6MVNhbGJDTmFUdnJFQW5jQ0FmaHdpYUHSAXZBVV95cUxOQ25KVW9sTXZRNjZVa3FFSzdlby02Yms5ZVdaVklkRExhRTkyM0p5NkYwcVc5aDRvZ0FCaXFFTWlsYlhuc0NhcmE3V2hGVVN1V3lwcWltOVFYQ0pHSy1vUlhWOG5EdmI1MjRHUks2YlBTcE53M2FR?oc=5",
-      "s": "MBC 뉴스",
-      "d": "2026-12-23T15:12:02+00:00"
-    },
-    {
-      "t": "미 달러화 강세…美 PCE 발표 앞두고 금리 인상 경계",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CT1FXYTcwcy1pQWdnalVJa1AwREZybGEzc1VlaU5XVHRTYkctejhSV1VmalJCLW9xNGkxbmJkZlBEalZPQUduNVNDR1llZVg5TGFBUmF0THFwQkJiX1hCSUtnQXlCdTVvbm9OVVpTTzY?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-23T15:10:17+00:00"
-    },
-    {
-      "t": "AI·반도체 키우는 전남광주…관련 공공기관은 대구로",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45SzY0aTBGTS1NOW9JeDJpcTgweEFqUFpIcEZwTDlkWHV4U1c5cEJrMmV0NTJiRXhLX1dDNl9jX09rSGtsclBTV2NxT1JwZnlScmlKcGkwX2lJUHhuWlJtdk45VklUOW1VdVE?oc=5",
+      "t": "통합 인센티브 없었다…‘지원기관 전무’ 반도체·AI도시 차질",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yXzljYXUzM3Fta3FraC00Qkx5bzh4alJRZ1ZrZzhGY3V2NWtQMklaY3hGUHNWNU11dHpNcmlHMHl2Tjl0UjAxQlpxeUtBMDR0cDRQY2xkY2RTX2thcDRacFk4TVZFU2hMbEE?oc=5",
       "s": "광주드림",
-      "d": "2026-12-23T15:10:00+00:00"
-    },
-    {
-      "t": "뉴욕증시, PCE 소화하며 상승 출발",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fVnB3OWtUWmJ2QldVMmgzc1RYR0FKeVE1LVZHd1RBalZyY3pVTXhQQ04yazB6cjMtamF3bE52Sk9oMzNERE9jbHFuWEJmbmhQNVE?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-23T15:01:34+00:00"
-    },
-    {
-      "t": "美뉴욕증시, 물가 부담에도 장 초반 강세… 엔비디아 반등",
-      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN2JDdC10djFWbzFONU1jQkpzNjQ3bjlzOWNpU1U1T01Mb3pOMGVmaFBjOUZQX1dRVjB0dW10dVg4V3dtZ2R1QmtuOEtNV0toaG1WTjd0TkprdzRLbFA0cVhDMDN6NEcwMDA1TjdaWDlvb0dha1ZCcF91a1FBYzZ2OVA3aW5mRVpZcmNWSkt3VGpLcWVDd2NYUFpaUUJ5dw?oc=5",
-      "s": "Chosunbiz",
-      "d": "2026-12-23T15:01:00+00:00"
+      "d": "2026-12-23T15:20:00+00:00"
     }
   ],
   "asof": {},
