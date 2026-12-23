@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-23T16:45:34+00:00",
-  "quotesAt": "2026-12-23T16:45:34+00:00",
-  "newsAt": "2026-12-23T16:45:34+00:00",
+  "fetchedAt": "2026-12-23T17:00:35+00:00",
+  "quotesAt": "2026-12-23T17:00:35+00:00",
+  "newsAt": "2026-12-23T17:00:35+00:00",
   "quotes": {
     "kospi": 5223.44,
-    "spx": 7331.56,
+    "spx": 7330.32,
     "nikkei": 60196.63,
-    "vix": 16.42,
-    "krw": 1338.78,
-    "gold": 3603.1,
-    "wti": 81.43,
-    "dxy": 106.36
+    "vix": 16.33,
+    "krw": 1338.7,
+    "gold": 3602.7,
+    "wti": 81.39,
+    "dxy": 106.41
   },
   "daily": {
-    "spx": -0.24,
+    "spx": -0.26,
     "kospi": -1.26,
     "nikkei": -1.34,
-    "krw": 0.55,
-    "dxy": 0.24,
-    "gold": -0.12,
-    "wti": -3.45,
-    "vix": -5.36
+    "krw": 0.54,
+    "dxy": 0.28,
+    "gold": -0.13,
+    "wti": -3.5,
+    "vix": -5.88
   },
   "news": [
+    {
+      "t": "트럼프 대통령 \"이란 즉각 타격 계획 없어\" 발언에 국제 유가 약 3% 하락",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vTHBBanprV3dESGFZTnVwbFozdzRqLWswdTdEdmlXZVlnVUJhYlZpejJPckNETkJ3WHRHYjRhVUhfbG1HbzZ4V3Y2VVNQdlhJSWNWczFTRzFESmM10gFfQVVfeXFMT1U5SnJFRW9hTTlxNkF2TkR1NGhwMmc4YTBiNXlDUVlzUEtyNkc3dy1ZT0hkMzl5RDlkdkVLNFRPZnlaV2JQSWs5WkpSVnFtdVI5Nm9nOEFBLVd2YXphRk0?oc=5",
+      "s": "VOA 한국어 홈페이지",
+      "d": "2026-12-23T16:41:09+00:00"
+    },
     {
       "t": "“반도체 불량이 정보 저장의 열쇠로”... KAIST, 산화막 미세 결함 활용해 메모리 정보량 4배 확대",
       "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RdFpXbEtXelVIcEZHU05VbEY1QUFOY0tQWmM3OThCeFRjcXdHemw1VXVfRzRaY3F0ejZvVzZYNXVhTjFxNjcxYw?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTGllVlBYblRHNnJKY21TUmhGQ3MxZ3ZlZENBU09tZjJ2VjFLQTdNQkdwSkVlS0EweFhHaEJtMmVpNEZ0MXB6Z2M5YmNoUmVYOXpCWE9NS2VpRWNKeUJ6QTYwSXNaRVBWU3pwWURXOU9sckdUV1V6VFJDa2ltYzBCcVM2QQ?oc=5",
       "s": "조선일보",
       "d": "2026-12-23T15:31:00+00:00"
-    },
-    {
-      "t": "한은 “올해 금리인상으로 2년뒤 서울 집값 11.3% 하락 효과”",
-      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4waHlCWFBoWU9Yd1VwSUp4aS15ZUQ0SDFNWWpfaG1VMFlPTXlCT3A0WlRxa3dpaFYwNWw2Zi00aGdnellLTHB0c2ZmR3FVRGhWV0NxRF8wWDhYNllxUlk5bm9sVlVfajNXYWNWSUl1bk9kcnhsdmfSAWZBVV95cUxPTnRwZE55SUU0XzRzN1RxV0ZWeWZSMWF0N05tc3Z6cEMwUUNSLVhHb0hQR3N6d1dTZlpUTFJ5Q3Fud0VZNkZmNkJuMmlnUEZfZWxVc01BMExZYWxvdUlqZTQwbnpDb1E?oc=5",
-      "s": "동아일보",
-      "d": "2026-12-23T15:30:00+00:00"
     }
   ],
   "asof": {},
