@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-23T02:00:43+00:00",
-  "quotesAt": "2026-12-23T02:00:43+00:00",
-  "newsAt": "2026-12-23T02:00:43+00:00",
+  "fetchedAt": "2026-12-23T02:15:34+00:00",
+  "quotesAt": "2026-12-23T02:15:34+00:00",
+  "newsAt": "2026-12-23T02:15:34+00:00",
   "quotes": {
-    "kospi": 5210.27,
+    "kospi": 5215.86,
     "spx": 7318.07,
-    "nikkei": 60456.19,
+    "nikkei": 60518.26,
     "vix": 17.35,
-    "krw": 1337.28,
-    "gold": 3613.2,
-    "wti": 84.16,
-    "dxy": 106.16
+    "krw": 1338.38,
+    "gold": 3612.8,
+    "wti": 84.15,
+    "dxy": 106.18
   },
   "daily": {
     "spx": 0.23,
-    "kospi": -1.51,
-    "nikkei": -0.91,
-    "krw": 0.43,
-    "dxy": 0,
-    "gold": -0.62,
-    "wti": 2.71,
+    "kospi": -1.41,
+    "nikkei": -0.81,
+    "krw": 0.52,
+    "dxy": 0.02,
+    "gold": -0.64,
+    "wti": 2.7,
     "vix": 2.06
   },
   "news": [
     {
-      "t": "뉴욕증시 프리뷰, 美 대중 반도체 규제 강화에 나스닥 선물 1%대 급락…엔비디아·AMD 5%↓",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wMkpQdERORlhyWkNxQTR1QmRaaDVKZXhvT0Y5Nkk3LUZYRXNUb25RMWFRTTFUX0xySTd4Y1R3NC1kXy1tbnZndy1pYk15TmFvRlI2WlhRS1NndDVw?oc=5",
-      "s": "뉴스핌",
-      "d": "2026-12-22T13:51:00+00:00"
-    },
-    {
-      "t": "[외환] 외국인 13거래일 매도…환율 1339.3원 반등",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NVkFHN0k2MEE4bWpNTFpBLXl2UVh4WXlBbzd4di1jck1VbzIyZU9FaXI1OUtyNFNFT1FwX2lrUXNyNUxVcU40MDRJYWQ1MUVUSTNkQkJNd2hKM2Zfb1ppcDhnUVJKaEhB?oc=5",
-      "s": "자본시장뉴스",
-      "d": "2026-12-22T13:49:30+00:00"
-    },
-    {
-      "t": "[2027 해외 유망주] 코히런트 ① 반도체 한파에도 월가 잇단 러브콜",
-      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iNDNOWng2djdoX203MFFYVW1Hdk9aMV96UDBxM05Udk14UVBabERiLVJsRkR0dFhsbFA3ZHJ0NDNkU1VSeU1xZTVuSS0zdXhDOUpsOEtYZ2FsTnVQTWhfeXFRZWtKdGtZRXYwMXZ0U1JDRVN6YXNlSEstTQ?oc=5",
-      "s": "네이버 프리미엄콘텐츠",
-      "d": "2026-12-22T13:16:00+00:00"
-    },
-    {
-      "t": "뉴욕증시 프리마켓, 반도체주 일제히 급락…엔비디아 5.2%·AMD 5.1% 하락",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oSkxmMWR2RFlaU1l1SUhGQjc1RjZxUXd3Ny1WWFhMU0stOWh2ckZ6aExVZUxHY3ExQVFwLWpKWno1RkhfbHNRS3pTekc1LTRkVFdPZ2x1TUFSdEtZVFlNUzRFOTlXWEE?oc=5",
-      "s": "제민일보",
-      "d": "2026-12-22T13:01:18+00:00"
-    },
-    {
-      "t": "미 국채가 약세…유가 상승에 인플레 경계",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE84M3lGNFdhaFRMeVhseEpMUHNHeVZFM1FYWUp2N2hkejFWUEM1UEhTV3U5ZkIzWFFaUkZyNFh4MExvZ3dwSEJXYlFaMWZzMTJMVk5FRDI0V3pvRVBEZjBPS1dmMFNtNWk1MWFSZDJoMWZVQQ?oc=5",
+      "t": "[환율 전망] 약해진 투자심리, 환율 1,330원대 등락 지속",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByV1ppenpUajVKN2lzdHFSQWdJTTVEd2hVSE1tNVhuVnBCQ0kxVDJDSmE2ekFfUkswd0poMEJHaEdmWHYtRXFtNUIyN3ppaGJ1ZXFiN2xORHoycjFGQTFJTg?oc=5",
       "s": "KB Think",
-      "d": "2026-12-22T12:54:54+00:00"
+      "d": "2026-12-23T02:10:19+00:00"
     },
     {
-      "t": "美반도체 봉쇄에 미·중 무역휴전 흔들…中 반격카드는?",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fRDRLN2ZESFN6NzB3WkJlTGJVc2tmQjUwMXB6NWlYelhockgzbXY1emVtLWNPSmxVa3JKd0ViSGE4XzhoM3dFUzFVZU5jVU50YjNrbHVMY0I3QQ?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-22T12:47:19+00:00"
+      "t": "“AI·반도체株 아니었어?”…올해 美 증시 수익률 1위 알고 보니 [머니+]",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zS0Y0cE80cHBzSktJV3hnaG5XVUowYV9vUlpyaEl0R0NOcXJtRzlENi1rWjlxdzRjZ1V3VDdWUDhhaVNIZ2NGYzJ1Y256blUzUV95VUVqVFFjVU01alE?oc=5",
+      "s": "기후에너지데이터뱅크",
+      "d": "2026-12-23T02:10:02+00:00"
     },
     {
-      "t": "전남광주통합특별시의회 AI반도체환경위원회, 日 구마모토서 반도체 산업 성공 해법 찾는다 > 뉴스",
-      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ValctY1c1U3plUmx1Y0Vna3RKZktqMHJ1c0x3eUNONVBpNjhYNXhtaXlTWHBKWGdKWW5ldEhyMjdwM21CRmhOLXlOVQ?oc=5",
-      "s": "더코리아",
-      "d": "2026-12-22T12:42:47+00:00"
+      "t": "주원 현대경제연구원 본부장 “내년 3%대 성장…반도체 호황에도 내수 부진”",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50cm9IQWtsd0RwQTlCeW9kNEw5QXp4MXFsUi1ucUlaYmRxbVBSRU1VLU90UktFVWJvX0MxcHVqVEhhNE5nQ041azhfclVZNS1iYVUtdUN2RWFHbnNSZV9Z?oc=5",
+      "s": "헬로티",
+      "d": "2026-12-23T02:08:30+00:00"
     },
     {
-      "t": "반도체·증시·부동산, 내년 어떻게?…경제부총리에게 듣는다",
-      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yT2NNdnBUUVB3dEhGSEk5YTZyOWdkME5hSmU5a1Q2Nnd5UmRUTVp2RDZXQ2N4aUtkMWVkTTl1aFQ5MHdSVzQ3WVRGdVVVbjlfemlnemlIejhiQ0FHY0IwMFVIU0VZQQ?oc=5",
-      "s": "KBS 뉴스",
-      "d": "2026-12-22T12:36:00+00:00"
+      "t": "한은 “글로벌 국채금리, 내년에도 높을 전망... 주가 급등락 가능성”",
+      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdWI1TzRoRmkyRDZPR0E1bW1oSmNYT2wzTE1mdmpvUGZ1eVIxRHlfQ0Z0NTF4bG1JVWVVSE1SNlBFN2htUnE0LUh0N0taZ0hQc1F1Y3VhNkhxNk1JcnRiX09iY1hmT3FCOXRwLTF2SmhMRmI3UlRzMktBY2szeTUxVTRkUEx1Z9IBmgFBVV95cUxNZ1ItRTJJRE5xVWJzckxIcEhKODM2ZVhqZUtwT1J0bFBFd1J1T1piVS1oUWstbnZrdlN3RGJBTjdZdU1RUUdrb1Q1b3UzUGxONkFFRFNHcWk0d29iTjlEOXpLV01ZR3BRNGhMSm1IMmd4OUYyRGJnR0NwdkFsSUUwSWozMHgwVlZxU29SanFqajFZRXFvQ25DamVB?oc=5",
+      "s": "Chosunbiz",
+      "d": "2026-12-23T02:03:13+00:00"
     },
     {
-      "t": "日도레이, 대만에 반도체용 폴리이미드 생산거점 구축",
-      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mYU1yYVRfWm9pNEE5T2FDbHAxVGw3cFNCVkJUT19MUWQ3elplSk80dG5uRm1KZTQ4RkVlQjg4N0lhb1JtbG1aUDJhYU4zSFVMX05aXzdWRlJlRklzeVNIT2dlZ0xGUQ?oc=5",
-      "s": "디일렉",
-      "d": "2026-12-22T12:32:40+00:00"
+      "t": "[한은 금안보고서] \"금리 100bp 오르면 생보사 킥스 14.7%p 하락\"",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZdDJUdUFUR0IzUFdNUGQ0blliTTUtSXRFZXdlMjRWeGhpTHc2QU9ZMF9DWUZydjNaTlhTREwwMDZLdGEwVWpFbnAyZG42clVxazZwQU1fZDBxQkRNNThZVk5nZXNxRlJrRzhrZEVjby0?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-23T02:00:46+00:00"
     },
     {
-      "t": "산업부, 美 반도체 수출통제 강화에 업계와 대응방안 점검",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mYnlDcDNnaG43cnFXcE02QjdHZUVHSnB3dUtHbmNubjdIRVI5QTczUGVUVExXeWcyNDc2QlU1LTUzQ0tReGlxcXZjY183aUpSR21wWVF4MVFkeVlCZmhLY3pRQzc?oc=5",
-      "s": "매일일보",
-      "d": "2026-12-22T12:25:18+00:00"
+      "t": "[한은 금안보고서] \"금리 75bp 오르면 수도권 집값 11.3%↓\"",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iejJIcnFBelc0YlVRZzVwU1RYZGhWcmxUYm5WVzkweWpCeXZfTklmcFJPaUhra1phNnM2UGNjdm9yYWpiOG9ieTkzMVhPNGxLVE5BX0N1RDRaTFlKbkR1anloOTQxRmtkdG0zSGdiX1Q?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-23T02:00:42+00:00"
+    },
+    {
+      "t": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-23T02:00:05+00:00"
+    },
+    {
+      "t": "한은 \"금리 0.75%p 올리면 서울 아파트값 10.2% 하락 효과\"",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uZ3ZiUHk0ZlR0SGJxLVdzUU1NOUpNdXhBVENWd1lEbm5xMDk1c25qVTh1TUEwSEdNeWlfcW1zeFRRZDR6QkNyN3NZWDYyWWpwWmJOSnJjWlFlbnpx?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-23T02:00:00+00:00"
+    },
+    {
+      "t": "증시도 정책자금도 반도체로… 바이오는 누가 키우나",
+      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4OGlHcm81dE5aTjVidzY1dENmbC1haWNJQ2xDWUM0aGpMTmRELTU4T1E1dndlaVlzS0FLdGEyZm9KM3I3ZmxRZUpralVySnlEUlYzX3lubGpoVndVWFI0SGt5d2FyNTJIWEtXZ3J5eUMxbGdhYTFiYzVB?oc=5",
+      "s": "비즈한국",
+      "d": "2026-12-23T01:59:59+00:00"
+    },
+    {
+      "t": "환율 22원 급등한 날, 블랙록 ETF 달러 매수 계약 2.4조원↑",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2NzBZNFkzTFBibGIta1lSeUJBbkZPZlFfMkZ2TVI4cHJMSlo1LTdOLWZycVFWYmw3dFhCQ3VvR1JnUDY1WDlhVXFlR2IzX2xzMUg3dXdaVnAtbDd4SEcyTGYxd3VkVVRZbjhGSGVPOE0?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-23T01:54:29+00:00"
     }
   ],
   "asof": {},
