@@ -1,29 +1,77 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-23T02:45:34+00:00",
-  "quotesAt": "2026-12-23T02:45:34+00:00",
-  "newsAt": "2026-12-23T02:45:34+00:00",
+  "fetchedAt": "2026-12-23T03:00:35+00:00",
+  "quotesAt": "2026-12-23T03:00:35+00:00",
+  "newsAt": "2026-12-23T03:00:35+00:00",
   "quotes": {
-    "kospi": 5184.83,
+    "kospi": 5204.16,
     "spx": 7318.07,
     "nikkei": 60341.97,
     "vix": 17.35,
-    "krw": 1337.04,
-    "gold": 3624.4,
-    "wti": 83.96,
-    "dxy": 106.18
+    "krw": 1337.26,
+    "gold": 3622.2,
+    "wti": 84.13,
+    "dxy": 106.21
   },
   "daily": {
     "spx": 0.23,
-    "kospi": -1.99,
+    "kospi": -1.63,
     "nikkei": -1.1,
-    "krw": 0.42,
-    "dxy": 0.02,
-    "gold": -0.32,
-    "wti": 2.47,
+    "krw": 0.43,
+    "dxy": 0.05,
+    "gold": -0.38,
+    "wti": 2.67,
     "vix": 2.06
   },
   "news": [
+    {
+      "t": "국고채 금리 대체로 상승…3년물 장중 연 3.483%",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuYm9hMEVQZFhvY0tWVVhRam1jbWhZci1PZzh3Nm1jM3RPTVZtbElmUXhlcF9Vd24tSlZhLVJGWmdhLTczRmpxYndrT2lxd28xQzVHS200Zkl1LXc?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-23T02:48:48+00:00"
+    },
+    {
+      "t": "미래대응기금 투입? 코스피 1% 안팎 강세…상승탄력은 다소 둔화",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TT2gzVklHNllGRlRhQ0lTQ20xOE4xS3ZRNkFRcG4xY3ZpSkl3N0dPcUw1cG1VLVhiNUpEZzhyX2lQTVk1dG96bzhnbUlDNWQ5NExpeTh4a2hCZW_SAWBBVV95cUxPSG15d01EcFlJY0VaZGdLd095UmwtZ0IxSmtJWEQwQU5hUlU4TzE1T2pfc2ZvUl9PSTlVVk5oM1p3M1pZRl9uTWY2ZVk3QzJ4bjNEcXZfYklNaFdZeF9zTTc?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-23T02:48:14+00:00"
+    },
+    {
+      "t": "中, AI·반도체 등 국가 중대사업에 민영기업 참여 확대",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HZklHUmQ3Z2l3S2tIeXdBVGh2ZTIyOWhXdkE4d1hGRlEtZmxGN2dMdDlZdHIzWTJ1SGoybWJLdmItb3hWTDhNU0ctS3pDUldBZV9QakRxczFVdVnSAWBBVV95cUxPYkhaQTNJY0xQSjI0eUpvZDR1eTFjcjlYeXVDb01NSlR4T0V2RWVaNXVDdC14SEpLYndvcER2eTNTSHc4d2lCb1ZiYi1UeFFvNEZPdmJpR1ZXT0l2U2dSdVk?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-23T02:47:34+00:00"
+    },
+    {
+      "t": "\"내년 반도체 수출 6천690억달러…하반기엔 증가세 1%대로 둔화\"",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GdzItNmZBSHlyMS1vLUo3YjRLWXB4My1xM0JXOE9Jc2RoNXo3Z0NHZWVFXzFrUEFCZEJDZGMtVHBQajVhTS1Lamg3UkVnQm1CZzBnal9HODhobVnSAWBBVV95cUxQbEdsNUNaVktwV0FwSTF3NTBMNXR2RXhIUDlOZHo1Y0JfRk4tWGNLVzFHSTBqZEVXTmlrWXhlRlI3VTMzX3RGNW91S213VXBsNFZJS0xnS1ZsOEc4NGlSTW0?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-23T02:45:33+00:00"
+    },
+    {
+      "t": "\"금리 0.75%P 인상 시 서울 아파트값 2년 뒤 11.3% 하락\"",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Nei12TDFxNGNwM0pHTGljUGxnWXk0Y3RpM0o0U2JYWFEyZlZCVDdIM2RfQi1OTGN6cUxMZ01xeUlIUFpCZzlWSGNfanM5NXByLUpMSGdVUFZOWndTaDNjemNEcndvZ1E?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-23T02:44:00+00:00"
+    },
+    {
+      "t": "내년 초 환율 어디로…은행 AI가 바라본 방향은",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SUlp4X3BiWDA5UHVIRkd4WnVVQUJNUUUtdE5ENmRNWUxoNUs2VU1wRUlmTzVicllLVzA3ZmY3Q0RYTGpiUkh5eVZHLTQyOEpZRFFnR0ZrVzYydWJtOFdib0hHV3o5WXZsVTlST0FjX3Q?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-23T02:43:17+00:00"
+    },
+    {
+      "t": "공공기관 지방 이전 확정과 코스피·비트코인 반등까지 이시각 주요뉴스",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpZTdTaHJsSERiVTZiTTNrTWRQVGRTc3BnWkVoQ1ZGTC1uVmRmQ3JrX3cwemRsUUpKVjJ0Sk1tQXo2RlV2bG94RlFNLVYyTXBHLS1YZmlKNWVuNC1TRDZVMC0tbFR6bjVSUjcxZU50OTPSAXRBVV95cUxQZmNEQUlYam4yY2J1SU0zazNMTGtScUdPaFVMVDBCQWdwTExjOVNRRlo2TmN5Wkdnb041OGdlQzdkVHRfcjVlZU1pMEg5TWpLVVNZcUI4cjJfMWNSM1U3blZ3X2VxSGdhSHoxQ3daS1FuRjdocw?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-23T02:42:55+00:00"
+    },
+    {
+      "t": "KT인베스트먼트, 800억 펀드로 반도체 등 AI 밸류체인 투자 나서",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1seXdLZXZQSGVBWkRCcTF4MTFKVnZkcDg3VFhnbGpuNzRoZmFVMGljc0s4V1Z5b3FKMTRlWXFkWDQ2clFOVW5DZGRPanJlRFVuQWJPT2pkMWQ0MGg3ZHlzU2ZKWmNOTXRGQlE?oc=5",
+      "s": "AI타임스",
+      "d": "2026-12-23T02:36:42+00:00"
+    },
     {
       "t": "KT인베스트먼트, ‘역대 최대’ 800억 펀드 조성…반도체·AI 투자 확대",
       "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPRmRKRmtkYXh2a0FXekxSdll3WGluS0tRSHBfbWUyRTRfd1V3OHRKSDdXU1U1WG8tdGxnakpKbU5lV1AzUmJNMWZWVW9WQ0dDYkE?oc=5",
@@ -35,54 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qWktQNHhPalc5YzNwZnNoSVJvQjlYZlFNX2k2TGN4Q2owQnM5VUl2RjVSYlhGTEdsV1U5alBlX2lyamQ5Y1pPVFdvd2dncDVtdHVsYTFtVWwtd2Q0?oc=5",
       "s": "뉴스핌",
       "d": "2026-12-23T02:22:00+00:00"
-    },
-    {
-      "t": "美의회 반도체 수출통제 후폭풍... EU·日 반발, 中 보복 경고…트럼프 ‘고심’",
-      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWjA3OFNUQU16NnZ3NUViTWwyWFZLMVN2V3dCVXNVOE5sSGhPV0M5Y3dOQm50SG9hdTdNdjNPd0M0MEFwWnZwSjlxT0dXa0MzeFBxVkFtU3hpR3cwZVZFemZ2d2VKQ2dYNTFtTlpCVVJWZllsRWpxeENxeTdob1lmUWtIOA?oc=5",
-      "s": "조선일보",
-      "d": "2026-12-23T02:18:00+00:00"
-    },
-    {
-      "t": "“코스피 불장 다시 올까”…증권사들, 내년 코스피 상단 9000 제시",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fNEVZQmQ2eXplZ3RsSkNZSFRSeXh6NUhSckk2Q2E3c25KdzdMMFotTjMyd0g5bUVzT2MtUkRzcjBRUXpSdTh2LTRvYlByM0RWbk4yVDhIYldQWFF6UHBPMzlCc3k2SlRjaVpuWldNWQ?oc=5",
-      "s": "데일리e뉴스",
-      "d": "2026-12-23T02:17:01+00:00"
-    },
-    {
-      "t": "유니콘 5곳 알아본 KT, 800억원 펀드 조성…반도체·AI 정조준",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DTEY1N0ZseGlYWVFNLVkxS0JSX2tIc1AtMHdGVnJkbWpqc2I4Q21saTdycnZJN21qVGZQemdOMGxzZ0Z0ZnFsZ1N5UVRuTllfNzF0WEZyaGhSbzJ2WENaTlhRamc?oc=5",
-      "s": "디지털데일리",
-      "d": "2026-12-23T02:16:33+00:00"
-    },
-    {
-      "t": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95ZW1XRmR3VC1PVU9lV1g3eDROMHJhMWliS0lHTHhFOUZLYnpKajU3SHpYLW40X1hhQjhmallOTC0xQS02R2dsdTZmazc5VW9jVEE?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-23T02:11:51+00:00"
-    },
-    {
-      "t": "BOJ 10월 의사록 \"금리 인상 지속 필요…조속히 중립금리 도달해야\"(상보)",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01dlZBQi03dEczVm1CWlNMVHgtMUFmeTVxYW9HNE8zdURCYk5qanFjSGc3ZlozLUlJNUI1bTZIQkZWS0R1QzdJZ21LMWI1TWJOUks1Y20tWWxNNlZac0cydFA0amJzanFSUjN1aWVxeXM?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-23T02:10:55+00:00"
-    },
-    {
-      "t": "[환율 전망] 약해진 투자심리, 환율 1,330원대 등락 지속",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByV1ppenpUajVKN2lzdHFSQWdJTTVEd2hVSE1tNVhuVnBCQ0kxVDJDSmE2ekFfUkswd0poMEJHaEdmWHYtRXFtNUIyN3ppaGJ1ZXFiN2xORHoycjFGQTFJTg?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-23T02:10:19+00:00"
-    },
-    {
-      "t": "“AI·반도체株 아니었어?”…올해 美 증시 수익률 1위 알고 보니 [머니+]",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zS0Y0cE80cHBzSktJV3hnaG5XVUowYV9vUlpyaEl0R0NOcXJtRzlENi1rWjlxdzRjZ1V3VDdWUDhhaVNIZ2NGYzJ1Y256blUzUV95VUVqVFFjVU01alE?oc=5",
-      "s": "기후에너지데이터뱅크",
-      "d": "2026-12-23T02:10:02+00:00"
-    },
-    {
-      "t": "주원 현대경제연구원 본부장 “내년 3%대 성장…반도체 호황에도 내수 부진”",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50cm9IQWtsd0RwQTlCeW9kNEw5QXp4MXFsUi1ucUlaYmRxbVBSRU1VLU90UktFVWJvX0MxcHVqVEhhNE5nQ041azhfclVZNS1iYVUtdUN2RWFHbnNSZV9Z?oc=5",
-      "s": "헬로티",
-      "d": "2026-12-23T02:08:30+00:00"
     }
   ],
   "asof": {},
