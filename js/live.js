@@ -1,29 +1,35 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-23T17:45:34+00:00",
-  "quotesAt": "2026-12-23T17:45:34+00:00",
-  "newsAt": "2026-12-23T17:45:34+00:00",
+  "fetchedAt": "2026-12-23T18:00:34+00:00",
+  "quotesAt": "2026-12-23T18:00:34+00:00",
+  "newsAt": "2026-12-23T18:00:34+00:00",
   "quotes": {
     "kospi": 5223.44,
-    "spx": 7348.96,
+    "spx": 7346.37,
     "nikkei": 60196.63,
-    "vix": 16.27,
-    "krw": 1337.27,
-    "gold": 3617.3,
-    "wti": 81.34,
-    "dxy": 106.34
+    "vix": 16.12,
+    "krw": 1337.41,
+    "gold": 3622.6,
+    "wti": 81.36,
+    "dxy": 106.33
   },
   "daily": {
-    "spx": 0,
+    "spx": -0.04,
     "kospi": -1.26,
     "nikkei": -1.34,
-    "krw": 0.43,
-    "dxy": 0.22,
-    "gold": 0.28,
-    "wti": -3.56,
-    "vix": -6.22
+    "krw": 0.44,
+    "dxy": 0.2,
+    "gold": 0.42,
+    "wti": -3.53,
+    "vix": -7.09
   },
   "news": [
+    {
+      "t": "[뉴욕 금가격] 유가 급락 속 0.3%↑…한때 1개월來 최저",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QakVKTlVFNzFVQ1pGMUhMb0M0VzNNZ0ZGRWlBQm1JaXpWZ18wTTB6ZzZTOW53bXh3WE1GYUdNX3ZHcldabGZXbW1QMVpRX2R3VHI5OVEtMWhJY0pubXFPeWoyOWR5UEs0ZVlwc2pMOW1qUQ?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-23T17:51:05+00:00"
+    },
     {
       "t": "밥상물가, 체감과 실제의 간극을 어떻게 줄일 것인가",
       "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BNjJxMG9JU1dfdjZ1Q2JSVXZIT2g4Nmw3VlY2T2w5U1lSZFFBVU9ta3EwU2JYOFJzTmJpX3I5NUoyTmM0MnhKZGNIRUo4ZEs0UEV2UHp3cV9OU21zWVZjUTlnUVhjbzhra0xwTkh3?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aeHRCX0NmU1pKMHpjR0dHbFZWQnVCLUg0OE02aWl1WGlOM0hXVmNkR1dYalVaUUJhOTVIYjI1dHFsTHRYYzhCYjAxOEJqV3BlcFU1Um9fdGVsT3dkbl9HUnl3Z0pHakE?oc=5",
       "s": "연합뉴스TV",
       "d": "2026-12-23T16:00:00+00:00"
-    },
-    {
-      "t": "美 근원물가 상승률 3년 만에 최고… 연준, 내년 1월 또 금리 올리나",
-      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0FfVHZuanU2MTkyZXhDYmY2M1VYbklXamJJTWp2MmhIdXJLWDI3ZjA0SUc5dmZMRUFsMzlScG9EQXpxMThJX09jdFFISW12bUhMMkFLXzRhcG5EZEp5SVNqQzVPaFhiS1Nla3BIU29fcUpjUEpoU2lob0NnS1gxZnFITUdNcWlL?oc=5",
-      "s": "조선일보",
-      "d": "2026-12-23T15:47:00+00:00"
     }
   ],
   "asof": {},
