@@ -1,29 +1,65 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-23T15:30:35+00:00",
-  "quotesAt": "2026-12-23T15:30:35+00:00",
-  "newsAt": "2026-12-23T15:30:35+00:00",
+  "fetchedAt": "2026-12-23T15:45:34+00:00",
+  "quotesAt": "2026-12-23T15:45:34+00:00",
+  "newsAt": "2026-12-23T15:45:34+00:00",
   "quotes": {
     "kospi": 5223.44,
-    "spx": 7322.94,
+    "spx": 7327.18,
     "nikkei": 60196.63,
-    "vix": 16.84,
-    "krw": 1339.66,
-    "gold": 3585.1,
-    "wti": 80.87,
-    "dxy": 106.45
+    "vix": 16.98,
+    "krw": 1339.47,
+    "gold": 3590.6,
+    "wti": 81.06,
+    "dxy": 106.44
   },
   "daily": {
-    "spx": -0.36,
+    "spx": -0.3,
     "kospi": -1.26,
     "nikkei": -1.34,
-    "krw": 0.61,
-    "dxy": 0.32,
-    "gold": -0.62,
-    "wti": -4.11,
-    "vix": -2.94
+    "krw": 0.6,
+    "dxy": 0.31,
+    "gold": -0.46,
+    "wti": -3.89,
+    "vix": -2.13
   },
   "news": [
+    {
+      "t": "증시 약세에 美 지수 상품·‘파킹형 ETF’에 돈 몰려",
+      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGduMUQtYzM0Ry1HWWpwVDJSS0NQdWFUakhic3doc3FNOWN0ekRCT3dxZ2lYbEQyUnBJeHE1Rm05RzZ5Znh4QWI4RF9vR01HNmsybVFHLUlua2czVGFfZkVmSGwtYXpmSWdoNVRrakhfeFpIakVSNUxkSTRSSVROT0JnUzdvRHZt0gGcAUFVX3lxTE40VTc0OFNsX09ydjdsU3Y5am9ydGNZZ21fcE42b0RPd3ItZ0lSMFV5NHF1Zy0zUGZCZHF3ZTNTT0U2Z2wtZmpxNXczVGtFTlJ2YVNHWmRqc00wSE1xZzRJYzJVVjZycW5ySHhpTkEwUndQWGdFaFM2a1VxUWlGWW5ZaTFwWDFjNHhkalZJZjQzVkJyOTR5eTZEbVNwVg?oc=5",
+      "s": "Chosunbiz",
+      "d": "2026-12-23T15:35:00+00:00"
+    },
+    {
+      "t": "젠슨황 \"AI 반도체 中 밀반입 막기 위해 사업모델 바꿀 것\"",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPelJ2ajAwWnk4ajhLVk0xT2JKOXFlMlpHYy1ORWU0MFBNb2Y0N0dvZWw4cWRvbkpPOUgxZFZQcDlMSzE2YjhxbUtyY1NwejRZVDNyMXBVcVZneU9pWnFzWlMxd0ZLeC1GT21fX1JzMnVVVEE5UFl6QWkyUU1xNDFWNncwVQ?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-23T15:32:00+00:00"
+    },
+    {
+      "t": "美 반도체 수출통제 강화… 中은 보복 경고, EU·日도 반발",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTGllVlBYblRHNnJKY21TUmhGQ3MxZ3ZlZENBU09tZjJ2VjFLQTdNQkdwSkVlS0EweFhHaEJtMmVpNEZ0MXB6Z2M5YmNoUmVYOXpCWE9NS2VpRWNKeUJ6QTYwSXNaRVBWU3pwWURXOU9sckdUV1V6VFJDa2ltYzBCcVM2QQ?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-23T15:31:00+00:00"
+    },
+    {
+      "t": "한은 “올해 금리인상으로 2년뒤 서울 집값 11.3% 하락 효과”",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4waHlCWFBoWU9Yd1VwSUp4aS15ZUQ0SDFNWWpfaG1VMFlPTXlCT3A0WlRxa3dpaFYwNWw2Zi00aGdnellLTHB0c2ZmR3FVRGhWV0NxRF8wWDhYNllxUlk5bm9sVlVfajNXYWNWSUl1bk9kcnhsdmfSAWZBVV95cUxPTnRwZE55SUU0XzRzN1RxV0ZWeWZSMWF0N05tc3Z6cEMwUUNSLVhHb0hQR3N6d1dTZlpUTFJ5Q3Fud0VZNkZmNkJuMmlnUEZfZWxVc01BMExZYWxvdUlqZTQwbnpDb1E?oc=5",
+      "s": "동아일보",
+      "d": "2026-12-23T15:30:00+00:00"
+    },
+    {
+      "t": "뉴욕｜연준, 내년 1월 또 금리 올리나...美 물가 3.8% 상승에 달러 21개월 고점권",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpZEpMREx3TzM4cktjMGtMU180aDdLZlNVQ0MzcmxPZ1RJUHZrMzV4b3hxQTcxLXplTmhsdFc0M1FiTlZwVGhlX05xZmpIS3hUaFl3RTczWEJrcDVSeVBDTUtDM0FBRm1iUHc?oc=5",
+      "s": "OBC 뉴스",
+      "d": "2026-12-23T15:29:46+00:00"
+    },
+    {
+      "t": "미 11월 PCE 물가 3.8%↑ 3년 만에 최고치‥금리 인상 전망 커져",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxU1lkWU5rbThjSmFzRUFIRk9GRHpBM1QzQ1NlTk9UYmJrUnA4eElhcFNjeUNIcWJBVU9TTXpKVFlfd2hkN0V1VVBwaXRWekxiSi1fbUkzNGxpMVZMMHp6MVNhbGJDTmFUdnJFQW5jQ0FmaHdpYUHSAXZBVV95cUxOQ25KVW9sTXZRNjZVa3FFSzdlby02Yms5ZVdaVklkRExhRTkyM0p5NkYwcVc5aDRvZ0FCaXFFTWlsYlhuc0NhcmE3V2hGVVN1V3lwcWltOVFYQ0pHSy1vUlhWOG5EdmI1MjRHUks2YlBTcE53M2FR?oc=5",
+      "s": "MBC 뉴스",
+      "d": "2026-12-23T15:12:02+00:00"
+    },
     {
       "t": "미 달러화 강세…美 PCE 발표 앞두고 금리 인상 경계",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CT1FXYTcwcy1pQWdnalVJa1AwREZybGEzc1VlaU5XVHRTYkctejhSV1VmalJCLW9xNGkxbmJkZlBEalZPQUduNVNDR1llZVg5TGFBUmF0THFwQkJiX1hCSUtnQXlCdTVvbm9OVVpTTzY?oc=5",
@@ -47,42 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN2JDdC10djFWbzFONU1jQkpzNjQ3bjlzOWNpU1U1T01Mb3pOMGVmaFBjOUZQX1dRVjB0dW10dVg4V3dtZ2R1QmtuOEtNV0toaG1WTjd0TkprdzRLbFA0cVhDMDN6NEcwMDA1TjdaWDlvb0dha1ZCcF91a1FBYzZ2OVA3aW5mRVpZcmNWSkt3VGpLcWVDd2NYUFpaUUJ5dw?oc=5",
       "s": "Chosunbiz",
       "d": "2026-12-23T15:01:00+00:00"
-    },
-    {
-      "t": "에너지 산업, 제2의 반도체 되려면…[아침을 열며]",
-      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ZjhEbXFRSnZzYkdidVVobldmTzlQVlMyV3g0RkdYVW9qRGdzRWdnbVJGamI0NTZEN2dJcnBMeTBHY25fQzFRejdzV20tUXhFZzllX0lyRHZ6YWZyZzVaaTFrUGJPOHB3STZlVE1n0gFzQVVfeXFMTW92TVUwUFR6MnVRQTlFM0ZUSXUwMmdrUzZnZ2gySWdnbTJKVFVQZEc2ZWpKQ0JRbzBpaHh4TC04VldlZWRiNVFXWGdKMmFyQmVYOW80MG54UHBlS0VOLVZpWjRyaDRiaHUwbERlS2RHSmRkTQ?oc=5",
-      "s": "한국일보",
-      "d": "2026-12-23T15:00:00+00:00"
-    },
-    {
-      "t": "美 11월 PCE 물가 3.8%↑…근원물가 3년만에 최고(종합)",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQ3hWZzdVOWpiVnVjMlcwLXNZbVoxQmtjdHozTXRSV2c5YVh0Q1BnbmdWUmJTOEdnODBjbDcwRjdPYWxqUktKc2cxdkMxd2h1emUtQktWbDVmemPSAWBBVV95cUxPeFBJY0pnRTZsMXRma1ZESlNpMTFXcnRydzRkeGJxb3laUEp0aDQ3NkhJUkd1bjUxU1RybU0xalBZS3oxLThuQlBNbXlDUTlhOW1paWlWM0VxTjlkblNaSHg?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-23T14:52:06+00:00"
-    },
-    {
-      "t": "11월 핵심 물가 3.4%…2023년 이후 최고, 연준 목표와 거리 더 벌어졌다",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mNTR6WUJRYXJpcXB2UEdBUzFLdUhtMHlUMC1QMUx3RnQyWGVOU2QyZ2t6RHdVU3hBRGowdEpJZkZ2dk5CZUVSZzhaSzI5cHR2OHhpSW1fR2tCSHdyOVc5aFFNSEo?oc=5",
-      "s": "라디오코리아",
-      "d": "2026-12-23T14:34:40+00:00"
-    },
-    {
-      "t": "미 국채가 약보합…근원 PCE 예상 상회에 추가 인상 경계감",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxanMwQmZBQTFSem45aTZHRktGR1pBanE1R3UyWHd5ZmZrY0p6M0l2OUk0VzM2OHc5S19od0l5VEs0SmxhWHdiYlVzOGRwdzMwSkNsR1RtcVlnS2VyTzdkYjhmLWxHRzFkaFcydG9Pb2trQQ?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-23T14:21:45+00:00"
-    },
-    {
-      "t": "기름값 떨어져도 안잡히는 美물가…AI발 인플레 경고 늘어",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMbnF5YlVZYzBjSHNVTzJOcUhpSHRKY21rdTdEU0J4bEFIQXpkakF0OEhoZkVIRV94NC1KeXNqWWY5VzNMeUIwMHh6QWhjbkFsbzkwYm00SDgwdw?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-23T14:20:18+00:00"
-    },
-    {
-      "t": "美 물가 3.8%·성장률 4.3%…내년 금리 인상 압박",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hemt4UHFaY3B5Uk16UDQ0cGx3Rm5VOVVFMzNUTnN3Y2U2OFgzUzJVaHFFd1lvd0R5UUVOYlZhM3ZlRjh0cW1yT0RyYnQwSi1vbm5YNHdRMVVvZw?oc=5",
-      "s": "파이낸셜뉴스",
-      "d": "2026-12-23T14:17:01+00:00"
     }
   ],
   "asof": {},
