@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-24T22:30:34+00:00",
-  "quotesAt": "2026-12-24T22:30:34+00:00",
-  "newsAt": "2026-12-24T22:30:34+00:00",
+  "fetchedAt": "2026-12-24T22:45:34+00:00",
+  "quotesAt": "2026-12-24T22:45:34+00:00",
+  "newsAt": "2026-12-24T22:45:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60615.39,
     "vix": 14.82,
-    "krw": 1333,
+    "krw": 1332.98,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -24,6 +24,24 @@ window.LIVE_DATA = {
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "[오늘의 글로벌마켓] 뉴욕증시, 산타랠리 지속...3대지수 상승세",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sNjBVV09QQzQ4UGZQc3VjTXhPRm5sZ3VKRnJaTmdsU2ptLUlwaUMyRVlaa282SkRTcUFwdzUwMER0SF95WC02ajgtQ2RkUUVaYmswZmdKcHVQajBFMGhMRDJXbElYMmFvSFFpQ3RCYnM?oc=5",
+      "s": "오피니언뉴스",
+      "d": "2026-12-24T22:36:22+00:00"
+    },
+    {
+      "t": "뉴욕증시, 일제히 상승 마감‥반도체주 상승폭 반납",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Qekl3MDd4cnZvZ0ctVnE5SlVRa01wNmk3Q2NreXJiTEFYcHEtZ0pSeHhndVRpTEN3SUdvOXQ5RTlENVlGeEZwcXdaeXFyMkpQTVpTQl9ySFhHZ1NUR2VZT0hiWWUtVk0zdnVsTnNvblZIQzJ3c2fSAXZBVV95cUxNZ2stSEpRa2RSQld5ZFp4UlZPN1BJOU03WDRBd3c2YWc1VUN3d3pndXhOQ3gxeU93WkdNYjBQMkV1OHpERjhISmdtYlJJN1lOSjAyTGxqVGxlb2VXQlV1MXlJM2w3NkhwM0pmRFpWS1NxQ3A2blFR?oc=5",
+      "s": "MBC 뉴스",
+      "d": "2026-12-24T22:31:19+00:00"
+    },
+    {
+      "t": "뉴욕증시, ‘산타 랠리’ 첫날 일제히 상승… 반도체주는 약세",
+      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWljQVpHUWd2bFlHZkF3R1J5TXM4aFN2d1JvZXFDMGJXdzJ0OVpxbDNGZjQ0dVJDYkMtNWV6OTlOTUJEdHB5UnU5d29pM0RZcngydnRGbWd6bG1DUU1SRGo0bXNobl9WanlOMGc0SnkzbHQxS2RKa1JyaGRWaEFZMktQTFI4NndwRFVBcmtSNDNDWHAxUDNMd2RpUk4tUdIBsgFBVV95cUxQbFBWa3hvS0ZDaTJXWFc3anVjdE1PNGtXQ0xCVlFVM01TN2dGNUU4T2VyREpVbnFQWmxtUGswYWdCV19sQUJCQllFZ3N0UmZaWE9fSGFXSHdCLVlPYU5GUVBNVXdyaUJBWjRHSGlSQktVZlozLUtQdTloOUQyV2pySlJ2RlV4dTR3Z0RVRVlZSURmNHRHZ0Z4VkplSThJMkhqcGcwNnFsWHB3NXU1NEF4d1Bn?oc=5",
+      "s": "Chosunbiz",
+      "d": "2026-12-24T22:28:00+00:00"
+    },
     {
       "t": "트럼프 “반도체법 서명” 급선회…美 대중 수출통제 주도권, 의회가 쥐었다",
       "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4cEJvQnNDbDhVcy10SVkyaUpLYS0yY0RPWG9aazhtZ3gzRW13ZDlScmZzM3hVQkxVcnZIUUctdThueHZBYUdPclhwZUZ6NFVWLVJWOWVn?oc=5",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14VzdvcklGUU1pZWY4QnRXbS1jVHNNU3hvNE5wbm1KRlNIZ3pfLWhPYm9iMTd6YlNyMUhSU1RSdHpocjU3ZTNHUVd3U25SMV9yTlhiTDFGUm0tQnNQVEVoc205VHFhXy1xVFQySVN0SE5md1liOWk4S3NLQdIBe0FVX3lxTE8tTW9CRmpwbUdKdDIteEkyUi1YZzNpMkhKSVMyRVdSVEFFZ1BnMGI1UkVpTTdqMVZfaTg5QVFaWlNQS1pSUE5DWHFqYXdsSkd6bkhfMWFLdVJWdVZMRGFjTVJjQTJrdTUwalB6SzFSSk5Td3B5UldWV2p5dw?oc=5",
       "s": "MBC 뉴스",
       "d": "2026-12-24T22:19:48+00:00"
-    },
-    {
-      "t": "트럼프, 대중 반도체 수출통제법 “거부권 행사 않고 서명할 것”",
-      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tOVJKQUlmWlAxeTE0aGNyNVFJcXNYQXNUN2d5TW5oVnFnQnZEcTFsUEZjRlc1U3NNUktqQUg4RnJRZTg4RTE5X1dVNDJJQQ?oc=5",
-      "s": "전자신문",
-      "d": "2026-12-24T22:16:22+00:00"
-    },
-    {
-      "t": "[2026 IPO 결산①] 공모액 42% 급감…코스피 신규 상장은 단 1곳",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KYnZzMlgxa21XTTdHenFpc2lTT2YzSVRiUzRFajVlT3lXSU5BdHFhQjZya203ajhWT2UyeXdtOVhzd09WRVhuNC1YOW1TS3pDZmJKYnJtUktxbFJyaHh6TllYMDRqdWhVTHR4OQ?oc=5",
-      "s": "뉴시안",
-      "d": "2026-12-24T22:06:22+00:00"
-    },
-    {
-      "t": "[뉴욕증시] 산타랠리 시동, 빅테크 웃고 반도체 울상···뜨거운 물가 '불안한 1월'",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OSWFnTmpQM0FRNF8tME9fZ3B0dVMwSFBRNnIybFVPMUNWenNtZW5NVEkwYkhRaHRJT1BabGhkZXljSEVZWGFSWXdjZE9ETlJIZ1lxblpuSk85WXZPZUFVTC12bFFFb1VmelE?oc=5",
-      "s": "서울파이낸스",
-      "d": "2026-12-24T22:04:58+00:00"
     }
   ],
   "asof": {},
