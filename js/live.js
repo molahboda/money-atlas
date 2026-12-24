@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-24T21:00:34+00:00",
-  "quotesAt": "2026-12-24T21:00:34+00:00",
-  "newsAt": "2026-12-24T21:00:34+00:00",
+  "fetchedAt": "2026-12-24T21:15:34+00:00",
+  "quotesAt": "2026-12-24T21:15:34+00:00",
+  "newsAt": "2026-12-24T21:15:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60615.39,
     "vix": 14.82,
-    "krw": 1333.46,
+    "krw": 1333.24,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -17,13 +17,25 @@ window.LIVE_DATA = {
     "spx": 1.54,
     "kospi": 1.41,
     "nikkei": 0.7,
-    "krw": -0.21,
+    "krw": -0.23,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "반도체 비상했지만, 자동차·배터리·석유화학은 주춤…주요 그룹 ‘2026 성적표’",
+      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83OFFleHlkajQ0UFI5NGRPU2QxaTVUZlRGVnhLejVZbUpYeFc3WEY1eFpOVjZ4elo5bU1GTkR2SWd1QU0wRVRvTHk5cWFET1lQdE1UclE5aVNMZXM5NWhIWEdnbw?oc=5",
+      "s": "에너지경제신문",
+      "d": "2026-12-24T21:00:00+00:00"
+    },
+    {
+      "t": "[1225주요일정] 국내·홍콩·대만·영국·프랑스·독일·미국 증시 휴장",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55R29WV1FlZnlqVzdwbEtrcFJ2VUtHcmt0TmpidGJvQkpfNnlRcndGY21yV1ZCeVJ6NjF6NzlQWU1RYWlTRVViM0tfMmtCUTBGVnFFTE5RNVNacllNeEFKQXIwSU5hT21sWkpDQ1Q3aEo2V1ktLXc?oc=5",
+      "s": "인포스탁데일리",
+      "d": "2026-12-24T21:00:00+00:00"
+    },
     {
       "t": "뉴욕증시, 미중 무역 휴전 연장에 이틀째 상승…AI 반도체 규제에 반도체주는 혼조",
       "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PRXllWXRLTG1qcTFqbnBORzBaTTNoa0ltelpOZVZnTjR5S3ZOckduVEsxaDl5Nlg0cDZPeUNadEhqNlBybUVUd0M3YURtRXB1S01tZy1tckFIMUxuVzZFVGRB?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5RFlOemFPRWJwX1RGQ3FidWwwNXFlSUV5d3dLWnVmSGY2RWtMN0lTdVE1b0dqeHVZTEs3WVVXeVZYYkl3dTZPMW1qZktETWtsenFTRkFfU09lTnpNLURKWElNZ0YtUUE?oc=5",
       "s": "연합뉴스TV",
       "d": "2026-12-24T19:56:00+00:00"
-    },
-    {
-      "t": "[뉴욕채권] 국채가 보합권 혼조…휴장 앞두고 제한적 움직임",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE80SnRCZ056ZHNvelhlejIxN1FUbGtGT0xSWXlaMTZfSEEyQmFBeHN0YUdrWXRiQTBvWVJrUXhKQ05VeFRqdFI5WGRIaGg4emRqSzFjWUlrMWhkcHpXb0JJVTRwY0Z3Z1BFVFE1cjE3UmRndw?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-24T19:50:21+00:00"
-    },
-    {
-      "t": "뉴욕증시, ‘산타랠리’ 기대감 속 일제히 상승 마감",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1WTBxb3BqbTZrNHlOeE1IeS1rbHlXbnItT05BWkpzQ1NGNkxvVUQ3LUxGaElWVGpVb2hxdng5eWtXaTNVTGlMOTNfT211Y1JDM3FMWTY3SFNUQ1k?oc=5",
-      "s": "KBS 뉴스",
-      "d": "2026-12-24T19:32:00+00:00"
     }
   ],
   "asof": {},
