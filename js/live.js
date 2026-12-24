@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-24T19:30:34+00:00",
-  "quotesAt": "2026-12-24T19:30:34+00:00",
-  "newsAt": "2026-12-24T19:30:34+00:00",
+  "fetchedAt": "2026-12-24T19:45:34+00:00",
+  "quotesAt": "2026-12-24T19:45:34+00:00",
+  "newsAt": "2026-12-24T19:45:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60615.39,
     "vix": 14.82,
-    "krw": 1333.64,
+    "krw": 1333.26,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -17,13 +17,19 @@ window.LIVE_DATA = {
     "spx": 1.54,
     "kospi": 1.41,
     "nikkei": 0.7,
-    "krw": -0.2,
+    "krw": -0.23,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "뉴욕증시 ‘산타랠리’ 펼쳤지만...반도체는 ‘불안’[데일리국제금융]",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LVllINV9ucEM2eUdSUS1TUzU1WHFmY2JsREc1QjRxMFZ3UXQ5cjZEaTVaUTdMNzBWbWptQ2x1al9HU3N3SFFoUjk5c2NMNlN0eGfSAVNBVV95cUxORjdkUkxvZXV5clFqVXVnei02eGVOeWNpQ2lfMS1kenJXUVVLR2VGR1hGcGJua0RfUkdjM2YzT3E5SWVUWUtRZEJnWG13a28zd0tNRQ?oc=5",
+      "s": "서울경제",
+      "d": "2026-12-24T19:30:50+00:00"
+    },
     {
       "t": "트럼프 “대 중국 반도체 수출통제법에 서명할 것”…거부권 의사 철회?",
       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwQ3hFclFMMkF4N28wS0pDUFAtWktqQms5Sm9FZ0FsNkxIcnI3NVNOeXRmenFxOEVKR3hEbGRmckROUDg0Nno4VklZeDFqRzdlV0ZEdFV6NEFfdVk?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PdERNQkVkNnpTUkg2MTNfWHd1enJ4LThVaGxGQkhyanM5S3g0RDVPTnFUandtcGFIQVkzY19oUk9QNEFnelI5ZmlxWFpNWDFza1NuM2lkZ2ZWbXgyd0Z3alNKM3h5aWxk0gFuQVVfeXFMTlpQckJhYXUxNkpab2pmUlEyRXcxaWRTR19XN09aeGZucmtNUFd3TklTV3BTclMweU5rRkY4bElrb0xNRzhmaXNtUkdhVzE4Q05LRFVLb2Vnang4Skc1MkticDJBTWlYSVQ0T3JPWFE?oc=5",
       "s": "머니투데이",
       "d": "2026-12-24T18:14:05+00:00"
-    },
-    {
-      "t": "[뉴욕증시-1보] 반도체 빼고 산타 랠리…3대 지수 동반 강세",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XYkZBUHM4MDNkQlNMVlN3dGF6cDk0LU9rSDFwb09VYXNCUnZUNHlzQ2NMSWJqWGdEX3RzNGMzRWNYbGp4cjI1MV9CdkNUeVFSWUU5RkhNaHdqUzd2UWc3cTRrdmR4RkNKYzFXUHVGenU?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-24T18:08:55+00:00"
     }
   ],
   "asof": {},
