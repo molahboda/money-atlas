@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-24T20:15:34+00:00",
-  "quotesAt": "2026-12-24T20:15:34+00:00",
-  "newsAt": "2026-12-24T20:15:34+00:00",
+  "fetchedAt": "2026-12-24T20:30:34+00:00",
+  "quotesAt": "2026-12-24T20:30:34+00:00",
+  "newsAt": "2026-12-24T20:30:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60615.39,
     "vix": 14.82,
-    "krw": 1333.15,
+    "krw": 1333.44,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -17,7 +17,7 @@ window.LIVE_DATA = {
     "spx": 1.54,
     "kospi": 1.41,
     "nikkei": 0.7,
-    "krw": -0.24,
+    "krw": -0.22,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
@@ -25,10 +25,22 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "[월가 레이더] 뉴욕증시, 미·중 무역휴전 연장에 상승…다우 432포인트↑",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HSnRZVGYtMVA0T3k1YjNFeGdpNEUyZld6Ump6UzM3M2ZGSHlSc0tuT3UxWTZmejNiaFVuemxuZTU1MDJwLWhvamR1N29MN2pkdUs1OUNfV1k1UUVoSVFj?oc=5",
+      "s": "포커스온경제",
+      "d": "2026-12-24T20:21:42+00:00"
+    },
+    {
       "t": "[뉴욕 금가격] 유가 하락 속 이틀째 상승…0.7%↑",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxVmJOeUZQaHFrWHg1TllIOWlHcFljM2NPMFBvN3NSOFZuUnlEYnMxUlVod295WXItaEVtX1FYZGgwVENkY3JON010Q0xHaVQ2RVZzOFhzOUZ0T1ViN0R4X0FTZXc2aUVoTUVyYnN3cFc?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-24T20:08:24+00:00"
+    },
+    {
+      "t": "인도, OLED TV 관세 분쟁에 삼성전자 고위 임원 소환…5%냐 15%냐",
+      "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NS0UzdFk2Vll3RXRwcG84NEV2SUpHMDUtcWJBbFZ1VlJYTVh4VEJnVGNDWjlRcDlQZVVRWHRVdHg2REdjV3B5R1dVUkx5NHhTM0plY0pKZ9IBU0FVX3lxTFBSSGpzQWNBanhRT0dUU2JyV2xQOThLMy1wLW1SMEUxWjNOei1tT2xIVjFDUzhCSC1fcFQtM3F1NnJZbENoODhqTWJiX0pYZGltWXh3?oc=5",
+      "s": "KPI뉴스",
+      "d": "2026-12-24T20:02:13+00:00"
     },
     {
       "t": "뉴욕증시, 3대 지수 일제히 강세…’산타 랠리’ 기대감",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM081UUJHaFpLbjRTekhXQ1B1bFR4eEZyRXFlUU03RWFLY3dMZmk3NEM4eFlBZVNmZ2ZaeXBxYzBRTkNBZHBwSmVBaldWc0paN1JnQU85NnhrbTFaVGZDcGFCUkNhaHM?oc=5",
       "s": "제민일보",
       "d": "2026-12-24T19:12:15+00:00"
-    },
-    {
-      "t": "엔비디아, 성탄절 앞두고 이틀 연속 반등…AI 반도체 투자심리 회복 주목",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRV2hiNWxOOUxLTy1pYmgyZ1lwQTlrS1hZTmtFZkdNOEExLVRTNnJXVmVrSGt3TVU5YVRTTmtHMEE2dzRjZ1NQWXJ2SlZhcm91eWJTeTlTRGcwR0RLa0NHYWpWbm1kcHM?oc=5",
-      "s": "제민일보",
-      "d": "2026-12-24T19:09:04+00:00"
-    },
-    {
-      "t": "[뉴욕유가] 트럼프 이란 신중론 속 혼조…WTI 0.44%↓",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14a1dvTDhKaVd3QTRGbF9peE9DNXpvbkVsNmJYemhEaFlaUVlyWDQwaVZPTFdLWnduVHJrdTI3Z3pHUDFmTnlqb2xLYlRKRFduMmpDU2Vhc1didHZsWnVaZmQ2aHNEa2V3ZDM5Y0FhaHM?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-24T19:04:03+00:00"
     }
   ],
   "asof": {},
