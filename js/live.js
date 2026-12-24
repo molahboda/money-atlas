@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-24T21:45:34+00:00",
-  "quotesAt": "2026-12-24T21:45:34+00:00",
-  "newsAt": "2026-12-24T21:45:34+00:00",
+  "fetchedAt": "2026-12-24T22:00:34+00:00",
+  "quotesAt": "2026-12-24T22:00:34+00:00",
+  "newsAt": "2026-12-24T22:00:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60615.39,
     "vix": 14.82,
-    "krw": 1333.05,
+    "krw": 1333.45,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -17,7 +17,7 @@ window.LIVE_DATA = {
     "spx": 1.54,
     "kospi": 1.41,
     "nikkei": 0.7,
-    "krw": -0.25,
+    "krw": -0.22,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
@@ -61,6 +61,12 @@ window.LIVE_DATA = {
       "d": "2026-12-24T21:17:00+00:00"
     },
     {
+      "t": "뉴욕증시, 성탄절 앞두고 동반 상승…나스닥 2만 5,187선 마감",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LR1NGMWl0YjRXN2ZQZFU5dy1rZ0hIN21mQ3plUnAyYWNZWTh4UHNLZk9CZDJoVHEyd01PUzZSekhpeEY5alJuY0MtODc5RFF6b09RQk1DampmSENYeVlsRDVBd29qRXc?oc=5",
+      "s": "제민일보",
+      "d": "2026-12-24T21:15:21+00:00"
+    },
+    {
       "t": "반도체 비상했지만, 자동차·배터리·석유화학은 주춤…주요 그룹 ‘2026 성적표’",
       "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83OFFleHlkajQ0UFI5NGRPU2QxaTVUZlRGVnhLejVZbUpYeFc3WEY1eFpOVjZ4elo5bU1GTkR2SWd1QU0wRVRvTHk5cWFET1lQdE1UclE5aVNMZXM5NWhIWEdnbw?oc=5",
       "s": "에너지경제신문",
@@ -74,15 +80,9 @@ window.LIVE_DATA = {
     },
     {
       "t": "동맹국에도 수출 통제...셈법 복잡해진 K-반도체",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDYTE3bFlGLTBTOHdYQldYZWdCZ1dITjlaNUxTNndYVEc3NThFUmZfQkRkNmhSYU8zV3FsTWxDeXhSbEhld0ROTDd2NEk1dG82akFDLVgzczR5RE4zcW13eU5SQzZUeUs1UlJwSnZ2NA?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkSjdMVW9MOHdST1U3TTA0X3dZN0F2MmhpQTIteDRpbXhMTkR1Qk5SZGhuVXBnQlFvSC1LRllOazFPbEdIVllpSnBicGdHZWdPd1pvS2hveEgyV2w3Qmc?oc=5",
       "s": "YTN",
       "d": "2026-12-24T20:50:00+00:00"
-    },
-    {
-      "t": "산타랠리 시작?…뉴욕증시, 미중 무역 휴전 연장에 이틀째 상승",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14TUNjR2FxbWZycm1HbUlkTTZOb3JvSDhLdmsydEtENFAtSEtvMHItMl9FMnRtREpvMHFZaEZTeTdFRXBWNVFLNVQyZGZjNmlqbWE3SnlCWVpLc0ZybDdvek5hb24?oc=5",
-      "s": "디지털데일리",
-      "d": "2026-12-24T20:45:59+00:00"
     }
   ],
   "asof": {},
