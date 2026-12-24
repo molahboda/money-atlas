@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-24T23:30:34+00:00",
-  "quotesAt": "2026-12-24T23:30:34+00:00",
-  "newsAt": "2026-12-24T23:30:34+00:00",
+  "fetchedAt": "2026-12-24T23:45:34+00:00",
+  "quotesAt": "2026-12-24T23:45:34+00:00",
+  "newsAt": "2026-12-24T23:45:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60615.39,
     "vix": 14.82,
-    "krw": 1332.99,
+    "krw": 1332.97,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -24,6 +24,24 @@ window.LIVE_DATA = {
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "美 자사주 매입 1600조 '사상 최대' 전망…빅테크 줄고 반도체 늘어",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zck5ERVRKaVQtRlZmM1hKYUFIZlhRR1JuNXVkLW9xQmJ0eldESmNVVUc2NkF5N1d3MXFtRFlxakRmcEhxa1VqTkNvaWhYZzJMZ19pTVRGTnlpdw?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-24T23:30:01+00:00"
+    },
+    {
+      "t": "트럼프 “반도체 수출통제법 서명할 것”…中 “단호히 대응”",
+      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDZnZ4SXg2VmtHYkoxb2UteU5KMklMVm5JSlFRS05BNk5uUlBlQlhfRXZkNHhOZ2lWM2VYUWtuTjAwc2VnWXRuT1gwYlMxZ25kdnA3MDhweHVOZVlzT1h3c2pQeEZyTDBSUWJJNldXa2xDckHSAWZBVV95cUxNbUpMVGFqc3N2NENlSWgzQzZOTGNZSmdxbUJSYXdWQzA5R2xyLVdYajhEakp1UWZFMDZjWTBtQjhmb1FJaEhBaG1xYmhwZXQ3elRQX01KcmhDUnVxZXhPVl9RZ2pxTnc?oc=5",
+      "s": "동아일보",
+      "d": "2026-12-24T23:29:00+00:00"
+    },
+    {
+      "t": "트럼프, 반도체 수출 통제법 서명하겠다.",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORVljczlpUlVCcGx3TmQtSF9rMm9NNXdwWlc4d1ZwU1poalA5TnVBczZPU2pYWTZpRGc0ZXBYMnJ0dzZhY1RaQW4xR0tTVU9PNElDc1BFM1RqYUtPb0gyeEhPNjE0VlpfVndHQmhrR19vU2t0ZnJrdEwycXBIeFJGdk1BMA?oc=5",
+      "s": "네이버 프리미엄콘텐츠",
+      "d": "2026-12-24T23:26:00+00:00"
+    },
     {
       "t": "[2026 증시 실록] 9월호 국내편 | 오픈AI 훈풍에 7,000선…추석 지나 금리 충격",
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiWWZPbXZOV0lRRGE0RDVzMEVCWHBzeFVYUTBXSmF4Vkc5ZTBYSG1fS1dZdzNwRTgxTDB1eEVnVXoyWlFZbHJ3eXE1ZFRFam5OeFVtTk1pRkNKNGd3emtpYg?oc=5",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EZFRLd2ZzU1RGVXgxQktTLVNyOE1MSzM3NW80d1Bodzg1UzdDU0ptMTBPSURqWEJzeU4wOEh5MHBHNTd1dEowQUMtcHVTak4xTjZsUA?oc=5",
       "s": "DongA Science",
       "d": "2026-12-24T23:00:00+00:00"
-    },
-    {
-      "t": "반도체 성능 개선 맡겼더니 '결혼식' 열고 '딸' 낳은 AI 에이전트",
-      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBady0xN0lSTTh3LWhhdUVlY2ZidXpnR1NTN1hyMWs4RXFpWnE0aTVDN0ltN2ZBYV85a2R1SXpoSnVPX19HY1NyNFlTUzc4VnhEZHRudQ?oc=5",
-      "s": "DongA Science",
-      "d": "2026-12-24T23:00:00+00:00"
-    },
-    {
-      "t": "트럼프, \"대중 반도체 수출통제법 서명할 것\"…中 “단호히 대응”",
-      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mNmUwTklYU0k4WmlQOTRoTndxWFdEWkluZ1lScnNqYzUtSmY1bDJnVndWRjVnTjVzSVlnaTc0alBDbHhtaFkwNW1OMUJramR3Uk9ucUNRTlFQbk4tUEpDWlF4dlAxR0RRX01v?oc=5",
-      "s": "SPN 서울평양뉴스",
-      "d": "2026-12-24T22:58:45+00:00"
-    },
-    {
-      "t": "트럼프 \"반도체 수출통제 강화법에 서명할 것\"",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EbUd1Y0pUbFUwd3pnSmpMZWd2ZzdhcTE0dEY2RkVING1VbXViRk1hLVpRLXpuRks5QlhnSEZrNmRFNVdMcklENldFeUdFTy1LQzRhLTBzR0xUNWRjMmxaZkNDRHlwQUpxWkhFZ2syYVE?oc=5",
-      "s": "오피니언뉴스",
-      "d": "2026-12-24T22:55:00+00:00"
     }
   ],
   "asof": {},
