@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-24T21:15:34+00:00",
-  "quotesAt": "2026-12-24T21:15:34+00:00",
-  "newsAt": "2026-12-24T21:15:34+00:00",
+  "fetchedAt": "2026-12-24T21:30:34+00:00",
+  "quotesAt": "2026-12-24T21:30:34+00:00",
+  "newsAt": "2026-12-24T21:30:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60615.39,
     "vix": 14.82,
-    "krw": 1333.24,
+    "krw": 1333.09,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -17,13 +17,19 @@ window.LIVE_DATA = {
     "spx": 1.54,
     "kospi": 1.41,
     "nikkei": 0.7,
-    "krw": -0.23,
+    "krw": -0.24,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "\"대중 반도체 수출통제법 서명할 것\"…입장 바꿨다",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CY3h5dERmVjJhLUF6c1V3LWZJXy1ZTFBYVFFlTTdKcHdxT05XVHo3TFg1S3pZU0lkTlF5NVZJLThKWTU1aDNOMF9HVzZyblRhNTBaNE8yRUxtUVVnRFk4THc2V1p3NjdMZGfSAWZBVV95cUxPX0JNZGVjTFZJWEgyOGdsald5aVZKbjJhLVNfdTkwc0NSbFlORmRnR05BRXVTclp1TGp3UE1OeFFhYUttRk1MNEk4TGVPY1RRY3M4cTI4UmRZRTJrbFBWX2xoMHBDZXc?oc=5",
+      "s": "SBS 뉴스",
+      "d": "2026-12-24T21:17:38+00:00"
+    },
     {
       "t": "반도체 비상했지만, 자동차·배터리·석유화학은 주춤…주요 그룹 ‘2026 성적표’",
       "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83OFFleHlkajQ0UFI5NGRPU2QxaTVUZlRGVnhLejVZbUpYeFc3WEY1eFpOVjZ4elo5bU1GTkR2SWd1QU0wRVRvTHk5cWFET1lQdE1UclE5aVNMZXM5NWhIWEdnbw?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NS0UzdFk2Vll3RXRwcG84NEV2SUpHMDUtcWJBbFZ1VlJYTVh4VEJnVGNDWjlRcDlQZVVRWHRVdHg2REdjV3B5R1dVUkx5NHhTM0plY0pKZ9IBU0FVX3lxTFBSSGpzQWNBanhRT0dUU2JyV2xQOThLMy1wLW1SMEUxWjNOei1tT2xIVjFDUzhCSC1fcFQtM3F1NnJZbENoODhqTWJiX0pYZGltWXh3?oc=5",
       "s": "KPI뉴스",
       "d": "2026-12-24T20:02:13+00:00"
-    },
-    {
-      "t": "뉴욕증시, 3대 지수 일제히 강세…’산타 랠리’ 기대감",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5RFlOemFPRWJwX1RGQ3FidWwwNXFlSUV5d3dLWnVmSGY2RWtMN0lTdVE1b0dqeHVZTEs3WVVXeVZYYkl3dTZPMW1qZktETWtsenFTRkFfU09lTnpNLURKWElNZ0YtUUE?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-24T19:56:00+00:00"
     }
   ],
   "asof": {},
