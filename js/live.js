@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-24T23:15:34+00:00",
-  "quotesAt": "2026-12-24T23:15:34+00:00",
-  "newsAt": "2026-12-24T23:15:34+00:00",
+  "fetchedAt": "2026-12-24T23:30:34+00:00",
+  "quotesAt": "2026-12-24T23:30:34+00:00",
+  "newsAt": "2026-12-24T23:30:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60615.39,
     "vix": 14.82,
-    "krw": 1332.97,
+    "krw": 1332.99,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -24,6 +24,24 @@ window.LIVE_DATA = {
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "[2026 증시 실록] 9월호 국내편 | 오픈AI 훈풍에 7,000선…추석 지나 금리 충격",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiWWZPbXZOV0lRRGE0RDVzMEVCWHBzeFVYUTBXSmF4Vkc5ZTBYSG1fS1dZdzNwRTgxTDB1eEVnVXoyWlFZbHJ3eXE1ZFRFam5OeFVtTk1pRkNKNGd3emtpYg?oc=5",
+      "s": "https://www.theconnectmoney.com/",
+      "d": "2026-12-24T23:16:00+00:00"
+    },
+    {
+      "t": "“1년간 월세 안 받겠다”…반도체 기대에도 상권 침체 가속화",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BcnRENHFkeUplWjM2Tm9sUVVmeDRFb0xZczN3R2lfdF96RXZiYWdzQnBnMEV5Z0xSRnJMbjVZd1R2UFhybkJvZDEtaUdaQ29ldVhfNDRVaWwwbWs?oc=5",
+      "s": "KBS 뉴스",
+      "d": "2026-12-24T23:15:00+00:00"
+    },
+    {
+      "t": "내년 美증시 전망 엇갈려…AI 투자·금리 향방이 변수",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4a1hoWmJrT0xKTTA5WGhQWnlYM3hqNEdybkdpZUd4aXpWa2xnVWJPU2VRclZ0UVlXRGRnWXo0aHFjcXV3R0dJQWpKa05hMkptbUFVd0RROHo0eEhxLVA2T0ttTTE?oc=5",
+      "s": "서울경제TV",
+      "d": "2026-12-24T23:13:00+00:00"
+    },
     {
       "t": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
       "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PdERNQkVkNnpTUkg2MTNfWHd1enJ4LThVaGxGQkhyanM5S3g0RDVPTnFUandtcGFIQVkzY19oUk9QNEFnelI5ZmlxWFpNWDFza1NuM2lkZ2ZWbXgyd0Z3alNKM3h5aWxk0gFuQVVfeXFMTlpQckJhYXUxNkpab2pmUlEyRXcxaWRTR19XN09aeGZucmtNUFd3TklTV3BTclMweU5rRkY4bElrb0xNRzhmaXNtUkdhVzE4Q05LRFVLb2Vnang4Skc1MkticDJBTWlYSVQ0T3JPWFE?oc=5",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EbUd1Y0pUbFUwd3pnSmpMZWd2ZzdhcTE0dEY2RkVING1VbXViRk1hLVpRLXpuRks5QlhnSEZrNmRFNVdMcklENldFeUdFTy1LQzRhLTBzR0xUNWRjMmxaZkNDRHlwQUpxWkhFZ2syYVE?oc=5",
       "s": "오피니언뉴스",
       "d": "2026-12-24T22:55:00+00:00"
-    },
-    {
-      "t": "트럼프 \"반도체 수출 통제법에 곧 서명\"...중국 반발",
-      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GOHNSNE0yWUhleTRsZF9TMGdYZW9fZjF1aU1wa253U3hIcmZtdDRpM2FZOHEzTW5naXc2TGY1NHRpczhvMXduWldWQkNNZm0wcXdkbUs4Q1ZsWnlfeEY1RHREaTVQZHJsZ1E0?oc=5",
-      "s": "BBS불교방송",
-      "d": "2026-12-24T22:50:55+00:00"
-    },
-    {
-      "t": "피치, 한국 국가신용등급 'AA-'… AI·반도체 수출 높이 평가",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JeUpQRVZlMlpFNzZMQWN5VXNZS1lKS2ZOZU5pc1R1aFAyOFJleGJoV01ZWmZFRTNRbVhvR3BDdklaeHpCUF9CMC1jSHAzR2lzVVNDaDZBNW1ITzdWNEJKREZ3UjZtUWVM?oc=5",
-      "s": "오늘의한국",
-      "d": "2026-12-24T22:49:25+00:00"
-    },
-    {
-      "t": "트럼프 “대중 반도체 수출통제법 서명할 것”",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pTDJMTGZMSWFmVHVPT2RDWExVOTEwQ0EwWDAzM0RJNmVobjhROGhyZEV6X3ZfQUJTY01UNGQ2NnZqRC1MU25CbGdOS0x1OVZXUGJsWVhQZ0tMMHk4MnfSAWNBVV95cUxPdHYwRFcwWTh4YnBkRFF6dGZJTjk2X3cxX1JsNTVUaFFBb2tRYWNaNWwxSlkxZTU1eHVOclY5LTJPOElvb2RBNlUtdDRjUzAtdG9naGZnVUdnUzVTY0xXWlJ4MjA?oc=5",
-      "s": "채널A",
-      "d": "2026-12-24T22:48:00+00:00"
     }
   ],
   "asof": {},
