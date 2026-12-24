@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-24T20:45:34+00:00",
-  "quotesAt": "2026-12-24T20:45:34+00:00",
-  "newsAt": "2026-12-24T20:45:34+00:00",
+  "fetchedAt": "2026-12-24T21:00:34+00:00",
+  "quotesAt": "2026-12-24T21:00:34+00:00",
+  "newsAt": "2026-12-24T21:00:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60615.39,
     "vix": 14.82,
-    "krw": 1333.42,
+    "krw": 1333.46,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -17,13 +17,19 @@ window.LIVE_DATA = {
     "spx": 1.54,
     "kospi": 1.41,
     "nikkei": 0.7,
-    "krw": -0.22,
+    "krw": -0.21,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "뉴욕증시, 미중 무역 휴전 연장에 이틀째 상승…AI 반도체 규제에 반도체주는 혼조",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PRXllWXRLTG1qcTFqbnBORzBaTTNoa0ltelpOZVZnTjR5S3ZOckduVEsxaDl5Nlg0cDZPeUNadEhqNlBybUVUd0M3YURtRXB1S01tZy1tckFIMUxuVzZFVGRB?oc=5",
+      "s": "디지털데일리",
+      "d": "2026-12-24T20:45:59+00:00"
+    },
     {
       "t": "트럼프 \"반도체 수출 통제 법안, 거부권 행사 안 하고 서명할 것\"",
       "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT1o2TUdjR0tmbmNBaFBVemttcU1rVzhIRUxkZmxZT3dERWV6dl9OUXl1eW41R2ZNUlBQNnlYanNMUm1UallUakFsVV9WOU82UVFqMlBTalpCZ2hSbm93TkJZTFFBTm9sb0U4STMxWlctRDBMSUl3Vm45MUxLWHo1LURVZlI?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1WTBxb3BqbTZrNHlOeE1IeS1rbHlXbnItT05BWkpzQ1NGNkxvVUQ3LUxGaElWVGpVb2hxdng5eWtXaTNVTGlMOTNfT211Y1JDM3FMWTY3SFNUQ1k?oc=5",
       "s": "KBS 뉴스",
       "d": "2026-12-24T19:32:00+00:00"
-    },
-    {
-      "t": "뉴욕증시 ‘산타랠리’ 펼쳤지만...반도체는 ‘불안’[데일리국제금융]",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LVllINV9ucEM2eUdSUS1TUzU1WHFmY2JsREc1QjRxMFZ3UXQ5cjZEaTVaUTdMNzBWbWptQ2x1al9HU3N3SFFoUjk5c2NMNlN0eGfSAVNBVV95cUxORjdkUkxvZXV5clFqVXVnei02eGVOeWNpQ2lfMS1kenJXUVVLR2VGR1hGcGJua0RfUkdjM2YzT3E5SWVUWUtRZEJnWG13a28zd0tNRQ?oc=5",
-      "s": "서울경제",
-      "d": "2026-12-24T19:30:50+00:00"
     }
   ],
   "asof": {},
