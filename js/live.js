@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-24T20:00:34+00:00",
-  "quotesAt": "2026-12-24T20:00:34+00:00",
-  "newsAt": "2026-12-24T20:00:34+00:00",
+  "fetchedAt": "2026-12-24T20:15:34+00:00",
+  "quotesAt": "2026-12-24T20:15:34+00:00",
+  "newsAt": "2026-12-24T20:15:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "[뉴욕 금가격] 유가 하락 속 이틀째 상승…0.7%↑",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxVmJOeUZQaHFrWHg1TllIOWlHcFljM2NPMFBvN3NSOFZuUnlEYnMxUlVod295WXItaEVtX1FYZGgwVENkY3JON010Q0xHaVQ2RVZzOFhzOUZ0T1ViN0R4X0FTZXc2aUVoTUVyYnN3cFc?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-24T20:08:24+00:00"
+    },
+    {
+      "t": "뉴욕증시, 3대 지수 일제히 강세…’산타 랠리’ 기대감",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5RFlOemFPRWJwX1RGQ3FidWwwNXFlSUV5d3dLWnVmSGY2RWtMN0lTdVE1b0dqeHVZTEs3WVVXeVZYYkl3dTZPMW1qZktETWtsenFTRkFfU09lTnpNLURKWElNZ0YtUUE?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-24T19:56:00+00:00"
+    },
     {
       "t": "[뉴욕채권] 국채가 보합권 혼조…휴장 앞두고 제한적 움직임",
       "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE80SnRCZ056ZHNvelhlejIxN1FUbGtGT0xSWXlaMTZfSEEyQmFBeHN0YUdrWXRiQTBvWVJrUXhKQ05VeFRqdFI5WGRIaGg4emRqSzFjWUlrMWhkcHpXb0JJVTRwY0Z3Z1BFVFE1cjE3UmRndw?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14a1dvTDhKaVd3QTRGbF9peE9DNXpvbkVsNmJYemhEaFlaUVlyWDQwaVZPTFdLWnduVHJrdTI3Z3pHUDFmTnlqb2xLYlRKRFduMmpDU2Vhc1didHZsWnVaZmQ2aHNEa2V3ZDM5Y0FhaHM?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-24T19:04:03+00:00"
-    },
-    {
-      "t": "'산타랠리' 첫날 다우 0.9%↑…칩법 서명에 반도체 주춤[월스트리트in]",
-      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVJCNk5KMjRaYXNOVUVhSlQzME96X0lULWpMc3Z5Z0pwa0NJalpTRFh0UEppbDBYZ19PWTZhemFoLWp4OFAwM3FMbFdZUWI5ZnpoM3JDd0NaUXAtcW0tLUVoUlBHSGhFUFAwa3BoTkVLWHBsMFowd2I4Qy1sOWVnRw?oc=5",
-      "s": "이데일리",
-      "d": "2026-12-24T18:44:15+00:00"
-    },
-    {
-      "t": "[뉴욕증시] 반도체 빼고 산타 랠리…3대 지수 이틀째 동반 강세",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Mbk1hQlQ1YzNtQzM4YjNUeEVEN2tkc0s5UE9nSDdseDNta0YwRkl1S3R5QnprS1VKZm5CV3VVeVdYMEdQNEdHNGg5eWkySGpZT1l6NnNzZHowRWstbHJjNjN4X1o3WnRyOWlJMExZNVI?oc=5",
-      "s": "연합인포맥스",
-      "d": "2026-12-24T18:43:12+00:00"
     }
   ],
   "asof": {},
