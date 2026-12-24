@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-24T20:30:34+00:00",
-  "quotesAt": "2026-12-24T20:30:34+00:00",
-  "newsAt": "2026-12-24T20:30:34+00:00",
+  "fetchedAt": "2026-12-24T20:45:34+00:00",
+  "quotesAt": "2026-12-24T20:45:34+00:00",
+  "newsAt": "2026-12-24T20:45:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60615.39,
     "vix": 14.82,
-    "krw": 1333.44,
+    "krw": 1333.42,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -24,6 +24,24 @@ window.LIVE_DATA = {
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "트럼프 \"반도체 수출 통제 법안, 거부권 행사 안 하고 서명할 것\"",
+      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT1o2TUdjR0tmbmNBaFBVemttcU1rVzhIRUxkZmxZT3dERWV6dl9OUXl1eW41R2ZNUlBQNnlYanNMUm1UallUakFsVV9WOU82UVFqMlBTalpCZ2hSbm93TkJZTFFBTm9sb0U4STMxWlctRDBMSUl3Vm45MUxLWHo1LURVZlI?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-24T20:39:00+00:00"
+    },
+    {
+      "t": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBENHd5TGZ3MFg3N283SllUY19GYmlmQjdYbHpDaDZPT2NvNHB2dENBb3ROZkdsek5BcUxFZXg3OF8yNjRReXRZRkdsVXFxQkcwZ2c?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-24T20:32:07+00:00"
+    },
+    {
+      "t": "주미 中대사관, 트럼프 '반도체법 서명' 표명에 경고 리트윗(상보)",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vWmpESWgxeEN5VTAwbldSbHE1c3dGQ0xrbEtBUm9JaU9JdjNhU2RDSEtaLTZxaFJWZUlXYUtCN2FlSFRIdXRpeldDUGx0bGNGUGJyMHdYZXBSdlhTVVl2ZzFJOTRhQTdjYnR5QTlIMmg5Zw?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-24T20:24:41+00:00"
+    },
     {
       "t": "[월가 레이더] 뉴욕증시, 미·중 무역휴전 연장에 상승…다우 432포인트↑",
       "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HSnRZVGYtMVA0T3k1YjNFeGdpNEUyZld6Ump6UzM3M2ZGSHlSc0tuT3UxWTZmejNiaFVuemxuZTU1MDJwLWhvamR1N29MN2pkdUs1OUNfV1k1UUVoSVFj?oc=5",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LVllINV9ucEM2eUdSUS1TUzU1WHFmY2JsREc1QjRxMFZ3UXQ5cjZEaTVaUTdMNzBWbWptQ2x1al9HU3N3SFFoUjk5c2NMNlN0eGfSAVNBVV95cUxORjdkUkxvZXV5clFqVXVnei02eGVOeWNpQ2lfMS1kenJXUVVLR2VGR1hGcGJua0RfUkdjM2YzT3E5SWVUWUtRZEJnWG13a28zd0tNRQ?oc=5",
       "s": "서울경제",
       "d": "2026-12-24T19:30:50+00:00"
-    },
-    {
-      "t": "르네사스, 인간형 로봇 반도체 시장 선점 나선다…일본 아톰과 맞손",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxUnJ6T2VEYV9WZjdVMkEyckwyUFQyUngtVnlBWUZmSEt1eWdBVU1qMWdjYzI2Vy1zNU5VYUtIQktkejB4dG41VjQzdnRvbHRCV1UyS09Va0RmUnBqUjl6U0NwZmcxeWc?oc=5",
-      "s": "제민일보",
-      "d": "2026-12-24T19:30:15+00:00"
-    },
-    {
-      "t": "트럼프 “대 중국 반도체 수출통제법에 서명할 것”…거부권 의사 철회?",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwQ3hFclFMMkF4N28wS0pDUFAtWktqQms5Sm9FZ0FsNkxIcnI3NVNOeXRmenFxOEVKR3hEbGRmckROUDg0Nno4VklZeDFqRzdlV0ZEdFV6NEFfdVk?oc=5",
-      "s": "KBS 뉴스",
-      "d": "2026-12-24T19:18:00+00:00"
-    },
-    {
-      "t": "AMD, 차세대 AI 반도체로 엔비디아 추격…2027년 데이터센터 경쟁 본격화",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM081UUJHaFpLbjRTekhXQ1B1bFR4eEZyRXFlUU03RWFLY3dMZmk3NEM4eFlBZVNmZ2ZaeXBxYzBRTkNBZHBwSmVBaldWc0paN1JnQU85NnhrbTFaVGZDcGFCUkNhaHM?oc=5",
-      "s": "제민일보",
-      "d": "2026-12-24T19:12:15+00:00"
     }
   ],
   "asof": {},
