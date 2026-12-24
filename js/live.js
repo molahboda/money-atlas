@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-24T19:15:34+00:00",
-  "quotesAt": "2026-12-24T19:15:34+00:00",
-  "newsAt": "2026-12-24T19:15:34+00:00",
+  "fetchedAt": "2026-12-24T19:30:34+00:00",
+  "quotesAt": "2026-12-24T19:30:34+00:00",
+  "newsAt": "2026-12-24T19:30:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60615.39,
     "vix": 14.82,
-    "krw": 1333.16,
+    "krw": 1333.64,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -17,13 +17,19 @@ window.LIVE_DATA = {
     "spx": 1.54,
     "kospi": 1.41,
     "nikkei": 0.7,
-    "krw": -0.24,
+    "krw": -0.2,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "트럼프 “대 중국 반도체 수출통제법에 서명할 것”…거부권 의사 철회?",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwQ3hFclFMMkF4N28wS0pDUFAtWktqQms5Sm9FZ0FsNkxIcnI3NVNOeXRmenFxOEVKR3hEbGRmckROUDg0Nno4VklZeDFqRzdlV0ZEdFV6NEFfdVk?oc=5",
+      "s": "KBS 뉴스",
+      "d": "2026-12-24T19:18:00+00:00"
+    },
     {
       "t": "[뉴욕유가] 트럼프 이란 신중론 속 혼조…WTI 0.44%↓",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14a1dvTDhKaVd3QTRGbF9peE9DNXpvbkVsNmJYemhEaFlaUVlyWDQwaVZPTFdLWnduVHJrdTI3Z3pHUDFmTnlqb2xLYlRKRFduMmpDU2Vhc1didHZsWnVaZmQ2aHNEa2V3ZDM5Y0FhaHM?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XYkZBUHM4MDNkQlNMVlN3dGF6cDk0LU9rSDFwb09VYXNCUnZUNHlzQ2NMSWJqWGdEX3RzNGMzRWNYbGp4cjI1MV9CdkNUeVFSWUU5RkhNaHdqUzd2UWc3cTRrdmR4RkNKYzFXUHVGenU?oc=5",
       "s": "연합인포맥스",
       "d": "2026-12-24T18:08:55+00:00"
-    },
-    {
-      "t": "[뉴욕 금가격] 유가 하락 속 이틀째 상승…0.7%↑",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QY0R6MUk3ZVhOaXZ5XzI2STQ3YUN3RFEzVG9hb1l4VjFnOVZ2NEJEaHJRRF95ckVjZDQ5WFVPWVlTcEN6UDF0Mk9IN3RKcy1zMm9aSEgwenN6ZEZxOU53bFd3UXl0YUl2ODN4V1Nwd0R6Zw?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-24T18:08:16+00:00"
     }
   ],
   "asof": {},
