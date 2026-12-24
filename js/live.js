@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-24T19:00:40+00:00",
-  "quotesAt": "2026-12-24T19:00:40+00:00",
-  "newsAt": "2026-12-23T20:45:40+00:00",
+  "fetchedAt": "2026-12-24T19:15:34+00:00",
+  "quotesAt": "2026-12-24T19:15:34+00:00",
+  "newsAt": "2026-12-24T19:15:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60615.39,
     "vix": 14.82,
-    "krw": 1333.45,
+    "krw": 1333.16,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -17,7 +17,7 @@ window.LIVE_DATA = {
     "spx": 1.54,
     "kospi": 1.41,
     "nikkei": 0.7,
-    "krw": -0.22,
+    "krw": -0.24,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
@@ -25,64 +25,64 @@ window.LIVE_DATA = {
   },
   "news": [
     {
-      "t": "[뉴욕 금가격] 유가 급락 속 0.3%↑…한때 1개월來 최저",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QakVKTlVFNzFVQ1pGMUhMb0M0VzNNZ0ZGRWlBQm1JaXpWZ18wTTB6ZzZTOW53bXh3WE1GYUdNX3ZHcldabGZXbW1QMVpRX2R3VHI5OVEtMWhJY0pubXFPeWoyOWR5UEs0ZVlwc2pMOW1qUQ?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-23T17:51:05+00:00"
+      "t": "[뉴욕유가] 트럼프 이란 신중론 속 혼조…WTI 0.44%↓",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14a1dvTDhKaVd3QTRGbF9peE9DNXpvbkVsNmJYemhEaFlaUVlyWDQwaVZPTFdLWnduVHJrdTI3Z3pHUDFmTnlqb2xLYlRKRFduMmpDU2Vhc1didHZsWnVaZmQ2aHNEa2V3ZDM5Y0FhaHM?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-24T19:04:03+00:00"
     },
     {
-      "t": "밥상물가, 체감과 실제의 간극을 어떻게 줄일 것인가",
-      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BNjJxMG9JU1dfdjZ1Q2JSVXZIT2g4Nmw3VlY2T2w5U1lSZFFBVU9ta3EwU2JYOFJzTmJpX3I5NUoyTmM0MnhKZGNIRUo4ZEs0UEV2UHp3cV9OU21zWVZjUTlnUVhjbzhra0xwTkh3?oc=5",
-      "s": "팜인사이트",
-      "d": "2026-12-23T17:42:04+00:00"
+      "t": "'산타랠리' 첫날 다우 0.9%↑…칩법 서명에 반도체 주춤[월스트리트in]",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVJCNk5KMjRaYXNOVUVhSlQzME96X0lULWpMc3Z5Z0pwa0NJalpTRFh0UEppbDBYZ19PWTZhemFoLWp4OFAwM3FMbFdZUWI5ZnpoM3JDd0NaUXAtcW0tLUVoUlBHSGhFUFAwa3BoTkVLWHBsMFowd2I4Qy1sOWVnRw?oc=5",
+      "s": "이데일리",
+      "d": "2026-12-24T18:44:15+00:00"
     },
     {
-      "t": "'14일 만의 외국인 귀환' 코스피, 미국 PCE 발표 주목",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lSS1HTzJHUnFjdjZxSjl4Y205NkRWbmwtRm92Ym1PRlVuSXJaeENYX2s3Q2NuS3U1TTFKWnVTOUUtUGRocWFhVWF1dUx2cmxkZTk1Q0ZDQlhjXzByR0hfTUVNUlV2WmU10gFuQVVfeXFMTUNWa0ZGYkp2d3dnc0ZrcVZGMGZ0aFhmM1VPRjJDZFNuUDJpZDQ3cVdSVWo3MXRHb05EcXRmTTFTa0FZOGxlbVJTLVpBZWo2S1VveEMzX1FpQ2RMYjdDeTltRXZEclpoOVhKck5ZaGc?oc=5",
-      "s": "머니투데이",
-      "d": "2026-12-23T17:40:09+00:00"
+      "t": "[뉴욕증시] 반도체 빼고 산타 랠리…3대 지수 이틀째 동반 강세",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Mbk1hQlQ1YzNtQzM4YjNUeEVEN2tkc0s5UE9nSDdseDNta0YwRkl1S3R5QnprS1VKZm5CV3VVeVdYMEdQNEdHNGg5eWkySGpZT1l6NnNzZHowRWstbHJjNjN4X1o3WnRyOWlJMExZNVI?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-24T18:43:12+00:00"
     },
     {
-      "t": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xZDJhUjlhYnpnNW1KTEFtdlc5NjNuV0VvNF9RYk1pZ3F2R0ZWQnhpTGliQmRFVDBNLXpYcVNpXzVBQWo3WTZyYXYyTkZndDlBQl9rUVg4UVlnRHU5UVV3?oc=5",
-      "s": "라디오코리아",
-      "d": "2026-12-23T17:21:05+00:00"
+      "t": "반도체 가동 전 하천부터 점검…경기도, 용인 클러스터 상시 환경관리",
+      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hbENiUkpBNFEwN25GOF9Ga2Nmd3dfQ2NJcDVXVjZuR3R5THoySjFuWUdiNGdlSm5la1lISWJObGtVLUI1NkU2THl0MWNqdw?oc=5",
+      "s": "전자신문",
+      "d": "2026-12-24T18:31:52+00:00"
     },
     {
-      "t": "美 11월 PCE 근원 물가, 3년만에 최고…금리인상 전망 지속",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oVjdpd0toYWNvWDB0RWFMNXJjb05Qc1diYkpmX21aekthbnRCRE1aZlZSbXpwNXNjaVpVREFmTk5EVWk5ZXhWbk4xdzVvVkFfSHRNZTVtUFdsUE14Z05sTTlwcHZnT0910gFsQVVfeXFMT0hkM2dPV1g5SWlWOE9hNS04ZFdBVmk3R3RtNGl2WFZCN0dYOXZ0aWllVGRSVHhvMjhEMExEVzI1Y3FrNkl0TlFaYXBDZHFUbHItbi14VGZnZlN5SmthVHV0cjVrTjl3TXMxaWxD?oc=5",
-      "s": "블로터",
-      "d": "2026-12-23T17:07:40+00:00"
+      "t": "산타랠리 기대감…트럼프 \"수출 규제 법안 서명\" 발언에 반도체株 발목[월가 업&다운]",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2cEYtSzhNT0tnM3Y0Uy02WTJTbEF1YXBjcHg2WnNRaWE5bTQyWEx6alpETlFRZnI3eHFQM1dmckxPdVJDWHkyVUlZZml0QXJiYkV1bllWcmpGUQ?oc=5",
+      "s": "한국경제",
+      "d": "2026-12-24T18:20:59+00:00"
     },
     {
-      "t": "AI붐에 아시아 증시 출렁이자 월가 IB '역대급' 수익 챙겨",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96bnZoUGJ6MEFXM0UwRW81VDV0SzRXRzk4d21aVzkzWkpGS2dkVGJqNFptN1BqY1Q0RnBnQ1pjVmxkVlF3MFEyMXM2V0RxeU5rS0ZUM1pXOTFDTjjSAWBBVV95cUxNUjFBZnF4Sm96RjktdHo4TnRLMWJudE5CeFJkVjVXeThLeXh2cmt3allJcVNxVGZ0QzhlRTE4dWpFaThvSmtOMDRwdjZ0OGhMSjlacVZXLTBTWTlyWXRVWnI?oc=5",
+      "t": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZVjhGZHpHZWxGeXppVlpudnQydkxWd2lpdm5qdVBmc1JvTHliaVBkbFVyUERNU0p1a09maDRCbHRfUmtlTFlPX3AzOWVOUUF5SWFuTlQtZjk1UjjSAWBBVV95cUxQdnQxaFF6WFB4OUppb1d4cDY1Rjc4MC05bzBWN0hJVzNoZVgtOHlJN0UxUTdtbWZxTExmSjI0VThWTUt1dUd0eVJaT19wUTNiT2FSaHZuT2h0dGlEWTF4VVo?oc=5",
       "s": "연합뉴스",
-      "d": "2026-12-23T17:05:26+00:00"
+      "d": "2026-12-24T18:20:24+00:00"
     },
     {
-      "t": "트럼프 대통령 \"이란 즉각 타격 계획 없어\" 발언에 국제 유가 약 3% 하락",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vTHBBanprV3dESGFZTnVwbFozdzRqLWswdTdEdmlXZVlnVUJhYlZpejJPckNETkJ3WHRHYjRhVUhfbG1HbzZ4V3Y2VVNQdlhJSWNWczFTRzFESmM10gFfQVVfeXFMT1U5SnJFRW9hTTlxNkF2TkR1NGhwMmc4YTBiNXlDUVlzUEtyNkc3dy1ZT0hkMzl5RDlkdkVLNFRPZnlaV2JQSWs5WkpSVnFtdVI5Nm9nOEFBLVd2YXphRk0?oc=5",
-      "s": "VOA 한국어 홈페이지",
-      "d": "2026-12-23T16:41:09+00:00"
+      "t": "트럼프, 대중 반도체 수출통제법 서명키로…\"거부권 행사 안해\"(상보)",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsOE52VU9HU1ByNFNYcUsya0xTZzBCU2Q2QXp0TUp2OTdBMG9yWUZkNUItMlBiZDRPVDA0dUNtdzNqZm9ZNHZiMDRGOGI3YTFzY25WeDlZM05pVGFpVWl5cWxQYVRTeU54eWFVdU4xdlQ?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-24T18:18:43+00:00"
     },
     {
-      "t": "금리 올려도 가계대출 다시 증가...자영업자 이자 부담 '껑충'",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95TEE3TEtQUjNUMHVBS3h5dGVYemRheDZGdVdfMGRsZEVnd29DMUpyOGlJUmxTX2dTcThpbTlIdGFoOGc5SHFzNGh6NnY5dm8xVkl1Q21tZTJsdnd5d2c?oc=5",
-      "s": "YTN",
-      "d": "2026-12-23T16:31:00+00:00"
+      "t": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PdERNQkVkNnpTUkg2MTNfWHd1enJ4LThVaGxGQkhyanM5S3g0RDVPTnFUandtcGFIQVkzY19oUk9QNEFnelI5ZmlxWFpNWDFza1NuM2lkZ2ZWbXgyd0Z3alNKM3h5aWxk0gFuQVVfeXFMTlpQckJhYXUxNkpab2pmUlEyRXcxaWRTR19XN09aeGZucmtNUFd3TklTV3BTclMweU5rRkY4bElrb0xNRzhmaXNtUkdhVzE4Q05LRFVLb2Vnang4Skc1MkticDJBTWlYSVQ0T3JPWFE?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-24T18:14:05+00:00"
     },
     {
-      "t": "“반도체 불량이 정보 저장의 열쇠로”... KAIST, 산화막 미세 결함 활용해 메모리 정보량 4배 확대",
-      "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RdFpXbEtXelVIcEZHU05VbEY1QUFOY0tQWmM3OThCeFRjcXdHemw1VXVfRzRaY3F0ejZvVzZYNXVhTjFxNjcxYw?oc=5",
-      "s": "특허뉴스",
-      "d": "2026-12-23T16:06:00+00:00"
+      "t": "[뉴욕증시-1보] 반도체 빼고 산타 랠리…3대 지수 동반 강세",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XYkZBUHM4MDNkQlNMVlN3dGF6cDk0LU9rSDFwb09VYXNCUnZUNHlzQ2NMSWJqWGdEX3RzNGMzRWNYbGp4cjI1MV9CdkNUeVFSWUU5RkhNaHdqUzd2UWc3cTRrdmR4RkNKYzFXUHVGenU?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-24T18:08:55+00:00"
     },
     {
-      "t": "트럼프, ’中 반도체 통제법’ 서명 딜레마…반도체주 ’뚝’",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aeHRCX0NmU1pKMHpjR0dHbFZWQnVCLUg0OE02aWl1WGlOM0hXVmNkR1dYalVaUUJhOTVIYjI1dHFsTHRYYzhCYjAxOEJqV3BlcFU1Um9fdGVsT3dkbl9HUnl3Z0pHakE?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-23T16:00:00+00:00"
+      "t": "[뉴욕 금가격] 유가 하락 속 이틀째 상승…0.7%↑",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QY0R6MUk3ZVhOaXZ5XzI2STQ3YUN3RFEzVG9hb1l4VjFnOVZ2NEJEaHJRRF95ckVjZDQ5WFVPWVlTcEN6UDF0Mk9IN3RKcy1zMm9aSEgwenN6ZEZxOU53bFd3UXl0YUl2ODN4V1Nwd0R6Zw?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-24T18:08:16+00:00"
     }
   ],
   "asof": {},
