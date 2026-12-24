@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-24T22:00:34+00:00",
-  "quotesAt": "2026-12-24T22:00:34+00:00",
-  "newsAt": "2026-12-24T22:00:34+00:00",
+  "fetchedAt": "2026-12-24T22:15:34+00:00",
+  "quotesAt": "2026-12-24T22:15:34+00:00",
+  "newsAt": "2026-12-24T22:15:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60615.39,
     "vix": 14.82,
-    "krw": 1333.45,
+    "krw": 1333.23,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -17,13 +17,61 @@ window.LIVE_DATA = {
     "spx": 1.54,
     "kospi": 1.41,
     "nikkei": 0.7,
-    "krw": -0.22,
+    "krw": -0.23,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "[2026 IPO 결산①] 공모액 42% 급감…코스피 신규 상장은 단 1곳",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KYnZzMlgxa21XTTdHenFpc2lTT2YzSVRiUzRFajVlT3lXSU5BdHFhQjZya203ajhWT2UyeXdtOVhzd09WRVhuNC1YOW1TS3pDZmJKYnJtUktxbFJyaHh6TllYMDRqdWhVTHR4OQ?oc=5",
+      "s": "뉴시안",
+      "d": "2026-12-24T22:06:22+00:00"
+    },
+    {
+      "t": "[뉴욕증시] 산타랠리 시동, 빅테크 웃고 반도체 울상···뜨거운 물가 '불안한 1월'",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OSWFnTmpQM0FRNF8tME9fZ3B0dVMwSFBRNnIybFVPMUNWenNtZW5NVEkwYkhRaHRJT1BabGhkZXljSEVZWGFSWXdjZE9ETlJIZ1lxblpuSk85WXZPZUFVTC12bFFFb1VmelE?oc=5",
+      "s": "서울파이낸스",
+      "d": "2026-12-24T22:04:58+00:00"
+    },
+    {
+      "t": "느낌이 쎄합니다..미국 증시 조정을 대비하세요",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCUTdTMXBHQmlnWldiMmpmbDZvSDZfcUIzVTJZblNTZU54UVpkR0VWNzBibTQ4ZTBlNko0bzlDT28tLVRick1OMVhqUGxoVWtRa3Rhc3h6LXo5bkdFNGd6VGJnWGEzWWh5Z1c3dFZIMzPSAXRBVV95cUxNZ213U3hxLWIxazVGR1VIMkRQNTdUeF8xM3JsYnpqTUZMLWN1djVQU3l1RnowWm9LS1FFdklXRHhvYklXUWlBX3BNQWFBdzBXNU9lTjBXOG5VS1BrUUZFOWNlc3VVbEtZM183QTVfSTM2N3FqQQ?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-24T22:04:49+00:00"
+    },
+    {
+      "t": "산타랠리 첫날 뉴욕증시 동반 상승…반도체는 약세",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4YnFkcTFHMWpfSVhXenBFYUQxcEdGWkNmTzJVaVNCQXJBQkJJSk5EVGNYWEx4MmRKZTBBWXZRbHJXa3hnQWx3eXQzR2djdlhaMktCOW1oNHBEVG1ab2c4WHpRNlFaTUhUYVFSRA?oc=5",
+      "s": "뉴시안",
+      "d": "2026-12-24T22:04:03+00:00"
+    },
+    {
+      "t": "최고 5,500 예상했지만…'올해 코스피 전망치' 성적표는 \"낙제점\"",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPeFdMVDF6X2hBc25EUTg4clJMeWNkb0plNmE2dURWNVhlOEpubkEwUzMwa0FqVjRYbWtxM0E3WmVRcHc4NmtheTNZTDFEb0hXRi1MYXUwT1pjYXPSAWBBVV95cUxPZXV2MERHT1MzOWFENWlSeDhIWnlYblJiOVdKWGgxNDRjZVloR05ISlZoWjJSbVlrN2p5cWlPZ2VGZWt0amtrWUVGWDd0eVdlRWQ4WU9QbXN6V19UUDl1Qjc?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-24T22:00:03+00:00"
+    },
+    {
+      "t": "[2026 키워드-지수 변동성] 롤러코스터 탄 코스피, 실적도 '상고하저'",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01OV9MZ21vYWpuNzFyOGlRc3N0MmxkTFkyMFRlMVo1NGNOWVlvajBEWUtPQi1KdUJKaldNUFZBdDAzenF0YmRyeXZndWNJMXoweXF5cWFZN1h3TFhWVTlvb3pWYldfZ2JB?oc=5",
+      "s": "www.fetv.co.kr",
+      "d": "2026-12-24T22:00:00+00:00"
+    },
+    {
+      "t": "한국투자증권, ‘2027년 증시 대전망’ 특집방송 진행",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55cW1LbEZaMTR1SVAwblpETGRaOFBtbFRUX0pjMUR6SlI5LUtEOTY5djQ0VFIzUEJMbW1WdV8zYm1JQ29rOUJac19LcjlmSHV4RGN0VUhYVVNHZXh4Nk9HenVYRGlsNzVU?oc=5",
+      "s": "www.fetv.co.kr",
+      "d": "2026-12-24T22:00:00+00:00"
+    },
+    {
+      "t": "\"美 내년 1분기 이후 금리 인하…2년물 국채 금리 1%P 이상 급락\"",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAweXBubDc1TXUyaElqQlZFMkQydnJmc0JIckRaOEdLTDNORUhJM1k4TndqVEFhMlpLLWlPMzZmNnpFeU8wNmhYVzZDT2JUVXJ5UVdHTDlCMHZvSy1jZHZpSUxuNE9ZazlY0gFuQVVfeXFMTVBUZjVXcWRWdi1ZVFZkamQzZFR6V0RpdXptQ0xYaHB6czIwZEEwMGJVQ3c2N0NXMlptWWVwNFR3WEVsNnRoV0M5b3RiY19WMFdOMUpVOGtCTUx0RGp0SkZrUnEzQkRSQU5wVklRbmc?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-24T21:58:25+00:00"
+    },
     {
       "t": "주미 중국대사관, 트럼프 반도체 수출통제법 서명 방침에 \"단호한 대응\"",
       "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORXdQeUJwXy1FdXc2Uk9OaGtXS2tEOGtwUVZXWDRlT2YwcUd0Z2Jlb0hjakZTZmhKVXpmM1pCeEUzYU9UeFl0NXFpUHMxQUFWbjdpUm40WXh2OHVZalJISW91eXlPWjFtT0lRSDViSnR4M3BtMTNMaVNPQ2J4Nl9DMGl4YzVvcEF1UzUxSHBwOA?oc=5",
@@ -35,54 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qZkxCS2FodXhYRUUwbUp6cDBBQWxIdDVwNVJ4djF4UTByOWZqWEtIOEFLOHJaYm0xWUZpQWZDcDJpcnBFQTlWdldSeGd5WS1WRnZZWWRtYlp6eE5JWlUtdkpzZGVKbWpJOUtz?oc=5",
       "s": "대한데일리",
       "d": "2026-12-24T21:26:18+00:00"
-    },
-    {
-      "t": "산타랠리 문턱서 美증시 한주간 반도체만 뒷걸음",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BN2pEWXl0U21mMVBqdTFTYWdKZzBpMkhQbF9BX3BLb1I1amxGaXB5bFpPb2RPbkduM1BFalBJYTMxR1RJQ1JuWE41QkxCMnowa0J2NkRRT3NWZVnSAWBBVV95cUxOWDN1NGs2akhBSWFjWl9RQ2VMdkVhTGJQekx6a1NqbWFsd0w2UGg0RFJXRkdaRjJJWnU2S3NOVUFwNzVIbzNJOUFpX2JFc2tLSUVLMUZRWTdnQ1dZOEFRcUQ?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-24T21:25:19+00:00"
-    },
-    {
-      "t": "트럼프 \"반도체 수출통제법 곧 서명\"...중국, 보복 예고",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83T2lQY0U1dDlpblNFeHN4XzQwdzFBdEZpX29uTzFYV2FtMXVnaUlGN3NDNVM3R0kwTk1RTnJaZm0xVFF1dW45TXMwTG1NdjRkcFVhZTYtVjFuYnJ1VlE?oc=5",
-      "s": "YTN",
-      "d": "2026-12-24T21:18:00+00:00"
-    },
-    {
-      "t": "\"대중 반도체 수출통제법 서명할 것\"…입장 바꿨다",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CY3h5dERmVjJhLUF6c1V3LWZJXy1ZTFBYVFFlTTdKcHdxT05XVHo3TFg1S3pZU0lkTlF5NVZJLThKWTU1aDNOMF9HVzZyblRhNTBaNE8yRUxtUVVnRFk4THc2V1p3NjdMZGfSAWZBVV95cUxPX0JNZGVjTFZJWEgyOGdsald5aVZKbjJhLVNfdTkwc0NSbFlORmRnR05BRXVTclp1TGp3UE1OeFFhYUttRk1MNEk4TGVPY1RRY3M4cTI4UmRZRTJrbFBWX2xoMHBDZXc?oc=5",
-      "s": "SBS 뉴스",
-      "d": "2026-12-24T21:17:38+00:00"
-    },
-    {
-      "t": "뉴욕증시 3대 지수 상승…‘산타랠리’ 기대감",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5SHdjSDg4WkJCRV9TUlVPWjF0anRoY0hQTk5UVHNTRk9XRFdnZzdGeDV2Y3U0WG9kUjlHS0hrR1B2RGZQVzFta2lHMk85aGs2Wm9yUHUwaWtjdw?oc=5",
-      "s": "경북매일",
-      "d": "2026-12-24T21:17:00+00:00"
-    },
-    {
-      "t": "뉴욕증시, 성탄절 앞두고 동반 상승…나스닥 2만 5,187선 마감",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LR1NGMWl0YjRXN2ZQZFU5dy1rZ0hIN21mQ3plUnAyYWNZWTh4UHNLZk9CZDJoVHEyd01PUzZSekhpeEY5alJuY0MtODc5RFF6b09RQk1DampmSENYeVlsRDVBd29qRXc?oc=5",
-      "s": "제민일보",
-      "d": "2026-12-24T21:15:21+00:00"
-    },
-    {
-      "t": "반도체 비상했지만, 자동차·배터리·석유화학은 주춤…주요 그룹 ‘2026 성적표’",
-      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83OFFleHlkajQ0UFI5NGRPU2QxaTVUZlRGVnhLejVZbUpYeFc3WEY1eFpOVjZ4elo5bU1GTkR2SWd1QU0wRVRvTHk5cWFET1lQdE1UclE5aVNMZXM5NWhIWEdnbw?oc=5",
-      "s": "에너지경제신문",
-      "d": "2026-12-24T21:00:00+00:00"
-    },
-    {
-      "t": "[1225주요일정] 국내·홍콩·대만·영국·프랑스·독일·미국 증시 휴장",
-      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55R29WV1FlZnlqVzdwbEtrcFJ2VUtHcmt0TmpidGJvQkpfNnlRcndGY21yV1ZCeVJ6NjF6NzlQWU1RYWlTRVViM0tfMmtCUTBGVnFFTE5RNVNacllNeEFKQXIwSU5hT21sWkpDQ1Q3aEo2V1ktLXc?oc=5",
-      "s": "인포스탁데일리",
-      "d": "2026-12-24T21:00:00+00:00"
-    },
-    {
-      "t": "동맹국에도 수출 통제...셈법 복잡해진 K-반도체",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkSjdMVW9MOHdST1U3TTA0X3dZN0F2MmhpQTIteDRpbXhMTkR1Qk5SZGhuVXBnQlFvSC1LRllOazFPbEdIVllpSnBicGdHZWdPd1pvS2hveEgyV2w3Qmc?oc=5",
-      "s": "YTN",
-      "d": "2026-12-24T20:50:00+00:00"
     }
   ],
   "asof": {},
