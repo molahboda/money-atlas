@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-24T23:00:34+00:00",
-  "quotesAt": "2026-12-24T23:00:34+00:00",
-  "newsAt": "2026-12-24T23:00:34+00:00",
+  "fetchedAt": "2026-12-24T23:15:34+00:00",
+  "quotesAt": "2026-12-24T23:15:34+00:00",
+  "newsAt": "2026-12-24T23:15:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60615.39,
     "vix": 14.82,
-    "krw": 1332.98,
+    "krw": 1332.97,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -24,6 +24,42 @@ window.LIVE_DATA = {
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PdERNQkVkNnpTUkg2MTNfWHd1enJ4LThVaGxGQkhyanM5S3g0RDVPTnFUandtcGFIQVkzY19oUk9QNEFnelI5ZmlxWFpNWDFza1NuM2lkZ2ZWbXgyd0Z3alNKM3h5aWxk0gFuQVVfeXFMTlpQckJhYXUxNkpab2pmUlEyRXcxaWRTR19XN09aeGZucmtNUFd3TklTV3BTclMweU5rRkY4bElrb0xNRzhmaXNtUkdhVzE4Q05LRFVLb2Vnang4Skc1MkticDJBTWlYSVQ0T3JPWFE?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-24T23:09:59+00:00"
+    },
+    {
+      "t": "내년 美증시 전망 '극과 극'…격차 금융위기 이후 두번째",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DYXJGQWlPSllFQ1JKTlpRQzNfYjFmNG9yM2VKUFdNQUFoN2tRekZpanpYU0R6UmZvUS1jU29WTGlQQ3pZSmRqOXU1d3pZYzZBNFhRRFpKT1BMSVU?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-24T23:03:05+00:00"
+    },
+    {
+      "t": "뇌 해마 닮은 AI 반도체…칩 안에서 학습하고 길 찾는다",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80NjRfRmJEdl9EdUY1b2NSNHB6VkVrZFRTNi1Jc0ZpUXhtNmhfaFJGQ295TlFHZnY2d0tDTTUxM0traEhsYjNTamdsenRxZkx4d3ppSg?oc=5",
+      "s": "DongA Science",
+      "d": "2026-12-24T23:00:00+00:00"
+    },
+    {
+      "t": "뼈·치아 만들듯 반도체 소재 성장시키는 '인공 단백질'",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EZFRLd2ZzU1RGVXgxQktTLVNyOE1MSzM3NW80d1Bodzg1UzdDU0ptMTBPSURqWEJzeU4wOEh5MHBHNTd1dEowQUMtcHVTak4xTjZsUA?oc=5",
+      "s": "DongA Science",
+      "d": "2026-12-24T23:00:00+00:00"
+    },
+    {
+      "t": "반도체 성능 개선 맡겼더니 '결혼식' 열고 '딸' 낳은 AI 에이전트",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBady0xN0lSTTh3LWhhdUVlY2ZidXpnR1NTN1hyMWs4RXFpWnE0aTVDN0ltN2ZBYV85a2R1SXpoSnVPX19HY1NyNFlTUzc4VnhEZHRudQ?oc=5",
+      "s": "DongA Science",
+      "d": "2026-12-24T23:00:00+00:00"
+    },
+    {
+      "t": "트럼프, \"대중 반도체 수출통제법 서명할 것\"…中 “단호히 대응”",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mNmUwTklYU0k4WmlQOTRoTndxWFdEWkluZ1lScnNqYzUtSmY1bDJnVndWRjVnTjVzSVlnaTc0alBDbHhtaFkwNW1OMUJramR3Uk9ucUNRTlFQbk4tUEpDWlF4dlAxR0RRX01v?oc=5",
+      "s": "SPN 서울평양뉴스",
+      "d": "2026-12-24T22:58:45+00:00"
+    },
     {
       "t": "트럼프 \"반도체 수출통제 강화법에 서명할 것\"",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EbUd1Y0pUbFUwd3pnSmpMZWd2ZzdhcTE0dEY2RkVING1VbXViRk1hLVpRLXpuRks5QlhnSEZrNmRFNVdMcklENldFeUdFTy1LQzRhLTBzR0xUNWRjMmxaZkNDRHlwQUpxWkhFZ2syYVE?oc=5",
@@ -47,42 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pTDJMTGZMSWFmVHVPT2RDWExVOTEwQ0EwWDAzM0RJNmVobjhROGhyZEV6X3ZfQUJTY01UNGQ2NnZqRC1MU25CbGdOS0x1OVZXUGJsWVhQZ0tMMHk4MnfSAWNBVV95cUxPdHYwRFcwWTh4YnBkRFF6dGZJTjk2X3cxX1JsNTVUaFFBb2tRYWNaNWwxSlkxZTU1eHVOclY5LTJPOElvb2RBNlUtdDRjUzAtdG9naGZnVUdnUzVTY0xXWlJ4MjA?oc=5",
       "s": "채널A",
       "d": "2026-12-24T22:48:00+00:00"
-    },
-    {
-      "t": "[글로벌 핫이슈] 트럼프, 대중국 반도체수출통제법 서명 선회-미중간 갈등 재격화 우려",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1MEItdHdwNVpfYk82U0hxaHlKV2xwYjg1RlVIVF83c1kzekRoMUktd1MzcDVZUXQ2cjBVd3RJZ1NQNEpOTi1KUy1TRnRDeE96R3ZyeVZoeUFxaEJkcnJB?oc=5",
-      "s": "포커스온경제",
-      "d": "2026-12-24T22:45:06+00:00"
-    },
-    {
-      "t": "트럼프 \"수출통제법 서명\"…반도체 주춤했지만, 산타 랠리는 지속 [김현석의 월스트리트나우]",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QUHQ1WUpocUNmNW96M1pRRmhFdzJPS0Z6QlU3RlBldTdCSG5acVc1RTVmTXUwMTRScnU2VU9PLUVCTXFRWkdPZWdmZ2IwdFpWdV9HS0gwUWEyZw?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-24T22:41:21+00:00"
-    },
-    {
-      "t": "[오늘의 글로벌마켓] 뉴욕증시, 산타랠리 지속...3대지수 상승세",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sNjBVV09QQzQ4UGZQc3VjTXhPRm5sZ3VKRnJaTmdsU2ptLUlwaUMyRVlaa282SkRTcUFwdzUwMER0SF95WC02ajgtQ2RkUUVaYmswZmdKcHVQajBFMGhMRDJXbElYMmFvSFFpQ3RCYnM?oc=5",
-      "s": "오피니언뉴스",
-      "d": "2026-12-24T22:36:22+00:00"
-    },
-    {
-      "t": "뉴욕증시, 일제히 상승 마감‥반도체주 상승폭 반납",
-      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Qekl3MDd4cnZvZ0ctVnE5SlVRa01wNmk3Q2NreXJiTEFYcHEtZ0pSeHhndVRpTEN3SUdvOXQ5RTlENVlGeEZwcXdaeXFyMkpQTVpTQl9ySFhHZ1NUR2VZT0hiWWUtVk0zdnVsTnNvblZIQzJ3c2fSAXZBVV95cUxNZ2stSEpRa2RSQld5ZFp4UlZPN1BJOU03WDRBd3c2YWc1VUN3d3pndXhOQ3gxeU93WkdNYjBQMkV1OHpERjhISmdtYlJJN1lOSjAyTGxqVGxlb2VXQlV1MXlJM2w3NkhwM0pmRFpWS1NxQ3A2blFR?oc=5",
-      "s": "MBC 뉴스",
-      "d": "2026-12-24T22:31:19+00:00"
-    },
-    {
-      "t": "뉴욕증시, ‘산타 랠리’ 첫날 일제히 상승… 반도체주는 약세",
-      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWljQVpHUWd2bFlHZkF3R1J5TXM4aFN2d1JvZXFDMGJXdzJ0OVpxbDNGZjQ0dVJDYkMtNWV6OTlOTUJEdHB5UnU5d29pM0RZcngydnRGbWd6bG1DUU1SRGo0bXNobl9WanlOMGc0SnkzbHQxS2RKa1JyaGRWaEFZMktQTFI4NndwRFVBcmtSNDNDWHAxUDNMd2RpUk4tUdIBsgFBVV95cUxQbFBWa3hvS0ZDaTJXWFc3anVjdE1PNGtXQ0xCVlFVM01TN2dGNUU4T2VyREpVbnFQWmxtUGswYWdCV19sQUJCQllFZ3N0UmZaWE9fSGFXSHdCLVlPYU5GUVBNVXdyaUJBWjRHSGlSQktVZlozLUtQdTloOUQyV2pySlJ2RlV4dTR3Z0RVRVlZSURmNHRHZ0Z4VkplSThJMkhqcGcwNnFsWHB3NXU1NEF4d1Bn?oc=5",
-      "s": "Chosunbiz",
-      "d": "2026-12-24T22:28:00+00:00"
-    },
-    {
-      "t": "트럼프 “반도체법 서명” 급선회…美 대중 수출통제 주도권, 의회가 쥐었다",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4cEJvQnNDbDhVcy10SVkyaUpLYS0yY0RPWG9aazhtZ3gzRW13ZDlScmZzM3hVQkxVcnZIUUctdThueHZBYUdPclhwZUZ6NFVWLVJWOWVn?oc=5",
-      "s": "중앙일보",
-      "d": "2026-12-24T22:26:20+00:00"
     }
   ],
   "asof": {},
