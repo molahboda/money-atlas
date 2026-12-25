@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T02:30:34+00:00",
-  "quotesAt": "2026-12-25T02:30:34+00:00",
-  "newsAt": "2026-12-25T02:30:34+00:00",
+  "fetchedAt": "2026-12-25T02:45:34+00:00",
+  "quotesAt": "2026-12-25T02:45:34+00:00",
+  "newsAt": "2026-12-25T02:45:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
-    "nikkei": 60343.38,
+    "nikkei": 60316.32,
     "vix": 14.82,
-    "krw": 1333.04,
+    "krw": 1333.02,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -16,7 +16,7 @@ window.LIVE_DATA = {
   "daily": {
     "spx": 1.54,
     "kospi": 1.41,
-    "nikkei": -0.45,
+    "nikkei": -0.49,
     "krw": -0.24,
     "dxy": -0.29,
     "gold": 0.78,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "日 증시, 美 AI 반도체 수출 규제 강화 우려 속 혼조",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BUjZHR01lak5aT1lGVllDdzBVT1NTN29OeVdQNmxWNnF3Uno4N0ZNMy1LcWt3cjRLV1JGRlNXY1FtN3dJWGt1WkVrMTVWdnE0RGN3QzV5WENUX2pmRDFXMGlBVmF5WlhPNXFUTVJfcnU?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-25T02:29:53+00:00"
+    },
+    {
+      "t": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uWGxRSE45VmtocVFUOTlKalZXbXItOHVxdHlJb1J0Yjk5RXN6bmVpR2p0NFRlQTVaQ1lEZFl5V3hJdnp3T1dDNFV3TkRWVWxwd3RrT3VoaVB1R0hwZkRFSA?oc=5",
+      "s": "프라임경제",
+      "d": "2026-12-25T02:26:59+00:00"
+    },
     {
       "t": "증권사 코스피 전망 줄줄이 빗나가...내년 4,300~9,000 제시",
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iS00xWTgzcWxmdjI5VGJybTVJbTlfbDJPNUpRWGxfZW1DYzU0SUZKVU1oNXF3RWxrODc5aDlabWZ6VmdhQVRrWVl6ZHhoTGtrUUl3ODFmUUxUSGlIbDhCVEtJWExUaE0?oc=5",
@@ -35,6 +47,12 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLZEdWY05BV2N5Y01qS19YUW9QQVBhN2hHSUJfY0x2X0RFNFV6RVBOWllpczhtNGkya2pRb25YOS1PQXhSTEhWVGpIUG1FUlNkdlhZZ2NUaXU0SGY1TDdDUjNPeTJoemM3?oc=5",
       "s": "자본시장뉴스",
       "d": "2026-12-25T02:10:00+00:00"
+    },
+    {
+      "t": "코스피 고점에서 3100조원 넘게 증발...상처뿐인 올해 국내 증시",
+      "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnRReHdWMC04OUtMZTBhZnJjckdtbDYwMHl3QW1ueU9EV0FVU1lISzI2UWNZbjBvUjdRb3dIR3RRbXJGQnVMVmhWZnZuUDYtQU51TjdfZVlzX3ZpOHJrRmZ1bktlTEpBUzVLbXpXX3pQTTFGSkZiQ29SblpkOEdKNDdkOW5XSkdqdlVv?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-25T01:55:00+00:00"
     },
     {
       "t": "뉴욕증시, 산타 랠리 기대에 일제히 상승…다우 0.86%↑",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51UkdMUUplQkM5c0d5YzdCTjRZWlpsVXV0UUFGS1ZjeW9lcXhfcDZOZW1BUThVZ2NGZkltdHQ5MkJmamRYR1hpU2I5czE4VkhySlpBbDdIS2UzN2V1bzdSTXdyT25oNDg?oc=5",
       "s": "연합뉴스TV",
       "d": "2026-12-25T01:37:00+00:00"
-    },
-    {
-      "t": "트럼프 \"대중 반도체 수출통제법, 서명할 것\"",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTN0V2RVJFZWFSZmRnWWNDbzZIMUsyS0ZBcHV1Qm91N05HWGt5Si1KRWlEOEFSYm51T1E0UXhObFR6dVNtWnJXcE5nYlh4WHFvUWZrbzNrZG5mOFJzenRZNUZEQmdBTlU?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-25T01:31:00+00:00"
-    },
-    {
-      "t": "[데이터뉴스] 2027년도 반도체 훈풍? 내수 살아날까",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LOUhkdGJzd0s5TlJocHlvRXFIZEZFdXh4U3VxUF9GdjAxUGRNQWpLNE05ZHNQZDNZaTUxNmt2NTIxOEhXZHZvTm50YWxvdERNZ05UTFphOWRDYmxhUGxiV2pHeTlWUVdIcmlPbDdjb9IBc0FVX3lxTE1CRzl0a3NHYUhSTXRBbnNRSEJEdjZvT3Q5RTNIaklMVmxReU9RRVZLbnc1T195akRxMU5WODlPU2NYV3VOLVRmaEpoczBwNGpMLVVTcFIxSjFoU1ZyVTJENW5jeHpkc18xX2lpcmljR0dIWWc?oc=5",
-      "s": "시사저널",
-      "d": "2026-12-25T01:30:00+00:00"
-    },
-    {
-      "t": "올해도 빗나갔는데…증권가, 내년 코스피 최고 9000 전망",
-      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aTVZTWHFyby0xSVVNaTdTM1gzQWMtSl9TUlBZY1FTOWd0b3NWNFZib3RtTWtZdHpJSE9kNG8xRUpVR1pBVlUwTkVlaERnZDR4ZnVmSS1KbmdhNTN5SWJYajFB?oc=5",
-      "s": "이코노미스트",
-      "d": "2026-12-25T01:27:00+00:00"
     }
   ],
   "asof": {},
