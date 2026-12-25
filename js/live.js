@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T07:15:34+00:00",
-  "quotesAt": "2026-12-25T07:15:34+00:00",
-  "newsAt": "2026-12-25T07:15:34+00:00",
+  "fetchedAt": "2026-12-25T07:30:34+00:00",
+  "quotesAt": "2026-12-25T07:30:34+00:00",
+  "newsAt": "2026-12-25T07:30:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60245.04,
     "vix": 14.82,
-    "krw": 1338.21,
+    "krw": 1338.03,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -17,13 +17,31 @@ window.LIVE_DATA = {
     "spx": 1.54,
     "kospi": 1.41,
     "nikkei": -0.61,
-    "krw": 0.15,
+    "krw": 0.13,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "[해설] 중국 원전은 어떻게 연 0.01% 금리로 돈을 빌렸나",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Z0t4b3QzWWphTk8yeWp6eFI3aFNDOTZTdFA2R3lqc2FWdEx3TUxHNEg4eUk0cThCcnowd3pQZ2ZLNC1SNFlWLTFEMEN2MHM1eXZYcGlxS1JOdFpCYnlOMG52U0c?oc=5",
+      "s": "에너지안전신문",
+      "d": "2026-12-25T07:25:14+00:00"
+    },
+    {
+      "t": "일본, 반도체·피지컬 AI 등 17개 분야에 1천320조원 투자",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aa0xVZS1nSzhGNVUxYkN6eFZIdGZmS1FXSFlRNEdCZFpzWERvckd0MnRsWEowSlNEVll2MW5BNGQ3Y3ctZHQ5MXk3QXpIdGV0Y05NRzhRbE1UeVFnYWFTempQMmRSaGVPWWQ1RWNVZw?oc=5",
+      "s": "전남일보|진일보",
+      "d": "2026-12-25T07:24:08+00:00"
+    },
+    {
+      "t": "세상을 지배하는 미국 국채 금리",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuV25XREkxTko0bkR2OC10ZTZoT2pEcjZOTDZpdW9oaGxiVkp0RXEtQ2ZVUE5zTG5iTHg3Y2ZOT1c4SnF2R1VlZmp1bUNxOXJxa0NHX0Niemd3VFk?oc=5",
+      "s": "https://www.pado.kr/",
+      "d": "2026-12-25T07:23:30+00:00"
+    },
     {
       "t": "대마불사 반도체 전망(삼성전자/SK하이닉스)",
       "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOWVMUEhPVmREaVdIcTlCbnVMYTRVbzVGWVhrUTdYVWRxcWpMeXlpWnBLcGlqTEFvY2NlSFdVSkZ5N3JUZElOUTVQUU1XUFhFVGRScE1MTWhHdm5wRGFMSGZZQ1hCV3ZDWHMtQzhacUdqS09hb25xQkE4WS1lNWFJSEFR?oc=5",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JN2ZxQjFJck5TVU5WcXZ3RGZXSWRLa3pSM0g0QjJVVV9jV0l6MVdKNzdtRk5mMTczTnplcEd1Xy11dVBzRlpMQ0FSNjI2OGpwUWxWSVZmUDh6UWRObXpVNzROTE1aVnp0d21ScnBZZnB1S1dxSVHSAWZBVV95cUxNcFdrakU2N3B5a1BYVHAzTFkxbXpkOTJoVDVKTjRFaGxOXzNuYzF3TXZELWloWnBqdm9fX2dhREp2dUFkbEVEb09DZ2t3WWxvVDlBczlfanhnYk00X0VkTzhRQWFZOEE?oc=5",
       "s": "동아일보",
       "d": "2026-12-25T05:28:00+00:00"
-    },
-    {
-      "t": "[2026 증시 실록] 9월호 해외편 | 연준 3년 만의 금리 인상…나스닥은 보란 듯 사상 최고치",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xSjlER3g1NlptRXVyRzlVR1B6ejQ0QmxIRG0xUFJyVUZhdHJZcGNYalhtM0kxV2swQXR4ZjFBN1d2YURRMDVRZFZmQk1pWXV4NkxTdFRmdmNqRURFLXpJdQ?oc=5",
-      "s": "https://www.theconnectmoney.com/",
-      "d": "2026-12-25T05:16:00+00:00"
-    },
-    {
-      "t": "[경제브리핑] 미국 트럼프 대통령, 對中 반도체 수출통제 강화 법안에 서명할 방침",
-      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81U1ZWWHZUMGk3LUo0WlFGVW1LOWRxTDZ3NnZpcUtGVzNid24wUFNORlZsbG5fTWpLWXgwWnptSFlLWVZGcUdkLTcwM1lFcFN6UUV2VDNpUmw3UUx5S3JoOTVNbk10V0tvM0NJ0gFvQVVfeXFMT29MSlhUcXEtTmVHVXVvcExQNFBDOE8xZHVSM2dvZHRDSHlGZXV1U3JjVG5udmo3THdENjBmamhONE1yc2c2aGZiRzFieFFnUWNydWQ2enVMbmxBWmtqaXFSeTlpeDJWcDdrOTVHNW1r?oc=5",
-      "s": "THE NEWS",
-      "d": "2026-12-25T05:14:57+00:00"
-    },
-    {
-      "t": "EU·영국 전기차 관세 2년 유예…국내 배터리 수주 변수",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KR1UwTTJYZGJocjQ2S0d6YWlHNWV6OU1adUo1bW9qUjVmMnZNLXJiNlk1OFYzOGE1ZHRfMXVpaUkzbEtFUm5HVHBCRkxXWEJJV0dtUTkwaEh1dl9EbDBIaUl6anJiclJ3?oc=5",
-      "s": "자본시장뉴스",
-      "d": "2026-12-25T05:05:00+00:00"
     }
   ],
   "asof": {},
