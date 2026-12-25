@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T05:45:34+00:00",
-  "quotesAt": "2026-12-25T05:45:34+00:00",
-  "newsAt": "2026-12-25T05:45:34+00:00",
+  "fetchedAt": "2026-12-25T06:00:34+00:00",
+  "quotesAt": "2026-12-25T06:00:34+00:00",
+  "newsAt": "2026-12-25T06:00:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
-    "nikkei": 60292.93,
+    "nikkei": 60243.56,
     "vix": 14.82,
-    "krw": 1333.07,
+    "krw": 1333.27,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -16,8 +16,8 @@ window.LIVE_DATA = {
   "daily": {
     "spx": 1.54,
     "kospi": 1.41,
-    "nikkei": -0.53,
-    "krw": -0.24,
+    "nikkei": -0.61,
+    "krw": -0.22,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
@@ -73,10 +73,10 @@ window.LIVE_DATA = {
       "d": "2026-12-25T04:37:29+00:00"
     },
     {
-      "t": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91VFQzajlHd3BLb29IUk9nQk9LUU02MGJ3b19kMmZIMnVQRElOT1NIWE9Ga2lXeWd4cFYtWU9mVDJ2Tkcwa2JMdTF0S3VFN25xRjNuazhVeVFkQVVNenc?oc=5",
-      "s": "YTN",
-      "d": "2026-12-25T04:01:00+00:00"
+      "t": "정부·중앙은행 힘겨루기…‘워시 연준’부터 한은 세종 이전까지[글로벌왓]",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wVkhwR05YYkdfbnpjZm9haXZrSW0zU2dKVFVINS1NWG9CcEdKanFwWTlRS0VRR2kyZGpLbTdGaHRxNVdVR2FNUG92Um1DaC1QekHSAVNBVV95cUxNZkl3elM5dG41N1k4TVpUaUZVOXZjWmJGQWxWY2daSUdEQ1ZyTklpWDlKZUdVYXZtYWRVSWg5V2Z2Vkl5Q25ieHFjd0JkWkVfZVJIcw?oc=5",
+      "s": "서울경제",
+      "d": "2026-12-25T04:00:00+00:00"
     },
     {
       "t": "코스피 38% 추락했는데…월가는 아시아 증시서 ‘25조원 잭팟’",
