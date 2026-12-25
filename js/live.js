@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T03:00:34+00:00",
-  "quotesAt": "2026-12-25T03:00:34+00:00",
-  "newsAt": "2026-12-25T03:00:34+00:00",
+  "fetchedAt": "2026-12-25T03:15:34+00:00",
+  "quotesAt": "2026-12-25T03:15:34+00:00",
+  "newsAt": "2026-12-25T03:15:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60316.32,
     "vix": 14.82,
-    "krw": 1333.56,
+    "krw": 1333.1,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -17,13 +17,25 @@ window.LIVE_DATA = {
     "spx": 1.54,
     "kospi": 1.41,
     "nikkei": -0.49,
-    "krw": -0.2,
+    "krw": -0.24,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "금리 상승에 금융권 건전성 부담…한은, 저축은행·증권사 취약성 경고",
+      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUVEVpV0d5TUpmcHdZMDc0cTVfR2dYeXVoSUxtU2JKc1hOdGdTeG5OWmFJc1E4bnFQazJfLUhiS1EzMFBDeS1waGlqeG1JSjdURWJhcm9BOHZKeE5ZUWFzTlcxOE9ySEMtV3dDamFpTU9ZYzRBOV9mUHdRdUlJUQ?oc=5",
+      "s": "더파워",
+      "d": "2026-12-25T03:00:00+00:00"
+    },
+    {
+      "t": "월가 내년 美 증시 전망 엇갈려…S&P500 전망치 최대 29% 격차",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jWjVyTDM3ZmJWYjFjQnlsYnowUFpFQVNPUzNNdHVxNTBLWXh6V2dzWkFQTkJMLVIyaFpPQkpIaFR4b1B0OEdXOTdKcjVxYUpsWU0yQTJYaVNwS2VwaExJWnkwOWZoYWgzTjZoNTVzWkPSAXRBVV95cUxQd1pmNHhoQzdUY2lRLTJtcWhzcEFkX2NWY0taOERSakRXc3ItelpqajJ2bXh6dE5LVHVnY1lPWlFhZEhTdXZFU0hBUURpcWZkRUlLZWxUUjlpVUF1aE9WM01DeGxjRkNPNC1xUkF1czJoS0JxSQ?oc=5",
+      "s": "산경투데이",
+      "d": "2026-12-25T02:58:47+00:00"
+    },
     {
       "t": "월가 \"美 내년 1월부터 금리 두 차례 더 올릴 것\"",
       "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTzJmSHRKTjRHTXdId0ZUOXNYUTJldWFvZS15QlJnNEhDNXdrM1JIMkJYMmtuNmRmWmt0cXpIMUNpREljUm1mTEdjMGlGN2tqSFlZaXJuTXhoY21zNnE3djFqNmw3aVZXcGtkejFsWmREQnF6aUppaDJJMFAxamtQYWR5cEt5WkRzTE9GM0hR?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNTC1NeWdRTHo1MThSNVh6VE5CNXZ5ck5Zc3RlakdvVVc2WWtVWXNuUURMNTlQRW5UdW9EbWtBaTdmMG9NblhiVEdzNG81bWdIVzZGdS1xZDBBQktiMUtWWFl5ZmFJeHR2Q3lONHJ0SHTSAXRBVV95cUxNRlkxeTRzMS1kREZZUnV3NUVMSGg2b2x4REV2SFFPWFdyczRwSlFwMWR0VG8xVXdTVnplV0FDNktwMzUzc1R5SWJMSVpqT3M3cl9BLW8xQWljaVF3MThnMFJNa05vUzVudDVtRmJrbHR1RTJUbQ?oc=5",
       "s": "산경투데이",
       "d": "2026-12-25T01:51:17+00:00"
-    },
-    {
-      "t": "“용인 반도체 클러스터를 중심으로 K-반도체 산업생태계 확장해야”",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SLTI3U2hva1J2TW1HdF9mdXFHMXExY3ZIdi1zMHBxU2JuLUN3X2RFazlDa1d0ekxUUkNyNlBwZFAwcnhCY1NPNGVNc2N5WVY0WEVlTXR6U2FQX0I5VHpyZUMyUU9FV0tIQ1EwSXlicw?oc=5",
-      "s": "기호일보",
-      "d": "2026-12-25T01:51:00+00:00"
-    },
-    {
-      "t": "코스피 9300대까지…증권가 전망 성적표 낙제",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1TGdmYUhiNlNuNG1jRDZwdTZVRE1QNEtFc2F6NDRvQVNkWEpTUE9NYmx5Y0U4M21pYi1XVGZZc1VaSWppWmgxeUxXRVh1cVc4THlqelBVTzlOYk9Va2FkU0d4U2NVY1hzOEhWeFIzYw?oc=5",
-      "s": "전남일보|진일보",
-      "d": "2026-12-25T01:50:00+00:00"
     }
   ],
   "asof": {},
