@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T06:30:34+00:00",
-  "quotesAt": "2026-12-25T06:30:34+00:00",
-  "newsAt": "2026-12-25T06:30:34+00:00",
+  "fetchedAt": "2026-12-25T06:45:34+00:00",
+  "quotesAt": "2026-12-25T06:45:34+00:00",
+  "newsAt": "2026-12-25T06:45:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
-    "nikkei": 60264.08,
+    "nikkei": 60245.04,
     "vix": 14.82,
-    "krw": 1335.67,
+    "krw": 1336.09,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -16,8 +16,8 @@ window.LIVE_DATA = {
   "daily": {
     "spx": 1.54,
     "kospi": 1.41,
-    "nikkei": -0.58,
-    "krw": -0.04,
+    "nikkei": -0.61,
+    "krw": -0.01,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
@@ -25,10 +25,16 @@ window.LIVE_DATA = {
   },
   "news": [
     {
-      "t": "[주간 AI 브리핑] 미·중 AI 반도체 패권 경쟁 격화…인공지능, 이제 산업 현장으로",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vSld0R0xMelZKNjJEdUtaVU1TeVZWSUZ2a0R6aUQzcENTR3dycHFvdlVodWQzZEZLVDFyMTBXUTh6WGlQT0cwZ0V6NV9JcEM2czBtclZDbDN2S2p0eUNBaWwwZnBRdzZ2WlVGWEQ4NA?oc=5",
-      "s": "강릉뉴스",
-      "d": "2026-12-25T06:03:40+00:00"
+      "t": "트럼프 \"반도체 수출통제 법안 서명할 것\"... 중국 반발",
+      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wQTZOX0RVZzRLMGNSdlZKTkVGWDVmcktETHhERVhRQk5uN0xISU8ydHlyek9FaWUwZlA1WDBORG1Mel9zR1NzNUhJbXI0TXFVellBYlYtaUZnTjJndWNUbTVEQ0pMV2x2aFF3S1RxbnUyR3FRTUtZ0gF0QVVfeXFMUHZmN2RCdkxtR3pmejQ4dFRUVmhSbTc5dEhiYTdMR2RTOFRsdnpacEhNbjJ4VVJXMmhvaVFKdG5iQXNXeWxCVHhXaFp3YW1WbUR6UHUwYmp3dUxUU0d6dG5tYlpicmtsNl96TkVDM0hjRW9aZV8?oc=5",
+      "s": "OhmyNews",
+      "d": "2026-12-25T06:21:00+00:00"
+    },
+    {
+      "t": "삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Sk1uQmZyVWxxby1TVkIzbjlPWnYyZGR0a0dUNVFEQy1lQld5YkQ3SUQtelRKSzRxZWZVZk5FR3ZTSW1wRU5HWGgybmN2SG5pWktKUlFPSkdaZFgwMndqNWlDS3lfWXJ4RUxBOThoQVlkd1VZOWfSAWZBVV95cUxQRG9SZjFlTHU5bFJmMTVKMVB1cnJuWklMSHgweXFvWXNsU3l4SWtUcXN2aGdfeFlFUWZnYUtJQ21PTjN1VERTYV9tbWR3V2lEa3gwS292UkpFeXRvb3docTFwUW9Wemc?oc=5",
+      "s": "동아일보",
+      "d": "2026-12-25T06:19:00+00:00"
     },
     {
       "t": "AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XQWhXUG5POWtWXzhUV2l6NDJkbXp2Uy1kQmpyVkxfRTg3NS1WdDRpNWlhaHg4TFp3M2VhSXF3elROTUZSWUg4SnNFZzdqcTNRUlFtSW5DR1ZMUQ?oc=5",
       "s": "한국경제",
       "d": "2026-12-25T04:37:29+00:00"
-    },
-    {
-      "t": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조",
-      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2SGNySjBCU0dWUExUNTBGaHJUekVUWGlkcGxOMERHbzlLWC0zRnBwT1RVc0pFdWR0eFczbEwzUXhYamhpTlUwUHVfQWZGYU41b3JkTDdCX2pubjdFam4ta1dmZHRkNEFaVWRXdnlOOW5Md1dhSkE?oc=5",
-      "s": "YTN",
-      "d": "2026-12-25T04:01:00+00:00"
     }
   ],
   "asof": {},
