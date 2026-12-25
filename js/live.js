@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T01:00:34+00:00",
-  "quotesAt": "2026-12-25T01:00:34+00:00",
-  "newsAt": "2026-12-25T01:00:34+00:00",
+  "fetchedAt": "2026-12-25T01:15:34+00:00",
+  "quotesAt": "2026-12-25T01:15:34+00:00",
+  "newsAt": "2026-12-25T01:15:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
-    "nikkei": 60461.63,
+    "nikkei": 60535.04,
     "vix": 14.82,
-    "krw": 1333.02,
+    "krw": 1332.99,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -16,7 +16,7 @@ window.LIVE_DATA = {
   "daily": {
     "spx": 1.54,
     "kospi": 1.41,
-    "nikkei": -0.25,
+    "nikkei": -0.13,
     "krw": -0.24,
     "dxy": -0.29,
     "gold": 0.78,
@@ -25,8 +25,20 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "美증시 연말 상승세…반도체주는 대중 수출규제에 약세",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmOTczYnhjWV8xSkhUdTNIWTZ4dG1uMno3NzYyNHhjXzJKdE4wSUoxUHp1MnE5bE14eVJWVFdCUmo0Qkh5V2Q1ZDdtak9KcTdCajVyR3ZVSHEzbENFTTlvRU9GM0Y?oc=5",
+      "s": "서울경제TV",
+      "d": "2026-12-25T01:11:07+00:00"
+    },
+    {
+      "t": "[뉴욕증시] 산타랠리 출발…수출통제법에 반도체 약세",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIUkpmM2FMd0Y5QV9fV09yUTVod0ExV01yMllCWFVISmhGaHJNamg4dDl3OW9Mc01sNjlGZUNBdnhDS09EVEI0YnVuRFp6YzU5bEZNYUxRUUc3cEhoT1pBdUI1WkVGVDhv?oc=5",
+      "s": "자본시장뉴스",
+      "d": "2026-12-25T00:57:37+00:00"
+    },
+    {
       "t": "“대규모 무역전쟁” 우려하더니…트럼프, 반도체 수출금지법 서명?",
-      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kT2JBd0U3RVN2RXdTeS11VlBTWUNjaHlJc3d6RDFsOWZBdW92anRoTGlXV2pVV2Zsb3NDOVNuTGUwUTNLblNEYmxERE4tNkpXWG1DRmlUb0dRakJlVXY4WGh3?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaLUQ1c2ptbllvM1E3cll4RzZmSEdLdFV0QTNmajliZFRPUXM5S1UzbmpKUGMycUdycEpJQzh4d1prQnJyazlocUFzVEF6V1BVYl9vVHc3NFhxb2hET3lhdXhwaw?oc=5",
       "s": "에너지경제신문",
       "d": "2026-12-25T00:47:03+00:00"
     },
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JeERIV21sUFFQaXlERkVSUWN1SEJGQzRjaHJzaXRrWGs5VGQyVGh2MWx5OEdKSWNqclhieDVBUkRKY3NFOFJKaHdaT2Q0OHRJQnlfMFdfVTVQZWEtRHFlRzhxX2ZmdERhTnFhZDlOOFo?oc=5",
       "s": "신아일보",
       "d": "2026-12-25T00:19:32+00:00"
-    },
-    {
-      "t": "트럼프, 대중 반도체 통제법…행정부 재량 시사",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xdHJ0M3pnNm1hN0ttZXVIMU5JMkdEQlFQZkhCSjd5VS10ZHF3U0RnWW1LWjEwb2NrR0xYLTRXWHo1Sk1RT3QyNDlUS1c4X3d1TGFJZVBOS3Q1WTROU1R4dVVHQmJpZUhtNkItbDJkTQ?oc=5",
-      "s": "전남일보|진일보",
-      "d": "2026-12-25T00:18:28+00:00"
-    },
-    {
-      "t": "유럽중앙은행, 올해 3번 금리 인상 뒤 ‘숨 고르기’ 시사…AI 투자 변수 부각",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGNWdQMkFGVnIwTjV1QVgtOXNsc0M1X3FUaG5Dc2ZWQThZR21wUWNxWkpjZEtlSEd4QXFrTVZPekRiWlE0bGRPeE1Jcy1NNHlCTkZhYTZFdjNNYUF0bTFnZzFmSUY2NnM?oc=5",
-      "s": "제민일보",
-      "d": "2026-12-25T00:16:55+00:00"
     }
   ],
   "asof": {},
