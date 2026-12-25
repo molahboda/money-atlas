@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T07:45:34+00:00",
-  "quotesAt": "2026-12-25T07:45:34+00:00",
-  "newsAt": "2026-12-25T07:45:34+00:00",
+  "fetchedAt": "2026-12-25T08:00:35+00:00",
+  "quotesAt": "2026-12-25T08:00:35+00:00",
+  "newsAt": "2026-12-25T08:00:35+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
@@ -21,9 +21,15 @@ window.LIVE_DATA = {
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
-    "vix": -5.48
+    "vix": 0
   },
   "news": [
+    {
+      "t": "일본 닛케이 6만355선 밀려…미국발 반도체 규제에 기술주 직격탄",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80YXRnV3hGUVpxUE9hcWtDSXdDY1J0Ty1SVy1HME1yMy1KRnNfM0NzYWt2VDhHSG1CcUFfREE5OW1lZTM2dTAxa0NCRkZyS1RFbFBpaEpVNGRPTVJqU1h5Y3dLcWRkRU0?oc=5",
+      "s": "제민일보",
+      "d": "2026-12-25T07:49:55+00:00"
+    },
     {
       "t": "뉴욕에 온 산타, 도쿄 반도체주는 비켜갔다 [12/25 G프터눈]｜Global Money Club",
       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05QU96S0pJdHZuUkdoVERfSnJBV1Mzd2cxbFhPOG9DNkNiZkYzMWotMFplZUoxcVlEMDQwTGowWTBTMXp6cmZYbWJrN2xucUlhY2dla3FjMUVsdXM?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wQTZOX0RVZzRLMGNSdlZKTkVGWDVmcktETHhERVhRQk5uN0xISU8ydHlyek9FaWUwZlA1WDBORG1Mel9zR1NzNUhJbXI0TXFVellBYlYtaUZnTjJndWNUbTVEQ0pMV2x2aFF3S1RxbnUyR3FRTUtZ0gF0QVVfeXFMUHZmN2RCdkxtR3pmejQ4dFRUVmhSbTc5dEhiYTdMR2RTOFRsdnpacEhNbjJ4VVJXMmhvaVFKdG5iQXNXeWxCVHhXaFp3YW1WbUR6UHUwYmp3dUxUU0d6dG5tYlpicmtsNl96TkVDM0hjRW9aZV8?oc=5",
       "s": "OhmyNews",
       "d": "2026-12-25T06:21:00+00:00"
-    },
-    {
-      "t": "삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소",
-      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Sk1uQmZyVWxxby1TVkIzbjlPWnYyZGR0a0dUNVFEQy1lQld5YkQ3SUQtelRKSzRxZWZVZk5FR3ZTSW1wRU5HWGgybmN2SG5pWktKUlFPSkdaZFgwMndqNWlDS3lfWXJ4RUxBOThoQVlkd1VZOWfSAWZBVV95cUxQRG9SZjFlTHU5bFJmMTVKMVB1cnJuWklMSHgweXFvWXNsU3l4SWtUcXN2aGdfeFlFUWZnYUtJQ21PTjN1VERTYV9tbWR3V2lEa3gwS292UkpFeXRvb3docTFwUW9Wemc?oc=5",
-      "s": "동아일보",
-      "d": "2026-12-25T06:19:00+00:00"
     }
   ],
   "asof": {},
