@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T01:30:34+00:00",
-  "quotesAt": "2026-12-25T01:30:34+00:00",
-  "newsAt": "2026-12-25T01:30:34+00:00",
+  "fetchedAt": "2026-12-25T01:45:34+00:00",
+  "quotesAt": "2026-12-25T01:45:34+00:00",
+  "newsAt": "2026-12-25T01:45:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
-    "nikkei": 60407.42,
+    "nikkei": 60481.71,
     "vix": 14.82,
-    "krw": 1333.05,
+    "krw": 1333.06,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -16,7 +16,7 @@ window.LIVE_DATA = {
   "daily": {
     "spx": 1.54,
     "kospi": 1.41,
-    "nikkei": -0.34,
+    "nikkei": -0.22,
     "krw": -0.24,
     "dxy": -0.29,
     "gold": 0.78,
@@ -24,6 +24,30 @@ window.LIVE_DATA = {
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "트럼프 \"대중 반도체 수출통제법, 서명할 것\"",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTN0V2RVJFZWFSZmRnWWNDbzZIMUsyS0ZBcHV1Qm91N05HWGt5Si1KRWlEOEFSYm51T1E0UXhObFR6dVNtWnJXcE5nYlh4WHFvUWZrbzNrZG5mOFJzenRZNUZEQmdBTlU?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-25T01:31:00+00:00"
+    },
+    {
+      "t": "[데이터뉴스] 2027년도 반도체 훈풍? 내수 살아날까",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LOUhkdGJzd0s5TlJocHlvRXFIZEZFdXh4U3VxUF9GdjAxUGRNQWpLNE05ZHNQZDNZaTUxNmt2NTIxOEhXZHZvTm50YWxvdERNZ05UTFphOWRDYmxhUGxiV2pHeTlWUVdIcmlPbDdjb9IBc0FVX3lxTE1CRzl0a3NHYUhSTXRBbnNRSEJEdjZvT3Q5RTNIaklMVmxReU9RRVZLbnc1T195akRxMU5WODlPU2NYV3VOLVRmaEpoczBwNGpMLVVTcFIxSjFoU1ZyVTJENW5jeHpkc18xX2lpcmljR0dIWWc?oc=5",
+      "s": "시사저널",
+      "d": "2026-12-25T01:30:00+00:00"
+    },
+    {
+      "t": "올해도 빗나갔는데…증권가, 내년 코스피 최고 9000 전망",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aTVZTWHFyby0xSVVNaTdTM1gzQWMtSl9TUlBZY1FTOWd0b3NWNFZib3RtTWtZdHpJSE9kNG8xRUpVR1pBVlUwTkVlaERnZDR4ZnVmSS1KbmdhNTN5SWJYajFB?oc=5",
+      "s": "이코노미스트",
+      "d": "2026-12-25T01:27:00+00:00"
+    },
+    {
+      "t": "증권사 올해 코스피 전망, 두 달도 안 돼 상단 뚫려…내년은 최고 9천",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YV01MRmd0dzB1NEpjeFZNb0d6NkVicW5FcFBWZEJFSm5XMjRMYUVSaVIxcVl4TExJY0JPNzVEMWllVUtNSmpBTEd0UEQ5OEp5eF9tNDQ5amlUaGc?oc=5",
+      "s": "KBS 뉴스",
+      "d": "2026-12-25T01:26:00+00:00"
+    },
     {
       "t": "트럼프 반도체법 서명 예고…中 “단호한 조치”",
       "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92UnNHUTRhak55bGtQRmN6R0swUkdsOTNmY2NySU13WGY0NENmOFFXN25mUGZFRlJBSU5Jbk5NQW1pclJXU25FekJTYUY3Zkhrel9mNzR0UDYzeTJfbkpWLUlxeDVQcWV4Ykd6SURSVQ?oc=5",
@@ -59,30 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmOTczYnhjWV8xSkhUdTNIWTZ4dG1uMno3NzYyNHhjXzJKdE4wSUoxUHp1MnE5bE14eVJWVFdCUmo0Qkh5V2Q1ZDdtak9KcTdCajVyR3ZVSHEzbENFTTlvRU9GM0Y?oc=5",
       "s": "서울경제TV",
       "d": "2026-12-25T01:11:07+00:00"
-    },
-    {
-      "t": "송도, K-반도체 후공정 심장 뛴다",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnX1BMVkNtbG5oVW93NDgtYkIxUVFoZF8wNG5pQ0JBU3R6SXZ2NFBXbzRTUC1QNXdySjRGYy1SSkNtNzdiT3pXVmllYTZXN3hqVEZHbmNhOGZucU9ON0VPemdKM1I1WVE?oc=5",
-      "s": "인천자치신문",
-      "d": "2026-12-25T01:00:29+00:00"
-    },
-    {
-      "t": "[뉴욕증시] 산타랠리 출발…수출통제법에 반도체 약세",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIUkpmM2FMd0Y5QV9fV09yUTVod0ExV01yMllCWFVISmhGaHJNamg4dDl3OW9Mc01sNjlGZUNBdnhDS09EVEI0YnVuRFp6YzU5bEZNYUxRUUc3cEhoT1pBdUI1WkVGVDhv?oc=5",
-      "s": "자본시장뉴스",
-      "d": "2026-12-25T00:57:37+00:00"
-    },
-    {
-      "t": "“대규모 무역전쟁” 우려하더니…트럼프, 반도체 수출금지법 서명?",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TeDdBOG5lNktaTmRNblE2V1F0UzFHZEZhNFBvdHVnNUdXZXk0cW5JeFJtb3FSTVZWZElwX0Z5OUQ5RC1CWVlrNU5DSU1tMmZNUkdPa2ktdE9CTmc?oc=5",
-      "s": "에너지경제신문",
-      "d": "2026-12-25T00:47:03+00:00"
-    },
-    {
-      "t": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96TWpnbHROQ1ByT205UW5KTVY5N3NJNHdkUGZKNDRDS3FualB0aU1CSUY2eVZxbGZmYXpJdzMyeXFmM29CVHRfbDVIM2wyV0xoWlE?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-25T00:46:13+00:00"
     }
   ],
   "asof": {},
