@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T02:45:34+00:00",
-  "quotesAt": "2026-12-25T02:45:34+00:00",
-  "newsAt": "2026-12-25T02:45:34+00:00",
+  "fetchedAt": "2026-12-25T03:00:34+00:00",
+  "quotesAt": "2026-12-25T03:00:34+00:00",
+  "newsAt": "2026-12-25T03:00:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60316.32,
     "vix": 14.82,
-    "krw": 1333.02,
+    "krw": 1333.56,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -17,13 +17,25 @@ window.LIVE_DATA = {
     "spx": 1.54,
     "kospi": 1.41,
     "nikkei": -0.49,
-    "krw": -0.24,
+    "krw": -0.2,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "월가 \"美 내년 1월부터 금리 두 차례 더 올릴 것\"",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTzJmSHRKTjRHTXdId0ZUOXNYUTJldWFvZS15QlJnNEhDNXdrM1JIMkJYMmtuNmRmWmt0cXpIMUNpREljUm1mTEdjMGlGN2tqSFlZaXJuTXhoY21zNnE3djFqNmw3aVZXcGtkejFsWmREQnF6aUppaDJJMFAxamtQYWR5cEt5WkRzTE9GM0hR?oc=5",
+      "s": "조선일보",
+      "d": "2026-12-25T02:51:00+00:00"
+    },
+    {
+      "t": "트럼프 반도체 수출통제법 서명 예고에도 뉴욕증시 상승…산타랠리 첫날 순항",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Icll3UWlKVEE1MEMxcFFPYjJSUHo4MFphR2VmYUJub0x6RzBBbHY4NXFmWC1JWWZ2aXhoMDM4bFB0bExfdm9pUW10MjFTSF9ORk9YcTUtdmhndGNrVElNVw?oc=5",
+      "s": "https://www.theconnectmoney.com/",
+      "d": "2026-12-25T02:40:00+00:00"
+    },
     {
       "t": "日 증시, 美 AI 반도체 수출 규제 강화 우려 속 혼조",
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BUjZHR01lak5aT1lGVllDdzBVT1NTN29OeVdQNmxWNnF3Uno4N0ZNMy1LcWt3cjRLV1JGRlNXY1FtN3dJWGt1WkVrMTVWdnE0RGN3QzV5WENUX2pmRDFXMGlBVmF5WlhPNXFUTVJfcnU?oc=5",
@@ -49,7 +61,7 @@ window.LIVE_DATA = {
       "d": "2026-12-25T02:10:00+00:00"
     },
     {
-      "t": "코스피 고점에서 3100조원 넘게 증발...상처뿐인 올해 국내 증시",
+      "t": "코스피 3100조원 증발... 피눈물 개미들에게 산타는 올까?",
       "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnRReHdWMC04OUtMZTBhZnJjckdtbDYwMHl3QW1ueU9EV0FVU1lISzI2UWNZbjBvUjdRb3dIR3RRbXJGQnVMVmhWZnZuUDYtQU51TjdfZVlzX3ZpOHJrRmZ1bktlTEpBUzVLbXpXX3pQTTFGSkZiQ29SblpkOEdKNDdkOW5XSkdqdlVv?oc=5",
       "s": "조선일보",
       "d": "2026-12-25T01:55:00+00:00"
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1TGdmYUhiNlNuNG1jRDZwdTZVRE1QNEtFc2F6NDRvQVNkWEpTUE9NYmx5Y0U4M21pYi1XVGZZc1VaSWppWmgxeUxXRVh1cVc4THlqelBVTzlOYk9Va2FkU0d4U2NVY1hzOEhWeFIzYw?oc=5",
       "s": "전남일보|진일보",
       "d": "2026-12-25T01:50:00+00:00"
-    },
-    {
-      "t": "반년 만에 42% 폭락한 코스피…증권가 “내년 최대 9000 간다”",
-      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pVWpFX2FWLXhTNEVJNmdFRkhDeHZiODNSN1FwbWpmMy1DRWZkWENYaXRBV2tRZjJvMkdNUEdiMkhaeDZaVDVTUjNUZ3hnajBS?oc=5",
-      "s": "문화일보",
-      "d": "2026-12-25T01:44:53+00:00"
-    },
-    {
-      "t": "트럼프 \"반도체 통제법 세부사항 대통령에 달려\"",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51UkdMUUplQkM5c0d5YzdCTjRZWlpsVXV0UUFGS1ZjeW9lcXhfcDZOZW1BUThVZ2NGZkltdHQ5MkJmamRYR1hpU2I5czE4VkhySlpBbDdIS2UzN2V1bzdSTXdyT25oNDg?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-25T01:37:00+00:00"
     }
   ],
   "asof": {},
