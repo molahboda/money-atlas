@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T06:45:34+00:00",
-  "quotesAt": "2026-12-25T06:45:34+00:00",
-  "newsAt": "2026-12-25T06:45:34+00:00",
+  "fetchedAt": "2026-12-25T07:00:35+00:00",
+  "quotesAt": "2026-12-25T07:00:35+00:00",
+  "newsAt": "2026-12-25T07:00:35+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60245.04,
     "vix": 14.82,
-    "krw": 1336.09,
+    "krw": 1337.53,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -17,13 +17,25 @@ window.LIVE_DATA = {
     "spx": 1.54,
     "kospi": 1.41,
     "nikkei": -0.61,
-    "krw": -0.01,
+    "krw": 0.1,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42U0ZhaVNCRFhSMDVRZ0NvbGtqX2lhWUdfSFVZQVB6OEJGbXZibC0wQll0Ukltdm1HOW5kdmk5eHN5emFHTjhnSm10ODZnUXFOeXc?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-25T06:44:45+00:00"
+    },
+    {
+      "t": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OVWcxZzF3dWFXbWhDRXo5emFsanAyM2tYWTlHSlVJWVpzV1Z6RFl0U0RVaFhoUFpQdHpVNUwzN0RIdi1IUDBpZHRGa0N6RWVpYklXVm9ndkJyOHFtUE9xQTZKeUJiUXY5a2RGVXUzaWlWdw?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-25T06:42:54+00:00"
+    },
     {
       "t": "트럼프 \"반도체 수출통제 법안 서명할 것\"... 중국 반발",
       "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wQTZOX0RVZzRLMGNSdlZKTkVGWDVmcktETHhERVhRQk5uN0xISU8ydHlyek9FaWUwZlA1WDBORG1Mel9zR1NzNUhJbXI0TXFVellBYlYtaUZnTjJndWNUbTVEQ0pMV2x2aFF3S1RxbnUyR3FRTUtZ0gF0QVVfeXFMUHZmN2RCdkxtR3pmejQ4dFRUVmhSbTc5dEhiYTdMR2RTOFRsdnpacEhNbjJ4VVJXMmhvaVFKdG5iQXNXeWxCVHhXaFp3YW1WbUR6UHUwYmp3dUxUU0d6dG5tYlpicmtsNl96TkVDM0hjRW9aZV8?oc=5",
@@ -43,7 +55,7 @@ window.LIVE_DATA = {
       "d": "2026-12-25T06:00:00+00:00"
     },
     {
-      "t": "산타랠리 실종된 코스피…내년 ‘4300~9000’ 전망",
+      "t": "더는 못 믿을 증권사 ‘코스피 전망’…작년 예상치 대부분 틀려",
       "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JN2ZxQjFJck5TVU5WcXZ3RGZXSWRLa3pSM0g0QjJVVV9jV0l6MVdKNzdtRk5mMTczTnplcEd1Xy11dVBzRlpMQ0FSNjI2OGpwUWxWSVZmUDh6UWRObXpVNzROTE1aVnp0d21ScnBZZnB1S1dxSVHSAWZBVV95cUxNcFdrakU2N3B5a1BYVHAzTFkxbXpkOTJoVDVKTjRFaGxOXzNuYzF3TXZELWloWnBqdm9fX2dhREp2dUFkbEVEb09DZ2t3WWxvVDlBczlfanhnYk00X0VkTzhRQWFZOEE?oc=5",
       "s": "동아일보",
       "d": "2026-12-25T05:28:00+00:00"
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVlAzRG1UcU1ib0gxUXFidG16cVVHWkloZW1WaEh0M3dOcDUyUllTTGhfam95eXRrNkd4S3ZabjJQdGxHWWl2aE5hUEdCaThXZzREM091ZWtSbHdJdC1zemRXNG1DenU1UWhiYzZlQ1dUenRDc2fSAWZBVV95cUxNZHduMnlUSjBGeHVpd0NyS3pKbXRjZFJodW9YZ0JRWEIwcDFYTVFBMTVMTS10cnlYR2piWktrbmN0TlNfYlIxWmhvTHJCX0lxUmhCREhqVnh0dTZ1bHRkdkIxSDNjcEE?oc=5",
       "s": "동아일보",
       "d": "2026-12-25T04:50:59+00:00"
-    },
-    {
-      "t": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주목",
-      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Zd3NMcWRlTUVrQXo5M2FOcjgzQlpZTUEyNlFuVTgxMlQzVHJvS01fNTkwRDNhYzJwaWdVRGM4T0NvQm5vMkpnLTJVcHViUEl3UWtPNFJNU1JwRVBYcDRiSnotQ3Y1Y2piekVEakNyVHpLakVnRm5ndTdlQdIBgAFBVV95cUxPNFVac0NiTXpidlVBQUxhNGxSWDQ3eXhZVTFmckVTa0pVV2dZclI5LTZQOW5haHdOY0lTcGdaVnY5clpNTWJUcTJwVWNnN2lmRUJENHVIZVJqSVdMcEEzUVczNUNpeWt1UzlfSUpzOTRsa3hOV2ZDcVJuUU82QUFoMA?oc=5",
-      "s": "뉴데일리 경제",
-      "d": "2026-12-25T04:49:22+00:00"
-    },
-    {
-      "t": "'개미들, 이번에도 실수하면 안 됩니다'…뼈 때리는 조언 [2027 증시를 묻다]",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XQWhXUG5POWtWXzhUV2l6NDJkbXp2Uy1kQmpyVkxfRTg3NS1WdDRpNWlhaHg4TFp3M2VhSXF3elROTUZSWUg4SnNFZzdqcTNRUlFtSW5DR1ZMUQ?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-25T04:37:29+00:00"
     }
   ],
   "asof": {},
