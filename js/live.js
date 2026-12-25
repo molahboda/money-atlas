@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T00:45:34+00:00",
-  "quotesAt": "2026-12-25T00:45:34+00:00",
-  "newsAt": "2026-12-25T00:45:34+00:00",
+  "fetchedAt": "2026-12-25T01:00:34+00:00",
+  "quotesAt": "2026-12-25T01:00:34+00:00",
+  "newsAt": "2026-12-25T01:00:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
-    "nikkei": 60342.16,
+    "nikkei": 60461.63,
     "vix": 14.82,
-    "krw": 1333.07,
+    "krw": 1333.02,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -16,7 +16,7 @@ window.LIVE_DATA = {
   "daily": {
     "spx": 1.54,
     "kospi": 1.41,
-    "nikkei": -0.45,
+    "nikkei": -0.25,
     "krw": -0.24,
     "dxy": -0.29,
     "gold": 0.78,
@@ -24,6 +24,24 @@ window.LIVE_DATA = {
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "“대규모 무역전쟁” 우려하더니…트럼프, 반도체 수출금지법 서명?",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kT2JBd0U3RVN2RXdTeS11VlBTWUNjaHlJc3d6RDFsOWZBdW92anRoTGlXV2pVV2Zsb3NDOVNuTGUwUTNLblNEYmxERE4tNkpXWG1DRmlUb0dRakJlVXY4WGh3?oc=5",
+      "s": "에너지경제신문",
+      "d": "2026-12-25T00:47:03+00:00"
+    },
+    {
+      "t": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96TWpnbHROQ1ByT205UW5KTVY5N3NJNHdkUGZKNDRDS3FualB0aU1CSUY2eVZxbGZmYXpJdzMyeXFmM29CVHRfbDVIM2wyV0xoWlE?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2026-12-25T00:46:13+00:00"
+    },
+    {
+      "t": "[뉴욕 증시] 美中 무역 휴전 연장, 투자심리 개선...뉴욕 3대 지수 동반 상승 마감",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ranhTbmV4X25JUVJ3cWJlV3AyV2dQQXM0RDYzbGRDQVdnQWw0UURJVnV1NGhBRDdsb0JBUjdtRGRCZWY4X3Q1SHd0YXRBLXNBTlozSVM0Qm9RZUlmWndfMHBLemRYbEVGQkJoakRjRVdIUQ?oc=5",
+      "s": "한양경제",
+      "d": "2026-12-25T00:37:32+00:00"
+    },
     {
       "t": "日 증시, 美 AI 반도체 수출 규제 강화 우려 속 혼조",
       "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TenQxb0ZKQWZuV0QzTmlxUXplTWJJaklNQ1pDdVJxemp0aVF2eDNxdE0yM2FWSkYzRWdCel9oU3lhRDQ4S2g5b2RiZldGNDZoWks3NzFvTWgyakxQWDNfZ2hnMDdLOGdYTDYtaTZESjIxdw?oc=5",
@@ -61,28 +79,10 @@ window.LIVE_DATA = {
       "d": "2026-12-25T00:18:28+00:00"
     },
     {
-      "t": "반도체 막는 美 ·희토류 쥔 中…미중 패권 향배는?",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wQS0yVXJMOF9IU3RkTHc4ZHdUV0pURzc4WFViWkR0TkF6b3JfY2MwSE5iczBuaXJMUmNjdTFtVzE5cVBUU3MxLVVhaV9WQ1ZGYlVzRXlsbDUxcEZhT1pnRTdxNHVLYW8?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-25T00:15:00+00:00"
-    },
-    {
-      "t": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVBsdno2dXhHVzRGeFFHSDcwaW8zNlBZMFNhekU2eVZZN0R4WU5TSXBwSmZmTUNlRXBQVmtQTUZEcENYc1NsY0Q4TF9MYzVxcDZ2QXBVdlE3UQ?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-25T00:04:02+00:00"
-    },
-    {
-      "t": "'주식시장의 봄' 언제 올까…이권희 대표가 내다본 2027년",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fMWZGaF90eWhjNkY1ZTEyRE14NlhDTmhfakx0Mlg2RUJnSmVYNkFGbkplUlVLcnJ6Ri15LW9heF9ELVczREw2TkY2bm5oVjhEZXJOTGF0dlp1aGgzUkQ4TldlVjdBWklaQlE?oc=5",
-      "s": "비즈워치",
-      "d": "2026-12-25T00:00:03+00:00"
-    },
-    {
-      "t": "반도체가 끌어올린 건설공사 계약액…3분기 77조원 돌파, 전년比 28.4%↑",
-      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pdDVUVWdkVmdUT3F0bDAwNlhwVjZoOEpNUmJLZVlSbnBKNTlHUkJ3bE4xS25VR0YyZGdPQWNiY205a0JZLWkxTGNYdWg2bkJvYmlaRENaLVQxenJnd1VaRkQ4WQ?oc=5",
-      "s": "에너지경제신문",
-      "d": "2026-12-25T00:00:00+00:00"
+      "t": "유럽중앙은행, 올해 3번 금리 인상 뒤 ‘숨 고르기’ 시사…AI 투자 변수 부각",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGNWdQMkFGVnIwTjV1QVgtOXNsc0M1X3FUaG5Dc2ZWQThZR21wUWNxWkpjZEtlSEd4QXFrTVZPekRiWlE0bGRPeE1Jcy1NNHlCTkZhYTZFdjNNYUF0bTFnZzFmSUY2NnM?oc=5",
+      "s": "제민일보",
+      "d": "2026-12-25T00:16:55+00:00"
     }
   ],
   "asof": {},
