@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T07:00:35+00:00",
-  "quotesAt": "2026-12-25T07:00:35+00:00",
-  "newsAt": "2026-12-25T07:00:35+00:00",
+  "fetchedAt": "2026-12-25T07:15:34+00:00",
+  "quotesAt": "2026-12-25T07:15:34+00:00",
+  "newsAt": "2026-12-25T07:15:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60245.04,
     "vix": 14.82,
-    "krw": 1337.53,
+    "krw": 1338.21,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -17,13 +17,19 @@ window.LIVE_DATA = {
     "spx": 1.54,
     "kospi": 1.41,
     "nikkei": -0.61,
-    "krw": 0.1,
+    "krw": 0.15,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "대마불사 반도체 전망(삼성전자/SK하이닉스)",
+      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOWVMUEhPVmREaVdIcTlCbnVMYTRVbzVGWVhrUTdYVWRxcWpMeXlpWnBLcGlqTEFvY2NlSFdVSkZ5N3JUZElOUTVQUU1XUFhFVGRScE1MTWhHdm5wRGFMSGZZQ1hCV3ZDWHMtQzhacUdqS09hb25xQkE4WS1lNWFJSEFR?oc=5",
+      "s": "네이버 프리미엄콘텐츠",
+      "d": "2026-12-25T07:03:00+00:00"
+    },
     {
       "t": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
       "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42U0ZhaVNCRFhSMDVRZ0NvbGtqX2lhWUdfSFVZQVB6OEJGbXZibC0wQll0Ukltdm1HOW5kdmk5eHN5emFHTjhnSm10ODZnUXFOeXc?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KR1UwTTJYZGJocjQ2S0d6YWlHNWV6OU1adUo1bW9qUjVmMnZNLXJiNlk1OFYzOGE1ZHRfMXVpaUkzbEtFUm5HVHBCRkxXWEJJV0dtUTkwaEh1dl9EbDBIaUl6anJiclJ3?oc=5",
       "s": "자본시장뉴스",
       "d": "2026-12-25T05:05:00+00:00"
-    },
-    {
-      "t": "올해만 45% 떨어진 비트코인…금리에 떨다 AI 위협에 폭삭",
-      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVlAzRG1UcU1ib0gxUXFidG16cVVHWkloZW1WaEh0M3dOcDUyUllTTGhfam95eXRrNkd4S3ZabjJQdGxHWWl2aE5hUEdCaThXZzREM091ZWtSbHdJdC1zemRXNG1DenU1UWhiYzZlQ1dUenRDc2fSAWZBVV95cUxNZHduMnlUSjBGeHVpd0NyS3pKbXRjZFJodW9YZ0JRWEIwcDFYTVFBMTVMTS10cnlYR2piWktrbmN0TlNfYlIxWmhvTHJCX0lxUmhCREhqVnh0dTZ1bHRkdkIxSDNjcEE?oc=5",
-      "s": "동아일보",
-      "d": "2026-12-25T04:50:59+00:00"
     }
   ],
   "asof": {},
