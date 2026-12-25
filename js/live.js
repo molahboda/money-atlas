@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T05:30:34+00:00",
-  "quotesAt": "2026-12-25T05:30:34+00:00",
-  "newsAt": "2026-12-25T05:30:34+00:00",
+  "fetchedAt": "2026-12-25T05:45:34+00:00",
+  "quotesAt": "2026-12-25T05:45:34+00:00",
+  "newsAt": "2026-12-25T05:45:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
-    "nikkei": 60285.37,
+    "nikkei": 60292.93,
     "vix": 14.82,
-    "krw": 1333.01,
+    "krw": 1333.07,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -16,7 +16,7 @@ window.LIVE_DATA = {
   "daily": {
     "spx": 1.54,
     "kospi": 1.41,
-    "nikkei": -0.54,
+    "nikkei": -0.53,
     "krw": -0.24,
     "dxy": -0.29,
     "gold": 0.78,
@@ -24,6 +24,12 @@ window.LIVE_DATA = {
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "산타랠리 실종된 코스피…내년 ‘4300~9000’ 전망",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JN2ZxQjFJck5TVU5WcXZ3RGZXSWRLa3pSM0g0QjJVVV9jV0l6MVdKNzdtRk5mMTczTnplcEd1Xy11dVBzRlpMQ0FSNjI2OGpwUWxWSVZmUDh6UWRObXpVNzROTE1aVnp0d21ScnBZZnB1S1dxSVHSAWZBVV95cUxNcFdrakU2N3B5a1BYVHAzTFkxbXpkOTJoVDVKTjRFaGxOXzNuYzF3TXZELWloWnBqdm9fX2dhREp2dUFkbEVEb09DZ2t3WWxvVDlBczlfanhnYk00X0VkTzhRQWFZOEE?oc=5",
+      "s": "동아일보",
+      "d": "2026-12-25T05:28:00+00:00"
+    },
     {
       "t": "[2026 증시 실록] 9월호 해외편 | 연준 3년 만의 금리 인상…나스닥은 보란 듯 사상 최고치",
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xSjlER3g1NlptRXVyRzlVR1B6ejQ0QmxIRG0xUFJyVUZhdHJZcGNYalhtM0kxV2swQXR4ZjFBN1d2YURRMDVRZFZmQk1pWXV4NkxTdFRmdmNqRURFLXpJdQ?oc=5",
@@ -73,16 +79,10 @@ window.LIVE_DATA = {
       "d": "2026-12-25T04:01:00+00:00"
     },
     {
-      "t": "美 트럼프 대통령, 반도체 수출규제 강화 법안 서명 예고",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaTkI1UlNwdHJIUkh1U3JsTTNyUXFxZEViblhQWVp1cEhpcUNhbG5ZYWxxUnhXYnM0R2M0N3huXzF0NFNhYktEYk5QbmtiTjFXTFlSUEJB?oc=5",
-      "s": "지디넷코리아",
-      "d": "2026-12-25T03:32:27+00:00"
-    },
-    {
-      "t": "美 달러화 올해 7.9% 상승…추가 금리 인상 기대에 4년 만에 최대폭",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jZEFDS2Y3QWxMWFBrT25sdkRFaFJEa0cwMUxyYk1yNUpJd3NnaWtsS2xfQjEtMmg5aWg0WHNUdXRSN1J5LUNfNDN5Rk8tZmxZejVoZGF3Vm15c0ZqZWJwZHoyQkZCSUpyVlZHeER3amTSAXRBVV95cUxNOEh4MVc4U1VzZjVsRXp0dTh4TE9ZdmgwVDZwUFBTWUlSTXItMG85RWpxdG9qXzZEMmlDZm92OE5mVTlETVBhQUZqbE5zaExsY1BabS16bi1vdGYzUGpOLW9UQlc3dV9CdnlTeU90LVpuMENCeA?oc=5",
-      "s": "산경투데이",
-      "d": "2026-12-25T03:28:41+00:00"
+      "t": "코스피 38% 추락했는데…월가는 아시아 증시서 ‘25조원 잭팟’",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CemdlTHpDY29pdWdOeUJ1bEpyN1NEdzJKa25JZkE1aDZCMDA5Nl9uZ1Ywc215WXdua2hPeG1iNlM5Z21GMk9LYW9qeFd5NkpqVFpkdjJqMjBsY3Q1OHVNLXlkVWNVMHhTbVh4a1ln?oc=5",
+      "s": "데일리25",
+      "d": "2026-12-25T03:40:00+00:00"
     }
   ],
   "asof": {},
