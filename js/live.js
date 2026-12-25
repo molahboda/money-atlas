@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T04:45:34+00:00",
-  "quotesAt": "2026-12-25T04:45:34+00:00",
-  "newsAt": "2026-12-25T04:45:34+00:00",
+  "fetchedAt": "2026-12-25T05:00:34+00:00",
+  "quotesAt": "2026-12-25T05:00:34+00:00",
+  "newsAt": "2026-12-25T05:00:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
-    "nikkei": 60284.37,
+    "nikkei": 60283.27,
     "vix": 14.82,
-    "krw": 1333.02,
+    "krw": 1333.03,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -25,10 +25,22 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "[도쿄환시] 달러-엔, 161엔대 후반서 약보합…실수요·개입 경계",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pLW1xMzE2T2pSaVI0SUlsLU16TDQwUjAzclM1NHNXaWpKYXBwMVRUYk9oZUotWHZ0UTNCTk5oa0M4NC1JWnh3b0RCSVB1T0dEMjB3bkxHMHJGMWtncGFUNi12WUtzVm1TbUpQcWxYM2lwZw?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-25T04:39:53+00:00"
+    },
+    {
       "t": "'개미들, 이번에도 실수하면 안 됩니다'…뼈 때리는 조언 [2027 증시를 묻다]",
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XQWhXUG5POWtWXzhUV2l6NDJkbXp2Uy1kQmpyVkxfRTg3NS1WdDRpNWlhaHg4TFp3M2VhSXF3elROTUZSWUg4SnNFZzdqcTNRUlFtSW5DR1ZMUQ?oc=5",
       "s": "한국경제",
       "d": "2026-12-25T04:37:29+00:00"
+    },
+    {
+      "t": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91VFQzajlHd3BLb29IUk9nQk9LUU02MGJ3b19kMmZIMnVQRElOT1NIWE9Ga2lXeWd4cFYtWU9mVDJ2Tkcwa2JMdTF0S3VFN25xRjNuazhVeVFkQVVNenc?oc=5",
+      "s": "YTN",
+      "d": "2026-12-25T04:01:00+00:00"
     },
     {
       "t": "美 트럼프 대통령, 반도체 수출규제 강화 법안 서명 예고",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKOWJJdy1mcmo0aWtVX2VCWWV2SUdEblVnTTVITWFxOXR3Z3BrT2YwaWw0Z2RlTjJDRTFJZkpOelBsQUdaVkhiZHlmUkQya01heUFNTnYwaTBIdFE2RF9YUw?oc=5",
       "s": "KBC광주방송",
       "d": "2026-12-25T03:10:01+00:00"
-    },
-    {
-      "t": "금리 상승에 금융권 건전성 부담…한은, 저축은행·증권사 취약성 경고",
-      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUVEVpV0d5TUpmcHdZMDc0cTVfR2dYeXVoSUxtU2JKc1hOdGdTeG5OWmFJc1E4bnFQazJfLUhiS1EzMFBDeS1waGlqeG1JSjdURWJhcm9BOHZKeE5ZUWFzTlcxOE9ySEMtV3dDamFpTU9ZYzRBOV9mUHdRdUlJUQ?oc=5",
-      "s": "더파워",
-      "d": "2026-12-25T03:00:00+00:00"
-    },
-    {
-      "t": "월가 내년 美 증시 전망 엇갈려…S&P500 전망치 최대 29% 격차",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jWjVyTDM3ZmJWYjFjQnlsYnowUFpFQVNPUzNNdHVxNTBLWXh6V2dzWkFQTkJMLVIyaFpPQkpIaFR4b1B0OEdXOTdKcjVxYUpsWU0yQTJYaVNwS2VwaExJWnkwOWZoYWgzTjZoNTVzWkPSAXRBVV95cUxQd1pmNHhoQzdUY2lRLTJtcWhzcEFkX2NWY0taOERSakRXc3ItelpqajJ2bXh6dE5LVHVnY1lPWlFhZEhTdXZFU0hBUURpcWZkRUlLZWxUUjlpVUF1aE9WM01DeGxjRkNPNC1xUkF1czJoS0JxSQ?oc=5",
-      "s": "산경투데이",
-      "d": "2026-12-25T02:58:47+00:00"
     }
   ],
   "asof": {},
