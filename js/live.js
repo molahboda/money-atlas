@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T06:00:34+00:00",
-  "quotesAt": "2026-12-25T06:00:34+00:00",
-  "newsAt": "2026-12-25T06:00:34+00:00",
+  "fetchedAt": "2026-12-25T06:15:35+00:00",
+  "quotesAt": "2026-12-25T06:15:35+00:00",
+  "newsAt": "2026-12-25T06:15:35+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
-    "nikkei": 60243.56,
+    "nikkei": 60265.07,
     "vix": 14.82,
-    "krw": 1333.27,
+    "krw": 1335.73,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -16,14 +16,26 @@ window.LIVE_DATA = {
   "daily": {
     "spx": 1.54,
     "kospi": 1.41,
-    "nikkei": -0.61,
-    "krw": -0.22,
+    "nikkei": -0.58,
+    "krw": -0.04,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "[주간 AI 브리핑] 미·중 AI 반도체 패권 경쟁 격화…인공지능, 이제 산업 현장으로",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vSld0R0xMelZKNjJEdUtaVU1TeVZWSUZ2a0R6aUQzcENTR3dycHFvdlVodWQzZEZLVDFyMTBXUTh6WGlQT0cwZ0V6NV9JcEM2czBtclZDbDN2S2p0eUNBaWwwZnBRdzZ2WlVGWEQ4NA?oc=5",
+      "s": "강릉뉴스",
+      "d": "2026-12-25T06:03:40+00:00"
+    },
+    {
+      "t": "AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다",
+      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85cFAwVGdQXzVZTTlWNW9nbzhGV0RHWklTN3JkLXVsdE95ck5URFRBSFU1emk2RkNHY3VIbnB1VXk2cTgxSmdSc2lyM1VaUQ?oc=5",
+      "s": "전자신문",
+      "d": "2026-12-25T06:00:00+00:00"
+    },
     {
       "t": "산타랠리 실종된 코스피…내년 ‘4300~9000’ 전망",
       "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JN2ZxQjFJck5TVU5WcXZ3RGZXSWRLa3pSM0g0QjJVVV9jV0l6MVdKNzdtRk5mMTczTnplcEd1Xy11dVBzRlpMQ0FSNjI2OGpwUWxWSVZmUDh6UWRObXpVNzROTE1aVnp0d21ScnBZZnB1S1dxSVHSAWZBVV95cUxNcFdrakU2N3B5a1BYVHAzTFkxbXpkOTJoVDVKTjRFaGxOXzNuYzF3TXZELWloWnBqdm9fX2dhREp2dUFkbEVEb09DZ2t3WWxvVDlBczlfanhnYk00X0VkTzhRQWFZOEE?oc=5",
@@ -61,12 +73,6 @@ window.LIVE_DATA = {
       "d": "2026-12-25T04:49:22+00:00"
     },
     {
-      "t": "[도쿄환시] 달러-엔, 161엔대 후반서 약보합…실수요·개입 경계",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pLW1xMzE2T2pSaVI0SUlsLU16TDQwUjAzclM1NHNXaWpKYXBwMVRUYk9oZUotWHZ0UTNCTk5oa0M4NC1JWnh3b0RCSVB1T0dEMjB3bkxHMHJGMWtncGFUNi12WUtzVm1TbUpQcWxYM2lwZw?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-25T04:39:53+00:00"
-    },
-    {
       "t": "'개미들, 이번에도 실수하면 안 됩니다'…뼈 때리는 조언 [2027 증시를 묻다]",
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XQWhXUG5POWtWXzhUV2l6NDJkbXp2Uy1kQmpyVkxfRTg3NS1WdDRpNWlhaHg4TFp3M2VhSXF3elROTUZSWUg4SnNFZzdqcTNRUlFtSW5DR1ZMUQ?oc=5",
       "s": "한국경제",
@@ -74,15 +80,9 @@ window.LIVE_DATA = {
     },
     {
       "t": "정부·중앙은행 힘겨루기…‘워시 연준’부터 한은 세종 이전까지[글로벌왓]",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wVkhwR05YYkdfbnpjZm9haXZrSW0zU2dKVFVINS1NWG9CcEdKanFwWTlRS0VRR2kyZGpLbTdGaHRxNVdVR2FNUG92Um1DaC1QekHSAVNBVV95cUxNZkl3elM5dG41N1k4TVpUaUZVOXZjWmJGQWxWY2daSUdEQ1ZyTklpWDlKZUdVYXZtYWRVSWg5V2Z2Vkl5Q25ieHFjd0JkWkVfZVJIcw?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wVkhwR05YYkdfbnpjZm9haXZrSW0zU2dKVFVINS1NWG9CcEdKanFwWTlRS0VRR2kyZGpLbTdGaHRxNVdVR2FNUG92Um1DaC1QekE?oc=5",
       "s": "서울경제",
       "d": "2026-12-25T04:00:00+00:00"
-    },
-    {
-      "t": "코스피 38% 추락했는데…월가는 아시아 증시서 ‘25조원 잭팟’",
-      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CemdlTHpDY29pdWdOeUJ1bEpyN1NEdzJKa25JZkE1aDZCMDA5Nl9uZ1Ywc215WXdua2hPeG1iNlM5Z21GMk9LYW9qeFd5NkpqVFpkdjJqMjBsY3Q1OHVNLXlkVWNVMHhTbVh4a1ln?oc=5",
-      "s": "데일리25",
-      "d": "2026-12-25T03:40:00+00:00"
     }
   ],
   "asof": {},
