@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T00:15:34+00:00",
-  "quotesAt": "2026-12-25T00:15:34+00:00",
-  "newsAt": "2026-12-25T00:15:34+00:00",
+  "fetchedAt": "2026-12-25T00:30:34+00:00",
+  "quotesAt": "2026-12-25T00:30:34+00:00",
+  "newsAt": "2026-12-25T00:30:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
-    "nikkei": 60482.23,
+    "nikkei": 60547.32,
     "vix": 14.82,
-    "krw": 1333.7,
+    "krw": 1332.99,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -16,14 +16,32 @@ window.LIVE_DATA = {
   "daily": {
     "spx": 1.54,
     "kospi": 1.41,
-    "nikkei": -0.22,
-    "krw": -0.19,
+    "nikkei": -0.11,
+    "krw": -0.24,
     "dxy": -0.29,
     "gold": 0.78,
     "wti": -0.44,
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-25T00:21:00+00:00"
+    },
+    {
+      "t": "트럼프, 대중 반도체 통제법…행정부 재량 시사",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xdHJ0M3pnNm1hN0ttZXVIMU5JMkdEQlFQZkhCSjd5VS10ZHF3U0RnWW1LWjEwb2NrR0xYLTRXWHo1Sk1RT3QyNDlUS1c4X3d1TGFJZVBOS3Q1WTROU1R4dVVHQmJpZUhtNkItbDJkTQ?oc=5",
+      "s": "전남일보|진일보",
+      "d": "2026-12-25T00:18:28+00:00"
+    },
+    {
+      "t": "반도체 막는 美 ·희토류 쥔 中…미중 패권 향배는?",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wQS0yVXJMOF9IU3RkTHc4ZHdUV0pURzc4WFViWkR0TkF6b3JfY2MwSE5iczBuaXJMUmNjdTFtVzE5cVBUU3MxLVVhaV9WQ1ZGYlVzRXlsbDUxcEZhT1pnRTdxNHVLYW8?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-25T00:15:00+00:00"
+    },
     {
       "t": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVBsdno2dXhHVzRGeFFHSDcwaW8zNlBZMFNhekU2eVZZN0R4WU5TSXBwSmZmTUNlRXBQVmtQTUZEcENYc1NsY0Q4TF9MYzVxcDZ2QXBVdlE3UQ?oc=5",
@@ -55,34 +73,16 @@ window.LIVE_DATA = {
       "d": "2026-12-24T23:59:00+00:00"
     },
     {
+      "t": "트럼프 \"대중 반도체 수출통제법 서명할것\"…중국 \"단호히 대응\"",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hMndNYkZVZWQzb2dIZl9YVGtwRkpIb3R2SndzZW1zYUtxZUVpVHhxeG5fS0hFSnlCeWFraklhS3BPM1czRllHQ0M0ei1BUFRPSVNsV2loa1lWQQ?oc=5",
+      "s": "파이낸셜뉴스",
+      "d": "2026-12-24T23:53:28+00:00"
+    },
+    {
       "t": "플래티넘 퍼스펙티브 - 리스 금리·백워데이션이 말해주는 실물 백금 시장",
       "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wNUpsRXdFVlRwSDljZjFJdDFvUEFlY0xMMG1ISHB0QlRNX2RmTGY1czgwdzBBYlAtbWNUaGZDRDNlTG9TRHQ1WDl1bERzMmNUdUE?oc=5",
       "s": "네이버페이 머니스토리",
       "d": "2026-12-24T23:49:25+00:00"
-    },
-    {
-      "t": "[김대호 진단] 반도체 수출통제법... 미-중 무역 전면전?",
-      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNak9VYV9GZzFHZ3VXR0JUT0VRdEpPbDRVaFhIeldTT3JuS2Z2Y0I0WDlwM2dvR2dSNFVwMVhabV9nRkNQX3Q2WUVYakNMT2F2SnJUWDZnX2hxYWh5bzBtemZsM0JSQUh6WmlheGFDb2pkSmdqSzNlc3JBTjY0ZlowamFxREg?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2026-12-24T23:46:58+00:00"
-    },
-    {
-      "t": "트럼프 “반도체 수출통제법 세부사항 대통령에 달려”…시점은 “몰라”",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRSlpYXzFPM0ZIYXJCTXN4MEpwbjNrOXNXN0NUeFNldENUSGdoNzktZkFITzZucnhud0MwZGVVczdqc0ZSeGZPZDBDX3QxTWZKZlR0cUJ5WE5hdlE?oc=5",
-      "s": "KBS 뉴스",
-      "d": "2026-12-24T23:36:00+00:00"
-    },
-    {
-      "t": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aOFRWN2Z6dGxlcm5tRWNqZms5UXJtMjZrdkUwMVpOZ2k3cVBPM0c4VXpuczRGcTJMZUZYUDJpbVhqNTczYjJ4QUIxMTRhQzZQVklHNV9BWm92RUU?oc=5",
-      "s": "KBS 뉴스",
-      "d": "2026-12-24T23:31:00+00:00"
-    },
-    {
-      "t": "美 자사주 매입 1600조 '사상 최대' 전망…빅테크 줄고 반도체 늘어",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zck5ERVRKaVQtRlZmM1hKYUFIZlhRR1JuNXVkLW9xQmJ0eldESmNVVUc2NkF5N1d3MXFtRFlxakRmcEhxa1VqTkNvaWhYZzJMZ19pTVRGTnlpdw?oc=5",
-      "s": "한국경제",
-      "d": "2026-12-24T23:30:01+00:00"
     }
   ],
   "asof": {},
