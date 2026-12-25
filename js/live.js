@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T04:15:34+00:00",
-  "quotesAt": "2026-12-25T04:15:34+00:00",
-  "newsAt": "2026-12-25T04:15:34+00:00",
+  "fetchedAt": "2026-12-25T04:30:34+00:00",
+  "quotesAt": "2026-12-25T04:30:34+00:00",
+  "newsAt": "2026-12-25T04:30:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
-    "nikkei": 60224.41,
+    "nikkei": 60233.93,
     "vix": 14.82,
-    "krw": 1333.01,
+    "krw": 1333.02,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -16,7 +16,7 @@ window.LIVE_DATA = {
   "daily": {
     "spx": 1.54,
     "kospi": 1.41,
-    "nikkei": -0.65,
+    "nikkei": -0.63,
     "krw": -0.24,
     "dxy": -0.29,
     "gold": 0.78,
@@ -61,6 +61,12 @@ window.LIVE_DATA = {
       "d": "2026-12-25T03:10:15+00:00"
     },
     {
+      "t": "내년 美증시 전망 크게 엇갈려...격차 금융위기 이후 두번째",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKOWJJdy1mcmo0aWtVX2VCWWV2SUdEblVnTTVITWFxOXR3Z3BrT2YwaWw0Z2RlTjJDRTFJZkpOelBsQUdaVkhiZHlmUkQya01heUFNTnYwaTBIdFE2RF9YUw?oc=5",
+      "s": "KBC광주방송",
+      "d": "2026-12-25T03:10:01+00:00"
+    },
+    {
       "t": "금리 상승에 금융권 건전성 부담…한은, 저축은행·증권사 취약성 경고",
       "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUVEVpV0d5TUpmcHdZMDc0cTVfR2dYeXVoSUxtU2JKc1hOdGdTeG5OWmFJc1E4bnFQazJfLUhiS1EzMFBDeS1waGlqeG1JSjdURWJhcm9BOHZKeE5ZUWFzTlcxOE9ySEMtV3dDamFpTU9ZYzRBOV9mUHdRdUlJUQ?oc=5",
       "s": "더파워",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTzJmSHRKTjRHTXdId0ZUOXNYUTJldWFvZS15QlJnNEhDNXdrM1JIMkJYMmtuNmRmWmt0cXpIMUNpREljUm1mTEdjMGlGN2tqSFlZaXJuTXhoY21zNnE3djFqNmw3aVZXcGtkejFsWmREQnF6aUppaDJJMFAxamtQYWR5cEt5WkRzTE9GM0hR?oc=5",
       "s": "조선일보",
       "d": "2026-12-25T02:51:00+00:00"
-    },
-    {
-      "t": "트럼프 반도체 수출통제법 서명 예고에도 뉴욕증시 상승…산타랠리 첫날 순항",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Icll3UWlKVEE1MEMxcFFPYjJSUHo4MFphR2VmYUJub0x6RzBBbHY4NXFmWC1JWWZ2aXhoMDM4bFB0bExfdm9pUW10MjFTSF9ORk9YcTUtdmhndGNrVElNVw?oc=5",
-      "s": "https://www.theconnectmoney.com/",
-      "d": "2026-12-25T02:40:00+00:00"
     }
   ],
   "asof": {},
