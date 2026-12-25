@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T05:00:34+00:00",
-  "quotesAt": "2026-12-25T05:00:34+00:00",
-  "newsAt": "2026-12-25T05:00:34+00:00",
+  "fetchedAt": "2026-12-25T05:15:34+00:00",
+  "quotesAt": "2026-12-25T05:15:34+00:00",
+  "newsAt": "2026-12-25T05:15:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
-    "nikkei": 60283.27,
+    "nikkei": 60293.89,
     "vix": 14.82,
-    "krw": 1333.03,
+    "krw": 1333.01,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -16,7 +16,7 @@ window.LIVE_DATA = {
   "daily": {
     "spx": 1.54,
     "kospi": 1.41,
-    "nikkei": -0.55,
+    "nikkei": -0.53,
     "krw": -0.24,
     "dxy": -0.29,
     "gold": 0.78,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "올해만 45% 떨어진 비트코인…금리에 떨다 AI 위협에 폭삭",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVlAzRG1UcU1ib0gxUXFidG16cVVHWkloZW1WaEh0M3dOcDUyUllTTGhfam95eXRrNkd4S3ZabjJQdGxHWWl2aE5hUEdCaThXZzREM091ZWtSbHdJdC1zemRXNG1DenU1UWhiYzZlQ1dUenRDc2fSAWZBVV95cUxNZHduMnlUSjBGeHVpd0NyS3pKbXRjZFJodW9YZ0JRWEIwcDFYTVFBMTVMTS10cnlYR2piWktrbmN0TlNfYlIxWmhvTHJCX0lxUmhCREhqVnh0dTZ1bHRkdkIxSDNjcEE?oc=5",
+      "s": "동아일보",
+      "d": "2026-12-25T04:50:59+00:00"
+    },
+    {
+      "t": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주목",
+      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Zd3NMcWRlTUVrQXo5M2FOcjgzQlpZTUEyNlFuVTgxMlQzVHJvS01fNTkwRDNhYzJwaWdVRGM4T0NvQm5vMkpnLTJVcHViUEl3UWtPNFJNU1JwRVBYcDRiSnotQ3Y1Y2piekVEakNyVHpLakVnRm5ndTdlQdIBgAFBVV95cUxPNFVac0NiTXpidlVBQUxhNGxSWDQ3eXhZVTFmckVTa0pVV2dZclI5LTZQOW5haHdOY0lTcGdaVnY5clpNTWJUcTJwVWNnN2lmRUJENHVIZVJqSVdMcEEzUVczNUNpeWt1UzlfSUpzOTRsa3hOV2ZDcVJuUU82QUFoMA?oc=5",
+      "s": "뉴데일리 경제",
+      "d": "2026-12-25T04:49:22+00:00"
+    },
     {
       "t": "[도쿄환시] 달러-엔, 161엔대 후반서 약보합…실수요·개입 경계",
       "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pLW1xMzE2T2pSaVI0SUlsLU16TDQwUjAzclM1NHNXaWpKYXBwMVRUYk9oZUotWHZ0UTNCTk5oa0M4NC1JWnh3b0RCSVB1T0dEMjB3bkxHMHJGMWtncGFUNi12WUtzVm1TbUpQcWxYM2lwZw?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81Z2ZLNGNKcWFDeVRSWDNwdnJ2amw2OEJLdzlHaXdmNjJPcnNyc1RfVnhCMTFEcG0yZTQ2dno2MXd3emozLXpncl9td2Zlb1hjT3NKNTBtUnVUS2gyRFJHZzlwTHZ2eVZtVWFjNFh3?oc=5",
       "s": "데일리25",
       "d": "2026-12-25T03:13:03+00:00"
-    },
-    {
-      "t": "증권사 코스피 전망 줄줄이 빗나가…내년 최고 9,000선 제시",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94UEFwSEtFdDBITjRnSXBybW9OSlJrOWFPVVktQy1iVV9pZGtEWkZ0SC1jRW91Q1dDeW5URF9mMUE0Z0I0a2pkMWU5VVRhQWU4aEhFcmU5dWM5YVNwbXY0aUpHU2o4WjNxaGFDem53dnbSAXRBVV95cUxOTlg3WXhSUV9GaUwydWFrYS0wOHJYcjA4dlBpSHZ0QXFpN0hmVTZ3MmkwVEUtZDJpUmVpTF9GNmNnbFplNngzbkJLeDVKaXB2eG5ZUkljUERjOVhNV3FJT1pfei0xeWJ5TUdhMkNtOWJrckFqRw?oc=5",
-      "s": "산경투데이",
-      "d": "2026-12-25T03:10:15+00:00"
-    },
-    {
-      "t": "내년 美증시 전망 크게 엇갈려...격차 금융위기 이후 두번째",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKOWJJdy1mcmo0aWtVX2VCWWV2SUdEblVnTTVITWFxOXR3Z3BrT2YwaWw0Z2RlTjJDRTFJZkpOelBsQUdaVkhiZHlmUkQya01heUFNTnYwaTBIdFE2RF9YUw?oc=5",
-      "s": "KBC광주방송",
-      "d": "2026-12-25T03:10:01+00:00"
     }
   ],
   "asof": {},
