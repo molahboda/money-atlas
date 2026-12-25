@@ -1,14 +1,14 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-25T07:30:34+00:00",
-  "quotesAt": "2026-12-25T07:30:34+00:00",
-  "newsAt": "2026-12-25T07:30:34+00:00",
+  "fetchedAt": "2026-12-25T07:45:34+00:00",
+  "quotesAt": "2026-12-25T07:45:34+00:00",
+  "newsAt": "2026-12-25T07:45:34+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
     "nikkei": 60245.04,
     "vix": 14.82,
-    "krw": 1338.03,
+    "krw": 1338.01,
     "gold": 3646.7,
     "wti": 80.93,
     "dxy": 106.06
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": -5.48
   },
   "news": [
+    {
+      "t": "뉴욕에 온 산타, 도쿄 반도체주는 비켜갔다 [12/25 G프터눈]｜Global Money Club",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05QU96S0pJdHZuUkdoVERfSnJBV1Mzd2cxbFhPOG9DNkNiZkYzMWotMFplZUoxcVlEMDQwTGowWTBTMXp6cmZYbWJrN2xucUlhY2dla3FjMUVsdXM?oc=5",
+      "s": "중앙일보",
+      "d": "2026-12-25T07:37:51+00:00"
+    },
+    {
+      "t": "日, 반도체·피지컬AI 등 전략사업에 5년간 1320조원 투자",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HR0RLbkZUSjJzeUV1UF9lSGhUdkNCT202a28xbHVSa1Rwdi05XzR5M1V6NTAwTmMxLUEySlJ4bVJfWFZlYWptM3VkNF9NaTg4TUHSAVNBVV95cUxNTDlOb0JGSW9uMU52WGNacXh0d1dkNGNNRjc3VHJpTWVYdlRvVS1fOHBOZG9XLVN4ekF0ZDBWbTdyaUc5QmJJZ3VSbTYtYjBqQzJCdw?oc=5",
+      "s": "서울경제",
+      "d": "2026-12-25T07:26:38+00:00"
+    },
     {
       "t": "[해설] 중국 원전은 어떻게 연 0.01% 금리로 돈을 빌렸나",
       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Z0t4b3QzWWphTk8yeWp6eFI3aFNDOTZTdFA2R3lqc2FWdEx3TUxHNEg4eUk0cThCcnowd3pQZ2ZLNC1SNFlWLTFEMEN2MHM1eXZYcGlxS1JOdFpCYnlOMG52U0c?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Sk1uQmZyVWxxby1TVkIzbjlPWnYyZGR0a0dUNVFEQy1lQld5YkQ3SUQtelRKSzRxZWZVZk5FR3ZTSW1wRU5HWGgybmN2SG5pWktKUlFPSkdaZFgwMndqNWlDS3lfWXJ4RUxBOThoQVlkd1VZOWfSAWZBVV95cUxQRG9SZjFlTHU5bFJmMTVKMVB1cnJuWklMSHgweXFvWXNsU3l4SWtUcXN2aGdfeFlFUWZnYUtJQ21PTjN1VERTYV9tbWR3V2lEa3gwS292UkpFeXRvb3docTFwUW9Wemc?oc=5",
       "s": "동아일보",
       "d": "2026-12-25T06:19:00+00:00"
-    },
-    {
-      "t": "AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다",
-      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85cFAwVGdQXzVZTTlWNW9nbzhGV0RHWklTN3JkLXVsdE95ck5URFRBSFU1emk2RkNHY3VIbnB1VXk2cTgxSmdSc2lyM1VaUQ?oc=5",
-      "s": "전자신문",
-      "d": "2026-12-25T06:00:00+00:00"
-    },
-    {
-      "t": "더는 못 믿을 증권사 ‘코스피 전망’…작년 예상치 대부분 틀려",
-      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JN2ZxQjFJck5TVU5WcXZ3RGZXSWRLa3pSM0g0QjJVVV9jV0l6MVdKNzdtRk5mMTczTnplcEd1Xy11dVBzRlpMQ0FSNjI2OGpwUWxWSVZmUDh6UWRObXpVNzROTE1aVnp0d21ScnBZZnB1S1dxSVHSAWZBVV95cUxNcFdrakU2N3B5a1BYVHAzTFkxbXpkOTJoVDVKTjRFaGxOXzNuYzF3TXZELWloWnBqdm9fX2dhREp2dUFkbEVEb09DZ2t3WWxvVDlBczlfanhnYk00X0VkTzhRQWFZOEE?oc=5",
-      "s": "동아일보",
-      "d": "2026-12-25T05:28:00+00:00"
     }
   ],
   "asof": {},
