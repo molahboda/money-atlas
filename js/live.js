@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-26T02:45:57+00:00",
-  "quotesAt": "2026-12-26T02:45:57+00:00",
-  "newsAt": "2026-12-26T02:45:57+00:00",
+  "fetchedAt": "2026-12-26T03:00:57+00:00",
+  "quotesAt": "2026-12-26T03:00:57+00:00",
+  "newsAt": "2026-12-26T03:00:57+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
@@ -24,6 +24,24 @@ window.LIVE_DATA = {
     "vix": 0
   },
   "news": [
+    {
+      "t": "유로존 내년 물가, 에너지 충격 따라 2.5~5.5% 갈린다",
+      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNalcwZVI2UmFOeEpYcXRHZEJSdm5tRUNRcU1KaW1iVWpFR1djQTlUWnhPYUpIdzczazh5T0NVdHgzaDdxTW5UMDA0YnhNZHdIOTc3T3I1WDVjYVVlME9GRnFNSmY4UDJ3ZjZYa3U2Y0wyQmU0Y1JuX3Fqam4xSE9waVJ3?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-26T02:49:40+00:00"
+    },
+    {
+      "t": "日 도쿄 물가 18개월 만에 최고…日 추가 금리 인상 압박",
+      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOazB3bXRHdzNWVW9SeGhUWTNWZGdMOXB6MEVTQXVFMFlfVXVsbFR6YUt6RDVtUHB2UnRRMEZhNG1tWm5ad2tuZTJTUkRYRDNOYlEwVzF6aFNuUTh1NGxRd3AxVy13TDRjd19WaUFDS2RvWXJFTjZqa1loRHlOTl9aMHNR?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2026-12-26T02:46:13+00:00"
+    },
+    {
+      "t": "미·중 반도체 갈등 속 ‘배당 막차’…삼성전자는 28일, SK하이닉스는?",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbktUUDZSVFFmeEJDa2Yyc05fd3BFZGdBTE92MWpxb2djaWlUZHpSNTBaT2xRRjVDdThQSUZYbnF2aktiNGR3MnROaWlrRjlzT3RqRzZMeFlxdGsyYnhwbzRvbHZ6d29x?oc=5",
+      "s": "녹색경제신문",
+      "d": "2026-12-26T02:43:12+00:00"
+    },
     {
       "t": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
       "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PdERNQkVkNnpTUkg2MTNfWHd1enJ4LThVaGxGQkhyanM5S3g0RDVPTnFUandtcGFIQVkzY19oUk9QNEFnelI5ZmlxWFpNWDFza1NuM2lkZ2ZWbXgyd0Z3alNKM3h5aWxk0gFuQVVfeXFMTlpQckJhYXUxNkpab2pmUlEyRXcxaWRTR19XN09aeGZucmtNUFd3TklTV3BTclMweU5rRkY4bElrb0xNRzhmaXNtUkdhVzE4Q05LRFVLb2Vnang4Skc1MkticDJBTWlYSVQ0T3JPWFE?oc=5",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wRWloTVN5RW4xU1FHU0Ezc1Z6YXhRSHVkVll6ZGdtclpKcXFQbW4tTkNDVHJWazZ0eVVhYU8zZVB3aWYxMi14eXZSRnhuNlZ2dmxDNmJmdFg5UWljcE5Yd3BVUGs?oc=5",
       "s": "서울경제TV",
       "d": "2026-12-26T02:16:43+00:00"
-    },
-    {
-      "t": "코스피, 외국인 비중 37%...지난 8개월 만에 최저",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VRzhROVpjUzJmcmU4alY4Mkc1OFJDMWNvMXE0VWxnRlZsMHVnNHNZMmItNHZBXzA3Q0NLcWI3MDJ2Q2l5Z2x2RktSVWxDWHBEUkFfWHZCalo3dkxuYkE?oc=5",
-      "s": "YTN",
-      "d": "2026-12-26T02:08:00+00:00"
-    },
-    {
-      "t": "“왕창 물린 채 해 넘어가네요”…증권가는 내년 코스피 전망 슬그머니 낮춰",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93NTF5VzdrSjJTTnY0V3NzWEtWbUdjajZpcFN5Z1ZDR2xRbW9CU2hTUGx1Q1ZTSzZfX0ZodWs1QkZEaXZqei1UVk1BY0FsLWlhZHc?oc=5",
-      "s": "매일경제 마켓",
-      "d": "2026-12-26T02:06:00+00:00"
-    },
-    {
-      "t": "코스피 외국인 비중 8개월 만에 최저…반도체주 집중 매도",
-      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKb0EtSnVxQlVhbHpkZkFvZ3BJd0UyMGpLcXlYRUpnM2YwaWNaQnpzWl9jZ0IyMzRkZmRwajVveDg3Ti10Ty0tNlVNdW9VT1ZhcUZnbzFnRUhCVS1iODk5R0FGcVJpUQ?oc=5",
-      "s": "KBS 뉴스",
-      "d": "2026-12-26T01:59:00+00:00"
     }
   ],
   "asof": {},
