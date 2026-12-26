@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-26T02:31:01+00:00",
-  "quotesAt": "2026-12-26T02:31:01+00:00",
-  "newsAt": "2026-12-25T22:15:41+00:00",
+  "fetchedAt": "2026-12-26T02:45:57+00:00",
+  "quotesAt": "2026-12-26T02:45:57+00:00",
+  "newsAt": "2026-12-26T02:45:57+00:00",
   "quotes": {
     "kospi": 5246.43,
     "spx": 7430.93,
@@ -25,64 +25,64 @@ window.LIVE_DATA = {
   },
   "news": [
     {
-      "t": "일본 닛케이 6만355선 밀려…미국발 반도체 규제에 기술주 직격탄",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80YXRnV3hGUVpxUE9hcWtDSXdDY1J0Ty1SVy1HME1yMy1KRnNfM0NzYWt2VDhHSG1CcUFfREE5OW1lZTM2dTAxa0NCRkZyS1RFbFBpaEpVNGRPTVJqU1h5Y3dLcWRkRU0?oc=5",
-      "s": "제민일보",
-      "d": "2026-12-25T07:49:55+00:00"
+      "t": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PdERNQkVkNnpTUkg2MTNfWHd1enJ4LThVaGxGQkhyanM5S3g0RDVPTnFUandtcGFIQVkzY19oUk9QNEFnelI5ZmlxWFpNWDFza1NuM2lkZ2ZWbXgyd0Z3alNKM3h5aWxk0gFuQVVfeXFMTlpQckJhYXUxNkpab2pmUlEyRXcxaWRTR19XN09aeGZucmtNUFd3TklTV3BTclMweU5rRkY4bElrb0xNRzhmaXNtUkdhVzE4Q05LRFVLb2Vnang4Skc1MkticDJBTWlYSVQ0T3JPWFE?oc=5",
+      "s": "머니투데이",
+      "d": "2026-12-26T02:29:49+00:00"
     },
     {
-      "t": "뉴욕에 온 산타, 도쿄 반도체주는 비켜갔다 [12/25 G프터눈]｜Global Money Club",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05QU96S0pJdHZuUkdoVERfSnJBV1Mzd2cxbFhPOG9DNkNiZkYzMWotMFplZUoxcVlEMDQwTGowWTBTMXp6cmZYbWJrN2xucUlhY2dla3FjMUVsdXM?oc=5",
-      "s": "중앙일보",
-      "d": "2026-12-25T07:37:51+00:00"
+      "t": "코스피 외국인 비중 37.3%, 8개월 만에 최저···내년 추이 주목",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE12aU55M0dsenNRbXoyYURxdFVDazUwS3ZLZ0E2NUREWm0wSnJucjhKaTN3cUJnSUVWNFFaeWZScnZFZ2laaTJqYXRpQnFzejlodjdXWUN0VjlIQmZzWXVoeThZUVhBR0QzUlhzZ1UyR1BTd9IBdkFVX3lxTE4zRTVlVVJYV2ktRlNhXzkxRVZGSndpTjktOXJPZjlvOXA4Zk4tQ2drN2xLYlRBVXNCS2puenhMUUFZb2RLN29hWUNGMG9GY1V1bG9nUkNFejZkOVhUWDQ2VnF1a2kybmljbzI0UXZ5R1EzR0R3MlE?oc=5",
+      "s": "시사저널e",
+      "d": "2026-12-26T02:25:28+00:00"
     },
     {
-      "t": "日, 반도체·피지컬AI 등 전략사업에 5년간 1320조원 투자",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HR0RLbkZUSjJzeUV1UF9lSGhUdkNCT202a28xbHVSa1Rwdi05XzR5M1V6NTAwTmMxLUEySlJ4bVJfWFZlYWptM3VkNF9NaTg4TUHSAVNBVV95cUxNTDlOb0JGSW9uMU52WGNacXh0d1dkNGNNRjc3VHJpTWVYdlRvVS1fOHBOZG9XLVN4ekF0ZDBWbTdyaUc5QmJJZ3VSbTYtYjBqQzJCdw?oc=5",
-      "s": "서울경제",
-      "d": "2026-12-25T07:26:38+00:00"
+      "t": "반도체 막는 미국 vs 희토류 쥔 중국 … 무역휴전 속 패권전쟁",
+      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56Rzk2SGNPeU5oR1E2Rm45a0Jubmk3dnJjSF9UUFp1clA3YWcxRkk4RUtXZjVlX3FSU2dqNHc0cTdaZ0hsSE5QSEJ1WmFCWXZnM01TZGdZd2k0cG56blNCcHg1cDkzcTFsVUlzWGxxS0t3Yjl0MHd2QWNXQdIBgAFBVV95cUxOU2RWMU9iWFl1UEVRQjBnRXdyeWlveFdLNThqTGUyUTYwOHZYbWR2NFI5NFIyMVFsaFg5RkQ0X0JCM3J1NGdLT1RQOTEyZFQ4X1ZwTHNzMHRZNWtvdjRHbnJMWkFiTmZIMmZHNFdVbEl2VTUwSGFEb21nLUk1NFotSw?oc=5",
+      "s": "뉴데일리 경제",
+      "d": "2026-12-26T02:22:59+00:00"
     },
     {
-      "t": "[해설] 중국 원전은 어떻게 연 0.01% 금리로 돈을 빌렸나",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Z0t4b3QzWWphTk8yeWp6eFI3aFNDOTZTdFA2R3lqc2FWdEx3TUxHNEg4eUk0cThCcnowd3pQZ2ZLNC1SNFlWLTFEMEN2MHM1eXZYcGlxS1JOdFpCYnlOMG52U0c?oc=5",
-      "s": "에너지안전신문",
-      "d": "2026-12-25T07:25:14+00:00"
+      "t": "\"똑같은 반도체인데 여기는 60% 올랐다\"…삼성전자 개미들 속 터지는 이유 [머니 시그널]",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hRFVBTE1jOGgwRy1sZWV0eVQ3WlllQm1mVUllWlBQUGVIZ3hEdmw5ZHdqOGVZNGVxUjFQb2RXMXpoa3NtUWc5LVZiOGVoN3huVC1uUjNTc0h4UQ?oc=5",
+      "s": "파이낸셜뉴스",
+      "d": "2026-12-26T02:19:58+00:00"
     },
     {
-      "t": "일본, 반도체·피지컬 AI 등 17개 분야에 1천320조원 투자",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aa0xVZS1nSzhGNVUxYkN6eFZIdGZmS1FXSFlRNEdCZFpzWERvckd0MnRsWEowSlNEVll2MW5BNGQ3Y3ctZHQ5MXk3QXpIdGV0Y05NRzhRbE1UeVFnYWFTempQMmRSaGVPWWQ1RWNVZw?oc=5",
-      "s": "전남일보|진일보",
-      "d": "2026-12-25T07:24:08+00:00"
+      "t": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
+      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pZXJtSjhadGg0bk9PN1pCdm84MjJhZy1JN2pLV2VEcHduYmtWOU9udUZJSGYydTFZWko1OHVxaHdDS1FIUmoxdGtLVFQxZzIyT0tINXFrMUV6ak9PTGZpNlp3ZHc2eFM0d2ctaVl3U3EycW8?oc=5",
+      "s": "마켓인",
+      "d": "2026-12-26T02:18:56+00:00"
     },
     {
-      "t": "세상을 지배하는 미국 국채 금리",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuV25XREkxTko0bkR2OC10ZTZoT2pEcjZOTDZpdW9oaGxiVkp0RXEtQ2ZVUE5zTG5iTHg3Y2ZOT1c4SnF2R1VlZmp1bUNxOXJxa0NHX0Niemd3VFk?oc=5",
-      "s": "https://www.pado.kr/",
-      "d": "2026-12-25T07:23:30+00:00"
+      "t": "일본, 반도체·AI 등 17개 전략산업에 1,320조원 투입…성장판 다시 짠다",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13dE54VnZGQkpyWmNGTWtHQjBEWkZ0VTk1aUpuWnhod0M1dFNGNURkVWIzdkV6X0I4YXJrNjNraFBLRHNmN0U5eXVaZVJZZDN1V2IwY2FleFZfLThrbEQ3Wm1DeVJFTVNoT1E?oc=5",
+      "s": "https://www.sisaworld.kr/",
+      "d": "2026-12-26T02:18:44+00:00"
     },
     {
-      "t": "대마불사 반도체 전망(삼성전자/SK하이닉스)",
-      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOWVMUEhPVmREaVdIcTlCbnVMYTRVbzVGWVhrUTdYVWRxcWpMeXlpWnBLcGlqTEFvY2NlSFdVSkZ5N3JUZElOUTVQUU1XUFhFVGRScE1MTWhHdm5wRGFMSGZZQ1hCV3ZDWHMtQzhacUdqS09hb25xQkE4WS1lNWFJSEFR?oc=5",
-      "s": "네이버 프리미엄콘텐츠",
-      "d": "2026-12-25T07:03:00+00:00"
+      "t": "美 반도체 수출통제 강화…\"中과 AI 기술 격차 2개월 더 벌릴 것\"",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wRWloTVN5RW4xU1FHU0Ezc1Z6YXhRSHVkVll6ZGdtclpKcXFQbW4tTkNDVHJWazZ0eVVhYU8zZVB3aWYxMi14eXZSRnhuNlZ2dmxDNmJmdFg5UWljcE5Yd3BVUGs?oc=5",
+      "s": "서울경제TV",
+      "d": "2026-12-26T02:16:43+00:00"
     },
     {
-      "t": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42U0ZhaVNCRFhSMDVRZ0NvbGtqX2lhWUdfSFVZQVB6OEJGbXZibC0wQll0Ukltdm1HOW5kdmk5eHN5emFHTjhnSm10ODZnUXFOeXc?oc=5",
+      "t": "코스피, 외국인 비중 37%...지난 8개월 만에 최저",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VRzhROVpjUzJmcmU4alY4Mkc1OFJDMWNvMXE0VWxnRlZsMHVnNHNZMmItNHZBXzA3Q0NLcWI3MDJ2Q2l5Z2x2RktSVWxDWHBEUkFfWHZCalo3dkxuYkE?oc=5",
+      "s": "YTN",
+      "d": "2026-12-26T02:08:00+00:00"
+    },
+    {
+      "t": "“왕창 물린 채 해 넘어가네요”…증권가는 내년 코스피 전망 슬그머니 낮춰",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93NTF5VzdrSjJTTnY0V3NzWEtWbUdjajZpcFN5Z1ZDR2xRbW9CU2hTUGx1Q1ZTSzZfX0ZodWs1QkZEaXZqei1UVk1BY0FsLWlhZHc?oc=5",
       "s": "매일경제 마켓",
-      "d": "2026-12-25T06:44:45+00:00"
+      "d": "2026-12-26T02:06:00+00:00"
     },
     {
-      "t": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OVWcxZzF3dWFXbWhDRXo5emFsanAyM2tYWTlHSlVJWVpzV1Z6RFl0U0RVaFhoUFpQdHpVNUwzN0RIdi1IUDBpZHRGa0N6RWVpYklXVm9ndkJyOHFtUE9xQTZKeUJiUXY5a2RGVXUzaWlWdw?oc=5",
-      "s": "KB Think",
-      "d": "2026-12-25T06:42:54+00:00"
-    },
-    {
-      "t": "트럼프 \"반도체 수출통제 법안 서명할 것\"... 중국 반발",
-      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wQTZOX0RVZzRLMGNSdlZKTkVGWDVmcktETHhERVhRQk5uN0xISU8ydHlyek9FaWUwZlA1WDBORG1Mel9zR1NzNUhJbXI0TXFVellBYlYtaUZnTjJndWNUbTVEQ0pMV2x2aFF3S1RxbnUyR3FRTUtZ0gF0QVVfeXFMUHZmN2RCdkxtR3pmejQ4dFRUVmhSbTc5dEhiYTdMR2RTOFRsdnpacEhNbjJ4VVJXMmhvaVFKdG5iQXNXeWxCVHhXaFp3YW1WbUR6UHUwYmp3dUxUU0d6dG5tYlpicmtsNl96TkVDM0hjRW9aZV8?oc=5",
-      "s": "OhmyNews",
-      "d": "2026-12-25T06:21:00+00:00"
+      "t": "코스피 외국인 비중 8개월 만에 최저…반도체주 집중 매도",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKb0EtSnVxQlVhbHpkZkFvZ3BJd0UyMGpLcXlYRUpnM2YwaWNaQnpzWl9jZ0IyMzRkZmRwajVveDg3Ti10Ty0tNlVNdW9VT1ZhcUZnbzFnRUhCVS1iODk5R0FGcVJpUQ?oc=5",
+      "s": "KBS 뉴스",
+      "d": "2026-12-26T01:59:00+00:00"
     }
   ],
   "asof": {},
