@@ -1,16 +1,16 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-28T23:16:06+00:00",
-  "quotesAt": "2026-12-28T23:16:06+00:00",
+  "fetchedAt": "2026-12-28T23:31:03+00:00",
+  "quotesAt": "2026-12-28T23:31:03+00:00",
   "newsAt": "2026-12-28T17:01:04+00:00",
   "quotes": {
     "kospi": 5139.09,
     "spx": 7418.97,
     "nikkei": 59947.27,
     "vix": 15.43,
-    "krw": 1338.02,
-    "gold": 3606.3,
-    "wti": 80.12,
+    "krw": 1337.93,
+    "gold": 3610.2,
+    "wti": 80.13,
     "dxy": 106.42
   },
   "daily": {
@@ -19,8 +19,8 @@ window.LIVE_DATA = {
     "nikkei": -0.49,
     "krw": 0.39,
     "dxy": 0.34,
-    "gold": 0.09,
-    "wti": 0.29,
+    "gold": 0.2,
+    "wti": 0.3,
     "vix": 4.12
   },
   "news": [
