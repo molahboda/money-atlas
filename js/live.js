@@ -1,88 +1,88 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-29T06:46:02+00:00",
-  "quotesAt": "2026-12-29T06:46:02+00:00",
-  "newsAt": "2026-12-28T17:01:04+00:00",
+  "fetchedAt": "2026-12-29T07:00:57+00:00",
+  "quotesAt": "2026-12-29T07:00:57+00:00",
+  "newsAt": "2026-12-29T07:00:57+00:00",
   "quotes": {
-    "kospi": 5236.3,
+    "kospi": 5238.44,
     "spx": 7418.97,
     "nikkei": 60755.81,
     "vix": 15.43,
-    "krw": 1331.33,
-    "gold": 3630.9,
-    "wti": 80.53,
+    "krw": 1331.75,
+    "gold": 3628.2,
+    "wti": 80.62,
     "dxy": 106.46
   },
   "daily": {
     "spx": 0.55,
-    "kospi": -0.19,
+    "kospi": -0.15,
     "nikkei": 1.35,
-    "krw": -0.14,
-    "dxy": 0.05,
-    "gold": 0.77,
-    "wti": 0.8,
+    "krw": -0.11,
+    "dxy": 0.06,
+    "gold": 0.7,
+    "wti": 0.91,
     "vix": 4.12
   },
   "news": [
     {
-      "t": "조선대, AI·반도체 기술 실증·전문 인재 양성·국제협력 방안 논의",
-      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0cGdJTnZlMkdHYUZ5bVduVm9mUTBqQzRBY0FSaXkxZ2RzRmh0YjNnb3NQVzJBOHg3YUp5WGJoaWJOb01VWjVRTENzYThxUQ?oc=5",
-      "s": "전자신문",
-      "d": "2026-12-28T05:24:27+00:00"
-    },
-    {
-      "t": "트럼프 “대중 반도체 수출통제법 진행되도록 허용…하지만 서명은 안 해”",
-      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oalEwTVB6cHg0VjFlT2xHdThMeERMbUVaUkgzQWdRNDdNYVpNb242a0NrY3RZcUhsS0RwcnJKZUVSSzlxYWxIUUJPZ0lFMERwQl9HUmJGV1BlcW9Td1BYWnVzclRYYXQ5WGg1TExvNWFQaFnSAWZBVV95cUxQYnB6ZnpXaXBiVUhsX2xpMTZpUU9ySWdPUTd2VjROYm93bjcxT1ZXTUdKQUZhV2hmSEN5eFlaVi11WGUxMnZydXo0TENPWFlLNlFUVmQtNnhrTC1UdU9LLWhPLXRfZVE?oc=5",
-      "s": "동아일보",
-      "d": "2026-12-28T05:20:00+00:00"
-    },
-    {
-      "t": "[가장 보통의 투자] 내년 코스피 9000 간다는데…증권사 전망 어디까지 믿어야 할까",
-      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQM0tBbmNhRVY1MS1GTWNsUHQ0eE5KUVJ0ZTRLTEhxcmpkRlpJeXFIRGFjNUk4WjZzSHR1ajhKUWp3cHo5dkZnWl81bWkwTmIxS2JaR1dLRVg1X3FlekV3SjlMOWhzYW9Dd0g4WW9VYzNULVQ4WHhz?oc=5",
-      "s": "비즈한국",
-      "d": "2026-12-28T05:19:56+00:00"
-    },
-    {
-      "t": "파주시, 행정안전부 '지방물가 안정관리 평가' S등급 달성",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xY0IzSHo5VXg2MVJMSjZjclRWUGRqYUZWcWdHemtlSTQxRE9kMVZxUjdJNGw0QlFtUzc0R0t0RWZjV3ktT1JDQ1BKOE9UTlM5b1NuTV93dUJNZ08w?oc=5",
-      "s": "뉴스핌",
-      "d": "2026-12-28T05:17:00+00:00"
-    },
-    {
-      "t": "트럼프 “對中 반도체 수출통제법 서명 않겠다”…희토류 보복 우려했나",
-      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rd3FhWFpUclpvQzdSWG13WkxUU3U1cDA0STNRanZVeV9Hdm8xVXZiSU9mVDl5anBvSWNfZnlyNFJXNE9zUU1HUjBsSlJjUQ?oc=5",
-      "s": "전자신문",
-      "d": "2026-12-28T05:16:05+00:00"
-    },
-    {
-      "t": "트럼프, 대중 수출통제 법안 서명 안해도 반도체 불확실성 국면 불가피",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XRXJvemZJZDU0RDBuYjYwQ3pkSjMyd0UtdzlvWlR0a1ZnaHNUUGRJMTVSQ05EUEQ4ZFhMM3RJQk9DYUdCWGFIMl8za0htbm1MN3V5NnlNTzAtTGl6dGRPeHNUb0RQSm92Q3NaaDFoYlhpdw?oc=5",
-      "s": "오피니언뉴스",
-      "d": "2026-12-28T05:13:29+00:00"
-    },
-    {
-      "t": "[오전시황] 삼전닉스 울고, 희토류株 웃고…美 반도체 수출통제에 코스피 1% 하락",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tUVRBQ1JjS3lVQVphRE9HejRzM0o1RWdZZzBfRE5vcnFLNlZqNHh5YzlGSnV4OFVIa2V4WDllQm12bGZoVDVremZzME1IMWF6T0VxNlg1TFNkdw?oc=5",
+      "t": "개인 매수에 5200 회복한 코스피…코스닥도 3%대↑",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Ec3VRN19lOWxoVjBnZXlNT0pOZ2l6LTNWOXN1V1dLRzl2S3JKLWgxZF90RlNMaHhTS3RSQjVxTVVhTVhfQm5vd1lkTVVpLWpZNWl6TlRLbE1rZw?oc=5",
       "s": "한국경제",
-      "d": "2026-12-28T05:12:00+00:00"
+      "d": "2026-12-29T06:57:40+00:00"
     },
     {
-      "t": "미·중 무역휴전 6개월 연장에도 `반도체 전운`… 새해 벽두 발효될 통제법 파장",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Ndm43SWF1TGJodFI1dXN2eXJ1NldMeXdKWUhVLXZIQ2NtNHhlY0JSUFNkSWRjT1RkMFp4MVduSHFqUW82REo3T2k4bWVQV2pVUDhqT2l1MFcxeWlsSm1tbXp0UTQ?oc=5",
-      "s": "디지털데일리",
-      "d": "2026-12-28T05:10:06+00:00"
+      "t": "[증시-마감] 돌아온 개인, 코스피 2% 가까이 상승…美쿠바공습 무색",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE82cmpuaHVOZklLVmZIUGIxNVB5cERhVHVuYmRHVE90aW05TzYwSUZ6NjFlQkZwel9kOWhEVERqSV9WOXpqUVJicDFDT2JMVkdGNEg0eFY5SEJlVlRlWWJLNUVwUklfanRZSWRSSlluc3dfUQ?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-29T06:56:49+00:00"
     },
     {
-      "t": "“배당락에 코스피 60포인트 하락할 수도”…대신증권 “저가 매수 기회”",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fRXlLdzRfTEFYbVAyYU9jZjZSenctQnQwRk81Y1BodUg1ZWlucnduN3UwVC1QQTlWUHJWOXhXOFd0ZzQ5SFVlb0hUTkY0OG5TMF9lUjU1NXphODM1RXNLNzRxY1A?oc=5",
-      "s": "디지털데일리",
-      "d": "2026-12-28T05:09:43+00:00"
+      "t": "중소기업 신규대출 금리 5% 육박…이자 부담 '이중고'",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1eGNFVGh6NlpBRTdSUW1ON1FZbHJvdVlUOFVIVFE0Z01nWnlqMjhSRlloTkNSSHNNNWFkT180TFpRSEZhSGt2bmhZbW5lOG9JY3A1czFud0h5TUR2?oc=5",
+      "s": "뉴스핌",
+      "d": "2026-12-29T06:56:00+00:00"
     },
     {
-      "t": "‘9000피 환희도 잠시’ 현기증 느낀 롤러코스피",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BdWY0Z3F4azVuc1Yta09qbmVabzAzMXQtS2V5NGpGMXYxVDB4YThVZVk3U3k5Yk53X0htd2JnNkRUNy1CRWlYMndhZDFpVVZMVXA1Q2Z4d3dyMVhkWUFsZHJzOHE?oc=5",
+      "t": "손경식 경총 회장 “2027년, 非반도체 산업 경쟁력 회복 시급”",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtdFgtZnJPMF83MmFzcVAxZ2s3MHlBcUF6NVZNMU5rd21EeV9jNmtfejcyVUFvN3BTLWRaTVZYcjZsRFFjYnJ2aUpXVGpsYkVXSkxzUmdfSU1OMTdCUzJUQ2hKcU8?oc=5",
       "s": "매일일보",
-      "d": "2026-12-28T05:04:09+00:00"
+      "d": "2026-12-29T06:52:38+00:00"
+    },
+    {
+      "t": "관세보다 지정학적 위기…수출 중소기업 절반 환율에 골머리",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BS0YzMGpaNDBBOEhWQVdPZzRJZXhOX0pwTTdDSmV3MlJpSkFKQjh3WERWam5NTHVkTmpZbW00SGFuYUF1V0lSMjVlckQ4Ti0tVXJ6TnlFaDBPSkl4aVJJLVRB?oc=5",
+      "s": "경기신문",
+      "d": "2026-12-29T06:48:27+00:00"
+    },
+    {
+      "t": "[2026 산업계 HOT 6 ②] 반도체·AI·데이터센터에 국가 역량 집중…3대 메가프로젝트 본격화",
+      "u": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAxeDBWbWxRZGNDMFMwNThKMThrUk1SbGJFUHROdTBVZ0Rfa2pfOXFpVDk3N3ZBUXlDSEtxaUZGbllnQlBX?oc=5",
+      "s": "산업일보",
+      "d": "2026-12-29T06:47:58+00:00"
+    },
+    {
+      "t": "반도체로 올랐던 기업 체감 경기, 연말에 두 달째 악화··· 내년엔 더 내려가",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZQkJ6RXFMWnAydzJCa1pkaTc1Z3VVVFFFUXlfWEJ6S2pvMHJfUlFSdGdUM3JBV3MzMTNkVWZsd3NVZTdJZktZdVpfV3Joa1RGZG9FdU5Gc1g3Z9IBX0FVX3lxTFBOSzNjUF9lVXV6ZFpwaUZiZXV3SWxSeFZmYWZpN3p3aWF1UmN4T3BiZDd2eGZ0S2xaZnduMnFRZXpkXzdQN1ZyUTJ1Wm1BZlFVOTFYeEZkX2ZSdTVRcTJV?oc=5",
+      "s": "경향신문",
+      "d": "2026-12-29T06:44:00+00:00"
+    },
+    {
+      "t": "배당락에도 살아난 매수세...코스피 5200선 회복 [마감시황]",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1eWNaTGx5VTlBQm85cFY3LVhIcTZnblV3N0p1MUVoRnd2aWNKZzAwV2pLM1dKcERkVHBBYm9FUW82TnN6MFBOeXNSZ1h0ZTVGQVNGWFNPb2E0dk9MZno3M0pQQ3I?oc=5",
+      "s": "매일일보",
+      "d": "2026-12-29T06:40:57+00:00"
+    },
+    {
+      "t": "코스피, 1.93% 반등해 5,200선 회복…코스닥 3%대 급등",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tQnBJTUhleUkyT250b1RVcG50VGh6Vl9uWTNELTl0cDQ0eU5FVmZoV3Y2OV9TUk10TnllQ0lIWHZjYTl0SnRJMlNHZVJ3QjV6OF9qODN2dFVVYnPSAWBBVV95cUxPZnpCV0Nodmp2eUQydURLQmc0VFVEWGVXSzlHNTRqMlE5emdBYjZBaExPbFR6Wnhzd3dIYzliT2Z3S21VWkMtdVpJdXlWblFyVjN2cm9Uc3A4MjBLTUEySUU?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-29T06:39:11+00:00"
+    },
+    {
+      "t": "코스피 5,238에서 상승 마감…코스닥 3%대 반등",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiV1hYOUNFSWszNzE5OUFOSUh5WWtRbGU4WnE0MHc0THpaTUVZVUJPY1l1dDNPRDhsaG9xVldLbHVrUFZrSHBFNUlCZG5ObnNTMWdZcVdGTGNrRnV3bEd0aUhtd2oweFU?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2026-12-29T06:39:00+00:00"
     }
   ],
   "asof": {},
