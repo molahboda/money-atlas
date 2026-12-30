@@ -1,33 +1,63 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2026-12-30T08:15:57+00:00",
-  "quotesAt": "2026-12-30T08:15:57+00:00",
-  "newsAt": "2026-12-30T08:15:57+00:00",
+  "fetchedAt": "2026-12-30T08:30:57+00:00",
+  "quotesAt": "2026-12-30T08:30:57+00:00",
+  "newsAt": "2026-12-30T08:30:57+00:00",
   "quotes": {
     "kospi": 5177.8,
     "spx": 7393.4,
     "nikkei": 61060.46,
-    "vix": 15.55,
-    "krw": 1332.24,
-    "gold": 3574.4,
-    "wti": 78.11,
-    "dxy": 106.77
+    "vix": 15.79,
+    "krw": 1331.41,
+    "gold": 3569.2,
+    "wti": 77.94,
+    "dxy": 106.89
   },
   "daily": {
     "spx": -0.51,
     "kospi": 0.75,
     "nikkei": 0.5,
-    "krw": -0.37,
-    "dxy": -0.04,
-    "gold": 0.29,
-    "wti": -1.04,
-    "vix": 0
+    "krw": -0.43,
+    "dxy": 0.07,
+    "gold": 0.14,
+    "wti": -1.25,
+    "vix": 1.54
   },
   "news": [
+    {
+      "t": "코스피, 2년째 G20 주가 상승률 1위…반도체 파워에 22.9% 올라",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42QUVhRlJKRGRnTG16TWRuYUNSTHhnd2pfZzVnX0lxaC1BY0VyRUpuRUY2LTFaUm1JQ1ltdEotYnZoM3d3Uy1MVHd1aXB1d09jZEVUZkRzWmYxamhiN2dMeWtMa21NOHkxVWVOaFVYSzA?oc=5",
+      "s": "연합인포맥스",
+      "d": "2026-12-30T08:23:18+00:00"
+    },
+    {
+      "t": "올해 코스피 상승률 22.9%...주요 20국 중 1위",
+      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWJZMHljckpZdUQwVUJJZjVmMHozVFAtRllBdWZpNS1tRXM5c3RzbXJSQk1JRHJ5LVFIbmxHemtVN0o4SEpRYjRXVDExemZVeDNub3duN2UzbXBETDY4VXJFMEJOUDJFYzd0OFluU1dDRTBMcEZDYkZvRXV3eURQdmdzd0JldVFY0gGcAUFVX3lxTE53T3NEeUY1UUU1eGMxbEVidDQ1X0Nrb29ZX1dfYjZVSDMzZEw4SElaaENJT1JJcUQ0Umhfc0g3QnJZRFBBT0dnVENRaC1iQXpXbEkzb3kzRFBZX0FnaGU5QUVSamNuQVFwS1RmbEUxeHc5RG9LeXE1NDJhWXRmendQU0N1c0JrZXN2RkJWa3hqemMtVXBOSFpTM3FfOQ?oc=5",
+      "s": "Chosunbiz",
+      "d": "2026-12-30T08:22:00+00:00"
+    },
+    {
+      "t": "산은, AI·반도체 등에 4조원 특별자금…지역 성장도 지원",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vZzBJRnpfQ0ktQmhCQTU1aHhKWHFZRzhkbTBqV0NRUEtlbTdhQ2dXWHdtc0JJYzhNd0VVcTFQVEpsdzMzdmdxczk2cFgzMTdqNTRxRzdoM3d0WlnSAWBBVV95cUxNX2JZZmxJNzBXY2xqQW1wa1BCOVBCSDNRdVJOQ2VROVVZUU8zUUpkQV9mUGRSV1pzUWwxSFl6ZFhqdjJ0X1Nzc051R2U2Mlp1SDhOSHAycGtsaXpXWnNTbzQ?oc=5",
+      "s": "연합뉴스",
+      "d": "2026-12-30T08:18:10+00:00"
+    },
+    {
+      "t": "[亞증시-종합] 기술주 약세·쿠바 주시 속 혼조",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WSmczU2hGNzhFdkc5TkhIdjNrejQxNjBJZXJsT0pNc0JISlpuQUdwT3J2a1pxZTBWTlVQcjR1STVMNFRxM0ROZzgyZ1N5QU5OUHI2VWtYM0FKNUJfc1ZkdjdYWjB4U09BQXgtbVZhSllGQQ?oc=5",
+      "s": "KB Think",
+      "d": "2026-12-30T08:17:34+00:00"
+    },
     {
       "t": "‘9000’ 찍었던 코스피, 5177로 마감…외국인 232조원 팔았다",
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45OWNxbmZKa1NrUHBVYllnaW1qVlRKZWhzUU52alNjeDFwLVh1RFlTVVVnYVRnS2pZWXRMenh6LVZ1M3ZnTEhaTGZKd1NYc3pIdTRya0FPUjVLZw?oc=5",
       "s": "경북매일",
+      "d": "2026-12-30T08:08:00+00:00"
+    },
+    {
+      "t": "구천피까지 직진했던 코스피, 5177.8 올해 마감…고점 대비 시총 3100조원↑ 증발",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFcUM1emhjYU1iOGNOTVlzTlFLamd1Ulg5ZlI3QzFzSUttSlJjWkdGQUZJem41UmJuSXVHOVZURWZ4WlhWd1BEVGM0aDBvWC0tdkVGVG1oVDVmRmV3amdKMUJ3blVOSDhkXzVzaW8wX1NuaDd3OGfSAWZBVV95cUxPS1FNLV80MHdjeWRjSFBmTldLOUpNQjFvS0RrVmdOenJ6TXNBNzBfX2poanFhUTdFeEd2b1hXck5WOV83eWZsQUFCYmV5QWtJckxaV0p1UHJyYl96c2J1OWl3eVFfdEE?oc=5",
+      "s": "동아일보",
       "d": "2026-12-30T08:08:00+00:00"
     },
     {
@@ -49,40 +79,10 @@ window.LIVE_DATA = {
       "d": "2026-12-30T08:01:00+00:00"
     },
     {
-      "t": "[마감시황] 폐장일 코스피 5177.80…연간 22% 상승",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80TjVRMzZNOFAtVHVGNUV0NnIxSUlpOXRBSE11clp4NTlIRklYaWtURDJwMENYSE5HRHVYY1MtbEoxRGQyWTFpU1pqV2xPN2VfbnEtejVhUFdjT3h2cURZdTE2a296cldf?oc=5",
-      "s": "자본시장뉴스",
-      "d": "2026-12-30T08:00:00+00:00"
-    },
-    {
-      "t": "코스피 1%대 하락 마감…코스닥 사흘 연속 강세",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NcTBkNTFnTEZPMGZLNm1HeTBrY081clVPOGIwTk94dS1abWE0dDlBbnNRa1hEWFR0NnROZEpYd2VkNUx6Q2FMMVhaaEdscnNlTWUzWGVCZ0tnQThwLXh4VUswR3pVb2s?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2026-12-30T07:59:00+00:00"
-    },
-    {
-      "t": "[1230마감체크] 코스피, 반도체주 부진에 1.16% 하락... 연간 22.87% 상승 마감",
-      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rLW1sNEMtTkIzZG01bXlrX1JNWG1OMHNmMUVEZmpxTWhaaUZLV1R1dFZXM1BndmFPb01TMGM3QVB2MDZmUTZfaDlrN2RCS0dGUmxjTEJodFFfc1lNWHBqdEFvVmFTNkFOekNneS1FZXlHNUFM?oc=5",
-      "s": "인포스탁데일리",
-      "d": "2026-12-30T07:55:55+00:00"
-    },
-    {
-      "t": "9300선의 환호, 5177의 마침표…2026 코스피의 1년",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JSzNLN0RoREV6RnQ5RE82RVFnYkxjb0RTSmlwMXNnUFpYOUsySTJhWkM3SnhZdGIzSzZKZFM0YVFwZWZ5V2gzUlZnMXNheWxVRjN1STFnZlRqRFVETUItMXJ1QzItdlhKc01oV3AwVdIBc0FVX3lxTE96WW5VZnYzeXpLMDZPSm5qMF9FNU1tc3RMUElZUUhBY1JWYlpYT0FWY3FWb0Y4QW5OQmVwUVlUQVo4OXdySEdFMFhQOFFGWHU5TWhVTlpESjUxa2M1LXRMbzgtMlhJaWZQZmhtOTdRc3ltOFU?oc=5",
-      "s": "시사저널",
-      "d": "2026-12-30T07:53:51+00:00"
-    },
-    {
-      "t": "코스피, 마지막 거래일 1%대 하락…올해 22.9% 오르며 폐장",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xbHc5OFljel9VNVQ2bGlrWmlfTWpLZnBsY0lNcFR1aU1fbzJOU0p4NTRTUWN1WFhQU0RQV3M1ZnVQV0Nkc1FFWHdMQ1h3Uy02bHdLNWZQX2tqRlBudUhwUVhXRnU?oc=5",
-      "s": "서울경제TV",
-      "d": "2026-12-30T07:49:29+00:00"
-    },
-    {
-      "t": "국고채 금리 대체로 하락…외인 선물 매수 영향(종합)",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83VzFOTHZFRUlEYnMtekdnMDlHdkJxbmxORXRmaTRpMFVibkQwZm9zYy1Md2NJQVgtX2R3M3dqVUJraTE3VnRfY09mbEprejhicVhzYV9wX3JSbFE?oc=5",
-      "s": "연합뉴스",
-      "d": "2026-12-30T07:48:13+00:00"
+      "t": "‘9000피’ 찍고 5177로…코스피의 파란만장한 1년 [12/30 G프터눈]｜Global Money Club",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VV1hUT3VEZnFPSXB0WTFIQ05ZM1dBd2tUNkZXdzAxQmNMSWV4emVoY1hHWVIzdU1lSldwUUpaYkdBWDlOMzdPNWFfZUl0ZVZpWDNUMWRYZklkUGM?oc=5",
+      "s": "중앙일보",
+      "d": "2026-12-30T08:00:52+00:00"
     }
   ],
   "asof": {},
