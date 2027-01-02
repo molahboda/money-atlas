@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2027-01-02T13:15:58+00:00",
-  "quotesAt": "2027-01-02T13:15:58+00:00",
-  "newsAt": "2027-01-02T13:15:58+00:00",
+  "fetchedAt": "2027-01-02T13:30:58+00:00",
+  "quotesAt": "2027-01-02T13:30:58+00:00",
+  "newsAt": "2027-01-02T13:30:58+00:00",
   "quotes": {
     "kospi": 5177.8,
     "spx": 7265.61,
@@ -55,12 +55,6 @@ window.LIVE_DATA = {
       "d": "2027-01-02T12:32:06+00:00"
     },
     {
-      "t": "호남권 반도체 국가산단 북측에 배후도시 조성",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6WnllcW9lYjFuQ3dOeV8zVzRhRnhtQzlwcDhVUThqOXpfMWM1NnVhTHlqY1cwTzZycW5KQWNxUlg5X3RFNjdCcExnaDB6bmhNRTE4cVE2RGoyb3hueGlkeWxRZjV2T1E?oc=5",
-      "s": "KBC광주방송",
-      "d": "2027-01-02T12:21:04+00:00"
-    },
-    {
       "t": "“누가 뭐래도 주식보단 부동산?”…광교 집주인 vs 증시 투자자 자산 보니",
       "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lWU52bV9qZkg1QV9UQ0tLVndfSFV5UDQ3bVJzMGhiS0Zya2VEbkpCbWpXZmFFX0I1Vlc4bUg3eWRyS2t5cUNVOFJkVmN4cVljQXJYQQ?oc=5",
       "s": "매일경제",
@@ -83,6 +77,12 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iU09RcUxCX1ZFQmJWWUZ5S1pleHI2eGlFb1BrOWtEZ1ZEbFl0RlFPTllTeXpxUEk1eWt3OTFzU19neWNrRFZDUGdsRDhTWXprblRUa0JNdlBvellMTk55dVQ5TUx6bUlzODA2VThFcHhSNDA?oc=5",
       "s": "핀포인트뉴스",
       "d": "2027-01-02T11:40:26+00:00"
+    },
+    {
+      "t": "새해 코스피 초비상…美 이란 공습에 악재 출발하나",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNVUzZHVNdHVoWWNWbFRMekl5aEFNblFLeHppVTZ6UF81U0k4YlAta0VqWlQ4TU02cXEwckV5VVFXN3Rta1BBa29GSWtMaHlmU0NXbXRBYU1rbTcwUERqUEoyZm5yc2xYT3c?oc=5",
+      "s": "OBC 뉴스",
+      "d": "2027-01-02T11:10:22+00:00"
     }
   ],
   "asof": {},
