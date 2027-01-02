@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2027-01-02T12:15:58+00:00",
-  "quotesAt": "2027-01-02T12:15:58+00:00",
-  "newsAt": "2027-01-02T12:00:58+00:00",
+  "fetchedAt": "2027-01-02T12:30:58+00:00",
+  "quotesAt": "2027-01-02T12:30:58+00:00",
+  "newsAt": "2027-01-02T12:30:58+00:00",
   "quotes": {
     "kospi": 5177.8,
     "spx": 7265.61,
@@ -24,6 +24,30 @@ window.LIVE_DATA = {
     "vix": 0
   },
   "news": [
+    {
+      "t": "호남권 반도체 국가산단 북측에 배후도시 조성",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6WnllcW9lYjFuQ3dOeV8zVzRhRnhtQzlwcDhVUThqOXpfMWM1NnVhTHlqY1cwTzZycW5KQWNxUlg5X3RFNjdCcExnaDB6bmhNRTE4cVE2RGoyb3hueGlkeWxRZjV2T1E?oc=5",
+      "s": "KBC광주방송",
+      "d": "2027-01-02T12:21:04+00:00"
+    },
+    {
+      "t": "“누가 뭐래도 주식보단 부동산?”…광교 집주인 vs 증시 투자자 자산 보니",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jNl9aYTFtczBKNnNFRS1MQXdzUzVkTjBVTTZ1X3BaRlVSQ0dHak1lLWJ1NDNHbkpsRW93MnVxUWxSX3FMdGtFZ1Qwc1BDaV9EQWc?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2027-01-02T12:14:57+00:00"
+    },
+    {
+      "t": "새해 더 센 '중동發 쇼크' 오나 … ①유가 급등 ②환율 불안 ③추가 긴축에 정부 초긴장",
+      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yb0hHUm9lbmRvTGJZdi1TN1l4OTZYenFYOERDWGdHYnFmRnpsY3FpSDhkWmgwenE5TVdIREZZRHZQVVFJNjFOREJEdGw1T2lNQ245VEJQTm52VWNndWQ1b1o4T0VqaEd1R2ZhNjMzMmVZREdnaEd0RHZzQdIBgAFBVV95cUxQM193X0xIZER4LTVaY1F2Qk5xejlYbWl4aFJPSFNOWEJNWnQtY1ZYVVZ1NmRmMC02a3RQOXhwVGZNb1VpMDZzdTlaalg4bVBVT3FsWkNjU1NKYzVYdHdlN3RaNVdITGlacUM3dlhFZFlGVDF3MmR1SEdJQTFpT25fdw?oc=5",
+      "s": "뉴데일리 경제",
+      "d": "2027-01-02T11:48:11+00:00"
+    },
+    {
+      "t": "규제에 갈린 반도체 벨트 주택시장…동탄·기흥 주춤하자 처인구 부상",
+      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iU09RcUxCX1ZFQmJWWUZ5S1pleHI2eGlFb1BrOWtEZ1ZEbFl0RlFPTllTeXpxUEk1eWt3OTFzU19neWNrRFZDUGdsRDhTWXprblRUa0JNdlBvellMTk55dVQ5TUx6bUlzODA2VThFcHhSNDA?oc=5",
+      "s": "핀포인트뉴스",
+      "d": "2027-01-02T11:40:26+00:00"
+    },
     {
       "t": "정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CNHRrTTQxVmM5LVNTTnFCSnU1UjZyaGFaTHJtVjJ2c2ZScGlqTElSN3JiWWt2bWpCdV9oRU1GY0pDSXQzb2dRTzhhdmNKSzdaRnkyQUxTSlhpdw?oc=5",
@@ -55,34 +79,10 @@ window.LIVE_DATA = {
       "d": "2027-01-02T10:51:21+00:00"
     },
     {
-      "t": "美구리 관세 15% 부과에 골드만삭스가 꼽은 최대 수혜주는",
-      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZTFzNl82dkR4RlQxZ25HQlF2eFU0bUxwR2ZINWUzVnlQU3lmT3JRQzA1VHVQY3E1U002WFVwM2dnWWdjLS0zU1dmRDVmOFIyTVBGQUdMUmxuZTNmWER0OU96UmZkcTFWa1ZHNzUycU5yX2hqaFlyT1JmbGY1Q0ZkUGpzN3Y?oc=5",
-      "s": "글로벌이코노믹",
-      "d": "2027-01-02T10:48:39+00:00"
-    },
-    {
-      "t": "이란 사태에 유가 급등 우려…정부, 휘발유 최고가격제 재도입 검토",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NUkZoSVhOdlJUcG1fMnlXeGhaa2ZQeEtvTkZqQWlaN29ESWgzM0hhYXIzb1BrM05idVZyU1R3SHF5X1NQY2V6UXdBTkJSMUtQMnJOT2VmaVN6cnlYWktRbmZpS0lkaEdNanc?oc=5",
-      "s": "www.sisaworld.kr",
-      "d": "2027-01-02T10:48:36+00:00"
-    },
-    {
-      "t": "안산시, 2026년 지방물가 안정관리 평가 ‘우수기관’선정 > 뉴스",
-      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfZHJ2SHdfQUMtbnFnNmdDd0NrU1RDMmtoUHBnaU9pVkphRlFITDJxUWxQWmZHY0xWaGJDMktJbGJvdmVsbS1mdk5hTQ?oc=5",
-      "s": "더코리아",
-      "d": "2027-01-02T10:42:02+00:00"
-    },
-    {
-      "t": "외국인 '232조' 매도 폭탄 버티다 무너진 코스피…새해 증시 버팀목 될 큰손은?",
-      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ON2MxOS1pbXpmN01TaVdVQXJRSEJCSENRMmduWXJITVdXSWZqbVJxQjkyaWN5X08wbVB2blJhajZVcE9UMGs2MzJuem1kdw?oc=5",
-      "s": "전자신문",
-      "d": "2027-01-02T10:40:39+00:00"
-    },
-    {
-      "t": "연휴 끝나면 중동발 충격 몰려오나…정부, 유가·금융시장 긴급 점검",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1SHNJQm9zVzU4LWVXWFJFbV9XUjBFLU45ZmJhQ1ZadEJiOGFkUHJWZTRCd0xVcWVYZ2U0YlJvMVhlOVVzRFhHcnFfZC01cVdiMmdwdlRtUDdpa3Jj?oc=5",
-      "s": "뉴스핌",
-      "d": "2027-01-02T10:40:00+00:00"
+      "t": "정부, 이란 사태에 유가·금융시장 24시간 점검…휘발유 최고가격제 재도입 검토",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45dnFTdFloWmRUN2ZySFBsbl8wdTRfWFpmb0Y2WTZ3UEVlTFAyV2NUOGlvdEdVRjBFc2xrY24tclM5X2NjUDJ6UTRsazVnaEtFUEwzS0JqNmRpbEZSQmFYSA?oc=5",
+      "s": "아시아경제",
+      "d": "2027-01-02T10:51:00+00:00"
     }
   ],
   "asof": {},
