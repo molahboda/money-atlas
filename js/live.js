@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2027-01-02T07:15:58+00:00",
-  "quotesAt": "2027-01-02T07:15:58+00:00",
-  "newsAt": "2027-01-02T07:15:58+00:00",
+  "fetchedAt": "2027-01-02T07:30:58+00:00",
+  "quotesAt": "2027-01-02T07:30:58+00:00",
+  "newsAt": "2027-01-02T07:30:58+00:00",
   "quotes": {
     "kospi": 5177.8,
     "spx": 7265.61,
@@ -25,6 +25,48 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "청와대, 중동 확전 긴급 점검…유가·공급망 촉각",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zVEViWnFRelRmN2VVVzFoMHl0SlFVT1dST21JTmdFT21sVUV2eGl6VmUtWThzTG5hVURfM3IzS3lFVG5fbjBySTlVMTFaN2t6UDZXSEFVQmFUQQ?oc=5",
+      "s": "경북매일",
+      "d": "2027-01-02T07:27:00+00:00"
+    },
+    {
+      "t": "휘발유 상한제 해제 하루 만에 이란 공습…국제유가 100달러 경고등",
+      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZLTg3NFZyOW1FYzRQcUE4ZzhmWjdRQ1ZrUjdCei1sQWlEVEN3MDBSRXNUOVZTZ2xQUXhJaVlFV0NyajU4SDJZVkpqWTRDd3hBRzhVeUc1czgzdFF2VHNRaFpOTWs5enY1T2ZERmVrOHZUWTIz?oc=5",
+      "s": "조세일보",
+      "d": "2027-01-02T07:24:31+00:00"
+    },
+    {
+      "t": "[美 이란공격 재개] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입\"",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pNUpOSHU2eVdqTGJZd25CNWNKV0FqQzFWNTQ1QlMxZ2d6ZnVNUmdjbVhDclBSRk90bVI3TjdBTHpfSVpyVzhvdEs5THRNak0wOVE?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2027-01-02T07:24:17+00:00"
+    },
+    {
+      "t": "[속보]정부 “국제유가 급등 땐 휘발유 최고가격제 재도입 검토”",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQNTRlbWRsM0VwcjQ3TEN2TklXdVlRSlF4TUp6Yy1tRFZUa0VpTVBQNXFpdUFaVWpFbEhOY2VzZDdJb3VmSFp1WWtza0pHM0t0eTRBWDg2aEU3Z3FvV1HSAWNBVV95cUxPcU5BRUhwa3RNMHlmOUNDRmdsdnpTUndBRDk4MnExZEI4dG55NFJPdUlqcEtuNkZ5ZWFRb2ZJbEZQcmRIa1pLT0NsX0QxdU03QUVpeTJCYVdXWXc5Q1h6NzZyUG8?oc=5",
+      "s": "채널A",
+      "d": "2027-01-02T07:21:00+00:00"
+    },
+    {
+      "t": "[속보] 정부 “국제유가 급등시 휘발유 최고가격제 재도입 검토”",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xZDZXVjRmb2hCenZWeG5PbURBcnk5NzBKa3FSbkdyX3dLRk1IZ3pWWkVuZkMyUDNVbTJiTk95MERfWjhTNUhNYjJZa09XQ0U2aXc?oc=5",
+      "s": "매일경제 마켓",
+      "d": "2027-01-02T07:20:56+00:00"
+    },
+    {
+      "t": "[속보] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53dld1YWVjYXRMeTBDZWozbHAxWnk2aDJMQV9CTjRPTGxKU0pKdFNzS19GT3V2OWZWdms5b3hwcVN2VjNSaHdpT3l3aDV3WTg0Q0FvTU9PSkNUQTjSAWBBVV95cUxNTzFRMHRIcFRueDRJZzRubmtPOWZwWHFCQWlfbzc5b0F2eFFRaVhGalk0d2pmdHYxTVBYWWNrTkxmLWhKMUM0ZWkzeVFzb3lrRmxqQmlwV3BEMUlQS0FTcHA?oc=5",
+      "s": "연합뉴스",
+      "d": "2027-01-02T07:18:18+00:00"
+    },
+    {
+      "t": "국제유가 또 급등하나…배럴당 100달러 상회 전망도",
+      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZQ2loRkpRMFNuS3dzZzFDaVJKWEVwN3VrNEoycnQ4YUk4TGhzcDNyUFhyNjdabDBqbWNsVWg2djRyakRJcXJ4SHNYc20wMW9LUzRMUXdUN2JtS0Q0cXJYNGdyV2xWV0hwem9XZ0hLUVQxZVQw?oc=5",
+      "s": "부산일보",
+      "d": "2027-01-02T07:15:43+00:00"
+    },
+    {
       "t": "‘대중국 반도체 수출통제법’ 서명도 거부도 안 한 트럼프의 계산은",
       "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0b0REMnBGakltUnFCcGNrZElTX3NWb1VOeUVIQUJSQTZ2RTdYcnk3TWVla25WTDNJRFNKS2Vsem5EWV9maldVNEtlV1A1R2lwMmd6dVZwR1JfR3Y1RVB6SGFVX1BCYkdPRlczdlFEWdIBc0FVX3lxTE5reGdWNmZVeHZibVE0b2FlckJqYUN4R0J1WTJ4ckhqYm5JY2tpYVpjY0QxbzVzbXJiMWtkcXRPOS1FQmxHVDYyNGdkWEJrZmdBV1dYd0hmUXZrUGs4ZUhLd0o1SXd3cXRsNUNzVDg2UTJGVUU?oc=5",
       "s": "시사저널",
@@ -41,48 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtN3F2TENxYUllVkVCWkE0NFMtclQzRTQ4ZVQ5Y2R3ekgwQ09aeVhHaERqUmpHU2N1NnI0WkdBemw2Mk10ZVF0b1U5QlVtaVloUGRBRVU4U0s0UQ?oc=5",
       "s": "경북매일",
       "d": "2027-01-02T06:34:00+00:00"
-    },
-    {
-      "t": "[케이스스터디] “6,153시간 걸리던 반도체 설계, 398시간에 끝냈다”… 케이던스 ‘에이전틱 AI’, 르네사스 차량용 반도체 개발 공수 94% 절감",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xdWNwWHBzTnJyWDRpbUs0b1JiZU1zb3lXR3NxaWY1Tzk2ZWhfc2UtQzk2WUdObkZaekdEeUYxM3BxY19fYXlzUEZyeXpsUkdhbURIY0ZkMnRERGJrckJN?oc=5",
-      "s": "헬로티",
-      "d": "2027-01-02T06:33:08+00:00"
-    },
-    {
-      "t": "작년 집값·전셋값 상승률 전국 1위 '동탄'…반도체 훈풍 올해도?",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vU1RyV284NjNndGVUNWl1MkZMbGNCdkZBRThRdTZDdHVOcGgxQU1yVTRwWDNHRmd4R0JTQnJNS2VhMXB0VW1lRDlRSTJoVWt6TTVGelBUUWswb1Vka1VuYw?oc=5",
-      "s": "뉴시스",
-      "d": "2027-01-02T06:30:00+00:00"
-    },
-    {
-      "t": "임웅순 외교장관 “미·이란 충돌 장기화 배제 못해…유가·공급망 불안 우려”[미, 이란 공습 재개]",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Oc1hDaktNT3dWVkJUdmliY0Z5YkdlR0RmcTgxNGluSi0yZThUZzlUNS16YVV0NlQ0Rmt5dHJQV0RwRlJQOTRpTGhKRnRRR3BCT0lTNXpiQTRNbnNfVDhj0gFfQVVfeXFMTU5zWENqS01Pd1ZWQlR2aWJjRnliR2VHRGZxODE0aW5KLTJlOFRnOVQ1LXphVXQ2VDRGa3l0clBXRHBGUlA5NGlMaEpGdFFHcEJPSVM1emJBNE1uc19UOGM?oc=5",
-      "s": "경향신문",
-      "d": "2027-01-02T06:22:00+00:00"
-    },
-    {
-      "t": "올해 서울 집값 '상저하고'...세금·금리가 변수",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96THRkcldfZGlYSWZsT0UyMm1hTjV6dzEzUGEwbGNxQ2hjYUEwczEyeGpHdVMxOXdRNU1TSDNzR2tuN05IQ01SQlJtMHhxZmZOZi1QSHUtSnFOMi16MWc?oc=5",
-      "s": "YTN",
-      "d": "2027-01-02T06:19:00+00:00"
-    },
-    {
-      "t": "중동 위기 재점화…국제유가 100달러 돌파 우려",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0TWgzbkZnVkh4WnA4NDdNTjZwTTNka0VJTFpiQ0tKYmsyMjBwamVHamR0NWVQQTlsTFRpUnZyWjZINzN3ZUhSQUl2bWp2WkwxeFpfazdCa2I4cEZHc202bEREQlg?oc=5",
-      "s": "매일일보",
-      "d": "2027-01-02T06:18:42+00:00"
-    },
-    {
-      "t": "美 이란 재타격...하락세 보이던 국제유가 향방은?",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBISkhUNmUzdEFZckM0ZFpqS1RuQTBUQ2ZmMVFUbEdGNDJLblVxd2xteHV1V0tlanRNYXczZHFhN2RsZmxSZVhZaVFybmFzVndlVUhTQzF5Sy16ZmdsVG1wR21NTzNnMDA?oc=5",
-      "s": "M이코노미뉴스",
-      "d": "2027-01-02T06:18:03+00:00"
-    },
-    {
-      "t": "유가 100달러 비상...경기둔화·물가상승 우려",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBubXdEZnMtdmpNd2EwUUFneG91aHdubDdQTlNjRzlkRnFLemZpaHR2UzBNLTlEd1kxdDFrTkpCdEdBVmptYnV0b0hxYnlLQ0pQWmpLeG44R3J4V3lTUlE?oc=5",
-      "s": "YTN",
-      "d": "2027-01-02T06:16:00+00:00"
     }
   ],
   "asof": {},
