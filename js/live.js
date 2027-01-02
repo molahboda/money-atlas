@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2027-01-02T10:15:58+00:00",
-  "quotesAt": "2027-01-02T10:15:58+00:00",
-  "newsAt": "2027-01-02T10:15:58+00:00",
+  "fetchedAt": "2027-01-02T10:30:58+00:00",
+  "quotesAt": "2027-01-02T10:30:58+00:00",
+  "newsAt": "2027-01-02T10:30:58+00:00",
   "quotes": {
     "kospi": 5177.8,
     "spx": 7265.61,
@@ -25,10 +25,22 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "정부, 중동발 유가·금융시장 충격 대비…24시간 비상점검체계 가동",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCd3JuYXd4X1YwSUc0N0E2ejFKaWdMbDFMNGFwU1RIelJYdF9EbERMOHBTYjg1QXdBVHBYZnpydHltR0E5Z0tUanc2bmV2ZmVOZTZNakhBNy1lb3I3Rmo5N05GTk5rSHBfQkpRX1VzUdIBc0FVX3lxTE5OcWswTkpRaTNqOU84X3p0STJFbldPMVdnMTIwME9TTW82WUN0V0lTTm9MY3VKb1RhWWtfMWRMS3FQVm05OHhmVHUySDBOem8wQ253dGxWV2pUejBfbjBMNlJhSHZlWUVqNDVLX2F6c09iRDg?oc=5",
+      "s": "대전일보",
+      "d": "2027-01-02T10:21:34+00:00"
+    },
+    {
       "t": "정부, 이란 상황 24시간 점검…“국제유가·금융시장 급변 시 신속 조치”",
       "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NZ1JkTC11NktBZ050SFRYTzdQZk9JTEhwaWJGYml2Y05YYzJpbFZSeWdPbXBndzgzLTROdGhSY0ZHMmlPRk11Snp3dzVzWVYtVTJxLS0zbWdGU3NxcmRCNWhOaw?oc=5",
       "s": "에너지경제신문",
       "d": "2027-01-02T10:07:53+00:00"
+    },
+    {
+      "t": "[김남현의 채권썰] 이란 전쟁보다 국제유가",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DeVdhY1RSTnBmNUo5QWppNHY0WWwxbXVWVkktdFFWU18yOU5FX0g2MnJjWFR6Y1d4X195X25XelZfVmowMDYyaVNkOHBNc0NXRm13Wg?oc=5",
+      "s": "이투데이",
+      "d": "2027-01-02T10:01:00+00:00"
     },
     {
       "t": "재경차관 \"유가·금융시장 크게 흔들리면 필요한 모든 조치 시행\"",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qb2JYa092Qm8zRFFJVVZRc3JPbzJkM3hwMXNpUTA3QU5CQjVuZkhGLXppT1IwOFd4Z3AtVUlsb2xWNkgycTM1ZWNCWGNWRGxaZVpkQ3U0aS0wOUFJQkZfLUZhcy1aRDlGM3lrdDhDZG8?oc=5",
       "s": "전국뉴스",
       "d": "2027-01-02T08:51:08+00:00"
-    },
-    {
-      "t": "이란 재공습에 5000선 시험대…코스피, 8일 삼성전자 실적이 분수령",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zMm5PZENFamJ1cXd0V2NZakt4dXVJa0c2bHR5VmU2cS10MUtPVFU5dkFZZ3ROMGZ0aXRTdHlXN2hyWGctRlVrWXF0QXFQaURwUHAyLThDREIxdjB0dkJtNWxqOUFpLUNKVjFSOXFabw?oc=5",
-      "s": "마켓잉크",
-      "d": "2027-01-02T08:37:56+00:00"
-    },
-    {
-      "t": "환율 관찰대상국 지정 기준부터 환율조작국과의 차이까지",
-      "u": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPQW1PQllyMEpFWFp5eUtsV3F0WmJYVlBneTBrZGRVa0FaaHhxWXBvRUJJbzk4MFRfb1lnVEhyNUFZMWN6M2pSXzItZ3JmSWZPNHJ0eXNiNGtPNElQeHliRHF2d3pmLTJYdzIwZ2pVa1ZQX0ZveUVGbC0tMHlMYVdvc1ZTVzE5MWVRUUtoUHRocWdEZFRqSWJhRVhURVd3U3VvMXBTVmFLZERBeEEtSGo3bS1zZkFtU3VVemhFZUYwTFhyR3dZSmZrQS1pWVhtblRKUmZadG56QU1Lb2JoQlVGUFRzbVpsYjI3U21aZ2xCdWVVc3Q3aDR1MW9LTGdMQk1vRkhfSFpHdHBqbHA0dFNQcUxRa2xVUDY0TDc3OXg0b01rLXVvVlE?oc=5",
-      "s": "데일리바이트",
-      "d": "2027-01-02T08:36:00+00:00"
     }
   ],
   "asof": {},
