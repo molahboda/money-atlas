@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2027-01-02T11:15:58+00:00",
-  "quotesAt": "2027-01-02T11:15:58+00:00",
-  "newsAt": "2027-01-02T11:00:58+00:00",
+  "fetchedAt": "2027-01-02T11:30:58+00:00",
+  "quotesAt": "2027-01-02T11:30:58+00:00",
+  "newsAt": "2027-01-02T11:30:58+00:00",
   "quotes": {
     "kospi": 5177.8,
     "spx": 7265.61,
@@ -25,6 +25,18 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "새해 코스피 초비상…美 이란 공습에 악재 출발하나",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNVUzZHVNdHVoWWNWbFRMekl5aEFNblFLeHppVTZ6UF81U0k4YlAta0VqWlQ4TU02cXEwckV5VVFXN3Rta1BBa29GSWtMaHlmU0NXbXRBYU1rbTcwUERqUEoyZm5yc2xYT3c?oc=5",
+      "s": "OBC 뉴스",
+      "d": "2027-01-02T11:10:22+00:00"
+    },
+    {
+      "t": "대한광통신 537.90% 폭등…지난해 증시 상승률 1~4위 ‘광통신·AI 보안주’ 싹쓸이",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XSEtFOFh4cEN0RExieWtOTW9fdHZLYlVRZjA2aHRoVzhuSndfcGN5MjBVTWZ0dDdzWVI5NU5EMGJYWHV1MnIzcmxMcjJPRFlBdlJyZTl3?oc=5",
+      "s": "뉴스21 통신",
+      "d": "2027-01-02T11:05:31+00:00"
+    },
+    {
       "t": "가평군, 2026년 지방물가 안정관리 평가 나등급 획득 > 뉴스",
       "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4eHpkWkRHR0dvZHR4WmJqYkwwcTRzenAzbzJ3ZGE3UlZ6SVAxQ2NDQlJhSFdsbDNIY1hoRXZtTnJPZ1BjUkNhN0ptWQ?oc=5",
       "s": "더코리아",
@@ -35,6 +47,12 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yRXIxMkxwcFJOcjY1Ry1MMXozc1haV21tSmhWa2VmcEpnVkNmQ1ZfWkF0LVFlLUJBbzNEbUNNVHUyYTdoRWV1N3ZMZ3ZkcUxCdV9yenpVSFFrRmFGanpR?oc=5",
       "s": "헬로티",
       "d": "2027-01-02T10:51:21+00:00"
+    },
+    {
+      "t": "美구리 관세 15% 부과에 골드만삭스가 꼽은 최대 수혜주는",
+      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZTFzNl82dkR4RlQxZ25HQlF2eFU0bUxwR2ZINWUzVnlQU3lmT3JRQzA1VHVQY3E1U002WFVwM2dnWWdjLS0zU1dmRDVmOFIyTVBGQUdMUmxuZTNmWER0OU96UmZkcTFWa1ZHNzUycU5yX2hqaFlyT1JmbGY1Q0ZkUGpzN3Y?oc=5",
+      "s": "글로벌이코노믹",
+      "d": "2027-01-02T10:48:39+00:00"
     },
     {
       "t": "이란 사태에 유가 급등 우려…정부, 휘발유 최고가격제 재도입 검토",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCd3JuYXd4X1YwSUc0N0E2ejFKaWdMbDFMNGFwU1RIelJYdF9EbERMOHBTYjg1QXdBVHBYZnpydHltR0E5Z0tUanc2bmV2ZmVOZTZNakhBNy1lb3I3Rmo5N05GTk5rSHBfQkpRX1VzUdIBc0FVX3lxTE5OcWswTkpRaTNqOU84X3p0STJFbldPMVdnMTIwME9TTW82WUN0V0lTTm9MY3VKb1RhWWtfMWRMS3FQVm05OHhmVHUySDBOem8wQ253dGxWV2pUejBfbjBMNlJhSHZlWUVqNDVLX2F6c09iRDg?oc=5",
       "s": "대전일보",
       "d": "2027-01-02T10:21:34+00:00"
-    },
-    {
-      "t": "정부, 이란 상황 24시간 점검…“국제유가·금융시장 급변 시 신속 조치”",
-      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NZ1JkTC11NktBZ050SFRYTzdQZk9JTEhwaWJGYml2Y05YYzJpbFZSeWdPbXBndzgzLTROdGhSY0ZHMmlPRk11Snp3dzVzWVYtVTJxLS0zbWdGU3NxcmRCNWhOaw?oc=5",
-      "s": "에너지경제신문",
-      "d": "2027-01-02T10:07:53+00:00"
-    },
-    {
-      "t": "[김남현의 채권썰] 이란 전쟁보다 국제유가",
-      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DeVdhY1RSTnBmNUo5QWppNHY0WWwxbXVWVkktdFFWU18yOU5FX0g2MnJjWFR6Y1d4X195X25XelZfVmowMDYyaVNkOHBNc0NXRm13Wg?oc=5",
-      "s": "이투데이",
-      "d": "2027-01-02T10:01:00+00:00"
-    },
-    {
-      "t": "재경차관 \"유가·금융시장 크게 흔들리면 필요한 모든 조치 시행\"",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JaTk5aDVPLURXdEJxenBlUlVWeW9FRXQ0UUtYMjBJQnp4Snd5SWE0b25EemFIZ0hKOUVSU0Q2SWlsYUFjQ01ldU9KZ2pvTzdrTzR3MlVyOFR5UW5tNEFESDh5QTVPTWhGYm1zQTEwdTc?oc=5",
-      "s": "연합인포맥스",
-      "d": "2027-01-02T09:59:04+00:00"
     }
   ],
   "asof": {},
