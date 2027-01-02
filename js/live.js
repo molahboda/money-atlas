@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2027-01-02T09:30:58+00:00",
-  "quotesAt": "2027-01-02T09:30:58+00:00",
-  "newsAt": "2027-01-02T09:30:58+00:00",
+  "fetchedAt": "2027-01-02T09:45:58+00:00",
+  "quotesAt": "2027-01-02T09:45:58+00:00",
+  "newsAt": "2027-01-02T09:45:58+00:00",
   "quotes": {
     "kospi": 5177.8,
     "spx": 7265.61,
@@ -79,10 +79,10 @@ window.LIVE_DATA = {
       "d": "2027-01-02T08:24:00+00:00"
     },
     {
-      "t": "정부 \"국제유가 급등시 휘발유 최고가격제 다시 도입\"",
-      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Cal9ycllSMTVUTFd4bU1RcXQ1NVVycU50YmdSak5XaHVrdS16OW9WU0gwNjgtTUZBQmJGLVRxMDI2WGgwMXA2bU1DRl9RaGZORkxuM1lSUENNMEtYOVN5QTZ3?oc=5",
-      "s": "경기신문",
-      "d": "2027-01-02T08:05:38+00:00"
+      "t": "\"유가 급등 시 휘발유 최고가격제 재도입 검토\"",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXWFduY3RRRThRNWRWUzczcVY5MTdCZ09HS3g1QUdEaWJvR190X2g2UGdheENWX25kWkdLVlRoS2N0WXB0M1I5T3gtNmI5VkllSHZ1M1F3TGFnSWhNdFJfd3BSOC1XQXc?oc=5",
+      "s": "연합뉴스TV",
+      "d": "2027-01-02T08:19:00+00:00"
     }
   ],
   "asof": {},
