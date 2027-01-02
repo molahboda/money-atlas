@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2027-01-02T09:15:58+00:00",
-  "quotesAt": "2027-01-02T09:15:58+00:00",
-  "newsAt": "2027-01-02T09:15:58+00:00",
+  "fetchedAt": "2027-01-02T09:30:58+00:00",
+  "quotesAt": "2027-01-02T09:30:58+00:00",
+  "newsAt": "2027-01-02T09:30:58+00:00",
   "quotes": {
     "kospi": 5177.8,
     "spx": 7265.61,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": 0
   },
   "news": [
+    {
+      "t": "정부, 美 이란 재공습에 국제유가 급등 시 최고가격제 재도입 검토",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WaE1WRy1KMVBjNnBIdVpLdkJZNW9lT04wVWVLLVhmbUN3RmNTaDMzWnBCNUkxRFVtcUtLRUhXd190Zk1ZU01oX2ZrY29oOWl2MWc?oc=5",
+      "s": "더나은미래",
+      "d": "2027-01-02T09:24:00+00:00"
+    },
+    {
+      "t": "[증시 헤드라인] 새해 첫 증시부터 5000선 위태롭나…삼성전자·SK하이닉스에 겹친 3대 변수",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLMHlxbk1EZjA4V20xR3lNaVFaY25hNm0zamdkeU5ZWkktUU9xZk5FbHg2d0NDRlNUWTZVaC11c3cwSWpiYWExQXBreHhvYk51dEtqcFMyOTlaWUUzRHBQMjNLYmROUk1kN0VSSjR3?oc=5",
+      "s": "데일리25",
+      "d": "2027-01-02T09:12:05+00:00"
+    },
     {
       "t": "임웅순 “중동 충돌 장기화 우려…유가 상승·공급망 불안 가능성”",
       "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tQ3MwamJpVDFmczRPRHkwTzVEU0tHYzdub2V5UVdnT2NBd1M5ZzZJYkV0SkZvQ2N5TElJWUZ3c054OE5iZk5KdTRHLVZHYmhLMFpsWFZB?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Cal9ycllSMTVUTFd4bU1RcXQ1NVVycU50YmdSak5XaHVrdS16OW9WU0gwNjgtTUZBQmJGLVRxMDI2WGgwMXA2bU1DRl9RaGZORkxuM1lSUENNMEtYOVN5QTZ3?oc=5",
       "s": "경기신문",
       "d": "2027-01-02T08:05:38+00:00"
-    },
-    {
-      "t": "[신년사]이상일 용인시장 \"새해에도 새 역사\"…반도체·교통망 확충에 속도",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wSWIwcGc5cDV2NGltODdPaFRmMkhGZ1RiS3VHS1FlMXpxOFdjOUFJWTNZSXdKMHpKZ1ZLcDFwdm1YN1ZleEJvbUROWEpfcWRSeGZ4ZlZMLXdMWWpu?oc=5",
-      "s": "뉴스핌",
-      "d": "2027-01-02T08:05:00+00:00"
-    },
-    {
-      "t": "용인반도체클러스터 1단계 공업용수 공급 시작…하루 최대 26.5만t",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkNnJ4M2pUMlB1OUtNWHdFZVhfZ3lfcjBTS2pDY3p3VE1WLTZYeFB4eHBpMm95QXJpcFU1VEtzdHZjdDRnMkNFRlhraXRGaXNubGg3U1JmOVh1QmJl?oc=5",
-      "s": "뉴스핌",
-      "d": "2027-01-02T08:04:00+00:00"
     }
   ],
   "asof": {},
