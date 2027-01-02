@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2027-01-02T10:45:58+00:00",
-  "quotesAt": "2027-01-02T10:45:58+00:00",
-  "newsAt": "2027-01-02T10:45:58+00:00",
+  "fetchedAt": "2027-01-02T11:00:58+00:00",
+  "quotesAt": "2027-01-02T11:00:58+00:00",
+  "newsAt": "2027-01-02T11:00:58+00:00",
   "quotes": {
     "kospi": 5177.8,
     "spx": 7265.61,
@@ -25,10 +25,34 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "가평군, 2026년 지방물가 안정관리 평가 나등급 획득 > 뉴스",
+      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4eHpkWkRHR0dvZHR4WmJqYkwwcTRzenAzbzJ3ZGE3UlZ6SVAxQ2NDQlJhSFdsbDNIY1hoRXZtTnJPZ1BjUkNhN0ptWQ?oc=5",
+      "s": "더코리아",
+      "d": "2027-01-02T10:52:05+00:00"
+    },
+    {
+      "t": "에머슨, 아시아태평양 성장 전략 공개…한국 성장 동력으로 반도체 산업 주목",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yRXIxMkxwcFJOcjY1Ry1MMXozc1haV21tSmhWa2VmcEpnVkNmQ1ZfWkF0LVFlLUJBbzNEbUNNVHUyYTdoRWV1N3ZMZ3ZkcUxCdV9yenpVSFFrRmFGanpR?oc=5",
+      "s": "헬로티",
+      "d": "2027-01-02T10:51:21+00:00"
+    },
+    {
+      "t": "이란 사태에 유가 급등 우려…정부, 휘발유 최고가격제 재도입 검토",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NUkZoSVhOdlJUcG1fMnlXeGhaa2ZQeEtvTkZqQWlaN29ESWgzM0hhYXIzb1BrM05idVZyU1R3SHF5X1NQY2V6UXdBTkJSMUtQMnJOT2VmaVN6cnlYWktRbmZpS0lkaEdNanc?oc=5",
+      "s": "www.sisaworld.kr",
+      "d": "2027-01-02T10:48:36+00:00"
+    },
+    {
       "t": "안산시, 2026년 지방물가 안정관리 평가 ‘우수기관’선정 > 뉴스",
       "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfZHJ2SHdfQUMtbnFnNmdDd0NrU1RDMmtoUHBnaU9pVkphRlFITDJxUWxQWmZHY0xWaGJDMktJbGJvdmVsbS1mdk5hTQ?oc=5",
       "s": "더코리아",
       "d": "2027-01-02T10:42:02+00:00"
+    },
+    {
+      "t": "외국인 '232조' 매도 폭탄 버티다 무너진 코스피…새해 증시 버팀목 될 큰손은?",
+      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ON2MxOS1pbXpmN01TaVdVQXJRSEJCSENRMmduWXJITVdXSWZqbVJxQjkyaWN5X08wbVB2blJhajZVcE9UMGs2MzJuem1kdw?oc=5",
+      "s": "전자신문",
+      "d": "2027-01-02T10:40:39+00:00"
     },
     {
       "t": "연휴 끝나면 중동발 충격 몰려오나…정부, 유가·금융시장 긴급 점검",
@@ -59,30 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JaTk5aDVPLURXdEJxenBlUlVWeW9FRXQ0UUtYMjBJQnp4Snd5SWE0b25EemFIZ0hKOUVSU0Q2SWlsYUFjQ01ldU9KZ2pvTzdrTzR3MlVyOFR5UW5tNEFESDh5QTVPTWhGYm1zQTEwdTc?oc=5",
       "s": "연합인포맥스",
       "d": "2027-01-02T09:59:04+00:00"
-    },
-    {
-      "t": "[美이란 재공습] 정부 “국제유가·금융시장 변동성 대비 24시간 점검”",
-      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVYzelU4TV80aDFPSUpXX2dmVnZYakluZFFyUzhpRFdsTDBnOTV4N1EyTF9RTHRsR0tzazVWTUZkTDNleFplN3lISDdTRkR2SERsYXVtRVZNUkdKWElmWS1GRHVTU0FQeDVhV3JnSFdEb0pFNFZ0a3d4VWZSeFp3MA?oc=5",
-      "s": "이데일리",
-      "d": "2027-01-02T09:45:30+00:00"
-    },
-    {
-      "t": "정부, 美 이란 재공습에 국제유가 급등 시 최고가격제 재도입 검토",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WaE1WRy1KMVBjNnBIdVpLdkJZNW9lT04wVWVLLVhmbUN3RmNTaDMzWnBCNUkxRFVtcUtLRUhXd190Zk1ZU01oX2ZrY29oOWl2MWc?oc=5",
-      "s": "더나은미래",
-      "d": "2027-01-02T09:24:00+00:00"
-    },
-    {
-      "t": "[증시 헤드라인] 새해 첫 증시부터 5000선 위태롭나…삼성전자·SK하이닉스에 겹친 3대 변수",
-      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLMHlxbk1EZjA4V20xR3lNaVFaY25hNm0zamdkeU5ZWkktUU9xZk5FbHg2d0NDRlNUWTZVaC11c3cwSWpiYWExQXBreHhvYk51dEtqcFMyOTlaWUUzRHBQMjNLYmROUk1kN0VSSjR3?oc=5",
-      "s": "데일리25",
-      "d": "2027-01-02T09:12:05+00:00"
-    },
-    {
-      "t": "\"올해는 국제유가 안정\" 점쳤는데 이란 공격 재개 '찬물'",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xYkFDM0tscVR1cTdSSHZlcFg2NXhBRnc3eFVpdl9CdExMNEFmOHJDVGp1SkJNalNBckM0VHBrR2JYel9wU09fRGtjNmxERHJoRnkzNEZyY1M4QkhENVVIUlFuRHJOYVBfZi1SUA?oc=5",
-      "s": "세상을 바꾸는 시민언론 민들레",
-      "d": "2027-01-02T09:00:00+00:00"
     }
   ],
   "asof": {},
