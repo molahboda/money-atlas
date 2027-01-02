@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2027-01-02T09:00:58+00:00",
-  "quotesAt": "2027-01-02T09:00:58+00:00",
-  "newsAt": "2027-01-02T09:00:58+00:00",
+  "fetchedAt": "2027-01-02T09:15:58+00:00",
+  "quotesAt": "2027-01-02T09:15:58+00:00",
+  "newsAt": "2027-01-02T09:15:58+00:00",
   "quotes": {
     "kospi": 5177.8,
     "spx": 7265.61,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": 0
   },
   "news": [
+    {
+      "t": "임웅순 “중동 충돌 장기화 우려…유가 상승·공급망 불안 가능성”",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tQ3MwamJpVDFmczRPRHkwTzVEU0tHYzdub2V5UVdnT2NBd1M5ZzZJYkV0SkZvQ2N5TElJWUZ3c054OE5iZk5KdTRHLVZHYmhLMFpsWFZB?oc=5",
+      "s": "중앙일보",
+      "d": "2027-01-02T08:58:01+00:00"
+    },
+    {
+      "t": "[산업·경제] 한국 수출 1조1931억 달러 역대 최대…반도체 의존도는 과제",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qb2JYa092Qm8zRFFJVVZRc3JPbzJkM3hwMXNpUTA3QU5CQjVuZkhGLXppT1IwOFd4Z3AtVUlsb2xWNkgycTM1ZWNCWGNWRGxaZVpkQ3U0aS0wOUFJQkZfLUZhcy1aRDlGM3lrdDhDZG8?oc=5",
+      "s": "전국뉴스",
+      "d": "2027-01-02T08:51:08+00:00"
+    },
     {
       "t": "이란 재공습에 5000선 시험대…코스피, 8일 삼성전자 실적이 분수령",
       "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zMm5PZENFamJ1cXd0V2NZakt4dXVJa0c2bHR5VmU2cS10MUtPVFU5dkFZZ3ROMGZ0aXRTdHlXN2hyWGctRlVrWXF0QXFQaURwUHAyLThDREIxdjB0dkJtNWxqOUFpLUNKVjFSOXFabw?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkNnJ4M2pUMlB1OUtNWHdFZVhfZ3lfcjBTS2pDY3p3VE1WLTZYeFB4eHBpMm95QXJpcFU1VEtzdHZjdDRnMkNFRlhraXRGaXNubGg3U1JmOVh1QmJl?oc=5",
       "s": "뉴스핌",
       "d": "2027-01-02T08:04:00+00:00"
-    },
-    {
-      "t": "美 대이란 공격재개 여파...정부 \"국제유가 급등 시 휘발유 최고가격제 재도입\"",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85RUc4bWpwcjg1T2tjbzVnT21IcXVUb0ZDSkFzT0czM3BnSmdONFlRckF2VHN0anNZbHdvMm9WU2Y4MmRxRHdEd1hfeE1ZNTV5YmNEN0tDdm5xeUh3NlRkQ0pXeG9FelhlZUs0cHhtbw?oc=5",
-      "s": "대전일보",
-      "d": "2027-01-02T07:40:02+00:00"
-    },
-    {
-      "t": "[속보] 정부, 국제유가 급등하면 휘발유 최고가격제 재도입",
-      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdXR4N3VOdDk4WGljRUN1eDZhYXFQQ0tpZjZsYXJSVFd2U0Z3cjRqbWtYcXhUUGZnby1GNVZqYWtuU0lGdFN0MDE1ZzdfZk9Gd1BqeU41X3ZJU0JlWXctcTd5eFNCdmV6N3B5OFFWbHFhSWtJX19oMXFEUjcwUS0tR1NFODVOQkJxQVZvX3hR?oc=5",
-      "s": "국제신문",
-      "d": "2027-01-02T07:39:00+00:00"
     }
   ],
   "asof": {},
