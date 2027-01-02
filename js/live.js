@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2027-01-02T12:30:58+00:00",
-  "quotesAt": "2027-01-02T12:30:58+00:00",
-  "newsAt": "2027-01-02T12:30:58+00:00",
+  "fetchedAt": "2027-01-02T12:45:58+00:00",
+  "quotesAt": "2027-01-02T12:45:58+00:00",
+  "newsAt": "2027-01-02T12:45:58+00:00",
   "quotes": {
     "kospi": 5177.8,
     "spx": 7265.61,
@@ -25,6 +25,24 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "JP모건, 2027년 코스피 7,200 제시…강세장 땐 9,000 전망",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmTEVvRVdiVW04R2I4TWt3dmtBVDdQYktEbk9DdzA4SlhmRzRmdDVveE42N0dPeFJ1MWlWb2puQ3B3ZFNaOTJaX1p1TjBvN1NoLVl1VE5GVTVnbmxxLU1DZG1nbHp3dFU?oc=5",
+      "s": "제민일보",
+      "d": "2027-01-02T12:37:34+00:00"
+    },
+    {
+      "t": "이란 재공습에 새해 증시 긴장…증권가가 경계한 세 가지",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HbkJsRVY3X0dkVGtLX2JXR2tiTTYxSm92TnlsNmZaODUySnEtVkhaWTV5YlFscDVFR1hvQjhoclV0dVg4YW1hc0ZRb1M1eWhiZXhsLXcwWDZBWGx3?oc=5",
+      "s": "뉴스핌",
+      "d": "2027-01-02T12:36:00+00:00"
+    },
+    {
+      "t": "美 이란 재공습에 정부 비상 대응…유가·환율·증시 '트리플 악재' 우려↑",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83a2tnWDJDTWN6akp5aVdKUHRldm1pN2t0OTgtbXdGWG94bGx3ZWliUGRjZ1g1aXhhMjdac3pPZFNyV2NacTdXRFNnczhKaDNDRU5EYW9lN3lCVHZJSm9VUzRCVlVYQTcwS0ZWbWhYekg?oc=5",
+      "s": "신아일보",
+      "d": "2027-01-02T12:32:06+00:00"
+    },
+    {
       "t": "호남권 반도체 국가산단 북측에 배후도시 조성",
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6WnllcW9lYjFuQ3dOeV8zVzRhRnhtQzlwcDhVUThqOXpfMWM1NnVhTHlqY1cwTzZycW5KQWNxUlg5X3RFNjdCcExnaDB6bmhNRTE4cVE2RGoyb3hueGlkeWxRZjV2T1E?oc=5",
       "s": "KBC광주방송",
@@ -35,6 +53,12 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jNl9aYTFtczBKNnNFRS1MQXdzUzVkTjBVTTZ1X3BaRlVSQ0dHak1lLWJ1NDNHbkpsRW93MnVxUWxSX3FMdGtFZ1Qwc1BDaV9EQWc?oc=5",
       "s": "매일경제 마켓",
       "d": "2027-01-02T12:14:57+00:00"
+    },
+    {
+      "t": "美, 호르무즈 선박 안보 지원 중단…국제유가· 글로벌 금융시장 후폭풍 불가피",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NVkFfSHpsRDBYSUx6MFVXaW1pQ3hXaE4xOVJHZUFRZGNCYTdmbnhuMmx3M2FxQXhMWk10czVMVGVubzJ3U2FaNHAySTlhY1VaTmFrMzdhSUFWRjY2T2t5S29B?oc=5",
+      "s": "디지털데일리",
+      "d": "2027-01-02T11:48:59+00:00"
     },
     {
       "t": "새해 더 센 '중동發 쇼크' 오나 … ①유가 급등 ②환율 불안 ③추가 긴축에 정부 초긴장",
@@ -49,12 +73,6 @@ window.LIVE_DATA = {
       "d": "2027-01-02T11:40:26+00:00"
     },
     {
-      "t": "정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CNHRrTTQxVmM5LVNTTnFCSnU1UjZyaGFaTHJtVjJ2c2ZScGlqTElSN3JiWWt2bWpCdV9oRU1GY0pDSXQzb2dRTzhhdmNKSzdaRnkyQUxTSlhpdw?oc=5",
-      "s": "한국경제",
-      "d": "2027-01-02T11:36:00+00:00"
-    },
-    {
       "t": "새해 코스피 초비상…美 이란 공습에 악재 출발하나",
       "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNVUzZHVNdHVoWWNWbFRMekl5aEFNblFLeHppVTZ6UF81U0k4YlAta0VqWlQ4TU02cXEwckV5VVFXN3Rta1BBa29GSWtMaHlmU0NXbXRBYU1rbTcwUERqUEoyZm5yc2xYT3c?oc=5",
       "s": "OBC 뉴스",
@@ -65,24 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XSEtFOFh4cEN0RExieWtOTW9fdHZLYlVRZjA2aHRoVzhuSndfcGN5MjBVTWZ0dDdzWVI5NU5EMGJYWHV1MnIzcmxMcjJPRFlBdlJyZTl3?oc=5",
       "s": "뉴스21 통신",
       "d": "2027-01-02T11:05:31+00:00"
-    },
-    {
-      "t": "가평군, 2026년 지방물가 안정관리 평가 나등급 획득 > 뉴스",
-      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4eHpkWkRHR0dvZHR4WmJqYkwwcTRzenAzbzJ3ZGE3UlZ6SVAxQ2NDQlJhSFdsbDNIY1hoRXZtTnJPZ1BjUkNhN0ptWQ?oc=5",
-      "s": "더코리아",
-      "d": "2027-01-02T10:52:05+00:00"
-    },
-    {
-      "t": "에머슨, 아시아태평양 성장 전략 공개…한국 성장 동력으로 반도체 산업 주목",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yRXIxMkxwcFJOcjY1Ry1MMXozc1haV21tSmhWa2VmcEpnVkNmQ1ZfWkF0LVFlLUJBbzNEbUNNVHUyYTdoRWV1N3ZMZ3ZkcUxCdV9yenpVSFFrRmFGanpR?oc=5",
-      "s": "헬로티",
-      "d": "2027-01-02T10:51:21+00:00"
-    },
-    {
-      "t": "정부, 이란 사태에 유가·금융시장 24시간 점검…휘발유 최고가격제 재도입 검토",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45dnFTdFloWmRUN2ZySFBsbl8wdTRfWFpmb0Y2WTZ3UEVlTFAyV2NUOGlvdEdVRjBFc2xrY24tclM5X2NjUDJ6UTRsazVnaEtFUEwzS0JqNmRpbEZSQmFYSA?oc=5",
-      "s": "아시아경제",
-      "d": "2027-01-02T10:51:00+00:00"
     }
   ],
   "asof": {},
