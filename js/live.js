@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2027-01-02T11:45:58+00:00",
-  "quotesAt": "2027-01-02T11:45:58+00:00",
-  "newsAt": "2027-01-02T11:45:58+00:00",
+  "fetchedAt": "2027-01-02T12:00:58+00:00",
+  "quotesAt": "2027-01-02T12:00:58+00:00",
+  "newsAt": "2027-01-02T12:00:58+00:00",
   "quotes": {
     "kospi": 5177.8,
     "spx": 7265.61,
@@ -24,6 +24,12 @@ window.LIVE_DATA = {
     "vix": 0
   },
   "news": [
+    {
+      "t": "정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CNHRrTTQxVmM5LVNTTnFCSnU1UjZyaGFaTHJtVjJ2c2ZScGlqTElSN3JiWWt2bWpCdV9oRU1GY0pDSXQzb2dRTzhhdmNKSzdaRnkyQUxTSlhpdw?oc=5",
+      "s": "한국경제",
+      "d": "2027-01-02T11:36:00+00:00"
+    },
     {
       "t": "새해 코스피 초비상…美 이란 공습에 악재 출발하나",
       "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNVUzZHVNdHVoWWNWbFRMekl5aEFNblFLeHppVTZ6UF81U0k4YlAta0VqWlQ4TU02cXEwckV5VVFXN3Rta1BBa29GSWtMaHlmU0NXbXRBYU1rbTcwUERqUEoyZm5yc2xYT3c?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1SHNJQm9zVzU4LWVXWFJFbV9XUjBFLU45ZmJhQ1ZadEJiOGFkUHJWZTRCd0xVcWVYZ2U0YlJvMVhlOVVzRFhHcnFfZC01cVdiMmdwdlRtUDdpa3Jj?oc=5",
       "s": "뉴스핌",
       "d": "2027-01-02T10:40:00+00:00"
-    },
-    {
-      "t": "정부, 중동발 유가·금융시장 충격 대비…24시간 비상점검체계 가동",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCd3JuYXd4X1YwSUc0N0E2ejFKaWdMbDFMNGFwU1RIelJYdF9EbERMOHBTYjg1QXdBVHBYZnpydHltR0E5Z0tUanc2bmV2ZmVOZTZNakhBNy1lb3I3Rmo5N05GTk5rSHBfQkpRX1VzUdIBc0FVX3lxTE5OcWswTkpRaTNqOU84X3p0STJFbldPMVdnMTIwME9TTW82WUN0V0lTTm9MY3VKb1RhWWtfMWRMS3FQVm05OHhmVHUySDBOem8wQ253dGxWV2pUejBfbjBMNlJhSHZlWUVqNDVLX2F6c09iRDg?oc=5",
-      "s": "대전일보",
-      "d": "2027-01-02T10:21:34+00:00"
     }
   ],
   "asof": {},
