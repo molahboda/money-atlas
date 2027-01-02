@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2027-01-02T09:45:58+00:00",
-  "quotesAt": "2027-01-02T09:45:58+00:00",
-  "newsAt": "2027-01-02T09:45:58+00:00",
+  "fetchedAt": "2027-01-02T10:00:58+00:00",
+  "quotesAt": "2027-01-02T10:00:58+00:00",
+  "newsAt": "2027-01-02T10:00:58+00:00",
   "quotes": {
     "kospi": 5177.8,
     "spx": 7265.61,
@@ -24,6 +24,18 @@ window.LIVE_DATA = {
     "vix": 0
   },
   "news": [
+    {
+      "t": "美 이란 재공습에 정부 “유가·금융시장 변동 대비 점검체계 가동”",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fUXZ2dXB1Q1h2dHliR2F1eEc0OHkzSEt1MFdQNGRleTZYcVpXMDIzeklaNmdEQnMwWWZBUkhDSUljU3F2LW5HNDRKVUNraG02X2RzUTBDY1RaRnFRSnBVVi1VeE8tOFVlUlUtVUVB?oc=5",
+      "s": "아시아투데이",
+      "d": "2027-01-02T09:52:25+00:00"
+    },
+    {
+      "t": "[美이란 재공습] 정부 “국제유가·금융시장 변동성 대비 24시간 점검”",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVYzelU4TV80aDFPSUpXX2dmVnZYakluZFFyUzhpRFdsTDBnOTV4N1EyTF9RTHRsR0tzazVWTUZkTDNleFplN3lISDdTRkR2SERsYXVtRVZNUkdKWElmWS1GRHVTU0FQeDVhV3JnSFdEb0pFNFZ0a3d4VWZSeFp3MA?oc=5",
+      "s": "이데일리",
+      "d": "2027-01-02T09:45:30+00:00"
+    },
     {
       "t": "정부, 美 이란 재공습에 국제유가 급등 시 최고가격제 재도입 검토",
       "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WaE1WRy1KMVBjNnBIdVpLdkJZNW9lT04wVWVLLVhmbUN3RmNTaDMzWnBCNUkxRFVtcUtLRUhXd190Zk1ZU01oX2ZrY29oOWl2MWc?oc=5",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zSXBuOVRSTDhHVVI4ZDdCM2pld2d4cVl5OENmaEg2VzFKN2NvNEh0TXkwWWlaaS0zd3pFOTBNbVBMVVJpU0ZpMWFWQWZSNklnZ1VxQW9oZHYtMzk2SkRpZmNtNGxYX0dz?oc=5",
       "s": "자본시장뉴스",
       "d": "2027-01-02T08:30:00+00:00"
-    },
-    {
-      "t": "올해 서울 집값 '상저하고' 무게...세금·금리 주목해야",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HdTNFT2VUTFZDUVBHSWVWdVZSZnVkcXpXU2Z6bkdSaXFCUTJ2V0QyTGlfMVFxaGVFNkZxc2hZX3ZBMEViYUhNMmNIajVVRVJYNzdWSVdFdkdBaFk4N2c?oc=5",
-      "s": "YTN",
-      "d": "2027-01-02T08:24:00+00:00"
-    },
-    {
-      "t": "\"유가 급등 시 휘발유 최고가격제 재도입 검토\"",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXWFduY3RRRThRNWRWUzczcVY5MTdCZ09HS3g1QUdEaWJvR190X2g2UGdheENWX25kWkdLVlRoS2N0WXB0M1I5T3gtNmI5VkllSHZ1M1F3TGFnSWhNdFJfd3BSOC1XQXc?oc=5",
-      "s": "연합뉴스TV",
-      "d": "2027-01-02T08:19:00+00:00"
     }
   ],
   "asof": {},
