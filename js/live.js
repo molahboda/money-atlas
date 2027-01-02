@@ -1,7 +1,7 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2027-01-02T03:46:04+00:00",
-  "quotesAt": "2027-01-02T03:46:04+00:00",
+  "fetchedAt": "2027-01-02T04:01:06+00:00",
+  "quotesAt": "2027-01-02T04:01:06+00:00",
   "newsAt": "2027-01-01T20:15:42+00:00",
   "quotes": {
     "kospi": 5177.8,
