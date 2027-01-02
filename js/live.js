@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2027-01-02T08:00:58+00:00",
-  "quotesAt": "2027-01-02T08:00:58+00:00",
-  "newsAt": "2027-01-02T08:00:58+00:00",
+  "fetchedAt": "2027-01-02T08:15:58+00:00",
+  "quotesAt": "2027-01-02T08:15:58+00:00",
+  "newsAt": "2027-01-02T08:15:58+00:00",
   "quotes": {
     "kospi": 5177.8,
     "spx": 7265.61,
@@ -25,6 +25,24 @@ window.LIVE_DATA = {
   },
   "news": [
     {
+      "t": "정부 \"국제유가 급등시 휘발유 최고가격제 다시 도입\"",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Cal9ycllSMTVUTFd4bU1RcXQ1NVVycU50YmdSak5XaHVrdS16OW9WU0gwNjgtTUZBQmJGLVRxMDI2WGgwMXA2bU1DRl9RaGZORkxuM1lSUENNMEtYOVN5QTZ3?oc=5",
+      "s": "경기신문",
+      "d": "2027-01-02T08:05:38+00:00"
+    },
+    {
+      "t": "[신년사]이상일 용인시장 \"새해에도 새 역사\"…반도체·교통망 확충에 속도",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wSWIwcGc5cDV2NGltODdPaFRmMkhGZ1RiS3VHS1FlMXpxOFdjOUFJWTNZSXdKMHpKZ1ZLcDFwdm1YN1ZleEJvbUROWEpfcWRSeGZ4ZlZMLXdMWWpu?oc=5",
+      "s": "뉴스핌",
+      "d": "2027-01-02T08:05:00+00:00"
+    },
+    {
+      "t": "용인반도체클러스터 1단계 공업용수 공급 시작…하루 최대 26.5만t",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkNnJ4M2pUMlB1OUtNWHdFZVhfZ3lfcjBTS2pDY3p3VE1WLTZYeFB4eHBpMm95QXJpcFU1VEtzdHZjdDRnMkNFRlhraXRGaXNubGg3U1JmOVh1QmJl?oc=5",
+      "s": "뉴스핌",
+      "d": "2027-01-02T08:04:00+00:00"
+    },
+    {
       "t": "정부, 국제유가 급등 시 휘발유 최고가격제 재도입 검토",
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tSmVXcjRER250T2xWUVU0ejR4dktqVy14allPb0R2bUIxeUVRMlFaTnNmdF8yU0lEamtRcmwxTTNNc0VfdVdBdS0tRGY2a0tZZWd3d2VuZC1XSy1ZM3BGYm84NjhMQ28?oc=5",
       "s": "연합뉴스TV",
@@ -38,15 +56,9 @@ window.LIVE_DATA = {
     },
     {
       "t": "[속보] 정부 “국제유가 급등시 휘발유 최고가격제 재도입 검토”",
-      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56OFFfWG5zVnJGMUU5cjJ5U3lkWE5GT2k2dlRaaEYwQ0JLcHJlUVZ1S3NyTXFSZ3BuZkFjM2E5UllDVldvRUlKc01HMUhFRXJ5ZXEwWUw0OExEYW5HTDFXREFFcjBEdw?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SWFZBbVlsdzczbDJuOHBUS3hJZVBIX0JXLXJ5TmZLVFdzQncySzZHeFkwSXNMdTM0clFKSUZQNTIwM0xMREp4SkFYblNKOHJ4Sm4wSEtJRElDV2tnVkkyYnQ4TnNNdFE?oc=5",
       "s": "강원도민일보",
       "d": "2027-01-02T07:46:48+00:00"
-    },
-    {
-      "t": "정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
-      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LZVRJNEMxOEZqcUpxazhIODUxYldyY2pnOXNER0FEQkpPRHNZdmY1WmFjenJFTEJtWFFmTllNMV9oZ2dpa3hBd1A1Y1BNdkd2?oc=5",
-      "s": "블루밍비트",
-      "d": "2027-01-02T07:42:24+00:00"
     },
     {
       "t": "美 대이란 공격재개 여파...정부 \"국제유가 급등 시 휘발유 최고가격제 재도입\"",
@@ -71,18 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV01jS2pYNTZsRWhIQjg4M3pKMHdNWjZ6bllpUHlybUY1SHNBYWszSG82eE1YQUNsaGx3UXNuSDl0MFRBOGVFMnlMc1VIQnJzdU8xeW81WDNSdmFLckZZMVlEdDNUQ00tbU1BMDZLR3lOV1FVeEgyLUYtRWVGNENwQWoyVG5aZGU5MHJ2dVNDQQ?oc=5",
       "s": "조선일보",
       "d": "2027-01-02T07:35:00+00:00"
-    },
-    {
-      "t": "정부, 유가 급등 땐 휘발유 최고가격제 재도입 검토…이란 공습에 수급 긴급점검",
-      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tdVEzYmpNTTBPRUdZOVgyMWRkLUM0aDZGMlN4Y0NHZ215a1hub1kta28zd2EyRXZFY1VDZ3hmdEs2ZUg2SzJQZkdjUHJ6dw?oc=5",
-      "s": "전자신문",
-      "d": "2027-01-02T07:33:06+00:00"
-    },
-    {
-      "t": "정부 “국제유가 급등 시 휘발유 최고가격제 재도입 검토”",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGVEUxSkpTWC1YUUFNQjU5VHhLVzVkaU5ySlM5d0ZLOWM5V0Yxam5Nd3MtbUxqeXRTR0U3THRyTUJGNnJjU1ZuTlVXNFVoUXA5cnRtZTVmdDdjbnc?oc=5",
-      "s": "에너지경제신문",
-      "d": "2027-01-02T07:32:42+00:00"
     }
   ],
   "asof": {},
