@@ -1,8 +1,8 @@
 /* 자동 생성 파일 — Cloudflare Workers updater 가 갱신합니다. 직접 수정하지 마세요. */
 window.LIVE_DATA = {
-  "fetchedAt": "2027-01-02T14:45:58+00:00",
-  "quotesAt": "2027-01-02T14:45:58+00:00",
-  "newsAt": "2027-01-02T14:45:58+00:00",
+  "fetchedAt": "2027-01-02T15:00:59+00:00",
+  "quotesAt": "2027-01-02T15:00:59+00:00",
+  "newsAt": "2027-01-02T15:00:59+00:00",
   "quotes": {
     "kospi": 5177.8,
     "spx": 7265.61,
@@ -24,6 +24,12 @@ window.LIVE_DATA = {
     "vix": 0
   },
   "news": [
+    {
+      "t": "곽노정 SK하이닉스 대표 \"현실 직시하고 긴장의 끈 조여야\"",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yTGZLRUQ3ck5FTi1zUi03cTlNY0JaOFhCQ3Ziel9zUGJsMUVETWZxMG1OSkNuZUpNWEgyNW12LWt2YlpuTjhib3kwcHQwVlMzUHR5X2o1Nk9zOHF0eVBtSkRZaFluQQ?oc=5",
+      "s": "디일렉",
+      "d": "2027-01-02T13:16:56+00:00"
+    },
     {
       "t": "“관세 협상에 지식재산 보호까지”... 미국·콜롬비아 상호무역협정 실질 타결",
       "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wbVRHT09VcFc3ZXYwVXAzV2Rub25odWtLTTVFTERyVEwwdHAteUpWQ254aFJWSzVFZC1GX3Q0Ul9ldDBlWlBJbg?oc=5",
@@ -77,12 +83,6 @@ window.LIVE_DATA = {
       "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yb0hHUm9lbmRvTGJZdi1TN1l4OTZYenFYOERDWGdHYnFmRnpsY3FpSDhkWmgwenE5TVdIREZZRHZQVVFJNjFOREJEdGw1T2lNQ245VEJQTm52VWNndWQ1b1o4T0VqaEd1R2ZhNjMzMmVZREdnaEd0RHZzQdIBgAFBVV95cUxQM193X0xIZER4LTVaY1F2Qk5xejlYbWl4aFJPSFNOWEJNWnQtY1ZYVVZ1NmRmMC02a3RQOXhwVGZNb1VpMDZzdTlaalg4bVBVT3FsWkNjU1NKYzVYdHdlN3RaNVdITGlacUM3dlhFZFlGVDF3MmR1SEdJQTFpT25fdw?oc=5",
       "s": "뉴데일리 경제",
       "d": "2027-01-02T11:48:11+00:00"
-    },
-    {
-      "t": "규제에 갈린 반도체 벨트 주택시장…동탄·기흥 주춤하자 처인구 부상",
-      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iU09RcUxCX1ZFQmJWWUZ5S1pleHI2eGlFb1BrOWtEZ1ZEbFl0RlFPTllTeXpxUEk1eWt3OTFzU19neWNrRFZDUGdsRDhTWXprblRUa0JNdlBvellMTk55dVQ5TUx6bUlzODA2VThFcHhSNDA?oc=5",
-      "s": "핀포인트뉴스",
-      "d": "2027-01-02T11:40:26+00:00"
     }
   ],
   "asof": {},
